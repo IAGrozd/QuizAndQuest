@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Chance"><xs:restriction base="xs:decimal"><xs:minInclusive value="0"/><xs:maxInclusive value="1"/></xs:restriction></xs:simpleType>
+  <xs:element name="Enemies"><xs:complexType><xs:sequence>
+    <xs:element name="Enemy" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
+      <xs:element name="Name" type="xs:string"/>
+      <xs:element name="KnowledgeId" type="xs:string"/>
+      <xs:element name="BehaviorId" type="xs:string"/>
+      <xs:element name="MaxHP" type="xs:positiveInteger"/>
+      <xs:element name="Damage" type="xs:nonNegativeInteger"/>
+      <xs:element name="DodgeChance" type="Chance"/>
+      <xs:element name="CounterChance" type="Chance"/>
+    </xs:sequence><xs:attribute name="id" type="xs:string" use="required"/></xs:complexType></xs:element>
+  </xs:sequence></xs:complexType></xs:element>
+</xs:schema>

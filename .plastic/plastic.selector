@@ -1,0 +1,3 @@
+repository "Quiz & Quest/Quiz & Quest@7971693103191@cloud"
+  path "/"
+    smartbranch "/main"

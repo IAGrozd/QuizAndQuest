@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Enemies>
+  <Enemy id="enemy_001">
+    <Name>Pi Golem</Name>
+    <KnowledgeId>mathematics</KnowledgeId>
+    <BehaviorId>boss</BehaviorId>
+    <MaxHP>500</MaxHP>
+    <Damage>35</Damage>
+    <DodgeChance>0.05</DodgeChance>
+    <CounterChance>0.02</CounterChance>
+  </Enemy>
+</Enemies>

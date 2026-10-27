@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Heroes>
+  <Hero id="hero_001">
+    <Name>Arthur</Name>
+    <ClassId>tank</ClassId>
+    <KnowledgeId>mathematics</KnowledgeId>
+    <MaxHP>150</MaxHP>
+    <Damage>25</Damage>
+    <Abilities><AbilityId>basic_attack</AbilityId><AbilityId>taunt</AbilityId><AbilityId>counter_attack</AbilityId></Abilities>
+  </Hero>
+  <Hero id="hero_002">
+    <Name>Lyra</Name>
+    <ClassId>healer</ClassId>
+    <KnowledgeId>english</KnowledgeId>
+    <MaxHP>110</MaxHP>
+    <Damage>12</Damage>
+    <Abilities><AbilityId>basic_attack</AbilityId><AbilityId>heal</AbilityId><AbilityId>counter_attack</AbilityId></Abilities>
+  </Hero>
+</Heroes>
