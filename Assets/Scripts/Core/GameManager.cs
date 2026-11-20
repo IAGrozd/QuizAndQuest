@@ -10,6 +10,31 @@ public sealed class GameManager : MonoBehaviour
     public GameState State { get; private set; }
     public bool IsReady { get; private set; }
 
+    [Header("Level Selection")]
+    [SerializeField, Range(1, 5)]
+    private int selectedLevel = 1;
+
+    public int SelectedLevel => selectedLevel;
+
+    public int SelectedMapId => 1;
+
+    public void SelectLevel(int level)
+    {
+        if (level < 1 || level > 5)
+        {
+            Debug.LogWarning(
+                $"GameManager: Level {level} is not available yet."
+            );
+            return;
+        }
+
+        selectedLevel = level;
+
+        Debug.Log(
+            $"Selected Level: {selectedLevel}, Map: {SelectedMapId}"
+        );
+    }
+
     [Header("Selected Heroes - In Order")]
     [SerializeField]
     private HeroSelectionSlot[] selectedHeroes = new HeroSelectionSlot[3];
@@ -92,10 +117,26 @@ public sealed class GameManager : MonoBehaviour
         NotifySelectionChanged();
     }
 
+
     public void ClearSelectedHero(int slotIndex)
     {
-        SetSelectedHero(slotIndex, "", null);
+        if (!IsValidSlot(slotIndex))
+            return;
+
+        // Shift all following heroes one slot to the left.
+        for (int i = slotIndex; i < selectedHeroes.Length - 1; i++)
+        {
+            selectedHeroes[i].HeroId = selectedHeroes[i + 1].HeroId;
+            selectedHeroes[i].Prefab = selectedHeroes[i + 1].Prefab;
+        }
+
+        // Clear the last slot.
+        selectedHeroes[selectedHeroes.Length - 1].HeroId = "";
+        selectedHeroes[selectedHeroes.Length - 1].Prefab = null;
+
+        NotifySelectionChanged();
     }
+
 
     public void SwapSelectedHeroes(int firstSlot, int secondSlot)
     {

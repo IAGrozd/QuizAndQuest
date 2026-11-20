@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class SelectedHeroesSpawner : MonoBehaviour
 {
-    [Header("Spawn Points - Same Order as GameManager")]
+    [Header("Spawn Points - Left, Middle, Right")]
     [SerializeField]
     private Transform[] spawnPoints = new Transform[3];
 
@@ -49,39 +49,51 @@ public class SelectedHeroesSpawner : MonoBehaviour
         if (gameManager == null)
             return;
 
+        // Collect selected heroes in their original order.
+        HeroSelectionSlot[] selectedHeroes =
+            new HeroSelectionSlot[3];
+
+        int heroCount = 0;
+
         for (int i = 0; i < 3; i++)
         {
-            HeroSelectionSlot selectedHero =
-                gameManager.GetSelectedHero(i);
+            HeroSelectionSlot hero = gameManager.GetSelectedHero(i);
 
-            if (selectedHero == null ||
-                selectedHero.Prefab == null)
-            {
+            if (hero == null || hero.Prefab == null)
                 continue;
-            }
+
+            selectedHeroes[heroCount] = hero;
+            heroCount++;
+        }
+
+        // Determine the first visual spawn position.
+
+        for (int i = 0; i < heroCount; i++)
+        {
+            int spawnIndex = (i + 1) % 3;
 
             if (spawnPoints == null ||
-                i >= spawnPoints.Length ||
-                spawnPoints[i] == null)
+                spawnIndex >= spawnPoints.Length ||
+                spawnPoints[spawnIndex] == null)
             {
                 Debug.LogWarning(
-                    $"Spawn Point {i + 1} is missing!",
+                    $"Spawn Point {spawnIndex + 1} is missing!",
                     this
                 );
                 continue;
             }
 
-            Transform point = spawnPoints[i];
+            Transform point = spawnPoints[spawnIndex];
 
             spawnedHeroes[i] = Instantiate(
-                selectedHero.Prefab,
+                selectedHeroes[i].Prefab,
                 point.position,
                 point.rotation,
                 spawnedHeroesParent
             );
 
             spawnedHeroes[i].name =
-                $"Hero_Slot_{i + 1}_{selectedHero.Prefab.name}";
+                $"Hero_Slot_{i + 1}_{selectedHeroes[i].Prefab.name}";
         }
     }
 

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="EnglishZone" MapId="1">
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Bandit_Bandit" /></Stage>
+  </Level>
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Bandit_Bandit" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Bandit" /><Enemy Id="Bandit_Bandit" /></Stage>
+  </Level>
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Bandit_Bandit" /><Enemy Id="Bandit_Bandit" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /><Enemy Id="Bandit_Bandit" /></Stage>
+  </Level>
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Bandit" /><Enemy Id="Sorcerer_BookWorm" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Bandit" /><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /><Enemy Id="Sorcerer_BookWorm" /></Stage>
+  </Level>
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Bandit" /><Enemy Id="Sorcerer_BookWorm" /></Stage>
+    <Stage Id="3"><Enemy Id="Trickster_Dragon" /><Enemy Id="Trickster_Dragon" /><Enemy Id="Bandit_Bandit" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /><Enemy Id="Sorcerer_BookWorm" /><Enemy Id="Bandit_Bandit" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_CursedLibrarian" /></Stage>
+  </Level>
+</Zone>

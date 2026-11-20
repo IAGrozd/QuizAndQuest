@@ -1,4 +1,3 @@
-
 using System.Collections;
 using UnityEngine;
 
@@ -6,6 +5,9 @@ public class BattleStageManager : MonoBehaviour
 {
     [Header("Stage Configuration")]
     [SerializeField] private BattleStagePoint[] stagePoints;
+
+    [Header("Level XML Configuration")]
+    [SerializeField] private EnglishZoneLevelLoader levelLoader;
 
     [Header("Enemy Spawning")]
     [SerializeField] private StageEnemySpawner enemySpawner;
@@ -19,6 +21,7 @@ public class BattleStageManager : MonoBehaviour
     private BattleStageMovement movement;
     private bool isTransitioningStage;
     private bool enemiesDefeated;
+    private int stageCount;
 
     public int CurrentStage => currentStage;
     public bool IsInBattle { get; private set; }
@@ -46,6 +49,30 @@ public class BattleStageManager : MonoBehaviour
         isTransitioningStage = false;
         enemiesDefeated = false;
 
+        // EnglishZoneLevelLoader loads XML in Awake, before this Start.
+        if (levelLoader == null || !levelLoader.IsLoaded)
+        {
+            Debug.LogError(
+                "BattleStageManager: EnglishZoneLevelLoader is missing or the XML level failed to load.",
+                this
+            );
+            return;
+        }
+
+        if (enemySpawner == null || movement == null)
+        {
+            Debug.LogError("BattleStageManager: Enemy Spawner or BattleStageMovement is missing!", this);
+            return;
+        }
+
+        stageCount = levelLoader.LoadedStageCount;
+        if (stageCount < 1 || stageCount > 5)
+        {
+            Debug.LogError($"BattleStageManager: Invalid stage count: {stageCount}", this);
+            return;
+        }
+
+        Debug.Log($"Starting Level {levelLoader.LoadedLevelId} with {stageCount} stage(s).", this);
         MoveToNextStage();
     }
 
@@ -57,55 +84,49 @@ public class BattleStageManager : MonoBehaviour
 
     private void MoveToNextStage()
     {
-        if (movement == null || IsLevelComplete)
+        if (movement == null || IsLevelComplete || stageCount == 0)
             return;
 
         int nextStageId = currentStage + 1;
 
-        if (stagePoints == null ||
-            nextStageId > stagePoints.Length)
+        // End according to the selected XML level, NOT the number of scene points.
+        if (nextStageId > stageCount)
         {
             IsLevelComplete = true;
-            Debug.Log("All stages completed!");
+            Debug.Log($"Level {levelLoader.LoadedLevelId} completed!", this);
             return;
         }
 
         BattleStagePoint nextPoint = null;
 
-        foreach (BattleStagePoint point in stagePoints)
+        if (stagePoints != null)
         {
-            if (point != null && point.StageId == nextStageId)
+            foreach (BattleStagePoint point in stagePoints)
             {
-                nextPoint = point;
-                break;
+                if (point != null && point.StageId == nextStageId)
+                {
+                    nextPoint = point;
+                    break;
+                }
             }
         }
 
         if (nextPoint == null)
         {
-            Debug.LogError(
-                $"Stage Point with ID {nextStageId} not found!",
-                this
-            );
+            Debug.LogError($"Stage Point with ID {nextStageId} not found!", this);
             return;
         }
 
         IsInBattle = false;
         enemiesDefeated = false;
 
-        // Enemies appear before the heroes begin moving.
-        if (enemySpawner != null)
-        {
-            if (!enemySpawner.SpawnStage(nextStageId))
-                return;
-        }
+        // Spawn ONLY the next stage, after the previous stage was completed.
+        // Keep spawning before movement as in the existing working design.
+        if (!enemySpawner.SpawnStage(nextStageId))
+            return;
 
-        Debug.Log($"Moving to Stage {nextStageId}");
-
-        movement.MoveTo(
-            nextPoint.transform,
-            OnReachedStage
-        );
+        Debug.Log($"Moving to Stage {nextStageId}", this);
+        movement.MoveTo(nextPoint.transform, OnReachedStage);
     }
 
     private void OnReachedStage()
@@ -126,9 +147,7 @@ public class BattleStageManager : MonoBehaviour
         isTransitioningStage = false;
         IsInBattle = true;
 
-        Debug.Log(
-            $"Reached Stage {currentStage + 1}. Battle started!"
-        );
+        Debug.Log($"Reached Stage {currentStage + 1}. Battle started!", this);
 
         if (enemiesDefeated)
             CompleteCurrentStage();
@@ -148,12 +167,8 @@ public class BattleStageManager : MonoBehaviour
     [ContextMenu("Complete Current Stage")]
     public void CompleteCurrentStage()
     {
-        if (!IsInBattle ||
-            IsLevelComplete ||
-            isTransitioningStage)
-        {
+        if (!IsInBattle || IsLevelComplete || isTransitioningStage)
             return;
-        }
 
         StartCoroutine(ExitBattleRoutine());
     }
@@ -170,8 +185,7 @@ public class BattleStageManager : MonoBehaviour
             enemySpawner.ClearCurrentEnemies();
 
         currentStage++;
-
-        Debug.Log($"Stage {currentStage} completed!");
+        Debug.Log($"Stage {currentStage} completed!", this);
 
         isTransitioningStage = false;
         MoveToNextStage();
