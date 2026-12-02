@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="ItemCategoryType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Utility" />
+      <xs:enumeration value="Offensive" />
+      <xs:enumeration value="Defensive" />
+      <xs:enumeration value="Tactical" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="ItemEffectType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="RemoveHalfWrongAnswers" />
+      <xs:enumeration value="RemoveOneWrongAnswer" />
+      <xs:enumeration value="HighlightCorrectAnswer" />
+      <xs:enumeration value="DamageMultiplier" />
+      <xs:enumeration value="IncomingDamageMultiplier" />
+      <xs:enumeration value="RedirectEnemyAttack" />
+      <xs:enumeration value="GrantExtraTurn" />
+      <xs:enumeration value="SkipEnemyTurn" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="ItemTimingType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="DuringQuestion" />
+      <xs:enumeration value="BeforeHeroAction" />
+      <xs:enumeration value="BeforeEnemyAttack" />
+      <xs:enumeration value="OnTurnSelect" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="Items">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Item" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Category" type="ItemCategoryType" minOccurs="1" maxOccurs="1" />
+              <xs:element name="Timing" type="ItemTimingType" minOccurs="1" maxOccurs="1" />
+
+              <xs:element name="Usage" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="ManaCost" type="xs:nonNegativeInteger" use="required" />
+                  <xs:attribute name="ChargesPerBattle" type="xs:positiveInteger" use="required" />
+                  <xs:attribute name="MaxPerQuestion" type="xs:positiveInteger" use="optional" default="1" />
+                  <xs:attribute name="MinEnemiesRequired" type="xs:nonNegativeInteger" use="optional" default="0" />
+                </xs:complexType>
+              </xs:element>
+
+              <xs:element name="Effect" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="Type" type="ItemEffectType" use="required" />
+                  <xs:attribute name="Value" type="xs:decimal" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+
+            <xs:attribute name="Id" type="xs:string" use="required" />
+            <xs:attribute name="UnlockedByDefault" type="xs:boolean" use="optional" default="false" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

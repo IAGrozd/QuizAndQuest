@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Classes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="../../Classes/XSD/Classes.xsd.xml">
+
+  <Class Id="Hero">
+    <Name>Герой</Name>
+    <NormalAttack ManaCost="0"
+                  TargetsMultiple="false"
+                  AppliesDamageOverTime="false"
+                  QuestionSource="AttackerKnowledge" />
+    <SpecialAbility AbilityId="Shield_50Percent"
+                    IsPassiveOnTurn="false"
+                    AllowsTransform="false"
+                    QuestionSource="AttackerKnowledge" />
+    <DefenseReaction Type="CounterAttack"
+                     QuestionSource="EnemyKnowledge" />
+  </Class>
+
+  <Class Id="Tank">
+    <Name>Танк</Name>
+    <NormalAttack ManaCost="0"
+                  TargetsMultiple="false"
+                  AppliesDamageOverTime="false"
+                  QuestionSource="AttackerKnowledge" />
+    <SpecialAbility AbilityId="Taunt_NextEnemyTurn"
+                    IsPassiveOnTurn="false"
+                    AllowsTransform="false"
+                    QuestionSource="AttackerKnowledge" />
+    <DefenseReaction Type="CounterAttack"
+                     QuestionSource="EnemyKnowledge" />
+  </Class>
+
+  <Class Id="Assassin">
+    <Name>Асасин</Name>
+    <NormalAttack ManaCost="0"
+                  TargetsMultiple="false"
+                  AppliesDamageOverTime="false"
+                  QuestionSource="AttackerKnowledge" />
+    <SpecialAbility AbilityId="Stealth_NextEnemyTurn"
+                    IsPassiveOnTurn="false"
+                    AllowsTransform="false"
+                    QuestionSource="AttackerKnowledge" />
+    <DefenseReaction Type="Dodge"
+                     QuestionSource="DefenderKnowledge" />
+  </Class>
+
+  <Class Id="Mage">
+    <Name>Магьосник</Name>
+    <NormalAttack ManaCost="0"
+                  TargetsMultiple="true"
+                  AppliesDamageOverTime="false"
+                  QuestionSource="AttackerKnowledge" />
+    <SpecialAbility AbilityId="PartyDamageBuff"
+                    IsPassiveOnTurn="false"
+                    AllowsTransform="false"
+                    QuestionSource="AttackerKnowledge" />
+    <DefenseReaction Type="Dodge"
+                     QuestionSource="EnemyKnowledge" />
+  </Class>
+
+  <Class Id="Healer">
+    <Name>Лечител</Name>
+    <NormalAttack ManaCost="0"
+                  TargetsMultiple="false"
+                  AppliesDamageOverTime="false"
+                  QuestionSource="AttackerKnowledge" />
+    <SpecialAbility AbilityId="Heal_PercentMaxHp"
+                    IsPassiveOnTurn="false"
+                    AllowsTransform="false"
+                    QuestionSource="AttackerKnowledge" />
+    <DefenseReaction Type="CounterAttack"
+                     QuestionSource="EnemyKnowledge" />
+  </Class>
+
+  <Class Id="Undead">
+    <Name>Немъртъв</Name>
+    <NormalAttack ManaCost="0"
+                  TargetsMultiple="false"
+                  AppliesDamageOverTime="true"
+                  QuestionSource="AttackerKnowledge" />
+    <SpecialAbility AbilityId="Undead_ReviveAndPoison"
+                    IsPassiveOnTurn="true"
+                    AllowsTransform="false"
+                    QuestionSource="AttackerKnowledge" />
+    <DefenseReaction Type="Dodge"
+                     QuestionSource="EnemyKnowledge" />
+  </Class>
+
+  <Class Id="Druid">
+    <Name>Друид</Name>
+    <NormalAttack ManaCost="0"
+                  TargetsMultiple="false"
+                  AppliesDamageOverTime="false"
+                  QuestionSource="AttackerKnowledge" />
+    <SpecialAbility AbilityId="Druid_Transform"
+                    IsPassiveOnTurn="false"
+                    AllowsTransform="true"
+                    QuestionSource="AttackerKnowledge" />
+    <DefenseReaction Type="Dodge"
+                     QuestionSource="EnemyKnowledge" />
+  </Class>
+
+</Classes>

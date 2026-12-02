@@ -229,7 +229,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5752385007491052904, guid: 203a45aeaac48e34e88dd773fb2fb444, type: 3}
+  m_Sprite: {fileID: -5752385007491052904, guid: 564ce85e19855e74f9151396f958b2b1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -633,6 +633,8 @@ GameObject:
   - component: {fileID: 3389889922202752773}
   - component: {fileID: 5385176445077894481}
   - component: {fileID: 5828305972506142634}
+  - component: {fileID: 8829389374519167169}
+  - component: {fileID: 3426253255167679741}
   m_Layer: 5
   m_Name: PlayButton
   m_TagString: Untagged
@@ -740,7 +742,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 3389889922202752773}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 8829389374519167169}
+        m_TargetAssemblyTypeName: MainMenuPlayButton, Assembly-CSharp
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &5828305972506142634
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -756,6 +770,31 @@ MonoBehaviour:
   m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
   m_EffectDistance: {x: 7, y: -7}
   m_UseGraphicAlpha: 1
+--- !u!114 &8829389374519167169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9110480007161655523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d03fcd8698c07e4499fce2a7811d4013, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MainMenuPlayButton
+  battleSceneName: LevelPath
+--- !u!114 &3426253255167679741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9110480007161655523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22f59a1dd65f87541ac7915b90845c96, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MainMenuPlayAvailability
 --- !u!1 &9212534806666194798
 GameObject:
   m_ObjectHideFlags: 0

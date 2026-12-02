@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="LevelKind">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Main"/>
+      <xs:enumeration value="Side"/>
+      <xs:enumeration value="MiniBoss"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:element name="LevelPath">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Zone" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Level" minOccurs="1" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:token" use="required"/>
+                  <xs:attribute name="Kind" type="LevelKind" use="required"/>
+                  <xs:attribute name="MainNumber" type="xs:positiveInteger" use="optional"/>
+                  <xs:attribute name="Requires" type="xs:token" use="optional"/>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="Id" type="xs:token" use="required"/>
+            <xs:attribute name="Name" type="xs:string" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <xs:unique name="UniqueZoneId"><xs:selector xpath="Zone"/><xs:field xpath="@Id"/></xs:unique>
+    <xs:unique name="UniqueLevelId"><xs:selector xpath="Zone/Level"/><xs:field xpath="@Id"/></xs:unique>
+    <xs:unique name="UniqueMainNumber"><xs:selector xpath="Zone/Level"/><xs:field xpath="@MainNumber"/></xs:unique>
+  </xs:element>
+</xs:schema>

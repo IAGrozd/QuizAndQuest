@@ -33,6 +33,15 @@ public class StageEnemySpawner : MonoBehaviour
 
     public int RemainingEnemies => aliveEnemies.Count;
 
+    public GameObject[] GetAliveEnemies()
+    {
+        var result = new List<GameObject>();
+        foreach (GameObject enemy in aliveEnemies)
+            if (enemy != null) result.Add(enemy);
+        result.Sort((a, b) => string.CompareOrdinal(a.name, b.name));
+        return result.ToArray();
+    }
+
     public bool SpawnStage(int stageId)
     {
         StageEnemySetup setup = Array.Find(
@@ -126,6 +135,9 @@ public class StageEnemySpawner : MonoBehaviour
 
             enemy.name =
                 $"Stage_{stageId}_Enemy_{i + 1}";
+            var identity = enemy.GetComponent<BattleSpawnIdentity>();
+            if (identity == null) identity = enemy.AddComponent<BattleSpawnIdentity>();
+            identity.SetPrefabName(setup.EnemyPrefabs[i].name);
 
             aliveEnemies.Add(enemy);
         }

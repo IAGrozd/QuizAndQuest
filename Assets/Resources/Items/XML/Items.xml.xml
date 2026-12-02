@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="../../Items/XSD/Items.xsd.xml">
+
+  <!-- Помощни -->
+  <Item Id="Item_FiftyFifty" UnlockedByDefault="true">
+    <Category>Utility</Category>
+    <Timing>DuringQuestion</Timing>
+    <Usage ManaCost="10" ChargesPerBattle="2" MaxPerQuestion="1" />
+    <Effect Type="RemoveHalfWrongAnswers" Value="50" />
+  </Item>
+
+  <Item Id="Item_RemoveOneWrong" UnlockedByDefault="true">
+    <Category>Utility</Category>
+    <Timing>DuringQuestion</Timing>
+    <Usage ManaCost="5" ChargesPerBattle="3" MaxPerQuestion="1" />
+    <Effect Type="RemoveOneWrongAnswer" Value="1" />
+  </Item>
+
+  <Item Id="Item_RevealCorrect" UnlockedByDefault="false">
+    <Category>Utility</Category>
+    <Timing>DuringQuestion</Timing>
+    <Usage ManaCost="20" ChargesPerBattle="1" MaxPerQuestion="1" />
+    <Effect Type="HighlightCorrectAnswer" Value="1" />
+  </Item>
+
+  <!-- Атакуващи -->
+  <Item Id="Item_Damage_1_5x" UnlockedByDefault="true">
+    <Category>Offensive</Category>
+    <Timing>BeforeHeroAction</Timing>
+    <Usage ManaCost="15" ChargesPerBattle="2" MaxPerQuestion="1" />
+    <Effect Type="DamageMultiplier" Value="1.5" />
+  </Item>
+
+  <Item Id="Item_Damage_2x" UnlockedByDefault="false">
+    <Category>Offensive</Category>
+    <Timing>BeforeHeroAction</Timing>
+    <Usage ManaCost="25" ChargesPerBattle="1" MaxPerQuestion="1" />
+    <Effect Type="DamageMultiplier" Value="2.0" />
+  </Item>
+
+  <!-- Защитни -->
+  <Item Id="Item_IncomingDamage_0_5x" UnlockedByDefault="false">
+    <Category>Defensive</Category>
+    <Timing>BeforeEnemyAttack</Timing>
+    <Usage ManaCost="20" ChargesPerBattle="1" MaxPerQuestion="1" />
+    <Effect Type="IncomingDamageMultiplier" Value="0.5" />
+  </Item>
+
+  <Item Id="Item_IncomingDamage_0_75x" UnlockedByDefault="true">
+    <Category>Defensive</Category>
+    <Timing>BeforeEnemyAttack</Timing>
+    <Usage ManaCost="10" ChargesPerBattle="2" MaxPerQuestion="1" />
+    <Effect Type="IncomingDamageMultiplier" Value="0.75" />
+  </Item>
+
+  <Item Id="Item_RedirectAttack" UnlockedByDefault="false">
+    <Category>Defensive</Category>
+    <Timing>BeforeEnemyAttack</Timing>
+    <Usage ManaCost="15" ChargesPerBattle="2" MaxPerQuestion="1" />
+    <Effect Type="RedirectEnemyAttack" Value="1" />
+  </Item>
+
+  <!-- Тактически -->
+  <Item Id="Item_ExtraHeroTurn" UnlockedByDefault="false">
+    <Category>Tactical</Category>
+    <Timing>OnTurnSelect</Timing>
+    <Usage ManaCost="25" ChargesPerBattle="1" MaxPerQuestion="1" />
+    <Effect Type="GrantExtraTurn" Value="1" />
+  </Item>
+
+  <Item Id="Item_SkipEnemyTurn" UnlockedByDefault="false">
+    <Category>Tactical</Category>
+    <Timing>BeforeEnemyAttack</Timing>
+    <Usage ManaCost="20" ChargesPerBattle="1" MaxPerQuestion="1" MinEnemiesRequired="3" />
+    <Effect Type="SkipEnemyTurn" Value="1" />
+  </Item>
+
+</Items>

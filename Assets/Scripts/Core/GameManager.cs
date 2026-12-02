@@ -10,9 +10,8 @@ public sealed class GameManager : MonoBehaviour
     public GameState State { get; private set; }
     public bool IsReady { get; private set; }
 
-    [Header("Level Selection")]
-    [SerializeField, Range(1, 5)]
-    private int selectedLevel = 1;
+    [HideInInspector]
+    [SerializeField] private int selectedLevel = 1;
 
     public int SelectedLevel => selectedLevel;
 
@@ -44,6 +43,30 @@ public sealed class GameManager : MonoBehaviour
     private readonly string[] cachedHeroIds = new string[3];
     private readonly GameObject[] cachedPrefabs = new GameObject[3];
 
+
+    [Header("Level Progress - XML Save")]
+    [SerializeField] private LevelProgressSystem levelProgress;
+
+    public int LastCompletedLevel => levelProgress != null
+        ? levelProgress.HighestCompletedMainLevel : 0;
+
+    public bool CompleteLevel(int levelId)
+    {
+        if (levelProgress == null)
+            levelProgress = GetComponent<LevelProgressSystem>();
+
+        return levelProgress != null && levelProgress.CompleteMainLevel(levelId);
+    }
+
+    [ContextMenu("Reset Level Progress")]
+    public void ResetLevelProgress()
+    {
+        if (levelProgress == null)
+            levelProgress = GetComponent<LevelProgressSystem>();
+        if (levelProgress != null)
+            levelProgress.ResetProgress();
+    }
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -57,6 +80,8 @@ public sealed class GameManager : MonoBehaviour
 
         EnsureHeroSlots();
         CacheSelection();
+        if (levelProgress == null)
+            levelProgress = GetComponent<LevelProgressSystem>();
 
         Initialize();
     }

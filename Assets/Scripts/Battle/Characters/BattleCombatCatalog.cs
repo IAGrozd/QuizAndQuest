@@ -1,0 +1,79 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Xml.Linq;
+using UnityEngine;
+
+public class BattleCombatCatalog : MonoBehaviour
+{
+    [Header("Assign XML TextAssets from Resources")]
+    [SerializeField] private TextAsset heroesXml;
+    [SerializeField] private TextAsset englishEnemiesXml;
+
+    [Serializable]
+    public class HeroAlias
+    {
+        [Tooltip("HeroId already used by GameManager HeroSelection")]
+        public string SelectionHeroId;
+        [Tooltip("Actual Hero Id in Heroes.xml")]
+        public string XmlHeroId;
+    }
+    [SerializeField] private HeroAlias[] heroIdAliases;
+    private readonly Dictionary<string, XElement> heroes = new Dictionary<string, XElement>(StringComparer.OrdinalIgnoreCase);
+    private readonly Dictionary<string, XElement> enemies = new Dictionary<string, XElement>(StringComparer.OrdinalIgnoreCase);
+
+    private void Awake()
+    {
+        Load(heroesXml, "Hero", heroes);
+        Load(englishEnemiesXml, "Enemy", enemies);
+    }
+
+    private void Load(TextAsset asset, string tag, Dictionary<string, XElement> result)
+    {
+        if (asset == null) { Debug.LogWarning($"BattleCombatCatalog: {tag} XML is not assigned", this); return; }
+        try
+        {
+            foreach (XElement item in XDocument.Parse(asset.text).Root.Elements(tag))
+            {
+                string id = (string)item.Attribute("Id");
+                if (!string.IsNullOrEmpty(id)) result[id] = item;
+            }
+        }
+        catch (Exception ex) { Debug.LogError($"BattleCombatCatalog: {asset.name}: {ex.Message}", this); }
+    }
+
+    public bool Configure(BattleUnit unit, string id, string prefabName)
+    {
+        if (unit == null) return false;
+        bool hero = unit.Team == BattleUnit.Side.Hero;
+        var dict = hero ? heroes : enemies;
+        string key = id;
+        if (hero)
+        {
+            foreach (HeroAlias alias in heroIdAliases)
+                if (alias != null && alias.SelectionHeroId == id) { key = alias.XmlHeroId; break; }
+        }
+        if (!dict.TryGetValue(key ?? "", out XElement definition))
+            definition = dict.Values.FirstOrDefault(e =>
+                string.Equals((string)e.Element("PrefabId"), prefabName, StringComparison.OrdinalIgnoreCase)
+                || string.Equals((string)e.Attribute("Id"), prefabName, StringComparison.OrdinalIgnoreCase));
+        if (definition == null)
+        {
+            Debug.LogError($"No XML {(hero ? "Hero" : "Enemy")} matching '{id}' / '{prefabName}'. Configure Hero ID aliases if needed.", unit);
+            return false;
+        }
+        XElement statsElement = definition.Element("Stats");
+        if (statsElement == null) return false;
+        BattleCombatStats stats = unit.GetComponent<BattleCombatStats>();
+        if (stats == null) stats = unit.gameObject.AddComponent<BattleCombatStats>();
+        XElement defense = definition.Element("Defense");
+        stats.Configure((string)definition.Attribute("Id"), (string)definition.Element("Knowledge"),
+            (string)definition.Element("Class"), (int?)statsElement.Attribute("MaxHp") ?? 1,
+            (int?)statsElement.Attribute("AttackDamage") ?? 0,
+            (int?)statsElement.Attribute("DodgeChancePercent") ?? 0,
+            (int?)statsElement.Attribute("CounterChancePercent") ?? 0,
+            (int?)statsElement.Attribute("CounterDamagePercent") ?? (int?)defense?.Attribute("CounterDamagePercent") ?? 0,
+            (string)defense?.Attribute("Reaction") ?? "");
+        return true;
+    }
+}

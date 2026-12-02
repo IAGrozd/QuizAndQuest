@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Heroes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="../../Heroes/XSD/Heroes.xsd.xml">
+
+  <Hero Id="Hero_Vanguard" UnlockedByDefault="true">
+    <Name>Артър</Name>
+    <Class>Hero</Class>
+    <Knowledge>English</Knowledge>
+    <PrefabId>PF_Hero_Knight</PrefabId>
+    <Stats MaxHp="120" AttackDamage="25" SpecialManaCost="20" />
+    <Defense Reaction="CounterAttack"
+             DamageTakenPercent="100"
+             CounterDamagePercent="100"
+             ManaRegenOnCounter="5" />
+    <SpecialAbility Id="Shield_50Percent"
+                    PowerPercent="50"
+                    DurationTurns="2" />
+  </Hero>
+
+  <Hero Id="Tank_Bastion" UnlockedByDefault="true">
+    <Name>Бруно</Name>
+    <Class>Tank</Class>
+    <Knowledge>English</Knowledge>
+    <PrefabId>PF_Hero_Tank</PrefabId>
+    <Stats MaxHp="160" AttackDamage="18" SpecialManaCost="20" />
+    <Defense Reaction="CounterAttack"
+             DamageTakenPercent="100"
+             CounterDamagePercent="100"
+             ManaRegenOnCounter="5" />
+    <SpecialAbility Id="Taunt_NextEnemyTurn"
+                    PowerPercent="100"
+                    DurationTurns="1" />
+  </Hero>
+
+  <Hero Id="Assassin_Shadow" UnlockedByDefault="true">
+    <Name>Лира</Name>
+    <Class>Assassin</Class>
+    <Knowledge>English</Knowledge>
+    <PrefabId>PF_Hero_Assassin</PrefabId>
+    <Stats MaxHp="100" AttackDamage="30" SpecialManaCost="25" />
+    <Defense Reaction="Dodge"
+             DamageTakenPercent="25"
+             CounterDamagePercent="0"
+             ManaRegenOnCounter="0" />
+    <SpecialAbility Id="Stealth_NextEnemyTurn"
+                    PowerPercent="100"
+                    DurationTurns="1" />
+  </Hero>
+
+  <Hero Id="Mage_Arcanist" UnlockedByDefault="false">
+    <Name>Елин</Name>
+    <Class>Mage</Class>
+    <Knowledge>English</Knowledge>
+    <PrefabId>PF_Hero_Mage</PrefabId>
+    <Stats MaxHp="95" AttackDamage="20" SpecialManaCost="25" />
+    <Defense Reaction="Dodge"
+             DamageTakenPercent="40"
+             CounterDamagePercent="0"
+             ManaRegenOnCounter="0" />
+    <SpecialAbility Id="PartyDamageBuff"
+                    PowerPercent="25"
+                    DurationTurns="1"
+                    MultiTargetCount="2" />
+  </Hero>
+
+  <Hero Id="Healer_Cleric" UnlockedByDefault="false">
+    <Name>Селена</Name>
+    <Class>Healer</Class>
+    <Knowledge>English</Knowledge>
+    <PrefabId>PF_Hero_Healer</PrefabId>
+    <Stats MaxHp="105" AttackDamage="15" SpecialManaCost="25" />
+    <Defense Reaction="CounterAttack"
+             DamageTakenPercent="0"
+             CounterDamagePercent="50"
+             ManaRegenOnCounter="5" />
+    <SpecialAbility Id="Heal_PercentMaxHp"
+                    PowerPercent="35"
+                    DurationTurns="0" />
+  </Hero>
+
+  <Hero Id="Undead_Revenant" UnlockedByDefault="false">
+    <Name>Малкор</Name>
+    <Class>Undead</Class>
+    <Knowledge>English</Knowledge>
+    <PrefabId>PF_Hero_Undead</PrefabId>
+    <Stats MaxHp="115" AttackDamage="22" SpecialManaCost="20" />
+    <Defense Reaction="Dodge"
+             DamageTakenPercent="35"
+             CounterDamagePercent="0"
+             ManaRegenOnCounter="0" />
+    <SpecialAbility Id="Undead_ReviveAndPoison"
+                    PowerPercent="50"
+                    DurationTurns="4"
+                    ManaCostEscalation="10" />
+  </Hero>
+
+  <Hero Id="Druid_Shifter" UnlockedByDefault="false">
+    <Name>Тарил</Name>
+    <Class>Druid</Class>
+    <Knowledge>English</Knowledge>
+    <PrefabId>PF_Hero_Druid</PrefabId>
+    <Stats MaxHp="110" AttackDamage="20" SpecialManaCost="20" />
+    <Defense Reaction="Dodge"
+             DamageTakenPercent="50"
+             CounterDamagePercent="0"
+             ManaRegenOnCounter="0" />
+    <SpecialAbility Id="Druid_Transform"
+                    PowerPercent="100"
+                    DurationTurns="-1" />
+  </Hero>
+
+</Heroes>

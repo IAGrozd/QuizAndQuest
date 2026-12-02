@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="NonNegativeDecimalType">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="StarRatingType">
+    <xs:restriction base="xs:nonNegativeInteger">
+      <xs:minInclusive value="0" />
+      <xs:maxInclusive value="3" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="SaveData">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Profile" minOccurs="1" maxOccurs="1">
+          <xs:complexType>
+            <xs:attribute name="PlayerLevel" type="xs:positiveInteger" use="required" />
+            <xs:attribute name="CurrentXp" type="xs:nonNegativeInteger" use="required" />
+            <xs:attribute name="TotalStars" type="xs:nonNegativeInteger" use="required" />
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="UnlockedHeroes" minOccurs="1" maxOccurs="1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Hero" minOccurs="1" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:string" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="UnlockedItems" minOccurs="1" maxOccurs="1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Item" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:string" use="required" />
+                  <xs:attribute name="Quantity" type="xs:nonNegativeInteger" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="ActiveParty" minOccurs="1" maxOccurs="1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SelectedHeroes" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Hero" minOccurs="0" maxOccurs="3">
+                      <xs:complexType>
+                        <xs:attribute name="Slot" type="xs:nonNegativeInteger" use="required" />
+                        <xs:attribute name="Id" type="xs:string" use="required" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="SelectedItems" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Item" minOccurs="0" maxOccurs="4">
+                      <xs:complexType>
+                        <xs:attribute name="Slot" type="xs:nonNegativeInteger" use="required" />
+                        <xs:attribute name="Id" type="xs:string" use="required" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="CampaignProgress" minOccurs="1" maxOccurs="1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Level" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="Id" type="xs:string" use="required" />
+                  <xs:attribute name="AreaId" type="xs:string" use="required" />
+                  <xs:attribute name="IsUnlocked" type="xs:boolean" use="required" />
+                  <xs:attribute name="IsCompleted" type="xs:boolean" use="required" />
+                  <xs:attribute name="Stars" type="StarRatingType" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+
+        <xs:element name="EducationalStatistics" minOccurs="1" maxOccurs="1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SubjectStat" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:attribute name="Knowledge" type="xs:string" use="required" />
+                  <xs:attribute name="CorrectAnswers" type="xs:nonNegativeInteger" use="required" />
+                  <xs:attribute name="WrongAnswers" type="xs:nonNegativeInteger" use="required" />
+                  <xs:attribute name="TotalAnswerTimeSeconds" type="NonNegativeDecimalType" use="required" />
+                  <xs:attribute name="AverageAnswerTimeSeconds" type="NonNegativeDecimalType" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+
+      <xs:attribute name="Version" type="xs:positiveInteger" use="required" />
+      <xs:attribute name="LastSavedUtc" type="xs:dateTime" use="required" />
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

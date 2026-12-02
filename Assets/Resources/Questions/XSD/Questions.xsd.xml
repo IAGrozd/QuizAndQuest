@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="QuestionKindType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="SingleChoice4" />
+      <xs:enumeration value="MultipleChoice" />
+      <xs:enumeration value="NumericRange" />
+      <xs:enumeration value="ShortAnswerWord" />
+      <xs:enumeration value="TrueFalse" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="Questions">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Question" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Prompt" type="xs:string" minOccurs="1" maxOccurs="1" />
+
+              <!-- За SingleChoice4 и MultipleChoice -->
+              <xs:element name="Options" minOccurs="0" maxOccurs="1">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Option" minOccurs="2" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:simpleContent>
+                          <xs:extension base="xs:string">
+                            <xs:attribute name="Id" type="xs:string" use="required" />
+                            <xs:attribute name="IsCorrect" type="xs:boolean" use="required" />
+                          </xs:extension>
+                        </xs:simpleContent>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+
+              <!-- За TrueFalse -->
+              <xs:element name="TrueFalseAnswer" minOccurs="0" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="Value" type="xs:boolean" use="required" />
+                </xs:complexType>
+              </xs:element>
+
+              <!-- За NumericRange -->
+              <xs:element name="RangeAnswer" minOccurs="0" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="MinValue" type="xs:decimal" use="required" />
+                  <xs:attribute name="MaxValue" type="xs:decimal" use="required" />
+                  <xs:attribute name="Inclusive" type="xs:boolean" use="optional" default="true" />
+                </xs:complexType>
+              </xs:element>
+
+              <!-- За ShortAnswerWord -->
+              <xs:element name="ShortAnswer" minOccurs="0" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="Expected" type="xs:string" use="required" />
+                  <xs:attribute name="CaseSensitive" type="xs:boolean" use="optional" default="false" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+
+            <xs:attribute name="Id" type="xs:string" use="required" />
+            <xs:attribute name="Knowledge" type="xs:string" use="required" />
+            <xs:attribute name="Kind" type="QuestionKindType" use="required" />
+            <xs:attribute name="Difficulty" type="xs:positiveInteger" use="required" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+
+      <xs:attribute name="Knowledge" type="xs:string" use="optional" />
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

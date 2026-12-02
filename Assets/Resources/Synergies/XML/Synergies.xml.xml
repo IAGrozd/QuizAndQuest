@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Synergies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="../../Synergies/XSD/Synergies.xsd.xml">
+
+  <Synergy Id="Synergy_SameClass">
+    <Condition MatchMode="SameClass"
+               RequiredPartySize="3"
+               TargetScope="EachPartyMember" />
+    <Bonuses DamagePercent="20"
+             MaxHpPercent="10"
+             MaxManaPercent="0" />
+  </Synergy>
+
+  <Synergy Id="Synergy_SameKnowledge">
+    <Condition MatchMode="SameKnowledge"
+               RequiredPartySize="3"
+               TargetScope="SharedPartyPool" />
+    <Bonuses DamagePercent="0"
+             MaxHpPercent="0"
+             MaxManaPercent="20" />
+  </Synergy>
+
+  <Synergy Id="Synergy_AllDruids">
+    <Condition MatchMode="AllDruids"
+               RequiredPartySize="3"
+               TargetScope="DruidMembers" />
+    <DruidRule CanTransformIntoAnyHero="true"
+               StopTransformOnAnyHeroDeath="true" />
+  </Synergy>
+
+</Synergies>

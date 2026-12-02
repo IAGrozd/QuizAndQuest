@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SaveData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="../../Save/XSD/Save.xsd.xml"
+          Version="1"
+          LastSavedUtc="2026-11-24T14:34:00Z">
+
+  <Profile PlayerLevel="1" CurrentXp="0" TotalStars="0" />
+
+  <UnlockedHeroes>
+    <Hero Id="Hero_Vanguard" />
+    <Hero Id="Tank_Bastion" />
+    <Hero Id="Assassin_Shadow" />
+  </UnlockedHeroes>
+
+  <UnlockedItems>
+    <Item Id="Item_FiftyFifty" Quantity="1" />
+    <Item Id="Item_RemoveOneWrong" Quantity="1" />
+    <Item Id="Item_Damage_1_5x" Quantity="1" />
+    <Item Id="Item_IncomingDamage_0_75x" Quantity="1" />
+  </UnlockedItems>
+
+  <ActiveParty>
+    <SelectedHeroes />
+    <SelectedItems />
+  </ActiveParty>
+
+  <CampaignProgress>
+    <Level Id="main_001" AreaId="english" IsUnlocked="true" IsCompleted="false" Stars="0" />
+  </CampaignProgress>
+
+  <EducationalStatistics />
+
+</SaveData>

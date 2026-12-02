@@ -1,8 +1,13 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
 public class BattleStageManager : MonoBehaviour
 {
+    public event Action<int> OnBattleStarted;
+    public event Action<int> OnBattleEnded;
+    public event Action<int> OnLevelCompleted;
+
     [Header("Stage Configuration")]
     [SerializeField] private BattleStagePoint[] stagePoints;
 
@@ -93,7 +98,20 @@ public class BattleStageManager : MonoBehaviour
         if (nextStageId > stageCount)
         {
             IsLevelComplete = true;
-            Debug.Log($"Level {levelLoader.LoadedLevelId} completed!", this);
+            OnLevelCompleted?.Invoke(levelLoader.LoadedLevelId);
+
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.CompleteLevel(
+                    levelLoader.LoadedLevelId
+                );
+            }
+
+            Debug.Log(
+                $"Level {levelLoader.LoadedLevelId} completed!",
+                this
+            );
+
             return;
         }
 
@@ -146,6 +164,7 @@ public class BattleStageManager : MonoBehaviour
 
         isTransitioningStage = false;
         IsInBattle = true;
+        OnBattleStarted?.Invoke(currentStage + 1);
 
         Debug.Log($"Reached Stage {currentStage + 1}. Battle started!", this);
 
@@ -176,6 +195,7 @@ public class BattleStageManager : MonoBehaviour
     private IEnumerator ExitBattleRoutine()
     {
         IsInBattle = false;
+        OnBattleEnded?.Invoke(currentStage + 1);
         isTransitioningStage = true;
 
         if (battleCamera != null)

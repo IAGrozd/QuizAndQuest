@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="SynergyMatchModeType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="SameClass" />
+      <xs:enumeration value="SameKnowledge" />
+      <xs:enumeration value="AllDruids" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="SynergyTargetScopeType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="EachPartyMember" />
+      <xs:enumeration value="SharedPartyPool" />
+      <xs:enumeration value="DruidMembers" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="Synergies">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Synergy" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Condition" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="MatchMode" type="SynergyMatchModeType" use="required" />
+                  <xs:attribute name="RequiredPartySize" type="xs:positiveInteger" use="required" />
+                  <xs:attribute name="TargetScope" type="SynergyTargetScopeType" use="required" />
+                </xs:complexType>
+              </xs:element>
+
+              <xs:element name="Bonuses" minOccurs="0" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="DamagePercent" type="xs:decimal" use="optional" default="0" />
+                  <xs:attribute name="MaxHpPercent" type="xs:decimal" use="optional" default="0" />
+                  <xs:attribute name="MaxManaPercent" type="xs:decimal" use="optional" default="0" />
+                </xs:complexType>
+              </xs:element>
+
+              <xs:element name="DruidRule" minOccurs="0" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="CanTransformIntoAnyHero" type="xs:boolean" use="required" />
+                  <xs:attribute name="StopTransformOnAnyHeroDeath" type="xs:boolean" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+
+            <xs:attribute name="Id" type="xs:string" use="required" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

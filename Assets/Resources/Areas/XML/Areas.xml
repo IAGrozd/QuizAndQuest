@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Areas xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="../../Areas/XSD/Areas.xsd.xml">
+  <!-- Only English currently has implemented battle, enemy and question data. Other zones remain in LevelPathCatalog. -->
+  <Area Id="EnglishZone" Order="1" UnlockedByDefault="true">
+    <Subject>English</Subject>
+    <ZoneFile>Levels/XML/EnglishZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/EnglishZone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/EnglishZone</QuestionsFile>
+    <EnemiesFile>Enemies/XML/English_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="1" SceneId="Map_1" ThemeId="EnglishFantasy" />
+    <LevelRange StartLevel="1" EndLevel="5" BossLevel="5"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+</Areas>

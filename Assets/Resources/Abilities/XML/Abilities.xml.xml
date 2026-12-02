@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Abilities xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="../../Abilities/XSD/Abilities.xsd.xml">
+
+  <!-- Нормални атаки -->
+  <Ability Id="Normal_SingleTarget" Kind="NormalAttack">
+    <Name>Обикновена атака</Name>
+    <Description>Нанася базов damage на избран противник.</Description>
+    <Cost Mana="0" />
+    <Targeting Scope="SingleEnemy" MaxTargets="1" />
+    <Duration Unit="Instant" Value="0" />
+    <Effect Type="Damage" Value="100" />
+  </Ability>
+
+  <Ability Id="Normal_MultiTarget" Kind="NormalAttack">
+    <Name>Магически залп</Name>
+    <Description>Атакува едновременно няколко противника според характеристиките на героя.</Description>
+    <Cost Mana="0" />
+    <Targeting Scope="MultipleEnemies" MaxTargets="3" />
+    <Duration Unit="Instant" Value="0" />
+    <Effect Type="Damage" Value="100" />
+  </Ability>
+
+  <Ability Id="Normal_UndeadPoison" Kind="NormalAttack">
+    <Name>Разлагащ удар</Name>
+    <Description>Нанася щети постепенно в продължение на 4–5 хода при преминаването на ходовете.</Description>
+    <Cost Mana="0" />
+    <Targeting Scope="SingleEnemy" MaxTargets="1" />
+    <Duration Unit="Turns" Value="4" />
+    <Effect Type="Poison" Value="100" SecondaryValue="4" />
+  </Ability>
+
+  <!-- Специални умения на класовете -->
+  <Ability Id="Shield_50Percent" Kind="SpecialAbility">
+    <Name>Защитен щит</Name>
+    <Description>Дава щит на избран герой, който поема 50% от нанесения damage.</Description>
+    <Cost Mana="20" />
+    <Targeting Scope="SingleAlly" MaxTargets="1" />
+    <Duration Unit="Turns" Value="2" />
+    <Effect Type="Shield" Value="50" />
+  </Ability>
+
+  <Ability Id="Taunt_NextEnemyTurn" Kind="SpecialAbility">
+    <Name>Провокация</Name>
+    <Description>Насочва вражеските атаки към Tank за следващия ход на противник.</Description>
+    <Cost Mana="20" />
+    <Targeting Scope="Self" MaxTargets="1" />
+    <Duration Unit="Turns" Value="1" />
+    <Effect Type="Taunt" Value="100" />
+  </Ability>
+
+  <Ability Id="Stealth_NextEnemyTurn" Kind="SpecialAbility">
+    <Name>Скриване в сенките</Name>
+    <Description>Скрива Assassin от избора на цел на противниците за следващия им ход.</Description>
+    <Cost Mana="25" />
+    <Targeting Scope="Self" MaxTargets="1" />
+    <Duration Unit="Turns" Value="1" />
+    <Effect Type="Stealth" Value="100" />
+  </Ability>
+
+  <Ability Id="PartyDamageBuff" Kind="SpecialAbility">
+    <Name>Усилване на отряда</Name>
+    <Description>Увеличава щетите на останалите герои в отбора с процент за следващия им ход.</Description>
+    <Cost Mana="25" />
+    <Targeting Scope="OtherAllies" MaxTargets="2" />
+    <Duration Unit="UntilNextAction" Value="1" />
+    <Effect Type="Buff" Value="25" />
+  </Ability>
+
+  <Ability Id="Heal_PercentMaxHp" Kind="SpecialAbility">
+    <Name>Лечение</Name>
+    <Description>Възстановява определен процент от максималния HP на избран герой (без да надвишава максимума).</Description>
+    <Cost Mana="25" />
+    <Targeting Scope="SingleAlly" MaxTargets="1" />
+    <Duration Unit="Instant" Value="0" />
+    <Effect Type="Heal" Value="35" />
+  </Ability>
+
+  <Ability Id="Undead_ReviveAndPoison" Kind="SpecialAbility">
+    <Name>Безсмъртен ритуал</Name>
+    <Description>Активира се по време на хода на героя; при смърт възкръсва с процент HP, като цената в Mana расте.</Description>
+    <Cost Mana="20" ManaEscalationPerUse="10" />
+    <Targeting Scope="Self" MaxTargets="1" />
+    <Duration Unit="UntilDeathOrRevive" Value="1" />
+    <Effect Type="Resurrect" Value="50" SecondaryValue="10" />
+  </Ability>
+
+  <Ability Id="Druid_Transform" Kind="SpecialAbility">
+    <Name>Преобразяване</Name>
+    <Description>Druid приема формата на друг герой и ползва уменията му със своя Knowledge.</Description>
+    <Cost Mana="20" />
+    <Targeting Scope="SingleAlly" MaxTargets="1" />
+    <Duration Unit="UntilBattleEndOrSwitch" Value="-1" />
+    <Effect Type="Transform" Value="100" />
+  </Ability>
+
+  <!-- Защитни реакции (Dodge / Counter Attack) -->
+  <Ability Id="Defense_CounterFull" Kind="DefenseReaction">
+    <Name>Контраатака</Name>
+    <Description>Връща damage към атакуващия противник и възстановява малко Mana.</Description>
+    <Cost Mana="0" UsesManaRegen="true" />
+    <Targeting Scope="AttackerEnemy" MaxTargets="1" />
+    <Duration Unit="Instant" Value="0" />
+    <Effect Type="Damage" Value="100" />
+  </Ability>
+
+  <Ability Id="Defense_CounterHealerSplit" Kind="DefenseReaction">
+    <Name>Контраатака на Лечителя</Name>
+    <Description>Не поема щети; нанася 50% от damage-а на атакуващия и разпределя останалите 50% по равно на живите съюзници.</Description>
+    <Cost Mana="0" UsesManaRegen="true" />
+    <Targeting Scope="AttackerEnemy" MaxTargets="1" />
+    <Duration Unit="Instant" Value="0" />
+    <Effect Type="Damage" Value="50" SecondaryValue="50" />
+  </Ability>
+
+  <Ability Id="Defense_DodgePartial" Kind="DefenseReaction">
+    <Name>Избягване (Dodge)</Name>
+    <Description>При верен отговор намалява входящите щети до зададения процент.</Description>
+    <Cost Mana="0" />
+    <Targeting Scope="Self" MaxTargets="1" />
+    <Duration Unit="Instant" Value="0" />
+    <Effect Type="Shield" Value="50" />
+  </Ability>
+
+</Abilities>

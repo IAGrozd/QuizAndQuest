@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="ClassIdType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Hero" />
+      <xs:enumeration value="Tank" />
+      <xs:enumeration value="Assassin" />
+      <xs:enumeration value="Mage" />
+      <xs:enumeration value="Healer" />
+      <xs:enumeration value="Undead" />
+      <xs:enumeration value="Druid" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="DefenseType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Dodge" />
+      <xs:enumeration value="CounterAttack" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="QuestionSourceType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="AttackerKnowledge" />
+      <xs:enumeration value="DefenderKnowledge" />
+      <xs:enumeration value="EnemyKnowledge" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="Classes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Class" minOccurs="7" maxOccurs="7">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Name" type="xs:string" minOccurs="1" maxOccurs="1" />
+              <xs:element name="NormalAttack" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="ManaCost" type="xs:nonNegativeInteger" use="required" />
+                  <xs:attribute name="TargetsMultiple" type="xs:boolean" use="required" />
+                  <xs:attribute name="AppliesDamageOverTime" type="xs:boolean" use="required" />
+                  <xs:attribute name="QuestionSource" type="QuestionSourceType" use="required" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="SpecialAbility" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="AbilityId" type="xs:string" use="required" />
+                  <xs:attribute name="IsPassiveOnTurn" type="xs:boolean" use="required" />
+                  <xs:attribute name="AllowsTransform" type="xs:boolean" use="required" />
+                  <xs:attribute name="QuestionSource" type="QuestionSourceType" use="required" />
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="DefenseReaction" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="Type" type="DefenseType" use="required" />
+                  <xs:attribute name="QuestionSource" type="QuestionSourceType" use="required" />
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="Id" type="ClassIdType" use="required" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

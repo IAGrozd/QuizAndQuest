@@ -49,7 +49,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8225612170713154660}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -104,9 +104,36 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RandomEnvironmentSpawner
   possiblePrefabs:
-  - {fileID: 5076865618866388451, guid: 6c83644e6d56b8049ae88259392f6864, type: 3}
-  - {fileID: 1201368889821423104, guid: cc6579fa2474a1f4f9e9c442283f9109, type: 3}
-  - {fileID: 8792651764832547461, guid: 1c9bcdc5936fec34f87c2f1a55485ff5, type: 3}
+  - prefab: {fileID: 8494027661827336008, guid: 8be753cbbc412784aa539b7e7c164e59, type: 3}
+    minScale: 0.88
+    maxScale: 1.2
+  - prefab: {fileID: 8494027661827336008, guid: 8be753cbbc412784aa539b7e7c164e59, type: 3}
+    minScale: 0.88
+    maxScale: 1.2
+  - prefab: {fileID: 8494027661827336008, guid: 8be753cbbc412784aa539b7e7c164e59, type: 3}
+    minScale: 0.88
+    maxScale: 1.2
+  - prefab: {fileID: 7480469091568925595, guid: d0e6cd83456b55145a65ebcd5e1319e8, type: 3}
+    minScale: 0.88
+    maxScale: 1.2
+  - prefab: {fileID: 1259389491432139292, guid: 95e9a60141ecdc946ac85d5843765e66, type: 3}
+    minScale: 0.88
+    maxScale: 1.2
+  - prefab: {fileID: 259891086417716662, guid: cdd8ddef573ab19409a41aab90972bc0, type: 3}
+    minScale: 0.88
+    maxScale: 1.2
+  - prefab: {fileID: 4133473725531676744, guid: 1dfd1f337b936c14da1734572ef934ea, type: 3}
+    minScale: 1
+    maxScale: 5
+  - prefab: {fileID: 3064458389488515948, guid: 7f3b944c66be1f54c9345f92f3f1c862, type: 3}
+    minScale: 0.5
+    maxScale: 1.2
+  - prefab: {fileID: 0}
+    minScale: 1
+    maxScale: 1
+  - prefab: {fileID: 0}
+    minScale: 1
+    maxScale: 1
   randomizeRotation: 1
   minYRotation: 0
   maxYRotation: 360

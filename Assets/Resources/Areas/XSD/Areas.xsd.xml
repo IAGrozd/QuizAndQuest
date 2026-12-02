@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="PositiveDecimalType">
+    <xs:restriction base="xs:decimal">
+      <xs:minExclusive value="0" />
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="Areas">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Area" minOccurs="1" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Subject" type="xs:string" minOccurs="1" maxOccurs="1" />
+              <xs:element name="ZoneFile" type="xs:string" minOccurs="1" maxOccurs="1" />
+              <xs:element name="ZoneSchemaFile" type="xs:string" minOccurs="1" maxOccurs="1" />
+              <xs:element name="QuestionsFile" type="xs:string" minOccurs="1" maxOccurs="1" />
+              <xs:element name="EnemiesFile" type="xs:string" minOccurs="1" maxOccurs="1" />
+
+              <xs:element name="VisualTheme" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="MapId" type="xs:positiveInteger" use="required" />
+                  <xs:attribute name="SceneId" type="xs:string" use="required" />
+                  <xs:attribute name="ThemeId" type="xs:string" use="required" />
+                </xs:complexType>
+              </xs:element>
+
+              <xs:element name="LevelRange" minOccurs="1" maxOccurs="1">
+                <xs:complexType>
+                  <xs:attribute name="StartLevel" type="xs:positiveInteger" use="required" />
+                  <xs:attribute name="EndLevel" type="xs:positiveInteger" use="required" />
+                  <xs:attribute name="BossLevel" type="xs:positiveInteger" use="required" />
+                  <xs:attribute name="BaseDifficulty" type="xs:positiveInteger" use="required" />
+                  <xs:attribute name="BranchDifficultyStep" type="xs:nonNegativeInteger" use="optional" default="1" />
+                </xs:complexType>
+              </xs:element>
+
+              <xs:element name="SideBranches" minOccurs="0" maxOccurs="1">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="Branch" minOccurs="1" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:attribute name="Id" type="xs:string" use="required" />
+                        <xs:attribute name="FromLevel" type="xs:positiveInteger" use="required" />
+                        <xs:attribute name="LengthStages" type="xs:positiveInteger" use="required" />
+                        <xs:attribute name="MiniBossEnemyId" type="xs:string" use="required" />
+                        <xs:attribute name="RewardId" type="xs:string" use="required" />
+                        <xs:attribute name="EnemyDamageMultiplier" type="PositiveDecimalType" use="optional" default="1.2" />
+                        <xs:attribute name="EnemyHpMultiplier" type="PositiveDecimalType" use="optional" default="1.2" />
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+
+            <xs:attribute name="Id" type="xs:string" use="required" />
+            <xs:attribute name="Order" type="xs:positiveInteger" use="required" />
+            <xs:attribute name="UnlockedByDefault" type="xs:boolean" use="optional" default="false" />
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

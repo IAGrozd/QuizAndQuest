@@ -1,0 +1,103 @@
+using System.Collections;
+using UnityEngine;
+
+// Actor-only movement. Does not move CenterBattleScene or the camera.
+public class BattleCharacterMovement : MonoBehaviour
+{
+    [SerializeField, Min(0.1f)] private float speed = 3.5f;
+    [SerializeField, Min(0.001f)] private float stopDistance = 0.05f;
+    [SerializeField, Min(0f)] private float temporaryAttackDuration = 0.65f;
+    [SerializeField] private float rotationSpeed = 600f;
+
+    private BattleCharacterAnimator animation;
+    private Transform originalParent;
+    private Vector3 homeLocalPosition;
+    private Quaternion homeLocalRotation;
+
+    public void CaptureHome()
+    {
+        originalParent = transform.parent;
+        homeLocalPosition = transform.localPosition;
+        homeLocalRotation = transform.localRotation;
+        animation = GetComponent<BattleCharacterAnimator>();
+    }
+
+    public IEnumerator PerformTestAttack(Transform attackPoint)
+    {
+        if (animation == null) animation = GetComponent<BattleCharacterAnimator>();
+        if (attackPoint != null)
+        {
+            animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
+            yield return MoveTo(attackPoint.position);
+        }
+
+        animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
+        yield return new WaitForSeconds(temporaryAttackDuration);
+
+        animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
+        Vector3 homeWorld = originalParent != null
+            ? originalParent.TransformPoint(homeLocalPosition)
+            : homeLocalPosition;
+        yield return MoveTo(homeWorld);
+        RestoreHome();
+    }
+
+    // Combat V2: separate approach and return so hit/dodge/counter occur at the attack point.
+    public IEnumerator ApproachCombatTarget(Transform attackPoint)
+    {
+        if (animation == null) animation = GetComponent<BattleCharacterAnimator>();
+        if (attackPoint != null)
+        {
+            animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
+            yield return MoveTo(attackPoint.position);
+        }
+        animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
+    }
+
+    public IEnumerator ReturnFromCombatTarget()
+    {
+        var unit = GetComponent<BattleUnit>();
+        if (unit != null && !unit.IsAlive) yield break;
+        animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
+        Vector3 homeWorld = originalParent != null
+            ? originalParent.TransformPoint(homeLocalPosition)
+            : homeLocalPosition;
+        yield return MoveTo(homeWorld);
+        RestoreHome();
+    }
+
+    private IEnumerator MoveTo(Vector3 worldPoint)
+    {
+        float y = transform.position.y;
+        Vector3 destination = new Vector3(worldPoint.x, y, worldPoint.z);
+        while ((transform.position - destination).sqrMagnitude > stopDistance * stopDistance)
+        {
+            Vector3 direction = destination - transform.position;
+            if (direction.sqrMagnitude > 0.0001f)
+                transform.rotation = Quaternion.RotateTowards(transform.rotation,
+                    Quaternion.LookRotation(direction), rotationSpeed * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, destination, speed * Time.deltaTime);
+            yield return null;
+        }
+        transform.position = destination;
+    }
+
+    public void RestoreHome()
+    {
+        if (originalParent != null)
+        {
+            transform.SetParent(originalParent, true);
+            transform.localPosition = homeLocalPosition;
+            transform.localRotation = homeLocalRotation;
+        }
+        else
+        {
+            transform.position = homeLocalPosition;
+            transform.rotation = homeLocalRotation;
+        }
+        var unit = GetComponent<BattleUnit>();
+        animation?.SetMotion(unit != null && !unit.IsAlive
+            ? BattleCharacterAnimator.Motion.Death
+            : BattleCharacterAnimator.Motion.Idle);
+    }
+}
