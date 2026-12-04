@@ -2,11 +2,12 @@
 <Heroes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="../../Heroes/XSD/Heroes.xsd.xml">
 
-  <Hero Id="Hero_Vanguard" UnlockedByDefault="true">
+  <Hero Id="Hero_Hero" UnlockedByDefault="true">
     <Name>Артър</Name>
     <Class>Hero</Class>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Hero_Knight</PrefabId>
+    <Avatar>Assets/Avatars/Hero_Hero.png</Avatar>
     <Stats MaxHp="120" AttackDamage="25" SpecialManaCost="20" />
     <Defense Reaction="CounterAttack"
              DamageTakenPercent="100"
@@ -17,11 +18,12 @@
                     DurationTurns="2" />
   </Hero>
 
-  <Hero Id="Tank_Bastion" UnlockedByDefault="true">
+  <Hero Id="Hero_Tank" UnlockedByDefault="true">
     <Name>Бруно</Name>
     <Class>Tank</Class>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Hero_Tank</PrefabId>
+    <Avatar>Assets/Avatars/Hero_Tank.png</Avatar>
     <Stats MaxHp="160" AttackDamage="18" SpecialManaCost="20" />
     <Defense Reaction="CounterAttack"
              DamageTakenPercent="100"
@@ -37,6 +39,7 @@
     <Class>Assassin</Class>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Hero_Assassin</PrefabId>
+    <Avatar>Assets/Avatars/Assassin_Shadow.png</Avatar>
     <Stats MaxHp="100" AttackDamage="30" SpecialManaCost="25" />
     <Defense Reaction="Dodge"
              DamageTakenPercent="25"
@@ -47,11 +50,12 @@
                     DurationTurns="1" />
   </Hero>
 
-  <Hero Id="Mage_Arcanist" UnlockedByDefault="false">
+  <Hero Id="Hero_Mage" UnlockedByDefault="false">
     <Name>Елин</Name>
     <Class>Mage</Class>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Hero_Mage</PrefabId>
+    <Avatar>Assets/Avatars/Hero_Mage.png</Avatar>
     <Stats MaxHp="95" AttackDamage="20" SpecialManaCost="25" />
     <Defense Reaction="Dodge"
              DamageTakenPercent="40"
@@ -68,6 +72,7 @@
     <Class>Healer</Class>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Hero_Healer</PrefabId>
+    <Avatar>Assets/Avatars/Healer_Cleric.png</Avatar>
     <Stats MaxHp="105" AttackDamage="15" SpecialManaCost="25" />
     <Defense Reaction="CounterAttack"
              DamageTakenPercent="0"
@@ -83,6 +88,7 @@
     <Class>Undead</Class>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Hero_Undead</PrefabId>
+    <Avatar>Assets/Avatars/Undead_Revenant.png</Avatar>
     <Stats MaxHp="115" AttackDamage="22" SpecialManaCost="20" />
     <Defense Reaction="Dodge"
              DamageTakenPercent="35"
@@ -99,6 +105,7 @@
     <Class>Druid</Class>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Hero_Druid</PrefabId>
+    <Avatar>Assets/Avatars/Druid_Shifter.png</Avatar>
     <Stats MaxHp="110" AttackDamage="20" SpecialManaCost="20" />
     <Defense Reaction="Dodge"
              DamageTakenPercent="50"

@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Mathematics">
+  <Question Id="MATH_SC4_D1_01" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Колко е 15 + 27?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">32</Option>
+      <Option Id="O2" IsCorrect="true">42</Option>
+      <Option Id="O3" IsCorrect="false">52</Option>
+      <Option Id="O4" IsCorrect="false">41</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D1_02" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Колко е 8 × 7?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">54</Option>
+      <Option Id="O2" IsCorrect="true">56</Option>
+      <Option Id="O3" IsCorrect="false">48</Option>
+      <Option Id="O4" IsCorrect="false">64</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D1_03" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Колко е 63 ÷ 9?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">6</Option>
+      <Option Id="O2" IsCorrect="true">7</Option>
+      <Option Id="O3" IsCorrect="false">8</Option>
+      <Option Id="O4" IsCorrect="false">9</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D1_04" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Колко страни има петоъгълникът?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">4</Option>
+      <Option Id="O2" IsCorrect="true">5</Option>
+      <Option Id="O3" IsCorrect="false">6</Option>
+      <Option Id="O4" IsCorrect="false">7</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D1_05" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Коя от дробите е равна на 0,5?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1/4</Option>
+      <Option Id="O2" IsCorrect="true">1/2</Option>
+      <Option Id="O3" IsCorrect="false">2/3</Option>
+      <Option Id="O4" IsCorrect="false">3/4</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_06" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Колко е 25% от 200?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">25</Option>
+      <Option Id="O2" IsCorrect="true">50</Option>
+      <Option Id="O3" IsCorrect="false">75</Option>
+      <Option Id="O4" IsCorrect="false">100</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_07" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Решете уравнението: 3x + 5 = 20.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">x = 3</Option>
+      <Option Id="O2" IsCorrect="true">x = 5</Option>
+      <Option Id="O3" IsCorrect="false">x = 15</Option>
+      <Option Id="O4" IsCorrect="false">x = 7</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_08" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Колко е лицето на правоъгълник със страни 6 см и 9 см?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">15 кв. см</Option>
+      <Option Id="O2" IsCorrect="true">54 кв. см</Option>
+      <Option Id="O3" IsCorrect="false">30 кв. см</Option>
+      <Option Id="O4" IsCorrect="false">45 кв. см</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_09" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Колко е (-12) + 19?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">-7</Option>
+      <Option Id="O2" IsCorrect="true">7</Option>
+      <Option Id="O3" IsCorrect="false">31</Option>
+      <Option Id="O4" IsCorrect="false">-31</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_10" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кое е най-малкото общо кратно (НОК) на 4 и 6?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">8</Option>
+      <Option Id="O2" IsCorrect="true">12</Option>
+      <Option Id="O3" IsCorrect="false">24</Option>
+      <Option Id="O4" IsCorrect="false">2</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_11" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Колко е √144 + 5²?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">17</Option>
+      <Option Id="O2" IsCorrect="true">37</Option>
+      <Option Id="O3" IsCorrect="false">29</Option>
+      <Option Id="O4" IsCorrect="false">49</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_12" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>В правоъгълен триъгълник с катети 6 и 8, колко е хипотенузата?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">12</Option>
+      <Option Id="O2" IsCorrect="true">10</Option>
+      <Option Id="O3" IsCorrect="false">14</Option>
+      <Option Id="O4" IsCorrect="false">9</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_13" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Колко градуса е сумата от вътрешните ъгли на четириъгълник?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">180°</Option>
+      <Option Id="O2" IsCorrect="true">360°</Option>
+      <Option Id="O3" IsCorrect="false">270°</Option>
+      <Option Id="O4" IsCorrect="false">540°</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_14" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Опростете израза: (x³ · x⁴) ÷ x².</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">x⁵</Option>
+      <Option Id="O2" IsCorrect="false">x⁹</Option>
+      <Option Id="O3" IsCorrect="false">x⁶</Option>
+      <Option Id="O4" IsCorrect="false">x¹⁰</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_15" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Колко е log₂(32)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">4</Option>
+      <Option Id="O2" IsCorrect="true">5</Option>
+      <Option Id="O3" IsCorrect="false">6</Option>
+      <Option Id="O4" IsCorrect="false">16</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D4_16" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кои са корените на квадратното уравнение x² - 5x + 6 = 0?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">x₁ = 1, x₂ = 6</Option>
+      <Option Id="O2" IsCorrect="true">x₁ = 2, x₂ = 3</Option>
+      <Option Id="O3" IsCorrect="false">x₁ = -2, x₂ = -3</Option>
+      <Option Id="O4" IsCorrect="false">x₁ = -1, x₂ = 6</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D4_17" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Колко е sin(30°) + cos(60°)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">0,5</Option>
+      <Option Id="O2" IsCorrect="true">1</Option>
+      <Option Id="O3" IsCorrect="false">√3/2</Option>
+      <Option Id="O4" IsCorrect="false">0</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D4_18" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Колко е детерминантата на матрицата [[3, 2], [1, 4]]?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">14</Option>
+      <Option Id="O2" IsCorrect="true">10</Option>
+      <Option Id="O3" IsCorrect="false">5</Option>
+      <Option Id="O4" IsCorrect="false">-10</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D4_19" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Колко различни пермутации могат да се образуват от 4 различни елемента?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">16</Option>
+      <Option Id="O2" IsCorrect="true">24</Option>
+      <Option Id="O3" IsCorrect="false">12</Option>
+      <Option Id="O4" IsCorrect="false">8</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D4_20" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой е 10-ият член на аритметична прогресия с a₁ = 3 и d = 4?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">36</Option>
+      <Option Id="O2" IsCorrect="true">39</Option>
+      <Option Id="O3" IsCorrect="false">43</Option>
+      <Option Id="O4" IsCorrect="false">40</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_21" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Колко е първата производна на f(x) = 4x³ - 2x + 7?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">12x² - 2</Option>
+      <Option Id="O2" IsCorrect="false">4x² - 2</Option>
+      <Option Id="O3" IsCorrect="false">12x³ - 2</Option>
+      <Option Id="O4" IsCorrect="false">8x² - 2</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_22" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Колко е границата lim(x→0) (sin(x) / x)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">0</Option>
+      <Option Id="O2" IsCorrect="true">1</Option>
+      <Option Id="O3" IsCorrect="false">∞</Option>
+      <Option Id="O4" IsCorrect="false">-1</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_23" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Колко е определеният интеграл ∫₀² 3x² dx?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">6</Option>
+      <Option Id="O2" IsCorrect="true">8</Option>
+      <Option Id="O3" IsCorrect="false">12</Option>
+      <Option Id="O4" IsCorrect="false">4</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_24" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Колко е модулът на комплексното число z = 3 + 4i?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">7</Option>
+      <Option Id="O2" IsCorrect="true">5</Option>
+      <Option Id="O3" IsCorrect="false">25</Option>
+      <Option Id="O4" IsCorrect="false">1</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_25" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Колко е биномният коефициент C(6, 2)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">12</Option>
+      <Option Id="O2" IsCorrect="true">15</Option>
+      <Option Id="O3" IsCorrect="false">30</Option>
+      <Option Id="O4" IsCorrect="false">8</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D1_01" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички четни числа.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">4</Option>
+      <Option Id="O2" IsCorrect="false">7</Option>
+      <Option Id="O3" IsCorrect="true">12</Option>
+      <Option Id="O4" IsCorrect="true">18</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D1_02" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички числа, които се делят на 5 без остатък.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">10</Option>
+      <Option Id="O2" IsCorrect="false">13</Option>
+      <Option Id="O3" IsCorrect="true">25</Option>
+      <Option Id="O4" IsCorrect="true">40</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D1_03" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички геометрични фигури с 4 страни.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Квадрат</Option>
+      <Option Id="O2" IsCorrect="false">Триъгълник</Option>
+      <Option Id="O3" IsCorrect="true">Правоъгълник</Option>
+      <Option Id="O4" IsCorrect="true">Ромб</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D1_04" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички числа, по-големи от 50.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">51</Option>
+      <Option Id="O2" IsCorrect="false">49</Option>
+      <Option Id="O3" IsCorrect="true">75</Option>
+      <Option Id="O4" IsCorrect="true">100</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D1_05" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички правилни равенства.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">3 + 4 = 7</Option>
+      <Option Id="O2" IsCorrect="false">9 - 5 = 3</Option>
+      <Option Id="O3" IsCorrect="true">2 × 6 = 12</Option>
+      <Option Id="O4" IsCorrect="true">15 ÷ 3 = 5</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D2_06" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички прости числа.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">2</Option>
+      <Option Id="O2" IsCorrect="false">9</Option>
+      <Option Id="O3" IsCorrect="true">11</Option>
+      <Option Id="O4" IsCorrect="true">17</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D2_07" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички делители на числото 18.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">2</Option>
+      <Option Id="O2" IsCorrect="false">4</Option>
+      <Option Id="O3" IsCorrect="true">6</Option>
+      <Option Id="O4" IsCorrect="true">9</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D2_08" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички стойности, равни на 3/4.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">0,75</Option>
+      <Option Id="O2" IsCorrect="true">75%</Option>
+      <Option Id="O3" IsCorrect="false">0,34</Option>
+      <Option Id="O4" IsCorrect="true">6/8</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D2_09" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички остри ъгли.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">35°</Option>
+      <Option Id="O2" IsCorrect="false">90°</Option>
+      <Option Id="O3" IsCorrect="true">60°</Option>
+      <Option Id="O4" IsCorrect="true">89°</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D2_10" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички отрицателни числа.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">-5</Option>
+      <Option Id="O2" IsCorrect="false">0</Option>
+      <Option Id="O3" IsCorrect="true">-12,4</Option>
+      <Option Id="O4" IsCorrect="true">-1</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D3_11" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички ирационални числа.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">√2</Option>
+      <Option Id="O2" IsCorrect="false">√9</Option>
+      <Option Id="O3" IsCorrect="true">π</Option>
+      <Option Id="O4" IsCorrect="true">√5</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D3_12" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички решения на неравенството 2x - 4 &gt; 6.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">6</Option>
+      <Option Id="O2" IsCorrect="false">5</Option>
+      <Option Id="O3" IsCorrect="true">8</Option>
+      <Option Id="O4" IsCorrect="true">10</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D3_13" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички правилни твърдения за успоредника.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Срещуположните страни са равни</Option>
+      <Option Id="O2" IsCorrect="false">Всички ъгли винаги са 90°</Option>
+      <Option Id="O3" IsCorrect="true">Срещуположните ъгли са равни</Option>
+      <Option Id="O4" IsCorrect="true">Диагоналите се разполовяват</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D3_14" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички изрази, равни на 16.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">2⁴</Option>
+      <Option Id="O2" IsCorrect="true">4²</Option>
+      <Option Id="O3" IsCorrect="false">8²</Option>
+      <Option Id="O4" IsCorrect="true">(-4)²</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D3_15" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички точни квадрати на цели числа.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">36</Option>
+      <Option Id="O2" IsCorrect="false">50</Option>
+      <Option Id="O3" IsCorrect="true">81</Option>
+      <Option Id="O4" IsCorrect="true">121</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D4_16" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички корени на уравнението x³ - x = 0.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">0</Option>
+      <Option Id="O2" IsCorrect="true">1</Option>
+      <Option Id="O3" IsCorrect="false">2</Option>
+      <Option Id="O4" IsCorrect="true">-1</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D4_17" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички тригонометрични стойности, равни на 0.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">sin(0°)</Option>
+      <Option Id="O2" IsCorrect="true">cos(90°)</Option>
+      <Option Id="O3" IsCorrect="false">sin(90°)</Option>
+      <Option Id="O4" IsCorrect="true">tan(0°)</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D4_18" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички сходящи числови редици.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">aₙ = 1 / n</Option>
+      <Option Id="O2" IsCorrect="false">aₙ = n²</Option>
+      <Option Id="O3" IsCorrect="true">aₙ = (1/2)ⁿ</Option>
+      <Option Id="O4" IsCorrect="true">aₙ = 5</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D4_19" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички свойства на логаритмите (при a &gt; 0, a ≠ 1, x, y &gt; 0).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">logₐ(x·y) = logₐ(x) + logₐ(y)</Option>
+      <Option Id="O2" IsCorrect="true">logₐ(x/y) = logₐ(x) - logₐ(y)</Option>
+      <Option Id="O3" IsCorrect="false">logₐ(x + y) = logₐ(x) + logₐ(y)</Option>
+      <Option Id="O4" IsCorrect="true">logₐ(xᵏ) = k·logₐ(x)</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D4_20" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички Питагорови тройки.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">(3, 4, 5)</Option>
+      <Option Id="O2" IsCorrect="true">(5, 12, 13)</Option>
+      <Option Id="O3" IsCorrect="false">(4, 5, 6)</Option>
+      <Option Id="O4" IsCorrect="true">(8, 15, 17)</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D5_21" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички функции, чиято производна е равна на самата функция или с обратен знак при многократно диференциране.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">f(x) = eˣ</Option>
+      <Option Id="O2" IsCorrect="true">f(x) = sin(x)</Option>
+      <Option Id="O3" IsCorrect="false">f(x) = x³</Option>
+      <Option Id="O4" IsCorrect="true">f(x) = cos(x)</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D5_22" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички реални или комплексни корени на z⁴ = 1.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">1</Option>
+      <Option Id="O2" IsCorrect="true">-1</Option>
+      <Option Id="O3" IsCorrect="false">2</Option>
+      <Option Id="O4" IsCorrect="true">i</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D5_23" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички безкрайно намаляващи геометрични прогресии (|q| &lt; 1).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">1, 1/2, 1/4, ...</Option>
+      <Option Id="O2" IsCorrect="true">3, -1, 1/3, ...</Option>
+      <Option Id="O3" IsCorrect="false">2, 4, 8, ...</Option>
+      <Option Id="O4" IsCorrect="true">5, 0.5, 0.05, ...</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D5_24" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички операции, при които множеството на рационалните числа Q е затворено.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Събиране</Option>
+      <Option Id="O2" IsCorrect="true">Изваждане</Option>
+      <Option Id="O3" IsCorrect="true">Умножение</Option>
+      <Option Id="O4" IsCorrect="false">Коренуване на произволно положително число</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D5_25" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички условия, при които квадратна матрица A е обратима.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">det(A) ≠ 0</Option>
+      <Option Id="O2" IsCorrect="true">Рангът на A е равен на реда ѝ</Option>
+      <Option Id="O3" IsCorrect="false">A е нулевата матрица</Option>
+      <Option Id="O4" IsCorrect="true">Редовете на A са линейно независими</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_NR_D1_01" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко е 45 + 35?</Prompt>
+    <RangeAnswer MinValue="80" MaxValue="80" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D1_02" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко минути има в 2 часа?</Prompt>
+    <RangeAnswer MinValue="120" MaxValue="120" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D1_03" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко е обиколката на квадрат със страна 6 см?</Prompt>
+    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D1_04" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко е 9 × 6?</Prompt>
+    <RangeAnswer MinValue="54" MaxValue="54" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D1_05" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко ъгъла има шестоъгълникът?</Prompt>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D2_06" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко е 15% от 400?</Prompt>
+    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D2_07" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Намерете x, ако 5x - 10 = 35.</Prompt>
+    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D2_08" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко е лицето на триъгълник с основа 10 см и височина 7 см?</Prompt>
+    <RangeAnswer MinValue="35" MaxValue="35" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D2_09" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко е средното аритметично на числата 10, 15 и 20?</Prompt>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D2_10" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко е 2⁵?</Prompt>
+    <RangeAnswer MinValue="32" MaxValue="32" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D3_11" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко градуса е третият ъгъл в триъгълник, ако другите два са 48° и 72°?</Prompt>
+    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D3_12" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко е сумата на първите 10 естествени числа (1 + 2 + ... + 10)?</Prompt>
+    <RangeAnswer MinValue="55" MaxValue="55" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D3_13" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко е обемът на куб с ръб 4 см?</Prompt>
+    <RangeAnswer MinValue="64" MaxValue="64" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D3_14" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко е хипотенузата на правоъгълен триъгълник с катети 9 и 12?</Prompt>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D3_15" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко е 7! ÷ 6!?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D4_16" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко е дискриминантата на уравнението 2x² - 7x + 3 = 0?</Prompt>
+    <RangeAnswer MinValue="25" MaxValue="25" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D4_17" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко комбинации без повторение има от 5 елемента по 2 (C(5,2))?</Prompt>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D4_18" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко е сумата на безкрайната геометрична прогресия 12 + 6 + 3 + ...?</Prompt>
+    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D4_19" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко е стойността на f(3), ако f(x) = 2x² - 4x + 1?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D4_20" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко диагонала има изпъкнал осмоъгълник?</Prompt>
+    <RangeAnswer MinValue="20" MaxValue="20" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D5_21" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко е стойността на производната f'(2) за f(x) = x³ - 3x?</Prompt>
+    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D5_22" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко е определеният интеграл ∫₀³ 2x dx?</Prompt>
+    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D5_23" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко е детерминантата на 3×3 единичната матрица I₃?</Prompt>
+    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D5_24" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко е скаларното произведение на векторите a = (2, 3, -1) и b = (4, -1, 2)?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_NR_D5_25" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко е сумата от корените на уравнението x² - 11x + 28 = 0 по формулите на Виет?</Prompt>
+    <RangeAnswer MinValue="11" MaxValue="11" Inclusive="true"/>
+  </Question>
+  <Question Id="MATH_SA_D1_01" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича триъгълник с три равни страни? (една дума)</Prompt>
+    <ShortAnswer Expected="равностранен" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D1_02" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича резултатът от събирането на две числа? (една дума)</Prompt>
+    <ShortAnswer Expected="сбор" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D1_03" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича геометричната фигура с три страни? (една дума)</Prompt>
+    <ShortAnswer Expected="триъгълник" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D1_04" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича отсечката, свързваща центъра на окръжност с точка от нея? (една дума)</Prompt>
+    <ShortAnswer Expected="радиус" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D1_05" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Коя е мерната единица за ъгъл, равна на 1/360 от пълния оборот? (една дума)</Prompt>
+    <ShortAnswer Expected="градус" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D2_06" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича четириъгълник с четири прави ъгъла и четири равни страни? (една дума)</Prompt>
+    <ShortAnswer Expected="квадрат" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D2_07" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича хорда, минаваща през центъра на окръжността? (една дума)</Prompt>
+    <ShortAnswer Expected="диаметър" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D2_08" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича число, което има точно два естествени делителя — 1 и себе си? (една дума)</Prompt>
+    <ShortAnswer Expected="просто" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D2_09" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича сумата от дължините на всички страни на многоъгълник? (една дума)</Prompt>
+    <ShortAnswer Expected="периметър" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D2_10" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича дроб, чийто знаменател е 100? (една дума)</Prompt>
+    <ShortAnswer Expected="процент" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D3_11" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича най-дългата страна в правоъгълен триъгълник? (една дума)</Prompt>
+    <ShortAnswer Expected="хипотенуза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D3_12" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича правата, която има точно една обща точка с окръжност? (една дума)</Prompt>
+    <ShortAnswer Expected="допирателна" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D3_13" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича графиката на квадратна функция y = ax² + bx + c? (една дума)</Prompt>
+    <ShortAnswer Expected="парабола" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D3_14" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича отсечката в триъгълник, свързваща връх със средата на срещуположната страна? (една дума)</Prompt>
+    <ShortAnswer Expected="медиана" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D3_15" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича произведението 1 · 2 · 3 · ... · n? (една дума)</Prompt>
+    <ShortAnswer Expected="факториел" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D4_16" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича графиката на функцията y = k/x при k ≠ 0? (една дума)</Prompt>
+    <ShortAnswer Expected="хипербола" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D4_17" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича подредена n-орка от числа или насочена отсечка? (една дума)</Prompt>
+    <ShortAnswer Expected="вектор" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D4_18" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича числовата характеристика на квадратна матрица, белязана с det(A)? (една дума)</Prompt>
+    <ShortAnswer Expected="детерминанта" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D4_19" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича права, към която графиката на функция се приближава безкрайно близо? (една дума)</Prompt>
+    <ShortAnswer Expected="асимптота" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D4_20" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича функцията, обратна на степенуването? (една дума)</Prompt>
+    <ShortAnswer Expected="логаритъм" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D5_21" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича границата на отношението Δy/Δx при Δx → 0? (една дума)</Prompt>
+    <ShortAnswer Expected="производна" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D5_22" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича операция, обратна на диференцирането? (една дума)</Prompt>
+    <ShortAnswer Expected="интегриране" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D5_23" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича точка, в която функцията сменя посоката си на вдлъбнатост/изпъкналост? (една дума)</Prompt>
+    <ShortAnswer Expected="инфлексна" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D5_24" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича матрица, чиято транспонирана е равна на самата нея? (една дума)</Prompt>
+    <ShortAnswer Expected="симетрична" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_SA_D5_25" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича вектор с дължина единица? (една дума)</Prompt>
+    <ShortAnswer Expected="единичен" CaseSensitive="false"/>
+  </Question>
+  <Question Id="MATH_TF_D1_01" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Числото 0 е естествено положително число.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D1_02" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Всеки квадрат е правоъгълник.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D1_03" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>7 × 8 = 56.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D1_04" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Триъгълникът може да има два прави ъгъла.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D1_05" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>1 километър е равен на 1000 метра.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D2_06" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Числото 1 е просто число.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D2_07" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Сумата от ъглите в всеки триъгълник е 180°.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D2_08" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Произведението на две отрицателни числа е положително число.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D2_09" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>3/5 е по-голямо от 0,7.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D2_10" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Диагоналите на квадрата са перпендикулярни.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D3_11" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Числото π е рационално число.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D3_12" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>В правоъгълен триъгълник квадратът на хипотенузата е равен на сбора от квадратите на катетите.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D3_13" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Функцията y = 2x + 3 е линейна.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D3_14" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Корен квадратен от 64 в реалните числа има отрицателна стойност -8 като аритметичен корен.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D3_15" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Всеки ромб има четири равни страни.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D4_16" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>sin²(α) + cos²(α) = 1 за всеки ъгъл α.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D4_17" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Квадратно уравнение с отрицателна дискриминанта има два различни реални корена.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D4_18" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Логаритъм от 1 при всяка допустима основа е 0.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D4_19" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Умножението на матрици винаги е комутативно (A·B = B·A).</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D4_20" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Функцията f(x) = x² е четна функция.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D5_21" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Производната на константа винаги е равна на 0.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D5_22" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Всяка непрекъсната функция в дадена точка е задължително диференцируема в нея.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D5_23" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Модулът на комплексно число никога не може да бъде отрицателен.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="MATH_TF_D5_24" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Хармоничният ред ∑(1/n) е сходящ.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="MATH_TF_D5_25" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Детерминантата на матрица с два еднакви реда е равна на 0.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+</Questions>

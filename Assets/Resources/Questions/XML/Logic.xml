@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Logic">
+  <Question Id="LOGIC_SC4_D1_01" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кое число следва в редицата: 2, 4, 6, 8, ___?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">9</Option>
+      <Option Id="O2" IsCorrect="true">10</Option>
+      <Option Id="O3" IsCorrect="false">11</Option>
+      <Option Id="O4" IsCorrect="false">12</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D1_02" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Ако всички котки са животни и Томи е котка, какво следва логически?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Томи е куче</Option>
+      <Option Id="O2" IsCorrect="true">Томи е животно</Option>
+      <Option Id="O3" IsCorrect="false">Всички животни са котки</Option>
+      <Option Id="O4" IsCorrect="false">Томи не е животно</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D1_03" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кое от следните не принадлежи към групата: ябълка, банан, морков, круша?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ябълка</Option>
+      <Option Id="O2" IsCorrect="true">Морков</Option>
+      <Option Id="O3" IsCorrect="false">Банан</Option>
+      <Option Id="O4" IsCorrect="false">Круша</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D1_04" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Ако днес е сряда, какъв ден ще бъде след 3 дни?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Петък</Option>
+      <Option Id="O2" IsCorrect="true">Събота</Option>
+      <Option Id="O3" IsCorrect="false">Неделя</Option>
+      <Option Id="O4" IsCorrect="false">Понеделник</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D1_05" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кое е по-тежко: 1 килограм желязо или 1 килограм памук?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Желязото</Option>
+      <Option Id="O2" IsCorrect="true">Тежат еднакво</Option>
+      <Option Id="O3" IsCorrect="false">Памукът</Option>
+      <Option Id="O4" IsCorrect="false">Зависи от формата</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D2_06" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кое число следва в редицата: 1, 1, 2, 3, 5, 8, ___?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">11</Option>
+      <Option Id="O2" IsCorrect="true">13</Option>
+      <Option Id="O3" IsCorrect="false">15</Option>
+      <Option Id="O4" IsCorrect="false">10</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D2_07" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Иван е по-висок от Петър, а Петър е по-висок от Георги. Кой е най-нисък?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Иван</Option>
+      <Option Id="O2" IsCorrect="true">Георги</Option>
+      <Option Id="O3" IsCorrect="false">Петър</Option>
+      <Option Id="O4" IsCorrect="false">Не може да се определи</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D2_08" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>В състезание изпреварваш втория. На кое място си сега?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Първо</Option>
+      <Option Id="O2" IsCorrect="true">Второ</Option>
+      <Option Id="O3" IsCorrect="false">Трето</Option>
+      <Option Id="O4" IsCorrect="false">Четвърто</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D2_09" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кое число липсва: 3, 6, 12, 24, ___?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">36</Option>
+      <Option Id="O2" IsCorrect="true">48</Option>
+      <Option Id="O3" IsCorrect="false">30</Option>
+      <Option Id="O4" IsCorrect="false">42</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D2_10" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Бащата на Мария има 5 дъщери: Лала, Леле, Лили, Лоло и ___?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Лулу</Option>
+      <Option Id="O2" IsCorrect="true">Мария</Option>
+      <Option Id="O3" IsCorrect="false">Лилиана</Option>
+      <Option Id="O4" IsCorrect="false">Елена</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D3_11" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Ако твърдението 'Ако вали, улицата е мокра' е вярно, кое от следните е логически еквивалентно (контрапозиция)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ако улицата е мокра, вали</Option>
+      <Option Id="O2" IsCorrect="true">Ако улицата не е мокра, не вали</Option>
+      <Option Id="O3" IsCorrect="false">Ако не вали, улицата не е мокра</Option>
+      <Option Id="O4" IsCorrect="false">Улицата винаги е суха</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D3_12" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кое число следва: 1, 4, 9, 16, 25, ___?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">30</Option>
+      <Option Id="O2" IsCorrect="true">36</Option>
+      <Option Id="O3" IsCorrect="false">32</Option>
+      <Option Id="O4" IsCorrect="false">49</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D3_13" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>В кутия има 5 червени и 5 сини чорапа. Колко най-малко чорапа трябва да извадиш на тъмно, за да си сигурен, че имаш чифт от един цвят?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">2</Option>
+      <Option Id="O2" IsCorrect="true">3</Option>
+      <Option Id="O3" IsCorrect="false">5</Option>
+      <Option Id="O4" IsCorrect="false">6</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D3_14" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Ако 5 машини правят 5 детайла за 5 минути, за колко минути 100 машини ще направят 100 детайла?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">100 минути</Option>
+      <Option Id="O2" IsCorrect="true">5 минути</Option>
+      <Option Id="O3" IsCorrect="false">20 минути</Option>
+      <Option Id="O4" IsCorrect="false">1 минута</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D3_15" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Коя е следващата буква в поредицата: П, В, С, Ч, П, С, ___?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">П</Option>
+      <Option Id="O2" IsCorrect="true">Н (Неделя)</Option>
+      <Option Id="O3" IsCorrect="false">В</Option>
+      <Option Id="O4" IsCorrect="false">Ч</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D4_16" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>В логиката на съжденията кога импликацията (P → Q) е НЕВЯРНА?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Когато P е невярно, а Q е вярно</Option>
+      <Option Id="O2" IsCorrect="true">Когато P е вярно, а Q е невярно</Option>
+      <Option Id="O3" IsCorrect="false">Когато и двете са неверни</Option>
+      <Option Id="O4" IsCorrect="false">Когато и двете са верни</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D4_17" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Според законите на Де Морган, на какво е равно отрицанието ¬(A ∧ B)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">¬A ∧ ¬B</Option>
+      <Option Id="O2" IsCorrect="true">¬A ∨ ¬B</Option>
+      <Option Id="O3" IsCorrect="false">A ∨ B</Option>
+      <Option Id="O4" IsCorrect="false">A ∧ ¬B</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D4_18" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Трима души казват: А: 'Б лъже', Б: 'В лъже', В: 'А и Б лъжат'. Кой казва истината?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">А</Option>
+      <Option Id="O2" IsCorrect="true">Б</Option>
+      <Option Id="O3" IsCorrect="false">В</Option>
+      <Option Id="O4" IsCorrect="false">Никой</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D4_19" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Охлюв се катери по 10-метров стълб. Денем се качва с 3 м, а нощем се свлича с 2 м. На кой ден ще стигне върха?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">На 10-ия ден</Option>
+      <Option Id="O2" IsCorrect="true">На 8-ия ден</Option>
+      <Option Id="O3" IsCorrect="false">На 7-ия ден</Option>
+      <Option Id="O4" IsCorrect="false">На 9-ия ден</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D4_20" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кое число липсва: 2, 6, 12, 20, 30, ___?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">40</Option>
+      <Option Id="O2" IsCorrect="true">42</Option>
+      <Option Id="O3" IsCorrect="false">36</Option>
+      <Option Id="O4" IsCorrect="false">44</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D5_21" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Как се нарича логическата грешка, при която от (P → Q) и Q се заключава P?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Modus Ponens</Option>
+      <Option Id="O2" IsCorrect="true">Утвърждаване на консеквента</Option>
+      <Option Id="O3" IsCorrect="false">Modus Tollens</Option>
+      <Option Id="O4" IsCorrect="false">Закон за изключеното трето</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D5_22" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Ако нито един A не е B, и всички C са A, какво следва задължително?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Всички B са C</Option>
+      <Option Id="O2" IsCorrect="true">Нито един C не е B</Option>
+      <Option Id="O3" IsCorrect="false">Някои C са B</Option>
+      <Option Id="O4" IsCorrect="false">Всички A са C</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D5_23" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Имате 9 еднакви на вид монети, една от които е по-лека. Колко най-малко претегляния с везна с две блюда са нужни, за да я откриете със сигурност?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">3</Option>
+      <Option Id="O2" IsCorrect="true">2</Option>
+      <Option Id="O3" IsCorrect="false">4</Option>
+      <Option Id="O4" IsCorrect="false">1</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D5_24" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>В логиката какво представлява тавтологията?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Формула, която е винаги невярна</Option>
+      <Option Id="O2" IsCorrect="true">Формула, която е вярна при всички възможни стойности на променливите</Option>
+      <Option Id="O3" IsCorrect="false">Противоречив извод</Option>
+      <Option Id="O4" IsCorrect="false">Кръгово определение</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_SC4_D5_25" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Колко най-малко разреза са нужни, за да разделите куб 3×3×3 на 27 единични кубчета 1×1×1 (ако пренареждате парчетата)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">9</Option>
+      <Option Id="O2" IsCorrect="true">6</Option>
+      <Option Id="O3" IsCorrect="false">12</Option>
+      <Option Id="O4" IsCorrect="false">8</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D1_01" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички числа, които продължават правилно модела на нарастване: 10, 20, 30, ...</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">40</Option>
+      <Option Id="O2" IsCorrect="true">50</Option>
+      <Option Id="O3" IsCorrect="false">35</Option>
+      <Option Id="O4" IsCorrect="true">60</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D1_02" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички верни логически изводи от: 'Всички птици имат пера. Орелът е птица.'</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Орелът има пера</Option>
+      <Option Id="O2" IsCorrect="false">Всичко с пера е орел</Option>
+      <Option Id="O3" IsCorrect="true">Ако нещо няма пера, то не е орел</Option>
+      <Option Id="O4" IsCorrect="true">Орелът е птица</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D1_03" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички двойки антоними (противоположни понятия).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Ден — Нощ</Option>
+      <Option Id="O2" IsCorrect="true">Горе — Долу</Option>
+      <Option Id="O3" IsCorrect="false">Висок — Дълъг</Option>
+      <Option Id="O4" IsCorrect="true">Истина — Лъжа</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D1_04" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички предмети, които служат за измерване на време.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Часовник</Option>
+      <Option Id="O2" IsCorrect="true">Пясъчен часовник</Option>
+      <Option Id="O3" IsCorrect="true">Хронометър</Option>
+      <Option Id="O4" IsCorrect="false">Термометър</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D1_05" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички четни числа между 1 и 9.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">2</Option>
+      <Option Id="O2" IsCorrect="true">4</Option>
+      <Option Id="O3" IsCorrect="true">6</Option>
+      <Option Id="O4" IsCorrect="false">7</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D2_06" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички членове на редицата на Фибоначи.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">1</Option>
+      <Option Id="O2" IsCorrect="true">2</Option>
+      <Option Id="O3" IsCorrect="true">3</Option>
+      <Option Id="O4" IsCorrect="false">4</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D2_07" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички валидни силогизми.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Всички A са B. Всички B са C. =&gt; Всички A са C.</Option>
+      <Option Id="O2" IsCorrect="true">Нито един A не е B. X е A. =&gt; X не е B.</Option>
+      <Option Id="O3" IsCorrect="false">Някои A са B. Някои B са C. =&gt; Всички A са C.</Option>
+      <Option Id="O4" IsCorrect="true">Всички риби плуват. Пъстървата е риба. =&gt; Пъстървата плува.</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D2_08" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички числа, които се делят едновременно на 2 и на 3.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">6</Option>
+      <Option Id="O2" IsCorrect="true">12</Option>
+      <Option Id="O3" IsCorrect="true">18</Option>
+      <Option Id="O4" IsCorrect="false">15</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D2_09" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички фигури, които могат да се начертаят с една непрекъсната линия без вдигане на молива и без повтаряне на отсечка.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Окръжност</Option>
+      <Option Id="O2" IsCorrect="true">Триъгълник</Option>
+      <Option Id="O3" IsCorrect="true">Квадрат</Option>
+      <Option Id="O4" IsCorrect="false">Кръст от две пресичащи се отсечки с 4 края</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D2_10" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички правилни твърдения за дните от седмицата.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">След петък идва събота</Option>
+      <Option Id="O2" IsCorrect="true">Преди понеделник е неделя</Option>
+      <Option Id="O3" IsCorrect="true">Седмицата има 7 дни</Option>
+      <Option Id="O4" IsCorrect="false">Два дни след сряда е събота</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D3_11" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички логически операции (съюзи) в булевата алгебра.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Конюнкция (И / AND)</Option>
+      <Option Id="O2" IsCorrect="true">Дизюнкция (ИЛИ / OR)</Option>
+      <Option Id="O3" IsCorrect="true">Отрицание (НЕ / NOT)</Option>
+      <Option Id="O4" IsCorrect="false">Усредняване</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D3_12" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички твърдения, които са логически еквивалентни на 'Не е вярно, че (P или Q)'.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Нито P, нито Q</Option>
+      <Option Id="O2" IsCorrect="true">¬P ∧ ¬Q</Option>
+      <Option Id="O3" IsCorrect="false">¬P ∨ ¬Q</Option>
+      <Option Id="O4" IsCorrect="true">P е невярно и Q е невярно</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D3_13" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички числа, които са едновременно квадрат и куб на естествено число.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">1</Option>
+      <Option Id="O2" IsCorrect="true">64</Option>
+      <Option Id="O3" IsCorrect="false">16</Option>
+      <Option Id="O4" IsCorrect="true">729</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D3_14" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички условия, при които конюнкцията (A ∧ B ∧ C) е вярна.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">A е вярно</Option>
+      <Option Id="O2" IsCorrect="true">B е вярно</Option>
+      <Option Id="O3" IsCorrect="true">C е вярно</Option>
+      <Option Id="O4" IsCorrect="false">Поне едно от трите е невярно</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D3_15" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички класически логически закони на мисленето.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Закон за тъждеството</Option>
+      <Option Id="O2" IsCorrect="true">Закон за непротиворечието</Option>
+      <Option Id="O3" IsCorrect="true">Закон за изключеното трето</Option>
+      <Option Id="O4" IsCorrect="false">Закон за гравитацията</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D4_16" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички валидни правила за извод в пропозиционалната логика.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Modus Ponens: (P → Q), P ⊢ Q</Option>
+      <Option Id="O2" IsCorrect="true">Modus Tollens: (P → Q), ¬Q ⊢ ¬P</Option>
+      <Option Id="O3" IsCorrect="true">Хипотетичен силогизъм: (P → Q), (Q → R) ⊢ (P → R)</Option>
+      <Option Id="O4" IsCorrect="false">Отричане на антецедента: (P → Q), ¬P ⊢ ¬Q</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D4_17" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички формули, които са тавтологии.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">P ∨ ¬P</Option>
+      <Option Id="O2" IsCorrect="true">(P ∧ Q) → P</Option>
+      <Option Id="O3" IsCorrect="true">P → (P ∨ Q)</Option>
+      <Option Id="O4" IsCorrect="false">P ∧ ¬P</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D4_18" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички комбинации от истинностни стойности, при които (P ↔ Q) е вярно.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">P = вярно, Q = вярно</Option>
+      <Option Id="O2" IsCorrect="true">P = невярно, Q = невярно</Option>
+      <Option Id="O3" IsCorrect="false">P = вярно, Q = невярно</Option>
+      <Option Id="O4" IsCorrect="false">P = невярно, Q = вярно</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D4_19" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички свойства на релацията на еквивалентност.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Рефлексивност</Option>
+      <Option Id="O2" IsCorrect="true">Симетричност</Option>
+      <Option Id="O3" IsCorrect="true">Транзитивност</Option>
+      <Option Id="O4" IsCorrect="false">Антисиметричност</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D4_20" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички неформални логически заблуди (софизми).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Ad hominem (атака срещу личността)</Option>
+      <Option Id="O2" IsCorrect="true">Сламено плашило (Straw man)</Option>
+      <Option Id="O3" IsCorrect="true">Позоваване на авторитет без аргумент</Option>
+      <Option Id="O4" IsCorrect="false">Математическа индукция</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D5_21" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички верни преобразувания в логиката на предикатите.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">¬∀x P(x) ≡ ∃x ¬P(x)</Option>
+      <Option Id="O2" IsCorrect="true">¬∃x P(x) ≡ ∀x ¬P(x)</Option>
+      <Option Id="O3" IsCorrect="true">∀x (P(x) ∧ Q(x)) ≡ (∀x P(x)) ∧ (∀x Q(x))</Option>
+      <Option Id="O4" IsCorrect="false">∃x (P(x) ∧ Q(x)) ≡ (∃x P(x)) ∧ (∃x Q(x))</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D5_22" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички пълни функционални системи в булевата логика (чрез които може да се изрази всяка булева функция).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">{NAND (шрих на Шефер)}</Option>
+      <Option Id="O2" IsCorrect="true">{NOR (стрелка на Пирс)}</Option>
+      <Option Id="O3" IsCorrect="true">{AND, OR, NOT}</Option>
+      <Option Id="O4" IsCorrect="false">{AND, OR} без отрицание</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D5_23" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички свойства на формалните системи, изследвани от Курт Гьодел.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Непротиворечивост</Option>
+      <Option Id="O2" IsCorrect="true">Пълнота</Option>
+      <Option Id="O3" IsCorrect="true">Неразрешимост на определени твърдения</Option>
+      <Option Id="O4" IsCorrect="false">Химична стабилност</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D5_24" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички противоречия (формули, които винаги приемат стойност Лъжа).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">P ∧ ¬P</Option>
+      <Option Id="O2" IsCorrect="true">(P → Q) ∧ (P ∧ ¬Q)</Option>
+      <Option Id="O3" IsCorrect="true">(P ↔ ¬P)</Option>
+      <Option Id="O4" IsCorrect="false">P → P</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_MC_D5_25" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички верни твърдения за графовете на Ойлер.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Свързан граф има Ойлеров цикъл точно когато всички върхове са от четна степен</Option>
+      <Option Id="O2" IsCorrect="true">Свързан граф има Ойлеров път точно когато има 0 или 2 върха от нечетна степен</Option>
+      <Option Id="O3" IsCorrect="false">Всеки граф с 4 върха има Ойлеров цикъл</Option>
+      <Option Id="O4" IsCorrect="true">Броят на върховете от нечетна степен във всеки граф е четен</Option>
+    </Options>
+  </Question>
+  <Question Id="LOGIC_NR_D1_01" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
+    <Prompt>Кое число следва: 5, 10, 15, 20, ___?</Prompt>
+    <RangeAnswer MinValue="25" MaxValue="25" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D1_02" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко месеца в годината имат 28 дни?</Prompt>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D1_03" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
+    <Prompt>Ако имаш 3 ябълки и вземеш 2 от тях, колко ябълки имаш?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D1_04" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
+    <Prompt>Кое число следва: 100, 90, 80, 70, ___?</Prompt>
+    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D1_05" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко ъгъла остават на квадратна маса, ако отрежеш един от ъглите ѝ по права линия?</Prompt>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D2_06" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
+    <Prompt>Кое число следва в редицата на Фибоначи: 1, 1, 2, 3, 5, 8, 13, ___?</Prompt>
+    <RangeAnswer MinValue="21" MaxValue="21" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D2_07" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
+    <Prompt>Фермер има 17 овце. Всички освен 9 умират. Колко овце остават?</Prompt>
+    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D2_08" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко пъти се среща цифрата 9 в числата от 1 до 100?</Prompt>
+    <RangeAnswer MinValue="20" MaxValue="20" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D2_09" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
+    <Prompt>В стая има 4 ъгъла. Във всеки ъгъл седи по една котка. Срещу всяка котка има по 3 котки. Колко котки има общо в стаята?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D2_10" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
+    <Prompt>Кое число липсва: 1, 3, 6, 10, 15, ___?</Prompt>
+    <RangeAnswer MinValue="21" MaxValue="21" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D3_11" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко най-малко души трябва да има в една група, за да сте сигурни, че поне двама са родени в един и същ месец?</Prompt>
+    <RangeAnswer MinValue="13" MaxValue="13" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D3_12" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
+    <Prompt>Топка и бухалка струват общо 110 лв. Бухалката струва със 100 лв. повече от топката. Колко лева струва топката?</Prompt>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D3_13" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко различни булеви функции от 2 променливи съществуват (2⁴)?</Prompt>
+    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D3_14" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко хода са нужни за решаване на Ханойската кула с 3 диска (2³ - 1)?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D3_15" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
+    <Prompt>В езеро лилиите удвояват площта си всеки ден. За 48 дни покриват цялото езеро. На кой ден са покрили половината езеро?</Prompt>
+    <RangeAnswer MinValue="47" MaxValue="47" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D4_16" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко реда има таблицата за истинност на булев израз с 4 променливи (2⁴)?</Prompt>
+    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D4_17" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко хода минимум са нужни за Ханойската кула с 4 диска (2⁴ - 1)?</Prompt>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D4_18" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
+    <Prompt>На турнир с директна елиминация участват 64 играчи. Колко мача общо трябва да се изиграят, за да се излъчи победителят?</Prompt>
+    <RangeAnswer MinValue="63" MaxValue="63" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D4_19" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
+    <Prompt>Имате 27 монети, една от които е по-лека. Колко най-малко претегляния с везна с две блюда са нужни, за да я намерите?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D4_20" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко върха от нечетна степен има графът на Кьонигсбергските мостове?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D5_21" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко различни булеви функции от 3 променливи съществуват (2⁸)?</Prompt>
+    <RangeAnswer MinValue="256" MaxValue="256" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D5_22" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко е минималният брой цветове, достатъчен за оцветяване на всяка планарна карта така, че съседните области да са с различен цвят?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D5_23" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко претегляния минимум с везна с две блюда са нужни за откриване на 1 по-лека монета измежду 81 монети?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D5_24" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко ребра има пълният граф K₅ с 5 върха?</Prompt>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_NR_D5_25" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко са подмножествата на множество с 5 елемента (2⁵)?</Prompt>
+    <RangeAnswer MinValue="32" MaxValue="32" Inclusive="true"/>
+  </Question>
+  <Question Id="LOGIC_SA_D1_01" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Какво се чупи веднага щом произнесеш името му? (една дума)</Prompt>
+    <ShortAnswer Expected="тишина" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D1_02" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Какво винаги върви напред, но никога не се връща назад? (една дума)</Prompt>
+    <ShortAnswer Expected="време" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D1_03" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича твърдение, което винаги отговаря на действителността? (една дума)</Prompt>
+    <ShortAnswer Expected="истина" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D1_04" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича умишленото изкривяване на истината? (една дума)</Prompt>
+    <ShortAnswer Expected="лъжа" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D1_05" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Какво става по-мокро, колкото повече суши? (една дума)</Prompt>
+    <ShortAnswer Expected="кърпа" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D2_06" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича логическото разсъждение от общото към частното? (една дума)</Prompt>
+    <ShortAnswer Expected="дедукция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D2_07" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича логическото разсъждение от частни случаи към общ извод? (една дума)</Prompt>
+    <ShortAnswer Expected="индукция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D2_08" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича загадка, чийто отговор изисква съобразителност? (една дума)</Prompt>
+    <ShortAnswer Expected="гатанка" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D2_09" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Колкото повече взимаш от него, толкова по-голямо става. Какво е то? (една дума)</Prompt>
+    <ShortAnswer Expected="дупка" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D2_10" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича твърдение, което се приема без доказателство в основата на теория? (една дума)</Prompt>
+    <ShortAnswer Expected="аксиома" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D3_11" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича твърдение, което изисква логическо доказателство? (една дума)</Prompt>
+    <ShortAnswer Expected="теорема" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D3_12" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича привидно вярно разсъждение, водещо до противоречие? (една дума)</Prompt>
+    <ShortAnswer Expected="парадокс" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D3_13" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича класическото дедуктивно умозаключение от две предпоставки и заключение? (една дума)</Prompt>
+    <ShortAnswer Expected="силогизъм" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D3_14" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича логическата операция 'И' (∧)? (една дума)</Prompt>
+    <ShortAnswer Expected="конюнкция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D3_15" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича логическата операция 'ИЛИ' (∨)? (една дума)</Prompt>
+    <ShortAnswer Expected="дизюнкция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D4_16" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича формула, която е вярна при всички възможни стойности на аргументите? (една дума)</Prompt>
+    <ShortAnswer Expected="тавтология" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D4_17" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича формула, която е невярна при всички възможни стойности на аргументите? (една дума)</Prompt>
+    <ShortAnswer Expected="противоречие" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D4_18" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича логическата връзка 'ако..., то...' (→)? (една дума)</Prompt>
+    <ShortAnswer Expected="импликация" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D4_19" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича предположение, което все още не е нито доказано, нито опровергано? (една дума)</Prompt>
+    <ShortAnswer Expected="хипотеза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D4_20" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича умишлено заблуждаващ логически аргумент? (една дума)</Prompt>
+    <ShortAnswer Expected="софизъм" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D5_21" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича изразът (∀ или ∃), указващ обхвата на променливата в предикатната логика? (една дума)</Prompt>
+    <ShortAnswer Expected="квантор" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D5_22" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича методът за доказателство чрез допускане на противното — 'reductio ad ...'? (една дума)</Prompt>
+    <ShortAnswer Expected="absurdum" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D5_23" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича функция с изход 0 или 1, кръстена на Джордж Бул? (една дума)</Prompt>
+    <ShortAnswer Expected="булева" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D5_24" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича бинарната логическа операция, която е отрицание на конюнкцията (NAND)? (една дума)</Prompt>
+    <ShortAnswer Expected="шрих" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_SA_D5_25" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича цикъл в граф, който минава през всеки връх точно по веднъж? (една дума)</Prompt>
+    <ShortAnswer Expected="хамилтонов" CaseSensitive="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D1_01" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Ако всички A са B и X е A, то X задължително е B.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D1_02" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Отрицанието на 'Всички котки са черни' е 'Нито една котка не е черна'.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D1_03" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Две отрицания на едно и също булево твърдение връщат изходната стойност.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D1_04" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Ако вали, значи със сигурност е зима.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D1_05" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Всяко число, което се дели на 4, се дели и на 2.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D2_06" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Твърдението 'P и не-P' може да бъде вярно в класическата логика.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D2_07" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Ако нито един рицар не лъже и Артур е рицар, то Артур не лъже.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D2_08" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Обратното твърдение на всяка вярна импликация също винаги е вярно.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D2_09" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Принципът на Дирихле (чекмеджетата) гласи, че ако разпределим n+1 предмета в n кутии, поне една кутия има поне 2 предмета.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D2_10" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Всички квадрати са правоъгълници, но не всички правоъгълници са квадрати.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D3_11" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Импликацията P → Q е логически еквивалентна на ¬P ∨ Q.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D3_12" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Ако P → Q е вярно и Q е вярно, то P задължително е вярно.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D3_13" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Контрапозицията (¬Q → ¬P) има винаги същата истинностна стойност като (P → Q).</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D3_14" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>В редицата 2, 4, 8, 16 следващото число е 24.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D3_15" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Законите на Де Морган свързват конюнкцията и дизюнкцията чрез отрицание.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D4_16" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Еквивалентността (P ↔ Q) е вярна точно когато P и Q имат еднакви истинностни стойности.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D4_17" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Всяка изпълнима булева формула е тавтология.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D4_18" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Modus Tollens позволява от (P → Q) и ¬Q да изведем ¬P.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D4_19" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Отрицанието на 'Съществува x такова, че P(x)' е 'Съществува x такова, че ¬P(x)'.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D4_20" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Всяко дърво (свързан ацикличен граф) с n върха има точно n - 1 ребра.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D5_21" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Теоремата за непълнота на Гьодел доказва, че всяка достатъчно богата непротиворечива аритметична система съдържа недоказуеми в нея истинни твърдения.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D5_22" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Конюнктивната нормална форма (КНФ) е дизюнкция от конюнкции.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D5_23" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Графът на Петерсен е непланарен граф.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="LOGIC_TF_D5_24" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Операцията XOR (изключващо ИЛИ) връща истина, когато и двата входа са истина.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="LOGIC_TF_D5_25" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>В класическата пропозиционална логика семантичното следване и синтактичната изводимост съвпадат (теорема за пълнота).</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+</Questions>

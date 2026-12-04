@@ -38,6 +38,7 @@
               <xs:element name="Class" type="HeroClassType" minOccurs="1" maxOccurs="1" />
               <xs:element name="Knowledge" type="xs:string" minOccurs="1" maxOccurs="1" />
               <xs:element name="PrefabId" type="xs:string" minOccurs="1" maxOccurs="1" />
+              <xs:element name="Avatar" type="xs:string" minOccurs="0" maxOccurs="1" />
 
               <xs:element name="Stats" minOccurs="1" maxOccurs="1">
                 <xs:complexType>

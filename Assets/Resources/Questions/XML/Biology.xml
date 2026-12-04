@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Biology">
+  <Question Id="BIO_SC4_D1_01" Knowledge="Biology" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой орган изпомпва кръвта в човешкото тяло?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Бял дроб</Option>
+      <Option Id="O2" IsCorrect="true">Сърце</Option>
+      <Option Id="O3" IsCorrect="false">Черен дроб</Option>
+      <Option Id="O4" IsCorrect="false">Стомах</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D1_02" Knowledge="Biology" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой процес позволява на растенията да произвеждат хранителни вещества със слънчева светлина?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Дишане</Option>
+      <Option Id="O2" IsCorrect="true">Фотосинтеза</Option>
+      <Option Id="O3" IsCorrect="false">Ферментация</Option>
+      <Option Id="O4" IsCorrect="false">Изпарение</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D1_03" Knowledge="Biology" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Към кой клас животни принадлежи делфинът?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Риби</Option>
+      <Option Id="O2" IsCorrect="true">Бозайници</Option>
+      <Option Id="O3" IsCorrect="false">Земноводни</Option>
+      <Option Id="O4" IsCorrect="false">Влечуги</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D1_04" Knowledge="Biology" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой орган отговаря за зрението?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ухо</Option>
+      <Option Id="O2" IsCorrect="true">Око</Option>
+      <Option Id="O3" IsCorrect="false">Нос</Option>
+      <Option Id="O4" IsCorrect="false">Език</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D1_05" Knowledge="Biology" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Колко камери има човешкото сърце?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Две</Option>
+      <Option Id="O2" IsCorrect="true">Четири</Option>
+      <Option Id="O3" IsCorrect="false">Три</Option>
+      <Option Id="O4" IsCorrect="false">Пет</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D2_06" Knowledge="Biology" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой клетъчен органел се нарича 'енергийната централа' на клетката?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Рибозома</Option>
+      <Option Id="O2" IsCorrect="true">Митохондрия</Option>
+      <Option Id="O3" IsCorrect="false">Лизозома</Option>
+      <Option Id="O4" IsCorrect="false">Вакуола</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D2_07" Knowledge="Biology" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кои кръвни клетки пренасят кислород в тялото?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Левкоцити</Option>
+      <Option Id="O2" IsCorrect="true">Еритроцити</Option>
+      <Option Id="O3" IsCorrect="false">Тромбоцити</Option>
+      <Option Id="O4" IsCorrect="false">Неврони</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D2_08" Knowledge="Biology" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой газ отделят растенията при фотосинтеза?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Въглероден диоксид</Option>
+      <Option Id="O2" IsCorrect="true">Кислород</Option>
+      <Option Id="O3" IsCorrect="false">Азот</Option>
+      <Option Id="O4" IsCorrect="false">Метан</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D2_09" Knowledge="Biology" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Коя е най-голямата жлеза в човешкото тяло?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Панкреас</Option>
+      <Option Id="O2" IsCorrect="true">Черен дроб</Option>
+      <Option Id="O3" IsCorrect="false">Щитовидна жлеза</Option>
+      <Option Id="O4" IsCorrect="false">Хипофиза</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D2_10" Knowledge="Biology" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой учен е смятан за баща на съвременната генетика?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Чарлз Дарвин</Option>
+      <Option Id="O2" IsCorrect="true">Грегор Мендел</Option>
+      <Option Id="O3" IsCorrect="false">Луи Пастьор</Option>
+      <Option Id="O4" IsCorrect="false">Робърт Хук</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D3_11" Knowledge="Biology" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Къде се синтезират белтъците в клетката?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">В апарата на Голджи</Option>
+      <Option Id="O2" IsCorrect="true">В рибозомите</Option>
+      <Option Id="O3" IsCorrect="false">В пероксизомите</Option>
+      <Option Id="O4" IsCorrect="false">В центриолите</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D3_12" Knowledge="Biology" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Коя азотна база присъства в РНК, но липсва в ДНК?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Тимин</Option>
+      <Option Id="O2" IsCorrect="true">Урацил</Option>
+      <Option Id="O3" IsCorrect="false">Аденин</Option>
+      <Option Id="O4" IsCorrect="false">Гуанин</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D3_13" Knowledge="Biology" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Как се нарича деленето на телесните (соматичните) клетки?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Мейоза</Option>
+      <Option Id="O2" IsCorrect="true">Митоза</Option>
+      <Option Id="O3" IsCorrect="false">Амитоза</Option>
+      <Option Id="O4" IsCorrect="false">Оплождане</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D3_14" Knowledge="Biology" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой хормон понижава нивото на глюкозата в кръвта?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Глюкагон</Option>
+      <Option Id="O2" IsCorrect="true">Инсулин</Option>
+      <Option Id="O3" IsCorrect="false">Адреналин</Option>
+      <Option Id="O4" IsCorrect="false">Тироксин</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D3_15" Knowledge="Biology" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой отдел на нервната система контролира равновесието и координацията на движенията?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Продълговат мозък</Option>
+      <Option Id="O2" IsCorrect="true">Малък мозък</Option>
+      <Option Id="O3" IsCorrect="false">Междинен мозък</Option>
+      <Option Id="O4" IsCorrect="false">Гръбначен мозък</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D4_16" Knowledge="Biology" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой ензим разгражда нишестето още в устната кухина?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Пепсин</Option>
+      <Option Id="O2" IsCorrect="true">Амилаза (птиалин)</Option>
+      <Option Id="O3" IsCorrect="false">Липаза</Option>
+      <Option Id="O4" IsCorrect="false">Трипсин</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D4_17" Knowledge="Biology" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Колко хромозоми съдържа нормалната диплоидна соматична клетка при човека?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">23</Option>
+      <Option Id="O2" IsCorrect="true">46</Option>
+      <Option Id="O3" IsCorrect="false">44</Option>
+      <Option Id="O4" IsCorrect="false">48</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D4_18" Knowledge="Biology" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Къде в хлоропласта протичат светлинните реакции на фотосинтезата?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">В стромата</Option>
+      <Option Id="O2" IsCorrect="true">В тилакоидните мембрани</Option>
+      <Option Id="O3" IsCorrect="false">В ядърцето</Option>
+      <Option Id="O4" IsCorrect="false">В цитоплазмата</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D4_19" Knowledge="Biology" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Коя кръвна група се счита за универсален дарител на еритроцити (според системата AB0)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">AB</Option>
+      <Option Id="O2" IsCorrect="true">0 (нулева)</Option>
+      <Option Id="O3" IsCorrect="false">A</Option>
+      <Option Id="O4" IsCorrect="false">B</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D4_20" Knowledge="Biology" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Как се нарича симбиозата между гъба и водорасло или цианобактерия?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Микориза</Option>
+      <Option Id="O2" IsCorrect="true">Лишей</Option>
+      <Option Id="O3" IsCorrect="false">Паразитизъм</Option>
+      <Option Id="O4" IsCorrect="false">Коменсализъм</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D5_21" Knowledge="Biology" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой ензим разплита двойната спирала на ДНК по време на репликация?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">ДНК-лигаза</Option>
+      <Option Id="O2" IsCorrect="true">Хеликаза</Option>
+      <Option Id="O3" IsCorrect="false">РНК-полимераза</Option>
+      <Option Id="O4" IsCorrect="false">Топоизомераза I</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D5_22" Knowledge="Biology" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Колко молекули АТФ нетно се получават при гликолизата от една молекула глюкоза?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">4</Option>
+      <Option Id="O2" IsCorrect="true">2</Option>
+      <Option Id="O3" IsCorrect="false">36</Option>
+      <Option Id="O4" IsCorrect="false">38</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D5_23" Knowledge="Biology" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Как се нарича процесът на синтез на иРНК върху матрица от ДНК?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Транслация</Option>
+      <Option Id="O2" IsCorrect="true">Транскрипция</Option>
+      <Option Id="O3" IsCorrect="false">Репликация</Option>
+      <Option Id="O4" IsCorrect="false">Сплайсинг</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D5_24" Knowledge="Biology" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой кодон обикновено служи като старт-кодон при транслация при еукариотите?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">UAA</Option>
+      <Option Id="O2" IsCorrect="true">AUG</Option>
+      <Option Id="O3" IsCorrect="false">UGA</Option>
+      <Option Id="O4" IsCorrect="false">UAG</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_SC4_D5_25" Knowledge="Biology" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Коя фаза на мейоза I се характеризира с протичането на кросинговър?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Метафаза I</Option>
+      <Option Id="O2" IsCorrect="true">Профаза I</Option>
+      <Option Id="O3" IsCorrect="false">Анафаза I</Option>
+      <Option Id="O4" IsCorrect="false">Телофаза I</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D1_01" Knowledge="Biology" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички части на цветното растение.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Корен</Option>
+      <Option Id="O2" IsCorrect="true">Стъбло</Option>
+      <Option Id="O3" IsCorrect="true">Лист</Option>
+      <Option Id="O4" IsCorrect="false">Перка</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D1_02" Knowledge="Biology" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички животни, които са птици.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Орел</Option>
+      <Option Id="O2" IsCorrect="true">Лястовица</Option>
+      <Option Id="O3" IsCorrect="false">Прилеп</Option>
+      <Option Id="O4" IsCorrect="true">Пингвин</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D1_03" Knowledge="Biology" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички сетивни органи при човека.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Очи</Option>
+      <Option Id="O2" IsCorrect="true">Уши</Option>
+      <Option Id="O3" IsCorrect="true">Нос</Option>
+      <Option Id="O4" IsCorrect="false">Бъбреци</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D1_04" Knowledge="Biology" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички условия, необходими за фотосинтезата.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Светлина</Option>
+      <Option Id="O2" IsCorrect="true">Вода</Option>
+      <Option Id="O3" IsCorrect="true">Въглероден диоксид</Option>
+      <Option Id="O4" IsCorrect="false">Тъмнина</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D1_05" Knowledge="Biology" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички гръбначни животни.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Куче</Option>
+      <Option Id="O2" IsCorrect="true">Жаба</Option>
+      <Option Id="O3" IsCorrect="false">Охлюв</Option>
+      <Option Id="O4" IsCorrect="true">Пъстърва</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D2_06" Knowledge="Biology" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички формени елементи на кръвта.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Еритроцити</Option>
+      <Option Id="O2" IsCorrect="true">Левкоцити</Option>
+      <Option Id="O3" IsCorrect="true">Тромбоцити</Option>
+      <Option Id="O4" IsCorrect="false">Алвеоли</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D2_07" Knowledge="Biology" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички органели, които се срещат в растителната клетка, но липсват в животинската.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Хлоропласти</Option>
+      <Option Id="O2" IsCorrect="true">Клетъчна стена от целулоза</Option>
+      <Option Id="O3" IsCorrect="false">Митохондрии</Option>
+      <Option Id="O4" IsCorrect="true">Голяма централна вакуола</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D2_08" Knowledge="Biology" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички отдели на човешкия мозък.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Крайни (голям) мозък</Option>
+      <Option Id="O2" IsCorrect="true">Малък мозък</Option>
+      <Option Id="O3" IsCorrect="true">Продълговат мозък</Option>
+      <Option Id="O4" IsCorrect="false">Гръден кош</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D2_09" Knowledge="Biology" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички класове гръбначни животни.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Риби</Option>
+      <Option Id="O2" IsCorrect="true">Земноводни</Option>
+      <Option Id="O3" IsCorrect="true">Влечуги</Option>
+      <Option Id="O4" IsCorrect="false">Мекотели</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D2_10" Knowledge="Biology" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички функции на корена при растенията.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Закрепване в почвата</Option>
+      <Option Id="O2" IsCorrect="true">Всмукване на вода и минерални соли</Option>
+      <Option Id="O3" IsCorrect="false">Фотосинтеза на светло при всички растения</Option>
+      <Option Id="O4" IsCorrect="true">Натрупване на резервни вещества</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D3_11" Knowledge="Biology" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички азотни бази в състава на ДНК.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Аденин</Option>
+      <Option Id="O2" IsCorrect="true">Тимин</Option>
+      <Option Id="O3" IsCorrect="false">Урацил</Option>
+      <Option Id="O4" IsCorrect="true">Цитозин</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D3_12" Knowledge="Biology" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички видове мускулна тъкан при човека.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Напречнонабраздена скелетна</Option>
+      <Option Id="O2" IsCorrect="true">Гладка</Option>
+      <Option Id="O3" IsCorrect="true">Сърдечна</Option>
+      <Option Id="O4" IsCorrect="false">Хрущялна</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D3_13" Knowledge="Biology" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички двумембранни клетъчни органели.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Митохондрии</Option>
+      <Option Id="O2" IsCorrect="true">Хлоропласти</Option>
+      <Option Id="O3" IsCorrect="false">Рибозоми</Option>
+      <Option Id="O4" IsCorrect="true">Ядро</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D3_14" Knowledge="Biology" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички жлези с вътрешна секреция.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Хипофиза</Option>
+      <Option Id="O2" IsCorrect="true">Щитовидна жлеза</Option>
+      <Option Id="O3" IsCorrect="false">Слюнчена жлеза</Option>
+      <Option Id="O4" IsCorrect="true">Надбъбречни жлези</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D3_15" Knowledge="Biology" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички фази на митозата.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Профаза</Option>
+      <Option Id="O2" IsCorrect="true">Метафаза</Option>
+      <Option Id="O3" IsCorrect="true">Анафаза</Option>
+      <Option Id="O4" IsCorrect="false">Интерфаза</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D4_16" Knowledge="Biology" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички вируси или вирусни заболявания.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Грип</Option>
+      <Option Id="O2" IsCorrect="true">ХИВ / СПИН</Option>
+      <Option Id="O3" IsCorrect="false">Туберкулоза</Option>
+      <Option Id="O4" IsCorrect="true">Хепатит B</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D4_17" Knowledge="Biology" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички структури на нефрона в бъбрека.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Бауманова капсула</Option>
+      <Option Id="O2" IsCorrect="true">Гломерул</Option>
+      <Option Id="O3" IsCorrect="true">Извито каналче</Option>
+      <Option Id="O4" IsCorrect="false">Бронхиола</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D4_18" Knowledge="Biology" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички мастноразтворими витамини.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Витамин A</Option>
+      <Option Id="O2" IsCorrect="true">Витамин D</Option>
+      <Option Id="O3" IsCorrect="false">Витамин C</Option>
+      <Option Id="O4" IsCorrect="true">Витамин E</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D4_19" Knowledge="Biology" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички компоненти на нуклеотида.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Азотна база</Option>
+      <Option Id="O2" IsCorrect="true">Пентоза (захар)</Option>
+      <Option Id="O3" IsCorrect="true">Фосфатен остатък</Option>
+      <Option Id="O4" IsCorrect="false">Аминокиселина</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D4_20" Knowledge="Biology" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички доказателства за еволюцията.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Палеонтологични вкаменелости</Option>
+      <Option Id="O2" IsCorrect="true">Хомоложни органи</Option>
+      <Option Id="O3" IsCorrect="true">Рудиментарни органи</Option>
+      <Option Id="O4" IsCorrect="false">Астрологични хороскопи</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D5_21" Knowledge="Biology" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички стоп-кодони в генетичния код.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">UAA</Option>
+      <Option Id="O2" IsCorrect="true">UAG</Option>
+      <Option Id="O3" IsCorrect="true">UGA</Option>
+      <Option Id="O4" IsCorrect="false">AUG</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D5_22" Knowledge="Biology" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички етапи на аеробното клетъчно дишане.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Гликолиза</Option>
+      <Option Id="O2" IsCorrect="true">Цикъл на Кребс</Option>
+      <Option Id="O3" IsCorrect="true">Окислително фосфорилиране</Option>
+      <Option Id="O4" IsCorrect="false">Цикъл на Калвин</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D5_23" Knowledge="Biology" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички свойства на генетичния код.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Триплетен</Option>
+      <Option Id="O2" IsCorrect="true">Изроден (дегенериран)</Option>
+      <Option Id="O3" IsCorrect="true">Универсален</Option>
+      <Option Id="O4" IsCorrect="false">Припокриващ се при стандартна транслация</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D5_24" Knowledge="Biology" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички видове имунитет.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Вроден</Option>
+      <Option Id="O2" IsCorrect="true">Придобит активен</Option>
+      <Option Id="O3" IsCorrect="true">Придобит пасивен</Option>
+      <Option Id="O4" IsCorrect="false">Хромозомен</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_MC_D5_25" Knowledge="Biology" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички ензими, участващи пряко в репликацията на ДНК.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">ДНК-полимераза</Option>
+      <Option Id="O2" IsCorrect="true">Хеликаза</Option>
+      <Option Id="O3" IsCorrect="true">ДНК-лигаза</Option>
+      <Option Id="O4" IsCorrect="false">Амилаза</Option>
+    </Options>
+  </Question>
+  <Question Id="BIO_NR_D1_01" Knowledge="Biology" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко крака имат насекомите?</Prompt>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D1_02" Knowledge="Biology" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко крака имат паякообразните (паяците)?</Prompt>
+    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D1_03" Knowledge="Biology" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко камери има човешкото сърце?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D1_04" Knowledge="Biology" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко бели дроба има здравият човек?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D1_05" Knowledge="Biology" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко зъба има пълното постоянно съзъбие при възрастен човек?</Prompt>
+    <RangeAnswer MinValue="32" MaxValue="32" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D2_06" Knowledge="Biology" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко шийни прешлена имат почти всички бозайници, включително човекът и жирафът?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D2_07" Knowledge="Biology" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко чифта ребра има в човешкия гръден кош?</Prompt>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D2_08" Knowledge="Biology" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко основни кръвни групи има в системата AB0?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D2_09" Knowledge="Biology" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко дни средно продължава бременността при човека (около 280)?</Prompt>
+    <RangeAnswer MinValue="275" MaxValue="285" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D2_10" Knowledge="Biology" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко кости има приблизително в скелета на възрастен човек?</Prompt>
+    <RangeAnswer MinValue="206" MaxValue="206" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D3_11" Knowledge="Biology" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко хромозоми има в човешката яйцеклетка или сперматозоид (хаплоиден набор)?</Prompt>
+    <RangeAnswer MinValue="23" MaxValue="23" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D3_12" Knowledge="Biology" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко двойки черепномозъчни нерви излизат от главния мозък на човека?</Prompt>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D3_13" Knowledge="Biology" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко азотни бази изграждат един кодон в иРНК?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D3_14" Knowledge="Biology" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко аминокиселини се кодират от стандартния генетичен код?</Prompt>
+    <RangeAnswer MinValue="20" MaxValue="20" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D3_15" Knowledge="Biology" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко полукълба има крайният мозък при човека?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D4_16" Knowledge="Biology" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко водородни връзки се образуват между гуанина (G) и цитозина (C) в ДНК?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D4_17" Knowledge="Biology" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко водородни връзки се образуват между аденина (A) и тимина (T) в ДНК?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D4_18" Knowledge="Biology" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко дъщерни хаплоидни клетки се получават от една диплоидна клетка при мейоза?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D4_19" Knowledge="Biology" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко различни кодона общо има в генетичния код (4³)?</Prompt>
+    <RangeAnswer MinValue="64" MaxValue="64" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D4_20" Knowledge="Biology" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко молекули въглероден диоксид се отделят при пълното окисление на 1 молекула глюкоза?</Prompt>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D5_21" Knowledge="Biology" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко субединици (α и β вериги общо) изграждат една молекула хемоглобин при възрастен?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D5_22" Knowledge="Biology" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко стоп-кодона съществуват в стандартния генетичен код?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D5_23" Knowledge="Biology" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко базални тела / центриоли образуват една центрозома в животинска клетка?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D5_24" Knowledge="Biology" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко молекули пируват се получават от една молекула глюкоза в края на гликолизата?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_NR_D5_25" Knowledge="Biology" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко АТФ молекули нетно се синтезират в цикъла на Кребс директно (като ГТФ/АТФ) от 1 молекула глюкоза?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="BIO_SA_D1_01" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича основната структурна и функционална единица на живите организми? (една дума)</Prompt>
+    <ShortAnswer Expected="клетка" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D1_02" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича зеленият пигмент в растенията, улавящ слънчевата светлина? (една дума)</Prompt>
+    <ShortAnswer Expected="хлорофил" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D1_03" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича най-големият орган на човешкото тяло (покривен)? (една дума)</Prompt>
+    <ShortAnswer Expected="кожа" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D1_04" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича червеният пигмент в еритроцитите, пренасящ кислород? (една дума)</Prompt>
+    <ShortAnswer Expected="хемоглобин" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D1_05" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се наричат организмите, които се хранят само с растения? (една дума)</Prompt>
+    <ShortAnswer Expected="тревопасни" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D2_06" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича нервната клетка? (една дума)</Prompt>
+    <ShortAnswer Expected="неврон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D2_07" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича контактът между два неврона? (една дума)</Prompt>
+    <ShortAnswer Expected="синапс" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D2_08" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се наричат белите кръвни клетки, отговарящи за имунитета? (една дума)</Prompt>
+    <ShortAnswer Expected="левкоцити" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D2_09" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича съвкупността от всички екосистеми на Земята? (една дума)</Prompt>
+    <ShortAnswer Expected="биосфера" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D2_10" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се наричат организмите, които нямат оформено клетъчно ядро (напр. бактерии)? (една дума)</Prompt>
+    <ShortAnswer Expected="прокариоти" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D3_11" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича процесът на поглъщане на твърди частици от клетката? (една дума)</Prompt>
+    <ShortAnswer Expected="фагоцитоза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D3_12" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича участък от ДНК, носещ информация за един белтък или РНК? (една дума)</Prompt>
+    <ShortAnswer Expected="ген" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D3_13" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се наричат белтъчните биологични катализатори в организма? (една дума)</Prompt>
+    <ShortAnswer Expected="ензими" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D3_14" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича способността на организма да поддържа постоянна вътрешна среда? (една дума)</Prompt>
+    <ShortAnswer Expected="хомеостаза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D3_15" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича обмяната на веществата и енергията в организма? (една дума)</Prompt>
+    <ShortAnswer Expected="метаболизъм" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D4_16" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича обменът на участъци между хомоложни хромозоми в профаза I? (една дума)</Prompt>
+    <ShortAnswer Expected="кросинговър" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D4_17" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се наричат различните форми на един и същ ген? (една дума)</Prompt>
+    <ShortAnswer Expected="алели" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D4_18" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича програмираната клетъчна смърт? (една дума)</Prompt>
+    <ShortAnswer Expected="апоптоза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D4_19" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича дифузията на вода през полупропусклива мембрана? (една дума)</Prompt>
+    <ShortAnswer Expected="осмоза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D4_20" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се наричат антителата, произвеждани от B-лимфоцитите? (една дума)</Prompt>
+    <ShortAnswer Expected="имуноглобулини" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D5_21" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича изрязването на интроните и съединяването на екзоните в пре-иРНК? (една дума)</Prompt>
+    <ShortAnswer Expected="сплайсинг" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D5_22" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича некодиращ участък в еукариотен ген, който се отстранява при зреенето на иРНК? (една дума)</Prompt>
+    <ShortAnswer Expected="интрон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D5_23" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича крайният участък на линейната еукариотна хромозома? (една дума)</Prompt>
+    <ShortAnswer Expected="теломер" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D5_24" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича единицата за регулация на генната експресия при прокариотите (напр. lac-оперон)? (една дума)</Prompt>
+    <ShortAnswer Expected="оперон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_SA_D5_25" Knowledge="Biology" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича еволюционното развитие на видовете и по-големите таксони? (една дума)</Prompt>
+    <ShortAnswer Expected="филогенеза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="BIO_TF_D1_01" Knowledge="Biology" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Растенията дишат само през нощта.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D1_02" Knowledge="Biology" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Китовете са бозайници, а не риби.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D1_03" Knowledge="Biology" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Гъбите са растения, защото не се движат.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D1_04" Knowledge="Biology" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Кръвта в артериите на големия кръг на кръвообращението е богата на кислород.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D1_05" Knowledge="Biology" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Всички бактерии причиняват болести.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D2_06" Knowledge="Biology" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Вирусите имат собствена клетъчна структура.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D2_07" Knowledge="Biology" Kind="TrueFalse" Difficulty="2">
+    <Prompt>ДНК има структура на двойна спирала.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D2_08" Knowledge="Biology" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Човешките еритроцити в зряло състояние нямат ядро.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D2_09" Knowledge="Biology" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Земноводните имат постоянна телесна температура.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D2_10" Knowledge="Biology" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Хлоропластите съдържат собствен генетичен материал (ДНК).</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D3_11" Knowledge="Biology" Kind="TrueFalse" Difficulty="3">
+    <Prompt>При митозата от една диплоидна клетка се получават две диплоидни клетки.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D3_12" Knowledge="Biology" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Пепсинът в стомаха действа най-активно в силно алкална среда.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D3_13" Knowledge="Biology" Kind="TrueFalse" Difficulty="3">
+    <Prompt>АТФ е универсалният енергиен носител в клетката.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D3_14" Knowledge="Biology" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Жлъчният сок се произвежда в жлъчния мехур.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D3_15" Knowledge="Biology" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Антибиотиците действат срещу бактерии, но не и срещу вируси.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D4_16" Knowledge="Biology" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Урацилът се свързва комплементарно с аденина в РНК.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D4_17" Knowledge="Biology" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Мейозата запазва броя на хромозомите непроменен.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D4_18" Knowledge="Biology" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Липопротеините и фосфолипидите изграждат двойния слой на клетъчната мембрана.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D4_19" Knowledge="Biology" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Всички мутации в ДНК са вредни за организма.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D4_20" Knowledge="Biology" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Цикълът на Калвин протича в стромата на хлоропласта.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D5_21" Knowledge="Biology" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Ензимът обратна транскриптаза синтезира ДНК върху матрица от РНК.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D5_22" Knowledge="Biology" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Екзоните се изрязват и изхвърлят при зреенето на иРНК.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D5_23" Knowledge="Biology" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Прионните белтъци са инфекциозни агенти без нуклеинова киселина.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="BIO_TF_D5_24" Knowledge="Biology" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Фрагментите на Оказаки се синтезират върху водещата верига на ДНК.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="BIO_TF_D5_25" Knowledge="Biology" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Теломеразата удължава теломерните участъци на хромозомите.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+</Questions>

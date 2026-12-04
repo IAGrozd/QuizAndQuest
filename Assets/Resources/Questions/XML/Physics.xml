@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Physics">
+  <Question Id="PHYS_SC4_D1_01" Knowledge="Physics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Коя сила привлича телата към повърхността на Земята?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Магнитна сила</Option>
+      <Option Id="O2" IsCorrect="true">Гравитация (земно притегляне)</Option>
+      <Option Id="O3" IsCorrect="false">Електрична сила</Option>
+      <Option Id="O4" IsCorrect="false">Сила на триене</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D1_02" Knowledge="Physics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Коя е основната мерна единица за сила в системата SI?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Джаул (J)</Option>
+      <Option Id="O2" IsCorrect="true">Нютон (N)</Option>
+      <Option Id="O3" IsCorrect="false">Ват (W)</Option>
+      <Option Id="O4" IsCorrect="false">Паскал (Pa)</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D1_03" Knowledge="Physics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Каква е скоростта на светлината във вакуум приблизително?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">300 000 км/ч</Option>
+      <Option Id="O2" IsCorrect="true">300 000 км/с</Option>
+      <Option Id="O3" IsCorrect="false">3 000 км/с</Option>
+      <Option Id="O4" IsCorrect="false">340 м/с</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D1_04" Knowledge="Physics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой уред измерва температурата?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Барометър</Option>
+      <Option Id="O2" IsCorrect="true">Термометър</Option>
+      <Option Id="O3" IsCorrect="false">Амперметър</Option>
+      <Option Id="O4" IsCorrect="false">Манометър</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D1_05" Knowledge="Physics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Как се привличат разноименните електрични заряди (+ и -)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Отблъскват се</Option>
+      <Option Id="O2" IsCorrect="true">Привличат се</Option>
+      <Option Id="O3" IsCorrect="false">Не си взаимодействат</Option>
+      <Option Id="O4" IsCorrect="false">Изчезват</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D2_06" Knowledge="Physics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Коя е формулата за средна скорост при равномерно движение?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">v = s · t</Option>
+      <Option Id="O2" IsCorrect="true">v = s / t</Option>
+      <Option Id="O3" IsCorrect="false">v = t / s</Option>
+      <Option Id="O4" IsCorrect="false">v = m · a</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D2_07" Knowledge="Physics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Коя е основната мерна единица за електричен ток в SI?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Волт (V)</Option>
+      <Option Id="O2" IsCorrect="true">Ампер (A)</Option>
+      <Option Id="O3" IsCorrect="false">Ом (Ω)</Option>
+      <Option Id="O4" IsCorrect="false">Кулон (C)</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D2_08" Knowledge="Physics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Какво измерва барометърът?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Влажността на въздуха</Option>
+      <Option Id="O2" IsCorrect="true">Атмосферното налягане</Option>
+      <Option Id="O3" IsCorrect="false">Скоростта на вятъра</Option>
+      <Option Id="O4" IsCorrect="false">Напрежението в мрежата</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D2_09" Knowledge="Physics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой закон гласи, че F = m · a?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Първи закон на Нютон</Option>
+      <Option Id="O2" IsCorrect="true">Втори закон на Нютон</Option>
+      <Option Id="O3" IsCorrect="false">Трети закон на Нютон</Option>
+      <Option Id="O4" IsCorrect="false">Закон на Ом</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D2_10" Knowledge="Physics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Каква е основната мерна единица за работа и енергия в SI?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ват (W)</Option>
+      <Option Id="O2" IsCorrect="true">Джаул (J)</Option>
+      <Option Id="O3" IsCorrect="false">Нютон (N)</Option>
+      <Option Id="O4" IsCorrect="false">Херц (Hz)</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D3_11" Knowledge="Physics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Как гласи законът на Ом за част от веригата?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">I = U · R</Option>
+      <Option Id="O2" IsCorrect="true">I = U / R</Option>
+      <Option Id="O3" IsCorrect="false">R = I / U</Option>
+      <Option Id="O4" IsCorrect="false">U = I / R</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D3_12" Knowledge="Physics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Каква е мерната единица за честота в SI?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Секунда (s)</Option>
+      <Option Id="O2" IsCorrect="true">Херц (Hz)</Option>
+      <Option Id="O3" IsCorrect="false">Метър (m)</Option>
+      <Option Id="O4" IsCorrect="false">Келвин (K)</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D3_13" Knowledge="Physics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Защо звукът не може да се разпространява във вакуум?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Защото е твърде бавен</Option>
+      <Option Id="O2" IsCorrect="true">Защото е механична вълна и се нуждае от материална среда</Option>
+      <Option Id="O3" IsCorrect="false">Защото светлината го поглъща</Option>
+      <Option Id="O4" IsCorrect="false">Защото температурата е ниска</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D3_14" Knowledge="Physics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Как се изчислява кинетичната енергия на тяло с маса m и скорост v?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Eₖ = m · v</Option>
+      <Option Id="O2" IsCorrect="true">Eₖ = (m · v²) / 2</Option>
+      <Option Id="O3" IsCorrect="false">Eₖ = m · g · h</Option>
+      <Option Id="O4" IsCorrect="false">Eₖ = F · s</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D3_15" Knowledge="Physics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой закон обяснява изтласкващата сила, действаща на потопено в течност тяло?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Закон на Паскал</Option>
+      <Option Id="O2" IsCorrect="true">Закон на Архимед</Option>
+      <Option Id="O3" IsCorrect="false">Закон на Бойл-Мариот</Option>
+      <Option Id="O4" IsCorrect="false">Закон на Хук</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D4_16" Knowledge="Physics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Коя величина остава постоянна в затворена система без външни сили според закона за запазване на импулса?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Скоростта на всяко тяло</Option>
+      <Option Id="O2" IsCorrect="true">Общият импулс на системата</Option>
+      <Option Id="O3" IsCorrect="false">Ускорението</Option>
+      <Option Id="O4" IsCorrect="false">Налягането</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D4_17" Knowledge="Physics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Как се променя налягането на идеален газ при изотермно свиване (постоянна температура, намаляване на обема 2 пъти)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Намалява 2 пъти</Option>
+      <Option Id="O2" IsCorrect="true">Увеличава се 2 пъти</Option>
+      <Option Id="O3" IsCorrect="false">Остава същото</Option>
+      <Option Id="O4" IsCorrect="false">Става нула</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D4_18" Knowledge="Physics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кое явление доказва напречния характер на светлинните електромагнитни вълни?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Дифракция</Option>
+      <Option Id="O2" IsCorrect="true">Поляризация</Option>
+      <Option Id="O3" IsCorrect="false">Отражение</Option>
+      <Option Id="O4" IsCorrect="false">Дисперсия</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D4_19" Knowledge="Physics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Каква е връзката между енергията на фотон E и честотата ν (константа на Планк h)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">E = h / ν</Option>
+      <Option Id="O2" IsCorrect="true">E = h · ν</Option>
+      <Option Id="O3" IsCorrect="false">E = ν / h</Option>
+      <Option Id="O4" IsCorrect="false">E = h + ν</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D4_20" Knowledge="Physics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Какво е ускорението на свободно падане близо до земната повърхност приблизително?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">9,8 м/с²</Option>
+      <Option Id="O2" IsCorrect="false">3,14 м/с²</Option>
+      <Option Id="O3" IsCorrect="false">1,6 м/с²</Option>
+      <Option Id="O4" IsCorrect="false">19,6 м/с²</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D5_21" Knowledge="Physics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Според Специалната теория на относителността на Айнщайн, коя формула свързва масата в покой и енергията?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">E = m · c</Option>
+      <Option Id="O2" IsCorrect="true">E = m · c²</Option>
+      <Option Id="O3" IsCorrect="false">E = (1/2) m · c²</Option>
+      <Option Id="O4" IsCorrect="false">E = m² · c</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D5_22" Knowledge="Physics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой принцип в квантовата механика твърди, че не можем едновременно да измерим с произволна точност координатата и импулса на частица?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Принцип на Паули</Option>
+      <Option Id="O2" IsCorrect="true">Принцип на неопределеността на Хайзенберг</Option>
+      <Option Id="O3" IsCorrect="false">Принцип на Ферма</Option>
+      <Option Id="O4" IsCorrect="false">Принцип на суперпозицията</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D5_23" Knowledge="Physics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кое уравнение на Максуел изразява липсата на магнитни монополи в природата?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">∇ · E = ρ / ε₀</Option>
+      <Option Id="O2" IsCorrect="true">∇ · B = 0</Option>
+      <Option Id="O3" IsCorrect="false">∇ × E = -∂B/∂t</Option>
+      <Option Id="O4" IsCorrect="false">∇ × B = μ₀J</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D5_24" Knowledge="Physics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Как се нарича минималната честота на светлината, при която възниква фотоефект за даден метал?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Резонансна честота</Option>
+      <Option Id="O2" IsCorrect="true">Червена граница на фотоефекта</Option>
+      <Option Id="O3" IsCorrect="false">Критична дължина</Option>
+      <Option Id="O4" IsCorrect="false">Плазмена честота</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_SC4_D5_25" Knowledge="Physics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Какъв е коефициентът на полезно действие (КПД) на идеална машина на Карно между температури T₁ и T₂ (T₁ &gt; T₂)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">η = 1 - T₂ / T₁</Option>
+      <Option Id="O2" IsCorrect="false">η = 1 - T₁ / T₂</Option>
+      <Option Id="O3" IsCorrect="false">η = T₂ / T₁</Option>
+      <Option Id="O4" IsCorrect="false">η = T₁ - T₂</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D1_01" Knowledge="Physics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички основни физични величини.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Маса</Option>
+      <Option Id="O2" IsCorrect="true">Време</Option>
+      <Option Id="O3" IsCorrect="true">Дължина</Option>
+      <Option Id="O4" IsCorrect="false">Цвят на очите</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D1_02" Knowledge="Physics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички източници на светлина.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Слънцето</Option>
+      <Option Id="O2" IsCorrect="true">Запалена свещ</Option>
+      <Option Id="O3" IsCorrect="true">Светулка</Option>
+      <Option Id="O4" IsCorrect="false">Луната (като собствен източник)</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D1_03" Knowledge="Physics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички добри проводници на електричество.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Мед</Option>
+      <Option Id="O2" IsCorrect="true">Алуминий</Option>
+      <Option Id="O3" IsCorrect="true">Сребро</Option>
+      <Option Id="O4" IsCorrect="false">Сухо дърво</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D1_04" Knowledge="Physics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички изолатори (диелектрици).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Стъкло</Option>
+      <Option Id="O2" IsCorrect="true">Гума</Option>
+      <Option Id="O3" IsCorrect="true">Пластмаса</Option>
+      <Option Id="O4" IsCorrect="false">Желязо</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D1_05" Knowledge="Physics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички начини за топлообмен.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Топлопроводност</Option>
+      <Option Id="O2" IsCorrect="true">Конвекция</Option>
+      <Option Id="O3" IsCorrect="true">Топлинно излъчване</Option>
+      <Option Id="O4" IsCorrect="false">Отражение на звук</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D2_06" Knowledge="Physics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички скаларни физични величини.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Маса</Option>
+      <Option Id="O2" IsCorrect="true">Температура</Option>
+      <Option Id="O3" IsCorrect="true">Време</Option>
+      <Option Id="O4" IsCorrect="false">Сила</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D2_07" Knowledge="Physics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички векторни физични величини.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Скорост</Option>
+      <Option Id="O2" IsCorrect="true">Ускорение</Option>
+      <Option Id="O3" IsCorrect="true">Сила</Option>
+      <Option Id="O4" IsCorrect="false">Плътност</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D2_08" Knowledge="Physics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички агрегатни преходи, при които се поглъща топлина.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Топене</Option>
+      <Option Id="O2" IsCorrect="true">Изпарение</Option>
+      <Option Id="O3" IsCorrect="true">Сублимация</Option>
+      <Option Id="O4" IsCorrect="false">Замръзване</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D2_09" Knowledge="Physics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички единици от системата SI.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Метър (m)</Option>
+      <Option Id="O2" IsCorrect="true">Килограм (kg)</Option>
+      <Option Id="O3" IsCorrect="true">Секунда (s)</Option>
+      <Option Id="O4" IsCorrect="false">Миля</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D2_10" Knowledge="Physics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички закони на механиката на Нютон.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Закон за инерцията</Option>
+      <Option Id="O2" IsCorrect="true">Основен закон на динамиката (F = m·a)</Option>
+      <Option Id="O3" IsCorrect="true">Закон за действието и противодействието</Option>
+      <Option Id="O4" IsCorrect="false">Закон за електромагнитната индукция</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D3_11" Knowledge="Physics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички видове механична енергия.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Кинетична енергия</Option>
+      <Option Id="O2" IsCorrect="true">Потенциална енергия</Option>
+      <Option Id="O3" IsCorrect="true">Енергия на еластична деформация</Option>
+      <Option Id="O4" IsCorrect="false">Ядрена енергия на разпад</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D3_12" Knowledge="Physics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички оптични явления.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Отражение на светлината</Option>
+      <Option Id="O2" IsCorrect="true">Пречупване (рефракция)</Option>
+      <Option Id="O3" IsCorrect="true">Дисперсия</Option>
+      <Option Id="O4" IsCorrect="false">Електролиза</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D3_13" Knowledge="Physics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички видове радиоактивно лъчение.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Алфа (α) лъчение</Option>
+      <Option Id="O2" IsCorrect="true">Бета (β) лъчение</Option>
+      <Option Id="O3" IsCorrect="true">Гама (γ) лъчение</Option>
+      <Option Id="O4" IsCorrect="false">Ултразвуково лъчение</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D3_14" Knowledge="Physics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички елементи на проста електрическа верига.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Източник на напрежение</Option>
+      <Option Id="O2" IsCorrect="true">Консуматор</Option>
+      <Option Id="O3" IsCorrect="true">Прекъсвач (ключ)</Option>
+      <Option Id="O4" IsCorrect="false">Магнитна игла без верига</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D3_15" Knowledge="Physics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички характеристики на хармоничното трептене.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Амплитуда</Option>
+      <Option Id="O2" IsCorrect="true">Период</Option>
+      <Option Id="O3" IsCorrect="true">Честота</Option>
+      <Option Id="O4" IsCorrect="false">Моларна маса</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D4_16" Knowledge="Physics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички електромагнитни вълни (от спектъра).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Радиовълни</Option>
+      <Option Id="O2" IsCorrect="true">Инфрачервено лъчение</Option>
+      <Option Id="O3" IsCorrect="true">Рентгенови лъчи</Option>
+      <Option Id="O4" IsCorrect="false">Звукови вълни във въздуха</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D4_17" Knowledge="Physics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички изопроцеси при идеален газ.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Изотермен (T = const)</Option>
+      <Option Id="O2" IsCorrect="true">Изобарен (p = const)</Option>
+      <Option Id="O3" IsCorrect="true">Изохорен (V = const)</Option>
+      <Option Id="O4" IsCorrect="false">Изотопен</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D4_18" Knowledge="Physics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички закони за запазване във физиката.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Закон за запазване на енергията</Option>
+      <Option Id="O2" IsCorrect="true">Закон за запазване на импулса</Option>
+      <Option Id="O3" IsCorrect="true">Закон за запазване на електричния заряд</Option>
+      <Option Id="O4" IsCorrect="false">Закон за запазване на скоростта при триене</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D4_19" Knowledge="Physics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички вълнови свойства на светлината.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Интерференция</Option>
+      <Option Id="O2" IsCorrect="true">Дифракция</Option>
+      <Option Id="O3" IsCorrect="true">Поляризация</Option>
+      <Option Id="O4" IsCorrect="false">Фотоефект (корпускулярно явление)</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D4_20" Knowledge="Physics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички фактори, от които зависи електричното съпротивление на метален проводник.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Дължина на проводника</Option>
+      <Option Id="O2" IsCorrect="true">Напречно сечение</Option>
+      <Option Id="O3" IsCorrect="true">Специфично съпротивление на материала</Option>
+      <Option Id="O4" IsCorrect="false">Цвят на изолацията</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D5_21" Knowledge="Physics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички фундаментални взаимодействия в природата.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Гравитационно</Option>
+      <Option Id="O2" IsCorrect="true">Електромагнитно</Option>
+      <Option Id="O3" IsCorrect="true">Силно ядрено</Option>
+      <Option Id="O4" IsCorrect="false">Сила на Архимед</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D5_22" Knowledge="Physics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички бозони в Стандартния модел на елементарните частици.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Фотон</Option>
+      <Option Id="O2" IsCorrect="true">Глуон</Option>
+      <Option Id="O3" IsCorrect="true">Хигс бозон</Option>
+      <Option Id="O4" IsCorrect="false">Електрон</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D5_23" Knowledge="Physics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички постулати на Специалната теория на относителността.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Принцип на относителността във всички инерциални отправни системи</Option>
+      <Option Id="O2" IsCorrect="true">Постоянство на скоростта на светлината във вакуум</Option>
+      <Option Id="O3" IsCorrect="false">Съществуване на абсолютен неподвижен етер</Option>
+      <Option Id="O4" IsCorrect="true">Независимост на c от движението на източника</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D5_24" Knowledge="Physics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички термодинамични начала (закони).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Нулево начало (топлинно равновесие)</Option>
+      <Option Id="O2" IsCorrect="true">Първо начало (запазване на енергията)</Option>
+      <Option Id="O3" IsCorrect="true">Второ начало (нарастване на ентропията)</Option>
+      <Option Id="O4" IsCorrect="false">Четвърто начало на квантовия спин</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_MC_D5_25" Knowledge="Physics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички явления, потвърждаващи квантовата природа на светлината.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Фотоефект</Option>
+      <Option Id="O2" IsCorrect="true">Ефект на Комптън</Option>
+      <Option Id="O3" IsCorrect="true">Топлинно излъчване на абсолютно черно тяло (формула на Планк)</Option>
+      <Option Id="O4" IsCorrect="false">Закон на Снелиус за пречупване</Option>
+    </Options>
+  </Question>
+  <Question Id="PHYS_NR_D1_01" Knowledge="Physics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко полюса има всеки постоянен магнит?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D1_02" Knowledge="Physics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко основни цвята има в спектъра на бялата светлина по Нютон?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D1_03" Knowledge="Physics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко метра изминава тяло за 5 секунди при постоянна скорост 4 м/с?</Prompt>
+    <RangeAnswer MinValue="20" MaxValue="20" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D1_04" Knowledge="Physics" Kind="NumericRange" Difficulty="1">
+    <Prompt>При колко градуса по Целзий замръзва чистата вода при нормално налягане?</Prompt>
+    <RangeAnswer MinValue="0" MaxValue="0" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D1_05" Knowledge="Physics" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко нютона е силата на тежестта на тяло с маса 10 кг (при g = 10 м/с²)?</Prompt>
+    <RangeAnswer MinValue="100" MaxValue="100" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D2_06" Knowledge="Physics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко е абсолютната нула по скалата на Келвин (в K)?</Prompt>
+    <RangeAnswer MinValue="0" MaxValue="0" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D2_07" Knowledge="Physics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко джаула работа се извършва при преместване на тяло на 5 м със сила 12 N по посока на движението?</Prompt>
+    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D2_08" Knowledge="Physics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко ампера е токът през резистор 10 Ω при напрежение 220 V?</Prompt>
+    <RangeAnswer MinValue="22" MaxValue="22" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D2_09" Knowledge="Physics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко вата е мощността, ако за 10 секунди се извърши работа 500 J?</Prompt>
+    <RangeAnswer MinValue="50" MaxValue="50" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D2_10" Knowledge="Physics" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко метра в секунда е приблизително скоростта на звука във въздуха при 20°C (340–343)?</Prompt>
+    <RangeAnswer MinValue="340" MaxValue="343" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D3_11" Knowledge="Physics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко джаула е кинетичната енергия на тяло с маса 4 кг, движещо се със скорост 5 м/с?</Prompt>
+    <RangeAnswer MinValue="50" MaxValue="50" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D3_12" Knowledge="Physics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Какво е еквивалентното съпротивление на два резистора по 6 Ω, свързани успоредно?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D3_13" Knowledge="Physics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Какво е еквивалентното съпротивление на два резистора по 6 Ω, свързани последователно?</Prompt>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D3_14" Knowledge="Physics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко херца е честотата на трептене с период 0,02 секунди?</Prompt>
+    <RangeAnswer MinValue="50" MaxValue="50" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D3_15" Knowledge="Physics" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко Келвина съответстват на 27°C (при 0°C = 273 K)?</Prompt>
+    <RangeAnswer MinValue="300" MaxValue="300" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D4_16" Knowledge="Physics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко нютона е центростремителната сила за тяло с маса 2 кг, движещо се по окръжност с радиус 4 м и скорост 6 м/с?</Prompt>
+    <RangeAnswer MinValue="18" MaxValue="18" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D4_17" Knowledge="Physics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко грама от радиоактивен изотоп остават от начални 80 г след изтичане на 3 периода на полуразпад?</Prompt>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D4_18" Knowledge="Physics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко процента е КПД на топлинен двигател, който получава 500 J топлина и извършва 150 J полезна работа?</Prompt>
+    <RangeAnswer MinValue="30" MaxValue="30" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D4_19" Knowledge="Physics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко джаула е потенциалната енергия на тяло с маса 5 кг на височина 8 м (при g = 10 м/с²)?</Prompt>
+    <RangeAnswer MinValue="400" MaxValue="400" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D4_20" Knowledge="Physics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко фарада е еквивалентният капацитет на два кондензатора по 4 μF, свързани успоредно (в μF)?</Prompt>
+    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D5_21" Knowledge="Physics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко процента е максималният теоретичен КПД на машина на Карно между 600 K и 300 K?</Prompt>
+    <RangeAnswer MinValue="50" MaxValue="50" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D5_22" Knowledge="Physics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко кварка изграждат един протон или един неутрон?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D5_23" Knowledge="Physics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Какво е масовото число на алфа-частицата (ядро на хелий-4)?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D5_24" Knowledge="Physics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко пространствено-времеви измерения описва Специалната теория на относителността (3 пространство + 1 време)?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_NR_D5_25" Knowledge="Physics" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко пъти се увеличава гравитационната сила между две тела, ако разстоянието между тях намалее 3 пъти?</Prompt>
+    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
+  </Question>
+  <Question Id="PHYS_SA_D1_01" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича свойството на телата да запазват състоянието си на покой или равномерно праволинейно движение? (една дума)</Prompt>
+    <ShortAnswer Expected="инерция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D1_02" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича естественият спътник на Земята? (една дума)</Prompt>
+    <ShortAnswer Expected="Луна" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D1_03" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича силата, която забавя движението при допир на две повърхности? (една дума)</Prompt>
+    <ShortAnswer Expected="триене" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D1_04" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича уредът за измерване на маса? (една дума)</Prompt>
+    <ShortAnswer Expected="везна" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D1_05" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича пространството, в което няма вещество (налягане нула)? (една дума)</Prompt>
+    <ShortAnswer Expected="вакуум" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D2_06" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича промяната на скоростта за единица време? (една дума)</Prompt>
+    <ShortAnswer Expected="ускорение" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D2_07" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича насоченото движение на електрични заряди? (една дума)</Prompt>
+    <ShortAnswer Expected="ток" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D2_08" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича отношението на масата на тялото към неговия обем? (една дума)</Prompt>
+    <ShortAnswer Expected="плътност" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D2_09" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича уредът за измерване на електрично напрежение? (една дума)</Prompt>
+    <ShortAnswer Expected="волтметър" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D2_10" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича явлението на разлагане на бялата светлина в спектър през призма? (една дума)</Prompt>
+    <ShortAnswer Expected="дисперсия" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D3_11" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича квантът на електромагнитното поле (светлината)? (една дума)</Prompt>
+    <ShortAnswer Expected="фотон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D3_12" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича рязкото нарастване на амплитудата при съвпадане на външната честота със собствената? (една дума)</Prompt>
+    <ShortAnswer Expected="резонанс" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D3_13" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича пречупването на светлината при преминаване между две среди? (една дума)</Prompt>
+    <ShortAnswer Expected="рефракция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D3_14" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича величината, произведение от масата и скоростта на тялото? (една дума)</Prompt>
+    <ShortAnswer Expected="импулс" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D3_15" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича материалът, чието електрично съпротивление пада до нула под критична температура? (една дума)</Prompt>
+    <ShortAnswer Expected="свръхпроводник" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D4_16" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича заобикалянето на препятствия от вълните? (една дума)</Prompt>
+    <ShortAnswer Expected="дифракция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D4_17" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича наслагването на две кохерентни вълни с усилване и отслабване? (една дума)</Prompt>
+    <ShortAnswer Expected="интерференция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D4_18" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича избиването на електрони от метал под действие на светлина? (една дума)</Prompt>
+    <ShortAnswer Expected="фотоефект" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D4_19" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича процесът, протичащ без топлообмен с околната среда? (една дума)</Prompt>
+    <ShortAnswer Expected="адиабатен" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D4_20" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича античастицата на електрона? (една дума)</Prompt>
+    <ShortAnswer Expected="позитрон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D5_21" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се наричат елементарните частици, от които са изградени протоните и неутроните? (една дума)</Prompt>
+    <ShortAnswer Expected="кварки" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D5_22" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича гравитационната граница около черна дупка — 'хоризонт на ...'? (една дума)</Prompt>
+    <ShortAnswer Expected="събитията" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D5_23" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича ефектът на промяна на честотата на вълната при движение на източника или наблюдателя? (една дума)</Prompt>
+    <ShortAnswer Expected="Доплеров" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D5_24" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се наричат частиците с полуцял спин, подчиняващи се на статистиката на Ферми-Дирак? (една дума)</Prompt>
+    <ShortAnswer Expected="фермиони" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_SA_D5_25" Knowledge="Physics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича ядрената реакция на сливане на леки атомни ядра в по-тежки? (една дума)</Prompt>
+    <ShortAnswer Expected="синтез" CaseSensitive="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D1_01" Knowledge="Physics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Светлината се движи по-бързо от звука.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D1_02" Knowledge="Physics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Едноименните магнитни полюси (N и N) се привличат.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D1_03" Knowledge="Physics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Земята обикаля около Слънцето.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D1_04" Knowledge="Physics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Масата на тялото се измерва в нютони.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D1_05" Knowledge="Physics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Ледът плува във вода, защото има по-малка плътност от течната вода.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D2_06" Knowledge="Physics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>При равномерно праволинейно движение ускорението на тялото е нула.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D2_07" Knowledge="Physics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Амперметърът се свързва успоредно на консуматора.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D2_08" Knowledge="Physics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Налягането в течностите се предава еднакво във всички посоки (закон на Паскал).</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D2_09" Knowledge="Physics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Енергията може да се създава от нищото в затворена система.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D2_10" Knowledge="Physics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Звукът се разпространява по-бързо в стомана, отколкото във въздух.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D3_11" Knowledge="Physics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>При успоредно свързване на резистори общото съпротивление е по-малко от най-малкото отделно съпротивление.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D3_12" Knowledge="Physics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Ултравиолетовите лъчи имат по-голяма дължина на вълната от инфрачервените.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D3_13" Knowledge="Physics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Пълно вътрешно отражение се наблюдава при преминаване на светлина от оптически по-плътна към по-рядка среда.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D3_14" Knowledge="Physics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Коефициентът на полезно действие (КПД) на реална машина може да бъде 120%.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D3_15" Knowledge="Physics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Магнитното поле се поражда от движещи се електрични заряди.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D4_16" Knowledge="Physics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Фотоните нямат маса в покой, но притежават импулс.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D4_17" Knowledge="Physics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>При адиабатно разширение температурата на идеалния газ се повишава.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D4_18" Knowledge="Physics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Поляризацията е възможна при напречни вълни, но не и при надлъжни.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D4_19" Knowledge="Physics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Периодът на математично махало при малки трептения зависи от масата на топчето.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D4_20" Knowledge="Physics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Законът на Ленц определя посоката на индуцирания електричен ток.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D5_21" Knowledge="Physics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Според Общата теория на относителността гравитацията е проява на изкривяването на пространство-времето.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D5_22" Knowledge="Physics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Глуоните са носители на слабото ядрено взаимодействие.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D5_23" Knowledge="Physics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Вълната на дьо Бройл свързва импулса на частица с нейната дължина на вълната.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="PHYS_TF_D5_24" Knowledge="Physics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Свръхпроводниците допускат проникване на слабо магнитно поле изцяло във вътрешността си без ефект на Майснер.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="PHYS_TF_D5_25" Knowledge="Physics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>При бета-минус разпад неутрон се превръща в протон, електрон и електронно антинеутрино.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+</Questions>

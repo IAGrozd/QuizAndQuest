@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Chemistry">
+  <Question Id="CHEM_SC4_D1_01" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой е химичният символ на кислорода?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">H</Option>
+      <Option Id="O2" IsCorrect="true">O</Option>
+      <Option Id="O3" IsCorrect="false">C</Option>
+      <Option Id="O4" IsCorrect="false">N</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_02" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Коя е химичната формула на водата?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">CO₂</Option>
+      <Option Id="O2" IsCorrect="true">H₂O</Option>
+      <Option Id="O3" IsCorrect="false">NaCl</Option>
+      <Option Id="O4" IsCorrect="false">O₂</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_03" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой газ е необходим на хората за дишане?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Азот</Option>
+      <Option Id="O2" IsCorrect="true">Кислород</Option>
+      <Option Id="O3" IsCorrect="false">Хелий</Option>
+      <Option Id="O4" IsCorrect="false">Аргон</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_04" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой е химичният символ на златото?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ag</Option>
+      <Option Id="O2" IsCorrect="true">Au</Option>
+      <Option Id="O3" IsCorrect="false">Fe</Option>
+      <Option Id="O4" IsCorrect="false">Cu</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_05" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>В какво агрегатно състояние е ледът?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Течно</Option>
+      <Option Id="O2" IsCorrect="true">Твърдо</Option>
+      <Option Id="O3" IsCorrect="false">Газообразно</Option>
+      <Option Id="O4" IsCorrect="false">Плазма</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D2_06" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой е химичният символ на натрия?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">N</Option>
+      <Option Id="O2" IsCorrect="true">Na</Option>
+      <Option Id="O3" IsCorrect="false">S</Option>
+      <Option Id="O4" IsCorrect="false">K</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D2_07" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Какво е pH на чистата дестилирана вода при 25°C?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">0</Option>
+      <Option Id="O2" IsCorrect="true">7</Option>
+      <Option Id="O3" IsCorrect="false">14</Option>
+      <Option Id="O4" IsCorrect="false">3</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D2_08" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой газ преобладава в земната атмосфера (~78%)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Кислород</Option>
+      <Option Id="O2" IsCorrect="true">Азот</Option>
+      <Option Id="O3" IsCorrect="false">Въглероден диоксид</Option>
+      <Option Id="O4" IsCorrect="false">Водород</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D2_09" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Каква е химичната формула на готварската сол?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">KCl</Option>
+      <Option Id="O2" IsCorrect="true">NaCl</Option>
+      <Option Id="O3" IsCorrect="false">CaCO₃</Option>
+      <Option Id="O4" IsCorrect="false">HCl</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D2_10" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Коя частица в атома има положителен заряд?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Електрон</Option>
+      <Option Id="O2" IsCorrect="true">Протон</Option>
+      <Option Id="O3" IsCorrect="false">Неутрон</Option>
+      <Option Id="O4" IsCorrect="false">Фотон</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D3_11" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Коя от следните формули съответства на сярна киселина?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">HNO₃</Option>
+      <Option Id="O2" IsCorrect="true">H₂SO₄</Option>
+      <Option Id="O3" IsCorrect="false">H₃PO₄</Option>
+      <Option Id="O4" IsCorrect="false">H₂CO₃</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D3_12" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Какъв тип химична връзка се образува между натрий и хлор в NaCl?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ковалентна неполярна</Option>
+      <Option Id="O2" IsCorrect="true">Йонна</Option>
+      <Option Id="O3" IsCorrect="false">Метална</Option>
+      <Option Id="O4" IsCorrect="false">Водородна</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D3_13" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой елемент се намира на 6-о място в Периодичната система?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Азот</Option>
+      <Option Id="O2" IsCorrect="true">Въглерод</Option>
+      <Option Id="O3" IsCorrect="false">Бор</Option>
+      <Option Id="O4" IsCorrect="false">Кислород</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D3_14" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Как се нарича преминаването на вещество директно от твърдо в газообразно състояние?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Кондензация</Option>
+      <Option Id="O2" IsCorrect="true">Сублимация</Option>
+      <Option Id="O3" IsCorrect="false">Дестилация</Option>
+      <Option Id="O4" IsCorrect="false">Кристализация</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D3_15" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Коя е общата формула на алканите?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">CₙH₂ₙ</Option>
+      <Option Id="O2" IsCorrect="true">CₙH₂ₙ₊₂</Option>
+      <Option Id="O3" IsCorrect="false">CₙH₂ₙ₋₂</Option>
+      <Option Id="O4" IsCorrect="false">CₙHₙ</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D4_16" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Каква е степента на окисление на сярата в H₂SO₄?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">+4</Option>
+      <Option Id="O2" IsCorrect="true">+6</Option>
+      <Option Id="O3" IsCorrect="false">-2</Option>
+      <Option Id="O4" IsCorrect="false">+2</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D4_17" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой учен формулира Периодичния закон на химичните елементи?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Антоан Лавоазие</Option>
+      <Option Id="O2" IsCorrect="true">Дмитрий Менделеев</Option>
+      <Option Id="O3" IsCorrect="false">Джон Далтон</Option>
+      <Option Id="O4" IsCorrect="false">Алфред Нобел</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D4_18" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Какво представлява катализаторът в химичната реакция?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Вещество, което се изразходва напълно</Option>
+      <Option Id="O2" IsCorrect="true">Вещество, което ускорява реакцията без да се изразходва</Option>
+      <Option Id="O3" IsCorrect="false">Продукт на реакцията</Option>
+      <Option Id="O4" IsCorrect="false">Инхибитор на температурата</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D4_19" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Коя функционална група е характерна за карбоксилните киселини?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">-OH</Option>
+      <Option Id="O2" IsCorrect="true">-COOH</Option>
+      <Option Id="O3" IsCorrect="false">-CHO</Option>
+      <Option Id="O4" IsCorrect="false">-NH₂</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D4_20" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Каква е моларната маса на H₂O (при Ar(H)=1, Ar(O)=16)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">17 g/mol</Option>
+      <Option Id="O2" IsCorrect="true">18 g/mol</Option>
+      <Option Id="O3" IsCorrect="false">20 g/mol</Option>
+      <Option Id="O4" IsCorrect="false">34 g/mol</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D5_21" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Каква е хибридизацията на въглеродните атоми в молекулата на бензена (C₆H₆)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">sp³</Option>
+      <Option Id="O2" IsCorrect="true">sp²</Option>
+      <Option Id="O3" IsCorrect="false">sp</Option>
+      <Option Id="O4" IsCorrect="false">sp³d</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D5_22" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Според принципа на Льо Шателие, какво става при повишаване на налягането в системата N₂(г) + 3H₂(г) ⇌ 2NH₃(г)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Равновесието се измества към изходните вещества</Option>
+      <Option Id="O2" IsCorrect="true">Равновесието се измества към получаването на NH₃</Option>
+      <Option Id="O3" IsCorrect="false">Равновесието не се променя</Option>
+      <Option Id="O4" IsCorrect="false">Реакцията спира напълно</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D5_23" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кое квантово число определя формата на атомната орбитала?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Главно (n)</Option>
+      <Option Id="O2" IsCorrect="true">Орбитално (l)</Option>
+      <Option Id="O3" IsCorrect="false">Магнитно (mₗ)</Option>
+      <Option Id="O4" IsCorrect="false">Спиново (mₛ)</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D5_24" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Каква е стойността на константата на Авогадро приблизително?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">6,022 × 10²³ mol⁻¹</Option>
+      <Option Id="O2" IsCorrect="false">3,14 × 10²² mol⁻¹</Option>
+      <Option Id="O3" IsCorrect="false">1,602 × 10⁻¹⁹ mol⁻¹</Option>
+      <Option Id="O4" IsCorrect="false">8,314 × 10²³ mol⁻¹</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D5_25" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Какъв тип изомерия проявяват бутанът и 2-метилпропанът?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Оптична</Option>
+      <Option Id="O2" IsCorrect="true">Верижна (структурна)</Option>
+      <Option Id="O3" IsCorrect="false">Геометрична цис-транс</Option>
+      <Option Id="O4" IsCorrect="false">Тавтомерия</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_01" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички химични елементи, които са метали.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Желязо</Option>
+      <Option Id="O2" IsCorrect="false">Кислород</Option>
+      <Option Id="O3" IsCorrect="true">Мед</Option>
+      <Option Id="O4" IsCorrect="true">Злато</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_02" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички агрегатни състояния на водата в природата.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Твърдо</Option>
+      <Option Id="O2" IsCorrect="true">Течно</Option>
+      <Option Id="O3" IsCorrect="true">Газообразно</Option>
+      <Option Id="O4" IsCorrect="false">Кристална решетка от желязо</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_03" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички елементи, влизащи в състава на водата (H₂O).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Водород</Option>
+      <Option Id="O2" IsCorrect="false">Въглерод</Option>
+      <Option Id="O3" IsCorrect="true">Кислород</Option>
+      <Option Id="O4" IsCorrect="false">Азот</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_04" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички вещества, които се разтварят добре във вода.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Готварска сол</Option>
+      <Option Id="O2" IsCorrect="true">Захар</Option>
+      <Option Id="O3" IsCorrect="false">Пясък</Option>
+      <Option Id="O4" IsCorrect="true">Меден сулфат</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_05" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички правилни химични символи.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Fe — желязо</Option>
+      <Option Id="O2" IsCorrect="true">Cu — мед</Option>
+      <Option Id="O3" IsCorrect="false">Go — злато</Option>
+      <Option Id="O4" IsCorrect="true">Ag — сребро</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_06" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички благородни (инертни) газове.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Хелий</Option>
+      <Option Id="O2" IsCorrect="true">Неон</Option>
+      <Option Id="O3" IsCorrect="false">Хлор</Option>
+      <Option Id="O4" IsCorrect="true">Аргон</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_07" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички халогенни елементи.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Флуор</Option>
+      <Option Id="O2" IsCorrect="true">Хлор</Option>
+      <Option Id="O3" IsCorrect="false">Натрий</Option>
+      <Option Id="O4" IsCorrect="true">Бром</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_08" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички киселини.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">HCl</Option>
+      <Option Id="O2" IsCorrect="false">NaOH</Option>
+      <Option Id="O3" IsCorrect="true">H₂SO₄</Option>
+      <Option Id="O4" IsCorrect="true">HNO₃</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_09" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички градивни частици на атома.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Протон</Option>
+      <Option Id="O2" IsCorrect="true">Неутрон</Option>
+      <Option Id="O3" IsCorrect="true">Електрон</Option>
+      <Option Id="O4" IsCorrect="false">Молекула</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_10" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички признаци за протичане на химична реакция.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Отделяне на газ</Option>
+      <Option Id="O2" IsCorrect="true">Образуване на утайка</Option>
+      <Option Id="O3" IsCorrect="true">Промяна на цвета</Option>
+      <Option Id="O4" IsCorrect="false">Срязване на лист хартия</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_11" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички основи (хидроксиди).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">NaOH</Option>
+      <Option Id="O2" IsCorrect="true">KOH</Option>
+      <Option Id="O3" IsCorrect="false">H₂CO₃</Option>
+      <Option Id="O4" IsCorrect="true">Ca(OH)₂</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_12" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички алотропни форми на въглерода.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Диамант</Option>
+      <Option Id="O2" IsCorrect="true">Графит</Option>
+      <Option Id="O3" IsCorrect="true">Фулерен</Option>
+      <Option Id="O4" IsCorrect="false">Кварц</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_13" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички алкални метали.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Литий</Option>
+      <Option Id="O2" IsCorrect="true">Натрий</Option>
+      <Option Id="O3" IsCorrect="false">Калций</Option>
+      <Option Id="O4" IsCorrect="true">Калий</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_14" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички въглеводороди.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Метан (CH₄)</Option>
+      <Option Id="O2" IsCorrect="true">Етен (C₂H₄)</Option>
+      <Option Id="O3" IsCorrect="false">Етанол (C₂H₅OH)</Option>
+      <Option Id="O4" IsCorrect="true">Бензен (C₆H₆)</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_15" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички фактори, които влияят върху скоростта на химичната реакция.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Температура</Option>
+      <Option Id="O2" IsCorrect="true">Концентрация на реагентите</Option>
+      <Option Id="O3" IsCorrect="true">Наличие на катализатор</Option>
+      <Option Id="O4" IsCorrect="false">Цвят на епруветката</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_16" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички силни електролити във воден разтвор.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">HCl</Option>
+      <Option Id="O2" IsCorrect="true">NaOH</Option>
+      <Option Id="O3" IsCorrect="false">CH₃COOH</Option>
+      <Option Id="O4" IsCorrect="true">NaCl</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_17" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички амфотерни хидроксиди.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Zn(OH)₂</Option>
+      <Option Id="O2" IsCorrect="true">Al(OH)₃</Option>
+      <Option Id="O3" IsCorrect="false">NaOH</Option>
+      <Option Id="O4" IsCorrect="true">Be(OH)₂</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_18" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички реакции, при които се променя степента на окисление (ОВП).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">2Mg + O₂ → 2MgO</Option>
+      <Option Id="O2" IsCorrect="true">Zn + 2HCl → ZnCl₂ + H₂</Option>
+      <Option Id="O3" IsCorrect="false">NaOH + HCl → NaCl + H₂O</Option>
+      <Option Id="O4" IsCorrect="true">2H₂ + O₂ → 2H₂O</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_19" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички функционални групи, съдържащи кислород.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Хидроксилна (-OH)</Option>
+      <Option Id="O2" IsCorrect="true">Карбонилна (&gt;C=O)</Option>
+      <Option Id="O3" IsCorrect="false">Аминогрупа (-NH₂)</Option>
+      <Option Id="O4" IsCorrect="true">Карбоксилна (-COOH)</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_20" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички изомери с молекулна формула C₄H₁₀.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">н-Бутан</Option>
+      <Option Id="O2" IsCorrect="true">2-Метилпропан</Option>
+      <Option Id="O3" IsCorrect="false">Циклобутан</Option>
+      <Option Id="O4" IsCorrect="true">Изобутан</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_21" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички молекули с линейна геометрия.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">CO₂</Option>
+      <Option Id="O2" IsCorrect="true">C₂H₂ (етин)</Option>
+      <Option Id="O3" IsCorrect="false">H₂O</Option>
+      <Option Id="O4" IsCorrect="true">BeCl₂</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_22" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички условия за ароматност според правилото на Хюкел.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Циклична структура</Option>
+      <Option Id="O2" IsCorrect="true">Планарност (sp² хибридизация)</Option>
+      <Option Id="O3" IsCorrect="true">4n + 2 π-електрона</Option>
+      <Option Id="O4" IsCorrect="false">Наличие на тройна връзка</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_23" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички силни киселини по Брьонстед–Лоури.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">HClO₄</Option>
+      <Option Id="O2" IsCorrect="true">HI</Option>
+      <Option Id="O3" IsCorrect="false">HF</Option>
+      <Option Id="O4" IsCorrect="true">HNO₃</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_24" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички величини, които са функции на състоянието в термодинамиката.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Енталпия (H)</Option>
+      <Option Id="O2" IsCorrect="true">Ентропия (S)</Option>
+      <Option Id="O3" IsCorrect="true">Вътрешна енергия (U)</Option>
+      <Option Id="O4" IsCorrect="false">Топлина (Q)</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_25" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички видове междумолекулни взаимодействия.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Водородна връзка</Option>
+      <Option Id="O2" IsCorrect="true">Дипол-диполно взаимодействие</Option>
+      <Option Id="O3" IsCorrect="true">Лондонови дисперсионни сили</Option>
+      <Option Id="O4" IsCorrect="false">Ковалентна σ-връзка</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_NR_D1_01" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко водородни атома има в една молекула вода (H₂O)?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D1_02" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко кислородни атома има в молекулата на озона (O₃)?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D1_03" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
+    <Prompt>Кой е атомният номер на водорода в Периодичната система?</Prompt>
+    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D1_04" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко различни химични елемента изграждат молекулата на CO₂?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D1_05" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
+    <Prompt>При колко градуса по Целзий кипи чистата вода при нормално атмосферно налягане?</Prompt>
+    <RangeAnswer MinValue="100" MaxValue="100" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D2_06" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
+    <Prompt>Кой е атомният номер на въглерода?</Prompt>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D2_07" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
+    <Prompt>Кой е атомният номер на кислорода?</Prompt>
+    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D2_08" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко периода има в Периодичната система на химичните елементи?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D2_09" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко водородни атома съдържа молекулата на метана (CH₄)?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D2_10" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
+    <Prompt>Каква е максималната стойност на скалата на pH при 25°C?</Prompt>
+    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D3_11" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко електрона може да побере най-много първият електронен слой (K)?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D3_12" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко електрона може да побере най-много вторият електронен слой (L)?</Prompt>
+    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D3_13" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко въглеродни атома има в молекулата на бензена (C₆H₆)?</Prompt>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D3_14" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко общи електронни двойки има в тройната връзка на молекулата N₂?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D3_15" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко грама е моларната маса на NaOH (Ar(Na)=23, Ar(O)=16, Ar(H)=1)?</Prompt>
+    <RangeAnswer MinValue="40" MaxValue="40" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D4_16" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко π-електрона има в ароматния пръстен на бензена?</Prompt>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D4_17" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко атома общо изграждат една молекула сярна киселина (H₂SO₄)?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D4_18" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
+    <Prompt>Какво е pH на разтвор с концентрация на водородни йони [H⁺] = 10⁻³ mol/L?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D4_19" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко валентни електрона има атомът на азота?</Prompt>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D4_20" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко мола H₂O се получават при пълното изгаряне на 1 мол CH₄?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D5_21" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко орбитали има в d-подслоя?</Prompt>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D5_22" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко максимално електрона могат да заемат f-подслоя?</Prompt>
+    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D5_23" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко хирални (асиметрични) въглеродни атома има в молекулата на 2-хлоробутана?</Prompt>
+    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D5_24" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
+    <Prompt>Каква е степента на окисление на мангана в калиевия перманганат (KMnO₄)?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_NR_D5_25" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко σ-връзки има общо в молекулата на етена (C₂H₄)?</Prompt>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="CHEM_SA_D1_01" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича най-малката градивна частица на химичния елемент, запазваща свойствата му? (една дума)</Prompt>
+    <ShortAnswer Expected="атом" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D1_02" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича газът с формула O₂? (една дума)</Prompt>
+    <ShortAnswer Expected="кислород" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D1_03" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича най-лекият химичен елемент? (една дума)</Prompt>
+    <ShortAnswer Expected="водород" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D1_04" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича твърдото състояние на водата? (една дума)</Prompt>
+    <ShortAnswer Expected="лед" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D1_05" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Какъв цвят придобива лакмусът в кисела среда? (една дума)</Prompt>
+    <ShortAnswer Expected="червен" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D2_06" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича отрицателно заредената частица в атома? (една дума)</Prompt>
+    <ShortAnswer Expected="електрон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D2_07" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича положително зареденият йон? (една дума)</Prompt>
+    <ShortAnswer Expected="катион" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D2_08" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича отрицателно зареденият йон? (една дума)</Prompt>
+    <ShortAnswer Expected="анион" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D2_09" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича реакцията на взаимодействие между киселина и основа? (една дума)</Prompt>
+    <ShortAnswer Expected="неутрализация" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D2_10" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Какъв е най-простият алкан с формула CH₄? (една дума)</Prompt>
+    <ShortAnswer Expected="метан" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D3_11" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се наричат атомите на един и същ елемент с различен брой неутрони? (една дума)</Prompt>
+    <ShortAnswer Expected="изотопи" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D3_12" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича процесът на отдаване на електрони? (една дума)</Prompt>
+    <ShortAnswer Expected="окисление" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D3_13" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича процесът на приемане на електрони? (една дума)</Prompt>
+    <ShortAnswer Expected="редукция" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D3_14" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се наричат съединенията с еднакъв качествен и количествен състав, но различен строеж? (една дума)</Prompt>
+    <ShortAnswer Expected="изомери" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D3_15" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича алкохолът с формула C₂H₅OH? (една дума)</Prompt>
+    <ShortAnswer Expected="етанол" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D4_16" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича веществото, което ускорява химична реакция без да се изразходва? (една дума)</Prompt>
+    <ShortAnswer Expected="катализатор" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D4_17" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича разлагането на електролит под действие на постоянен електричен ток? (една дума)</Prompt>
+    <ShortAnswer Expected="електролиза" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D4_18" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича най-простият ароматен въглеводород C₆H₆? (една дума)</Prompt>
+    <ShortAnswer Expected="бензен" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D4_19" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича реакцията на получаване на естер от киселина и алкохол? (една дума)</Prompt>
+    <ShortAnswer Expected="естерификация" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D4_20" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се наричат високомолекулните съединения, изградени от многократно повтарящи се звена? (една дума)</Prompt>
+    <ShortAnswer Expected="полимери" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D5_21" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича смес от равни количества два енантиомера без оптична активност? (една дума)</Prompt>
+    <ShortAnswer Expected="рацемат" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D5_22" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича величината, мярка за безпорядъка в термодинамичната система? (една дума)</Prompt>
+    <ShortAnswer Expected="ентропия" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D5_23" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича способността на атом да привлича общите електронни двойки в химична връзка? (една дума)</Prompt>
+    <ShortAnswer Expected="електроотрицателност" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D5_24" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича разтвор, който поддържа относително постоянно pH при добавяне на киселина или основа? (една дума)</Prompt>
+    <ShortAnswer Expected="буфер" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_SA_D5_25" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се наричат стереоизомерите, които се отнасят помежду си като предмет и огледален образ? (една дума)</Prompt>
+    <ShortAnswer Expected="енантиомери" CaseSensitive="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D1_01" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Водата е химично съединение.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D1_02" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Златото е газ при стайна температура.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D1_03" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Въздухът е смес от газове.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D1_04" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Химичният символ на въглерода е Ca.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D1_05" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Желязото ръждясва при взаимодействие с кислород и влага.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D2_06" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>В неутралния атом броят на протоните е равен на броя на електроните.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D2_07" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Разтворите с pH = 2 са силно алкални (основни).</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D2_08" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Неутроните нямат електричен заряд.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D2_09" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Натриевият хлорид (NaCl) е киселина.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D2_10" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Благородните газове имат запълнен външен електронен слой.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D3_11" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Алкените съдържат поне една двойна въглерод-въглеродна връзка.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D3_12" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>При екзотермичните реакции системата поглъща топлина от околната среда.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D3_13" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Водородната връзка е причина за необичайно високата температура на кипене на водата.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D3_14" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Всички метали са в течно състояние при стайна температура.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D3_15" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Изотопите на един елемент имат еднакъв брой протони.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D4_16" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Катализаторът променя стойността на химичното равновесие.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D4_17" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Карбоксилната група има формула -COOH.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D4_18" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>При редукция степента на окисление на елемента се понижава.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D4_19" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Алдехидите и кетоните не съдържат карбонилна група.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D4_20" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Електроотрицателността по периоди в Периодичната система расте отляво надясно.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D5_21" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Според принципа на Паули в една атомна орбитала могат да се намират най-много два електрона с противоположни спинове.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D5_22" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Всички циклични въглеводороди са ароматни.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D5_23" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Спонтанните процеси при постоянни температура и налягане протичат с намаляване на свободната енергия на Гибс (ΔG &lt; 0).</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="CHEM_TF_D5_24" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>sp-хибридизацията води до тетраедрична геометрия на молекулата.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="CHEM_TF_D5_25" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Аминокиселините проявяват амфотерни свойства.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+</Questions>

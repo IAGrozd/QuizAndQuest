@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="History">
+  <Question Id="HIST_SC4_D1_01" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>В коя година е основана Българската държава от хан Аспарух?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">632 г.</Option>
+      <Option Id="O2" IsCorrect="true">681 г.</Option>
+      <Option Id="O3" IsCorrect="false">864 г.</Option>
+      <Option Id="O4" IsCorrect="false">1018 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D1_02" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой български владетел въвежда християнството като официална религия в България?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Хан Крум</Option>
+      <Option Id="O2" IsCorrect="true">Княз Борис I</Option>
+      <Option Id="O3" IsCorrect="false">Цар Симеон I</Option>
+      <Option Id="O4" IsCorrect="false">Цар Самуил</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D1_03" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кои светии създават глаголицата през IX век?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Паисий и Софроний</Option>
+      <Option Id="O2" IsCorrect="true">Св. св. Кирил и Методий</Option>
+      <Option Id="O3" IsCorrect="false">Климент и Наум</Option>
+      <Option Id="O4" IsCorrect="false">Иван Рилски и Евтимий</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D1_04" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>На коя дата България чества Националния си празник (Освобождението от османско владичество)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">6 септември</Option>
+      <Option Id="O2" IsCorrect="true">3 март</Option>
+      <Option Id="O3" IsCorrect="false">22 септември</Option>
+      <Option Id="O4" IsCorrect="false">24 май</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D1_05" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Коя древна цивилизация построява пирамидите в Гиза?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Римската</Option>
+      <Option Id="O2" IsCorrect="true">Древен Египет</Option>
+      <Option Id="O3" IsCorrect="false">Древна Гърция</Option>
+      <Option Id="O4" IsCorrect="false">Маите</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D2_06" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>При кой български владетел България изживява своя 'Златен век' на културата и книжнината?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Хан Омуртаг</Option>
+      <Option Id="O2" IsCorrect="true">Цар Симеон Велики</Option>
+      <Option Id="O3" IsCorrect="false">Цар Калоян</Option>
+      <Option Id="O4" IsCorrect="false">Цар Иван Асен II</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D2_07" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>В коя година се осъществява Съединението на Княжество България и Източна Румелия?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1878 г.</Option>
+      <Option Id="O2" IsCorrect="true">1885 г.</Option>
+      <Option Id="O3" IsCorrect="false">1908 г.</Option>
+      <Option Id="O4" IsCorrect="false">1876 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D2_08" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой написва 'История славянобългарска' през 1762 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Софроний Врачански</Option>
+      <Option Id="O2" IsCorrect="true">Паисий Хилендарски</Option>
+      <Option Id="O3" IsCorrect="false">Петър Берон</Option>
+      <Option Id="O4" IsCorrect="false">Неофит Рилски</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D2_09" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой мореплавател достига Америка през 1492 г., плавайки под испански флаг?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Васко да Гама</Option>
+      <Option Id="O2" IsCorrect="true">Христофор Колумб</Option>
+      <Option Id="O3" IsCorrect="false">Фернандо Магелан</Option>
+      <Option Id="O4" IsCorrect="false">Джеймс Кук</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D2_10" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>В коя година избухва Априлското въстание?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1873 г.</Option>
+      <Option Id="O2" IsCorrect="true">1876 г.</Option>
+      <Option Id="O3" IsCorrect="false">1877 г.</Option>
+      <Option Id="O4" IsCorrect="false">1868 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D3_11" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Коя битка през 917 г. завършва с решителна победа на цар Симеон I над Византия?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Битката при Върбишкия проход</Option>
+      <Option Id="O2" IsCorrect="true">Битката при Ахелой</Option>
+      <Option Id="O3" IsCorrect="false">Битката при Клокотница</Option>
+      <Option Id="O4" IsCorrect="false">Битката при Одрин</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D3_12" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой български цар разгромява епирския деспот Теодор Комнин при Клокотница през 1230 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Цар Калоян</Option>
+      <Option Id="O2" IsCorrect="true">Цар Иван Асен II</Option>
+      <Option Id="O3" IsCorrect="false">Цар Борил</Option>
+      <Option Id="O4" IsCorrect="false">Цар Иван Александър</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D3_13" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>В коя година пада Константинопол под властта на Османската империя?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1396 г.</Option>
+      <Option Id="O2" IsCorrect="true">1453 г.</Option>
+      <Option Id="O3" IsCorrect="false">1492 г.</Option>
+      <Option Id="O4" IsCorrect="false">1526 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D3_14" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>В коя година започва Първата световна война?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1912 г.</Option>
+      <Option Id="O2" IsCorrect="true">1914 г.</Option>
+      <Option Id="O3" IsCorrect="false">1918 г.</Option>
+      <Option Id="O4" IsCorrect="false">1939 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D3_15" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой обявява Независимостта на България във Велико Търново на 22 септември 1908 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Княз Александър I Батенберг</Option>
+      <Option Id="O2" IsCorrect="true">Цар Фердинанд I</Option>
+      <Option Id="O3" IsCorrect="false">Цар Борис III</Option>
+      <Option Id="O4" IsCorrect="false">Стефан Стамболов</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D4_16" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>В коя година завършва Втората световна война?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1943 г.</Option>
+      <Option Id="O2" IsCorrect="true">1945 г.</Option>
+      <Option Id="O3" IsCorrect="false">1947 г.</Option>
+      <Option Id="O4" IsCorrect="false">1941 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D4_17" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой византийски император е победен от хан Крум във Върбишкия проход през 811 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Василий II</Option>
+      <Option Id="O2" IsCorrect="true">Никифор I Геник</Option>
+      <Option Id="O3" IsCorrect="false">Юстиниан I</Option>
+      <Option Id="O4" IsCorrect="false">Алексий I Комнин</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D4_18" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кое събитие бележи началото на Френската революция на 14 юли 1789 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Битката при Ватерло</Option>
+      <Option Id="O2" IsCorrect="true">Превземането на Бастилията</Option>
+      <Option Id="O3" IsCorrect="false">Коронацията на Наполеон</Option>
+      <Option Id="O4" IsCorrect="false">Приемането на Наполеоновия кодекс</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D4_19" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой български владетел сключва уния с папа Инокентий III през 1204 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Цар Петър IV</Option>
+      <Option Id="O2" IsCorrect="true">Цар Калоян</Option>
+      <Option Id="O3" IsCorrect="false">Цар Иван Асен II</Option>
+      <Option Id="O4" IsCorrect="false">Цар Константин Тих</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D4_20" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой мирен договор слага край на Първата световна война за България през 1919 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Санстефанският договор</Option>
+      <Option Id="O2" IsCorrect="true">Ньойският договор</Option>
+      <Option Id="O3" IsCorrect="false">Берлинският договор</Option>
+      <Option Id="O4" IsCorrect="false">Букурещкият договор</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_21" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>В коя година се провежда Вселенският събор в Константинопол, който решава църковния въпрос в полза на България?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">864 г.</Option>
+      <Option Id="O2" IsCorrect="true">870 г.</Option>
+      <Option Id="O3" IsCorrect="false">886 г.</Option>
+      <Option Id="O4" IsCorrect="false">893 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_22" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой римски император издава Медиоланския едикт през 313 г., легализиращ християнството?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Диоклециан</Option>
+      <Option Id="O2" IsCorrect="true">Константин Велики</Option>
+      <Option Id="O3" IsCorrect="false">Теодосий I</Option>
+      <Option Id="O4" IsCorrect="false">Марк Аврелий</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_23" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой е последният патриарх на Търновската патриаршия преди падането на Търново през 1393 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Патриарх Йоаким I</Option>
+      <Option Id="O2" IsCorrect="true">Патриарх Евтимий</Option>
+      <Option Id="O3" IsCorrect="false">Св. Теодосий Търновски</Option>
+      <Option Id="O4" IsCorrect="false">Григорий Цамблак</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_24" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>В коя година е подписана Великата харта на свободите (Магна харта) в Англия?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1066 г.</Option>
+      <Option Id="O2" IsCorrect="true">1215 г.</Option>
+      <Option Id="O3" IsCorrect="false">1415 г.</Option>
+      <Option Id="O4" IsCorrect="false">1689 г.</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_25" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой договор разделя Каролингската империя между внуците на Карл Велики през 843 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Вестфалският мирен договор</Option>
+      <Option Id="O2" IsCorrect="true">Вердюнският договор</Option>
+      <Option Id="O3" IsCorrect="false">Утрехтският договор</Option>
+      <Option Id="O4" IsCorrect="false">Аахенският договор</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D1_01" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички столици на Първото българско царство.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Плиска</Option>
+      <Option Id="O2" IsCorrect="true">Велики Преслав</Option>
+      <Option Id="O3" IsCorrect="true">Охрид</Option>
+      <Option Id="O4" IsCorrect="false">София</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D1_02" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички български революционери от епохата на Възраждането.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Васил Левски</Option>
+      <Option Id="O2" IsCorrect="true">Христо Ботев</Option>
+      <Option Id="O3" IsCorrect="true">Георги Раковски</Option>
+      <Option Id="O4" IsCorrect="false">Хан Аспарух</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D1_03" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички древни цивилизации.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Древен Египет</Option>
+      <Option Id="O2" IsCorrect="true">Древна Гърция</Option>
+      <Option Id="O3" IsCorrect="true">Древен Рим</Option>
+      <Option Id="O4" IsCorrect="false">Европейски съюз</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D1_04" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички официални национални и официални празници на България.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">3 март</Option>
+      <Option Id="O2" IsCorrect="true">6 септември</Option>
+      <Option Id="O3" IsCorrect="true">22 септември</Option>
+      <Option Id="O4" IsCorrect="false">4 юли</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D1_05" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички ученици на св. св. Кирил и Методий, пристигнали в България.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Климент</Option>
+      <Option Id="O2" IsCorrect="true">Наум</Option>
+      <Option Id="O3" IsCorrect="true">Ангеларий</Option>
+      <Option Id="O4" IsCorrect="false">Паисий Хилендарски</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D2_06" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички български владетели от Първото българско царство.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Хан Тервел</Option>
+      <Option Id="O2" IsCorrect="true">Хан Крум</Option>
+      <Option Id="O3" IsCorrect="true">Княз Борис I</Option>
+      <Option Id="O4" IsCorrect="false">Цар Иван Асен II</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D2_07" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички български владетели от Второто българско царство.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Цар Асен I</Option>
+      <Option Id="O2" IsCorrect="true">Цар Калоян</Option>
+      <Option Id="O3" IsCorrect="true">Цар Иван Асен II</Option>
+      <Option Id="O4" IsCorrect="false">Хан Омуртаг</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D2_08" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички книжовни школи в България през IX–X век.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Преславска книжовна школа</Option>
+      <Option Id="O2" IsCorrect="true">Охридска книжовна школа</Option>
+      <Option Id="O3" IsCorrect="false">Търновска книжовна школа (XIV в.)</Option>
+      <Option Id="O4" IsCorrect="false">Книжовна школа на Ченгелова</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D2_09" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички велики географски откриватели.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Христофор Колумб</Option>
+      <Option Id="O2" IsCorrect="true">Васко да Гама</Option>
+      <Option Id="O3" IsCorrect="true">Фернандо Магелан</Option>
+      <Option Id="O4" IsCorrect="false">Юлий Цезар</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D2_10" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички войни, в които България участва през XX век.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Балканска война</Option>
+      <Option Id="O2" IsCorrect="true">Междусъюзническа война</Option>
+      <Option Id="O3" IsCorrect="true">Първа световна война</Option>
+      <Option Id="O4" IsCorrect="false">Стогодишна война</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D3_11" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички постижения на хан Тервел.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Помага на Юстиниан II да си върне престола</Option>
+      <Option Id="O2" IsCorrect="true">Получава титлата 'кесар'</Option>
+      <Option Id="O3" IsCorrect="true">Участва в отблъскването на арабите при Константинопол (717–718 г.)</Option>
+      <Option Id="O4" IsCorrect="false">Покръства българите</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D3_12" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички дела на княз Борис I.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Покръстването на българите</Option>
+      <Option Id="O2" IsCorrect="true">Издействане на автономна Българска църква</Option>
+      <Option Id="O3" IsCorrect="true">Приемането на учениците на Кирил и Методий</Option>
+      <Option Id="O4" IsCorrect="false">Битката при Клокотница</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D3_13" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички градове, били столици на България в различни периоди.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Плиска</Option>
+      <Option Id="O2" IsCorrect="true">Велики Преслав</Option>
+      <Option Id="O3" IsCorrect="true">Търновград</Option>
+      <Option Id="O4" IsCorrect="false">Варна</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D3_14" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички съюзници в Балканския съюз от 1912 г.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">България</Option>
+      <Option Id="O2" IsCorrect="true">Сърбия</Option>
+      <Option Id="O3" IsCorrect="true">Гърция</Option>
+      <Option Id="O4" IsCorrect="false">Османската империя</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D3_15" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички древни чудеса на света от класическия списък на Античността.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Египетските пирамиди в Гиза</Option>
+      <Option Id="O2" IsCorrect="true">Висящите градини на Семирамида</Option>
+      <Option Id="O3" IsCorrect="true">Александрийският фар</Option>
+      <Option Id="O4" IsCorrect="false">Айфеловата кула</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D4_16" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички реформи на цар Симеон I Велики и Преславския събор от 893 г.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Преместване на столицата във Велики Преслав</Option>
+      <Option Id="O2" IsCorrect="true">Въвеждане на старобългарския език в богослужението и държавата</Option>
+      <Option Id="O3" IsCorrect="true">Разцвет на старобългарската литература</Option>
+      <Option Id="O4" IsCorrect="false">Сключване на уния с папата</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D4_17" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички битки, спечелени от българската армия.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Битката при Онгъла (680 г.)</Option>
+      <Option Id="O2" IsCorrect="true">Битката при Ахелой (917 г.)</Option>
+      <Option Id="O3" IsCorrect="true">Битката при Одрин (1205 г.)</Option>
+      <Option Id="O4" IsCorrect="false">Битката при Беласица (1014 г.)</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D4_18" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички причини за разпадането на Западната Римска империя.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Великото преселение на народите</Option>
+      <Option Id="O2" IsCorrect="true">Вътрешни политически и икономически кризи</Option>
+      <Option Id="O3" IsCorrect="true">Разделянето на империята на Западна и Източна</Option>
+      <Option Id="O4" IsCorrect="false">Откриването на Америка</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D4_19" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички видни дейци на Българското възраждане.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Петър Берон</Option>
+      <Option Id="O2" IsCorrect="true">Васил Априлов</Option>
+      <Option Id="O3" IsCorrect="true">Любен Каравелов</Option>
+      <Option Id="O4" IsCorrect="false">Цар Борил</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D4_20" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички договори, свързани с освобождението и границите на България през 1878 г.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Санстефански прелиминарен мирен договор</Option>
+      <Option Id="O2" IsCorrect="true">Берлински договор</Option>
+      <Option Id="O3" IsCorrect="false">Одрински мирен договор от 1829 г. (предхождащ)</Option>
+      <Option Id="O4" IsCorrect="false">Ньойски договор (1919 г.)</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D5_21" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички владетели от династията Асеневци.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Иван Асен I</Option>
+      <Option Id="O2" IsCorrect="true">Петър IV</Option>
+      <Option Id="O3" IsCorrect="true">Калоян</Option>
+      <Option Id="O4" IsCorrect="false">Ивайло</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D5_22" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички дейци на Търновската книжовна школа.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Патриарх Евтимий</Option>
+      <Option Id="O2" IsCorrect="true">Григорий Цамблак</Option>
+      <Option Id="O3" IsCorrect="true">Константин Костенечки</Option>
+      <Option Id="O4" IsCorrect="false">Черноризец Храбър</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D5_23" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички събития от XIV век в българската история.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Битката при Велбъжд (1330 г.)</Option>
+      <Option Id="O2" IsCorrect="true">Създаването на Четвероевангелието на цар Иван Александър</Option>
+      <Option Id="O3" IsCorrect="true">Падането на Търновград (1393 г.)</Option>
+      <Option Id="O4" IsCorrect="false">Въстанието на Петър и Асен (1185 г.)</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D5_24" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички държави от Антантата в началото на Първата световна война (1914 г.).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Великобритания</Option>
+      <Option Id="O2" IsCorrect="true">Франция</Option>
+      <Option Id="O3" IsCorrect="true">Руската империя</Option>
+      <Option Id="O4" IsCorrect="false">Германската империя</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_MC_D5_25" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички реформи на император Диоклециан.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Въвеждане на Тетрархията</Option>
+      <Option Id="O2" IsCorrect="true">Административна и данъчна реформа</Option>
+      <Option Id="O3" IsCorrect="true">Военна реформа</Option>
+      <Option Id="O4" IsCorrect="false">Издаване на Медиоланския едикт</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_NR_D1_01" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>В коя година е основана Дунавска България?</Prompt>
+    <RangeAnswer MinValue="681" MaxValue="681" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_02" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко български царства е имало в средновековната история на България (Първо и Второ)?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_03" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>На коя дата през май се чества Денят на светите братя Кирил и Методий и българската просвета и култура?</Prompt>
+    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_04" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>В коя година България се присъединява към Европейския съюз?</Prompt>
+    <RangeAnswer MinValue="2007" MaxValue="2007" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_05" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко години е продължило византийското владичество над българските земи (1018–1185 г. -&gt; 167 години)?</Prompt>
+    <RangeAnswer MinValue="167" MaxValue="167" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_06" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>В коя година е Покръстването на българите при княз Борис I (864–865 г.)?</Prompt>
+    <RangeAnswer MinValue="864" MaxValue="865" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_07" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>В коя година е Освобождението на България (Санстефанският договор)?</Prompt>
+    <RangeAnswer MinValue="1878" MaxValue="1878" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_08" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>В коя година избухва въстанието на братята Петър и Асен, възстановило Българската държава?</Prompt>
+    <RangeAnswer MinValue="1185" MaxValue="1185" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_09" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>В коя година Христофор Колумб достига бреговете на Америка?</Prompt>
+    <RangeAnswer MinValue="1492" MaxValue="1492" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_10" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>В коя година е обявена Независимостта на България?</Prompt>
+    <RangeAnswer MinValue="1908" MaxValue="1908" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_11" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>В коя година е битката при Ахелой?</Prompt>
+    <RangeAnswer MinValue="917" MaxValue="917" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_12" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>В коя година е битката при Клокотница?</Prompt>
+    <RangeAnswer MinValue="1230" MaxValue="1230" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_13" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>В коя година избухва Френската революция?</Prompt>
+    <RangeAnswer MinValue="1789" MaxValue="1789" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_14" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>В коя година завършва Първата световна война?</Prompt>
+    <RangeAnswer MinValue="1918" MaxValue="1918" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_15" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>В коя година е приета Търновската конституция?</Prompt>
+    <RangeAnswer MinValue="1879" MaxValue="1879" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_16" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>В коя година се провежда Преславският църковно-народен събор?</Prompt>
+    <RangeAnswer MinValue="893" MaxValue="893" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_17" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>В коя година пада Търновград под османска власт?</Prompt>
+    <RangeAnswer MinValue="1393" MaxValue="1393" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_18" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>В коя година пада Видинското царство (край на Второто българско царство)?</Prompt>
+    <RangeAnswer MinValue="1396" MaxValue="1396" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_19" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>В коя година е подписан Ньойският мирен договор?</Prompt>
+    <RangeAnswer MinValue="1919" MaxValue="1919" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_20" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>В коя година е разделена Римската империя окончателно на Западна и Източна при Теодосий I?</Prompt>
+    <RangeAnswer MinValue="395" MaxValue="395" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_21" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>В коя година Западната Римска империя престава да съществува след детронирането на Ромул Августул?</Prompt>
+    <RangeAnswer MinValue="476" MaxValue="476" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_22" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>В коя година е сключен 30-годишният мирен договор между хан Омуртаг и Византия (815–816 г.)?</Prompt>
+    <RangeAnswer MinValue="815" MaxValue="816" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_23" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>В коя година се състои битката при Велбъжд?</Prompt>
+    <RangeAnswer MinValue="1330" MaxValue="1330" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_24" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>В коя година е подписан Вестфалският мирен договор, сложил край на Тридесетгодишната война?</Prompt>
+    <RangeAnswer MinValue="1648" MaxValue="1648" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_25" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>В коя година е създаден Великият съюз на княз Симеон и проведена битката при Булгарофигон?</Prompt>
+    <RangeAnswer MinValue="896" MaxValue="896" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_SA_D1_01" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича основателят на Дунавска България? (една дума)</Prompt>
+    <ShortAnswer Expected="Аспарух" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_02" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Коя е първата столица на Дунавска България? (една дума)</Prompt>
+    <ShortAnswer Expected="Плиска" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_03" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича Апостола на свободата — Васил ...? (една дума)</Prompt>
+    <ShortAnswer Expected="Левски" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_04" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича първата славянска азбука, създадена от Кирил и Методий? (една дума)</Prompt>
+    <ShortAnswer Expected="глаголица" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_05" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Коя е настоящата столица на България? (една дума)</Prompt>
+    <ShortAnswer Expected="София" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_06" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича втората столица на Първото българско царство — Велики ...? (една дума)</Prompt>
+    <ShortAnswer Expected="Преслав" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_07" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича авторът на 'История славянобългарска'? (една дума)</Prompt>
+    <ShortAnswer Expected="Паисий" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_08" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича титлата на ранните български владетели преди покръстването? (една дума)</Prompt>
+    <ShortAnswer Expected="хан" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_09" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича столицата на Второто българско царство? (една дума)</Prompt>
+    <ShortAnswer Expected="Търново" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_10" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича авторът на 'Рибен буквар' — д-р Петър ...? (една дума)</Prompt>
+    <ShortAnswer Expected="Берон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_11" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича титлата, която получава хан Тервел от византийския император? (една дума)</Prompt>
+    <ShortAnswer Expected="кесар" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_12" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича средновековната книга с поучения и разкази на Черноризец Храбър — 'За ...'? (една дума)</Prompt>
+    <ShortAnswer Expected="буквите" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_13" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича селският водач, станал български цар през 1277 г.? (една дума)</Prompt>
+    <ShortAnswer Expected="Ивайло" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_14" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича първият български княз след Освобождението — Александър I ...? (една дума)</Prompt>
+    <ShortAnswer Expected="Батенберг" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_15" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича епохата на възраждане на античната култура в Европа? (една дума)</Prompt>
+    <ShortAnswer Expected="Ренесанс" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_16" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича реформеният правопис и книжовна школа, създадена от патриарх Евтимий — ... школа? (една дума)</Prompt>
+    <ShortAnswer Expected="Търновска" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_17" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича системата на управление на Римската империя с четирима владетели при Диоклециан? (една дума)</Prompt>
+    <ShortAnswer Expected="тетрархия" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_18" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича известният скален релеф близо до Шумен, обект на ЮНЕСКО — Мадарски ...? (една дума)</Prompt>
+    <ShortAnswer Expected="конник" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_19" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича въстанието на българите през 1040 г., оглавено от Петър ...? (една дума)</Prompt>
+    <ShortAnswer Expected="Делян" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_20" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича периодът на противопоставяне между САЩ и СССР след Втората световна война — ... война? (една дума)</Prompt>
+    <ShortAnswer Expected="Студена" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_21" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича титлата на управителя на област в средновековна България? (една дума)</Prompt>
+    <ShortAnswer Expected="комит" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_22" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича известният указ на император Константин Велики от 313 г. — ... едикт? (една дума)</Prompt>
+    <ShortAnswer Expected="Медиолански" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_23" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича историческата наука за монетите? (една дума)</Prompt>
+    <ShortAnswer Expected="нумизматика" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_24" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича писмеността на древните шумери? (една дума)</Prompt>
+    <ShortAnswer Expected="клинопис" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_25" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича договорът от 1878 г., разпокъсал Санстефанска България? (една дума)</Prompt>
+    <ShortAnswer Expected="Берлински" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_TF_D1_01" Knowledge="History" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Хан Аспарух основава Българската държава през 681 г.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D1_02" Knowledge="History" Kind="TrueFalse" Difficulty="1">
+    <Prompt>София е била първата столица на България.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D1_03" Knowledge="History" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Кирилицата е наречена в чест на св. Кирил.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D1_04" Knowledge="History" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Васил Левски е роден в град Карлово.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D1_05" Knowledge="History" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Освобождението на България от османско владичество е през 1918 г.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D2_06" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Княз Борис I приема християнството през IX век.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D2_07" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Цар Симеон I е син на цар Иван Асен II.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D2_08" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Мадарският конник е изсечен в скалите през VIII век.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D2_09" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Съединението на България се осъществява през 1885 г.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D2_10" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Христо Ботев загива във Врачанския Балкан през 1876 г.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D3_11" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>В битката при Клокотница през 1230 г. побеждава цар Иван Асен II.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D3_12" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Санстефанският договор остава в сила окончателно без промени.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D3_13" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Хан Омуртаг развива мащабна строителна дейност и оставя множество каменни надписи.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D3_14" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Първата световна война започва през 1939 г.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D3_15" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>България спасява своите евреи от депортация в лагерите на смъртта по време на Втората световна война.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D4_16" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Патриарх Евтимий ръководи отбраната на Търновград през 1393 г.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D4_17" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Княз Александър I Батенберг е владетел на България по време на Първата световна война.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D4_18" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Древна Атина е люлка на античната демокрация.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D4_19" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Ньойският договор увеличава територията на България.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D4_20" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Френската революция приема Декларацията за правата на човека и гражданина през 1789 г.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D5_21" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Битката при Онгъла през 680 г. предхожда признаването на Българската държава от Византия.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D5_22" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Вердюнският договор от 843 г. обединява Европа в единна монархия.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D5_23" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Император Юстиниан I кодифицира римското право в 'Corpus Juris Civilis'.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D5_24" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Цар Борил свиква църковен събор срещу богомилите в Търново през 1211 г.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D5_25" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Реформацията в Германия започва през XVII век с Карл Маркс.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+</Questions>

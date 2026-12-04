@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Geography">
+  <Question Id="GEO_SC4_D1_01" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой е най-големият континент на Земята?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Африка</Option>
+      <Option Id="O2" IsCorrect="true">Азия</Option>
+      <Option Id="O3" IsCorrect="false">Северна Америка</Option>
+      <Option Id="O4" IsCorrect="false">Европа</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D1_02" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой е най-големият океан на Земята?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Атлантически океан</Option>
+      <Option Id="O2" IsCorrect="true">Тихи океан</Option>
+      <Option Id="O3" IsCorrect="false">Индийски океан</Option>
+      <Option Id="O4" IsCorrect="false">Северен ледовит океан</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D1_03" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Коя е най-високата планина в България и на Балканския полуостров?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Стара планина</Option>
+      <Option Id="O2" IsCorrect="true">Рила</Option>
+      <Option Id="O3" IsCorrect="false">Пирин</Option>
+      <Option Id="O4" IsCorrect="false">Родопи</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D1_04" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Коя е столицата на Франция?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Берлин</Option>
+      <Option Id="O2" IsCorrect="true">Париж</Option>
+      <Option Id="O3" IsCorrect="false">Мадрид</Option>
+      <Option Id="O4" IsCorrect="false">Рим</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D1_05" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>На кой континент се намира България?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Азия</Option>
+      <Option Id="O2" IsCorrect="true">Европа</Option>
+      <Option Id="O3" IsCorrect="false">Африка</Option>
+      <Option Id="O4" IsCorrect="false">Австралия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D2_06" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой е най-високият връх в света?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">К2</Option>
+      <Option Id="O2" IsCorrect="true">Еверест (Джомолунгма)</Option>
+      <Option Id="O3" IsCorrect="false">Монблан</Option>
+      <Option Id="O4" IsCorrect="false">Килиманджаро</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D2_07" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Коя река образува по-голямата част от северната граница на България?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Марица</Option>
+      <Option Id="O2" IsCorrect="true">Дунав</Option>
+      <Option Id="O3" IsCorrect="false">Искър</Option>
+      <Option Id="O4" IsCorrect="false">Струма</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D2_08" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Коя е най-дългата река, извираща и течаща изцяло на територията на България?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Марица</Option>
+      <Option Id="O2" IsCorrect="true">Искър</Option>
+      <Option Id="O3" IsCorrect="false">Янтра</Option>
+      <Option Id="O4" IsCorrect="false">Камчия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D2_09" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой е най-високият връх в България (2925 м)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Вихрен</Option>
+      <Option Id="O2" IsCorrect="true">Мусала</Option>
+      <Option Id="O3" IsCorrect="false">Ботев</Option>
+      <Option Id="O4" IsCorrect="false">Черни връх</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D2_10" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой е най-големият остров в света (без да броим континента Австралия)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Мадагаскар</Option>
+      <Option Id="O2" IsCorrect="true">Гренландия</Option>
+      <Option Id="O3" IsCorrect="false">Борнео</Option>
+      <Option Id="O4" IsCorrect="false">Исландия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D3_11" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Коя е най-голямата гореща пустиня в света?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Гоби</Option>
+      <Option Id="O2" IsCorrect="true">Сахара</Option>
+      <Option Id="O3" IsCorrect="false">Атакама</Option>
+      <Option Id="O4" IsCorrect="false">Калахари</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D3_12" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>През коя държава тече река Амазонка предимно, преди да се влее в Атлантическия океан?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Аржентина</Option>
+      <Option Id="O2" IsCorrect="true">Бразилия</Option>
+      <Option Id="O3" IsCorrect="false">Чили</Option>
+      <Option Id="O4" IsCorrect="false">Мексико</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D3_13" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой проток разделя Европа от Африка между Испания и Мароко?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Босфорът</Option>
+      <Option Id="O2" IsCorrect="true">Гибралтарският проток</Option>
+      <Option Id="O3" IsCorrect="false">Ламаншът</Option>
+      <Option Id="O4" IsCorrect="false">Беринговият проток</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D3_14" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой е най-високият връх в Стара планина (2376 м)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Мусала</Option>
+      <Option Id="O2" IsCorrect="true">Ботев</Option>
+      <Option Id="O3" IsCorrect="false">Вежен</Option>
+      <Option Id="O4" IsCorrect="false">Ком</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D3_15" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Коя е столицата на Япония?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Сеул</Option>
+      <Option Id="O2" IsCorrect="true">Токио</Option>
+      <Option Id="O3" IsCorrect="false">Пекин</Option>
+      <Option Id="O4" IsCorrect="false">Осака</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D4_16" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кое е най-дълбокото сладководно езеро в света?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Виктория</Option>
+      <Option Id="O2" IsCorrect="true">Байкал</Option>
+      <Option Id="O3" IsCorrect="false">Танганика</Option>
+      <Option Id="O4" IsCorrect="false">Горно езеро</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D4_17" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Коя е най-дългата планинска верига на сушата в света?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Хималаите</Option>
+      <Option Id="O2" IsCorrect="true">Андите</Option>
+      <Option Id="O3" IsCorrect="false">Алпите</Option>
+      <Option Id="O4" IsCorrect="false">Скалистите планини</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D4_18" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>През колко часови пояса преминава земното кълбо теоретично (360° ÷ 15°)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">12</Option>
+      <Option Id="O2" IsCorrect="true">24</Option>
+      <Option Id="O3" IsCorrect="false">36</Option>
+      <Option Id="O4" IsCorrect="false">48</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D4_19" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой канал свързва Средиземно море с Червено море?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Панамският канал</Option>
+      <Option Id="O2" IsCorrect="true">Суецкият канал</Option>
+      <Option Id="O3" IsCorrect="false">Килският канал</Option>
+      <Option Id="O4" IsCorrect="false">Коринтският канал</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D4_20" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Коя е най-ниската точка на сушата на Земята (около -430 м под морското равнище)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Долината на смъртта</Option>
+      <Option Id="O2" IsCorrect="true">Брегът на Мъртво море</Option>
+      <Option Id="O3" IsCorrect="false">Каспийската низина</Option>
+      <Option Id="O4" IsCorrect="false">Падината Турфан</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D5_21" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Коя е най-дълбоката океанска падина на Земята (~10 994 м)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Яванската падина</Option>
+      <Option Id="O2" IsCorrect="true">Марианската падина</Option>
+      <Option Id="O3" IsCorrect="false">Пуерториканската падина</Option>
+      <Option Id="O4" IsCorrect="false">Тонганската падина</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D5_22" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>На коя географска ширина се намира Северният тропик (Тропикът на Рака) приблизително?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">23,5° с.ш.</Option>
+      <Option Id="O2" IsCorrect="false">66,5° с.ш.</Option>
+      <Option Id="O3" IsCorrect="false">0°</Option>
+      <Option Id="O4" IsCorrect="false">45° с.ш.</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D5_23" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой тип климат е характерен за южното българско Черноморие и долината на Струма?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Субарктичен</Option>
+      <Option Id="O2" IsCorrect="true">Преходносредиземноморски</Option>
+      <Option Id="O3" IsCorrect="false">Екваториален</Option>
+      <Option Id="O4" IsCorrect="false">Мусонен</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D5_24" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой е единственият континент, през който минават и Екваторът, и Гринуичкият (нулевият) меридиан?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Южна Америка</Option>
+      <Option Id="O2" IsCorrect="true">Африка</Option>
+      <Option Id="O3" IsCorrect="false">Азия</Option>
+      <Option Id="O4" IsCorrect="false">Австралия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_SC4_D5_25" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Как се нарича границата в земната кора между кората и мантията?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Граница на Гутенберг</Option>
+      <Option Id="O2" IsCorrect="true">Граница на Мохоровичич (Мохо)</Option>
+      <Option Id="O3" IsCorrect="false">Астеносфера</Option>
+      <Option Id="O4" IsCorrect="false">Тропопауза</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_01" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички континенти на Земята.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Европа</Option>
+      <Option Id="O2" IsCorrect="true">Азия</Option>
+      <Option Id="O3" IsCorrect="true">Африка</Option>
+      <Option Id="O4" IsCorrect="false">Атлантида</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_02" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички океани на Земята.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Тихи океан</Option>
+      <Option Id="O2" IsCorrect="true">Атлантически океан</Option>
+      <Option Id="O3" IsCorrect="true">Индийски океан</Option>
+      <Option Id="O4" IsCorrect="false">Черно море</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_03" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички съседни на България държави.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Румъния</Option>
+      <Option Id="O2" IsCorrect="true">Сърбия</Option>
+      <Option Id="O3" IsCorrect="true">Гърция</Option>
+      <Option Id="O4" IsCorrect="false">Италия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_04" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички основни посоки на света.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Север</Option>
+      <Option Id="O2" IsCorrect="true">Юг</Option>
+      <Option Id="O3" IsCorrect="true">Изток</Option>
+      <Option Id="O4" IsCorrect="false">Диагонал</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_05" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички големи планини в България.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Рила</Option>
+      <Option Id="O2" IsCorrect="true">Пирин</Option>
+      <Option Id="O3" IsCorrect="true">Стара планина</Option>
+      <Option Id="O4" IsCorrect="false">Алпи</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_06" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички реки, които текат през България.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Дунав</Option>
+      <Option Id="O2" IsCorrect="true">Искър</Option>
+      <Option Id="O3" IsCorrect="true">Марица</Option>
+      <Option Id="O4" IsCorrect="false">Темза</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_07" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички държави, разположени на Балканския полуостров.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">България</Option>
+      <Option Id="O2" IsCorrect="true">Гърция</Option>
+      <Option Id="O3" IsCorrect="true">Албания</Option>
+      <Option Id="O4" IsCorrect="false">Норвегия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_08" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички европейски столици.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">София</Option>
+      <Option Id="O2" IsCorrect="true">Виена</Option>
+      <Option Id="O3" IsCorrect="true">Мадрид</Option>
+      <Option Id="O4" IsCorrect="false">Кайро</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_09" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички природни зони на Земята.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Тундра</Option>
+      <Option Id="O2" IsCorrect="true">Тайга</Option>
+      <Option Id="O3" IsCorrect="true">Савана</Option>
+      <Option Id="O4" IsCorrect="false">Йоносфера</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_10" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички морета, принадлежащи към басейна на Атлантическия океан.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Средиземно море</Option>
+      <Option Id="O2" IsCorrect="true">Черно море</Option>
+      <Option Id="O3" IsCorrect="true">Балтийско море</Option>
+      <Option Id="O4" IsCorrect="false">Червено море (към Индийския океан)</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_11" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички върхове в България с височина над 2900 метра.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Мусала (2925 м)</Option>
+      <Option Id="O2" IsCorrect="true">Вихрен (2914 м)</Option>
+      <Option Id="O3" IsCorrect="false">Ботев (2376 м)</Option>
+      <Option Id="O4" IsCorrect="true">Кутело (2908 м)</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_12" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички държави, през които преминава Екваторът.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Еквадор</Option>
+      <Option Id="O2" IsCorrect="true">Бразилия</Option>
+      <Option Id="O3" IsCorrect="true">Кения</Option>
+      <Option Id="O4" IsCorrect="false">Египет</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_13" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички полуострови в Европа.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Балкански полуостров</Option>
+      <Option Id="O2" IsCorrect="true">Апенински полуостров</Option>
+      <Option Id="O3" IsCorrect="true">Пиренейски полуостров</Option>
+      <Option Id="O4" IsCorrect="false">Арабски полуостров</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_14" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички планински вериги в Азия.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Хималаи</Option>
+      <Option Id="O2" IsCorrect="true">Каракорум</Option>
+      <Option Id="O3" IsCorrect="true">Тяншан</Option>
+      <Option Id="O4" IsCorrect="false">Карпати</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_15" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички български черноморски градове.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Варна</Option>
+      <Option Id="O2" IsCorrect="true">Бургас</Option>
+      <Option Id="O3" IsCorrect="true">Несебър</Option>
+      <Option Id="O4" IsCorrect="false">Пловдив</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_16" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички държави, през които тече река Дунав.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Германия</Option>
+      <Option Id="O2" IsCorrect="true">Австрия</Option>
+      <Option Id="O3" IsCorrect="true">Унгария</Option>
+      <Option Id="O4" IsCorrect="false">Полша</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_17" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички тектонски плочи на литосферата.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Евразийска плоча</Option>
+      <Option Id="O2" IsCorrect="true">Тихоокеанска плоча</Option>
+      <Option Id="O3" IsCorrect="true">Африканска плоча</Option>
+      <Option Id="O4" IsCorrect="false">Стратосферна плоча</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_18" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички видове скали според произхода им.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Магмени</Option>
+      <Option Id="O2" IsCorrect="true">Седиментни (утаечни)</Option>
+      <Option Id="O3" IsCorrect="true">Метаморфни</Option>
+      <Option Id="O4" IsCorrect="false">Атмосферни</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_19" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички фактори, определящи климата на дадено място.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Географска ширина</Option>
+      <Option Id="O2" IsCorrect="true">Надморска височина</Option>
+      <Option Id="O3" IsCorrect="true">Океански течения и близост до водни басейни</Option>
+      <Option Id="O4" IsCorrect="false">Брой на жителите в селото</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_20" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички естествени езера в България.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Седемте рилски езера</Option>
+      <Option Id="O2" IsCorrect="true">Езерото Сребърна</Option>
+      <Option Id="O3" IsCorrect="true">Атанасовско езеро</Option>
+      <Option Id="O4" IsCorrect="false">Язовир Искър (изкуствен)</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_21" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички слоеве на земната атмосфера (отдолу нагоре).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Тропосфера</Option>
+      <Option Id="O2" IsCorrect="true">Стратосфера</Option>
+      <Option Id="O3" IsCorrect="true">Мезосфера</Option>
+      <Option Id="O4" IsCorrect="false">Литосфера</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_22" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички географски окръжности (паралели с особено астрономическо значение).</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Екватор (0°)</Option>
+      <Option Id="O2" IsCorrect="true">Северен тропик (23,5° с.ш.)</Option>
+      <Option Id="O3" IsCorrect="true">Южен полярен кръг (66,5° ю.ш.)</Option>
+      <Option Id="O4" IsCorrect="false">Гринуички меридиан</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_23" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички ендогенни (вътрешни) земни процеси.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Вулканизъм</Option>
+      <Option Id="O2" IsCorrect="true">Земетресения</Option>
+      <Option Id="O3" IsCorrect="true">Планинообразуване (орогенеза)</Option>
+      <Option Id="O4" IsCorrect="false">Ветрова ерозия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_24" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички големи топли океански течения.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Гълфстрийм</Option>
+      <Option Id="O2" IsCorrect="true">Курошио</Option>
+      <Option Id="O3" IsCorrect="true">Бразилско течение</Option>
+      <Option Id="O4" IsCorrect="false">Хумболтово (Перуанско) студено течение</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_25" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички държави без излаз на море.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Швейцария</Option>
+      <Option Id="O2" IsCorrect="true">Австрия</Option>
+      <Option Id="O3" IsCorrect="true">Монголия</Option>
+      <Option Id="O4" IsCorrect="false">Португалия</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_NR_D1_01" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко континента има на Земята (по стандартния 7-континентален модел)?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D1_02" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко основни посоки на света има (север, юг, изток, запад)?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D1_03" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко градуса географска ширина има Екваторът?</Prompt>
+    <RangeAnswer MinValue="0" MaxValue="0" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D1_04" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
+    <Prompt>С колко държави граничи България по суша и река Дунав?</Prompt>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D1_05" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко океана има на Земята (по съвременната класификация с Южния океан — 5, или 4 класически; приемете 4–5)?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D2_06" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко метра е висок връх Мусала?</Prompt>
+    <RangeAnswer MinValue="2925" MaxValue="2925" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D2_07" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко метра е висок връх Вихрен?</Prompt>
+    <RangeAnswer MinValue="2914" MaxValue="2914" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D2_08" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко градуса е наклонът на земната ос спрямо перпендикуляра на орбиталната равнина (около 23,5° -&gt; 23–24)?</Prompt>
+    <RangeAnswer MinValue="23" MaxValue="24" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D2_09" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко километра е дълга река Искър (368 км)?</Prompt>
+    <RangeAnswer MinValue="368" MaxValue="368" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D2_10" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко метра е висок връх Ботев?</Prompt>
+    <RangeAnswer MinValue="2376" MaxValue="2376" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D3_11" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко метра е висок връх Еверест (8848–8849 м)?</Prompt>
+    <RangeAnswer MinValue="8848" MaxValue="8849" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D3_12" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко часови пояса има на Земята?</Prompt>
+    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D3_13" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко държави пресича река Дунав от извора до устието си (10 държави)?</Prompt>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D3_14" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко метра е висок връх Черни връх на Витоша?</Prompt>
+    <RangeAnswer MinValue="2290" MaxValue="2290" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D3_15" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко километра приблизително е дължината на Екватора (40 075 км)?</Prompt>
+    <RangeAnswer MinValue="40000" MaxValue="40100" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D4_16" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко области (административни) има в Република България?</Prompt>
+    <RangeAnswer MinValue="28" MaxValue="28" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D4_17" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко градуса географска дължина има крайният меридиан на смяна на датата (180°)?</Prompt>
+    <RangeAnswer MinValue="180" MaxValue="180" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D4_18" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко километра е приблизително дължината на река Дунав (2850–2860 км)?</Prompt>
+    <RangeAnswer MinValue="2850" MaxValue="2860" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D4_19" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко метра приблизително е дълбоко езерото Байкал (1642 м)?</Prompt>
+    <RangeAnswer MinValue="1640" MaxValue="1645" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D4_20" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко е средната соленост на Световния океан в промили (‰)?</Prompt>
+    <RangeAnswer MinValue="35" MaxValue="35" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D5_21" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко метра приблизително е дълбочината на Марианската падина (10 984–11 034 м)?</Prompt>
+    <RangeAnswer MinValue="10980" MaxValue="11040" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D5_22" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко километра е средният радиус на Земята (6371 км)?</Prompt>
+    <RangeAnswer MinValue="6370" MaxValue="6375" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D5_23" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко градуса е географската ширина на Северния и Южния полярен кръг (около 66,5° -&gt; 66–67)?</Prompt>
+    <RangeAnswer MinValue="66" MaxValue="67" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D5_24" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко километра приблизително е площта на Република България (110 994 кв. км)?</Prompt>
+    <RangeAnswer MinValue="110900" MaxValue="111000" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_NR_D5_25" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко активни щата съставляват Съединените американски щати (САЩ)?</Prompt>
+    <RangeAnswer MinValue="50" MaxValue="50" Inclusive="true"/>
+  </Question>
+  <Question Id="GEO_SA_D1_01" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича въображаемата окръжност, разделяща Земята на Северно и Южно полукълбо? (една дума)</Prompt>
+    <ShortAnswer Expected="Екватор" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D1_02" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Коя е столицата на България? (една дума)</Prompt>
+    <ShortAnswer Expected="София" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D1_03" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Кое море мие източния бряг на България — ... море? (една дума)</Prompt>
+    <ShortAnswer Expected="Черно" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D1_04" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Кой е най-високият връх в България? (една дума)</Prompt>
+    <ShortAnswer Expected="Мусала" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D1_05" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Кой е най-студеният, покрит с лед континент около Южния полюс? (една дума)</Prompt>
+    <ShortAnswer Expected="Антарктида" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D2_06" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича най-големият полуостров, на който се намира България? (една дума)</Prompt>
+    <ShortAnswer Expected="Балкански" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D2_07" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича най-дългата планинска верига в България — ... планина? (една дума)</Prompt>
+    <ShortAnswer Expected="Стара" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D2_08" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Коя е най-голямата река в Африка? (една дума)</Prompt>
+    <ShortAnswer Expected="Нил" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D2_09" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича уредът с магнитна стрелка за ориентиране по посоките на света? (една дума)</Prompt>
+    <ShortAnswer Expected="компас" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D2_10" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Коя е столицата на Италия? (една дума)</Prompt>
+    <ShortAnswer Expected="Рим" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D3_11" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича меридианът 0°, минаващ през Лондон? (една дума)</Prompt>
+    <ShortAnswer Expected="Гринуички" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D3_12" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича най-пълноводната река в света, течаща в Южна Америка? (една дума)</Prompt>
+    <ShortAnswer Expected="Амазонка" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D3_13" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича устието на река, разделено на множество ръкави с триъгълна форма? (една дума)</Prompt>
+    <ShortAnswer Expected="делта" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D3_14" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича най-високият връх в Пирин? (една дума)</Prompt>
+    <ShortAnswer Expected="Вихрен" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D3_15" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича разтопената скална маса, излязла на повърхността при вулканично изригване? (една дума)</Prompt>
+    <ShortAnswer Expected="лава" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D4_16" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича науката за съставяне и изучаване на географски карти? (една дума)</Prompt>
+    <ShortAnswer Expected="картография" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D4_17" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича ветровата система в Южна и Югоизточна Азия, сменяща посоката си сезонно? (една дума)</Prompt>
+    <ShortAnswer Expected="мусон" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D4_18" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича най-ниският слой на земната атмосфера, в който се формира времето? (една дума)</Prompt>
+    <ShortAnswer Expected="тропосфера" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D4_19" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича тесният воден път, свързващ два по-големи водни басейна? (една дума)</Prompt>
+    <ShortAnswer Expected="проток" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D4_20" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича безотточният район в пустиня с растителност и вода? (една дума)</Prompt>
+    <ShortAnswer Expected="оазис" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D5_21" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича твърдата външна обвивка на Земята, включваща кората и най-горната мантия? (една дума)</Prompt>
+    <ShortAnswer Expected="литосфера" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D5_22" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича древният единен суперконтинент, съществувал в края на палеозоя и началото на мезозоя? (една дума)</Prompt>
+    <ShortAnswer Expected="Пангея" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D5_23" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича линията на картата, свързваща точки с еднаква надморска височина? (една дума)</Prompt>
+    <ShortAnswer Expected="хоризонтал" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D5_24" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича точката в земните недра, където възниква земетресението? (една дума)</Prompt>
+    <ShortAnswer Expected="хипоцентър" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_SA_D5_25" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича залив с тесен, дълбок и стръмен ледников произход (характерен за Норвегия)? (една дума)</Prompt>
+    <ShortAnswer Expected="фиорд" CaseSensitive="false"/>
+  </Question>
+  <Question Id="GEO_TF_D1_01" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Земята има форма на геоид (сплеснато при полюсите кълбо).</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D1_02" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Австралия е едновременно държава и континент.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D1_03" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Черно море се намира на запад от България.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D1_04" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Слънцето изгрява от изток и залязва на запад.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D1_05" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Река Дунав се влива в Черно море.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D2_06" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Африка е вторият по големина континент след Азия.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D2_07" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Монблан е най-високият връх на Балканския полуостров.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D2_08" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Екваторът е най-дългият паралел на Земята.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D2_09" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>България граничи по суша с Унгария.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D2_10" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Рила е най-високата планина в България.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D3_11" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Всички меридиани на Земята имат еднаква дължина (полуокръжности от полюс до полюс).</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D3_12" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Гълфстрийм е студено океанско течение.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D3_13" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Суецкият канал преминава през територията на Египет.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D3_14" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Река Искър извира от Стара планина.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D3_15" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Пустинята Атакама в Южна Америка е сред най-сухите места на Земята.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D4_16" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Силата на Кориолис отклонява движещите се въздушни маси надясно в Северното полукълбо.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D4_17" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Езерото Байкал е солено езеро в Африка.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D4_18" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Марианската падина се намира в западната част на Тихия океан.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D4_19" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Озоновият слой е разположен основно в тропосферата.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D4_20" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Исландия е разположена върху границата между Северноамериканската и Евразийската тектонска плоча.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D5_21" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Епицентърът на земетресението е проекцията на хипоцентъра върху земната повърхност.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D5_22" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Всички паралели на Земята са с еднаква обиколка.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D5_23" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Явлението Ел Ниньо е свързано с аномално затопляне на повърхностните води в източната екваториална част на Тихия океан.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D5_24" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Границата на Мохоровичич отделя външното от вътрешното ядро на Земята.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D5_25" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Карстовите форми се образуват при разтваряне на варовикови скали от водата.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+</Questions>

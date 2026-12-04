@@ -8824,6 +8824,68 @@ Transform:
   - {fileID: 992522601}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &439936943
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 439936944}
+  - component: {fileID: 439936946}
+  - component: {fileID: 439936945}
+  m_Layer: 0
+  m_Name: CombatData
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &439936944
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439936943}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &439936945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439936943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47e3d08a406d06c47aca5c91bf5c2cae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleQuestionBank
+  questionXmlFiles:
+  - {fileID: 4900000, guid: 807a47d95999a6243b3caa468ca3c8c4, type: 3}
+--- !u!114 &439936946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439936943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c0d6355e3cb9dd4aa4483ac22ff2c8e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleCombatCatalog
+  heroesXml: {fileID: 4900000, guid: e21925c0138068a45960097ce748f0fb, type: 3}
+  englishEnemiesXml: {fileID: 4900000, guid: e167afb2d1895a64e91c4d9910291dd0, type: 3}
+  heroIdAliases: []
 --- !u!1001 &441185721
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -45802,6 +45864,15 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  combatCatalog: {fileID: 439936946}
+  questionBank: {fileID: 439936945}
+  questionPanel: {fileID: 4546715562894393979}
+  actionPanel: {fileID: 4546715562894393980}
+  targetSelector: {fileID: 4546715562894393978}
+  reactionPanel: {fileID: 4546715562894393981}
+  defenseReactionSeconds: 2.5
+  questionDifficulty: 1
+  reactionDuration: 0.45
   previewTurnCount: 15
   refillAfterPlayed: 6
   logTurns: 1
@@ -46694,6 +46765,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 535530844706889265, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+      propertyPath: battleCamera
+      value: 
+      objectReference: {fileID: 854783751}
+    - target: {fileID: 1643256147323249400, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2141300015728301723, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2727207819465162371, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -46744,13 +46827,57 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8160851508333353660, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
       propertyPath: m_Name
-      value: BattleBanner
+      value: Canvas_BattleBanner
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+--- !u!114 &4546715562894393978 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 535530844706889265, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+  m_PrefabInstance: {fileID: 4546715562894393977}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6b92f4a1ec6f2b4c8095652cb4e576f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleTargetSelector
+--- !u!114 &4546715562894393979 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4740331914768294946, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+  m_PrefabInstance: {fileID: 4546715562894393977}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a596cab9c10123444be9c2d778796aec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleQuestionPanel
+--- !u!114 &4546715562894393980 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8385438323024259784, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+  m_PrefabInstance: {fileID: 4546715562894393977}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a54e73e6b1b87449b77c87ef6124a14, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleHeroActionPanel
+--- !u!114 &4546715562894393981 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2486720387959207200, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+  m_PrefabInstance: {fileID: 4546715562894393977}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41ef6040d237adc43903a53a80bee3e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleReactionPanel
 --- !u!1001 &8767801448046099868
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46897,6 +47024,7 @@ SceneRoots:
   - {fileID: 1135909966}
   - {fileID: 273583216}
   - {fileID: 2104302222}
+  - {fileID: 439936944}
   - {fileID: 1827114054}
   - {fileID: 1370382876}
   - {fileID: 1957796159}

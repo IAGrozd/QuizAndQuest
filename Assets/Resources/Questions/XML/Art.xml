@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Art">
+  <Question Id="ART_SC4_D1_01" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кои са трите основни (първични) цвята в живописта?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Червен, жълт, син</Option>
+      <Option Id="O2" IsCorrect="false">Зелен, оранжев, лилав</Option>
+      <Option Id="O3" IsCorrect="false">Черен, бял, сив</Option>
+      <Option Id="O4" IsCorrect="false">Кафяв, розов, златен</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D1_02" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой художник е нарисувал прочутата картина 'Мона Лиза'?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Винсент ван Гог</Option>
+      <Option Id="O2" IsCorrect="true">Леонардо да Винчи</Option>
+      <Option Id="O3" IsCorrect="false">Пабло Пикасо</Option>
+      <Option Id="O4" IsCorrect="false">Клод Моне</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D1_03" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой цвят се получава при смесване на жълто и синьо?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Оранжево</Option>
+      <Option Id="O2" IsCorrect="true">Зелено</Option>
+      <Option Id="O3" IsCorrect="false">Лилаво</Option>
+      <Option Id="O4" IsCorrect="false">Кафяво</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D1_04" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Какъв вид изкуство е създаването на триизмерни фигури от камък, глина или бронз?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Графика</Option>
+      <Option Id="O2" IsCorrect="true">Скулптура</Option>
+      <Option Id="O3" IsCorrect="false">Калиграфия</Option>
+      <Option Id="O4" IsCorrect="false">Фотография</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D1_05" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Кой инструмент се използва за нанасяне на акварелни и маслени бои?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Длето</Option>
+      <Option Id="O2" IsCorrect="true">Четка</Option>
+      <Option Id="O3" IsCorrect="false">Струг</Option>
+      <Option Id="O4" IsCorrect="false">Шпатула за мазилка</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D2_06" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой нидерландски художник е автор на 'Звездна нощ' и 'Слънчогледи'?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Рембранд</Option>
+      <Option Id="O2" IsCorrect="true">Винсент ван Гог</Option>
+      <Option Id="O3" IsCorrect="false">Йоханес Вермеер</Option>
+      <Option Id="O4" IsCorrect="false">Пийт Мондриан</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D2_07" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>В коя държава се намира музеят 'Лувър'?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Италия</Option>
+      <Option Id="O2" IsCorrect="true">Франция</Option>
+      <Option Id="O3" IsCorrect="false">Испания</Option>
+      <Option Id="O4" IsCorrect="false">Великобритания</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D2_08" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой е изваял прочутата мраморна статуя на 'Давид' във Флоренция?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Донатело</Option>
+      <Option Id="O2" IsCorrect="true">Микеланджело</Option>
+      <Option Id="O3" IsCorrect="false">Бернини</Option>
+      <Option Id="O4" IsCorrect="false">Роден</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D2_09" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Как се нарича техниката на рисуване върху мокра варова мазилка?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Пастел</Option>
+      <Option Id="O2" IsCorrect="true">Фреска (стенопис)</Option>
+      <Option Id="O3" IsCorrect="false">Гравюра</Option>
+      <Option Id="O4" IsCorrect="false">Колаж</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D2_10" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Кой испански художник е един от създателите на кубизма и автор на 'Герника'?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Салвадор Дали</Option>
+      <Option Id="O2" IsCorrect="true">Пабло Пикасо</Option>
+      <Option Id="O3" IsCorrect="false">Франсиско Гоя</Option>
+      <Option Id="O4" IsCorrect="false">Диего Веласкес</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D3_11" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кое художествено течение носи името си от картината 'Импресия, изгряващо слънце' на Клод Моне?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Експресионизъм</Option>
+      <Option Id="O2" IsCorrect="true">Импресионизъм</Option>
+      <Option Id="O3" IsCorrect="false">Сюрреализъм</Option>
+      <Option Id="O4" IsCorrect="false">Барок</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D3_12" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой норвежки художник е автор на прочутата картина 'Викът'?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Едвард Мунк</Option>
+      <Option Id="O2" IsCorrect="false">Густав Климт</Option>
+      <Option Id="O3" IsCorrect="false">Егон Шиле</Option>
+      <Option Id="O4" IsCorrect="false">Анри Матис</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D3_13" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Как се нарича изкуството на красиво и художествено писане на букви?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Типография</Option>
+      <Option Id="O2" IsCorrect="true">Калиграфия</Option>
+      <Option Id="O3" IsCorrect="false">Литография</Option>
+      <Option Id="O4" IsCorrect="false">Иконография</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D3_14" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Кой български художник е известен със своите портрети на български селяни и народни носии ('Момиче с ябълки')?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Златю Бояджиев</Option>
+      <Option Id="O2" IsCorrect="true">Владимир Димитров – Майстора</Option>
+      <Option Id="O3" IsCorrect="false">Иван Мърквичка</Option>
+      <Option Id="O4" IsCorrect="false">Дечко Узунов</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D3_15" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Как се нарича картината, изобразяваща природен пейзаж?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Портрет</Option>
+      <Option Id="O2" IsCorrect="true">Пейзаж</Option>
+      <Option Id="O3" IsCorrect="false">Натюрморт</Option>
+      <Option Id="O4" IsCorrect="false">Шарж</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D4_16" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой художнически стил се характеризира със сънищни образи, подсъзнание и творби на Салвадор Дали и Рене Магрит?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Фовизъм</Option>
+      <Option Id="O2" IsCorrect="true">Сюрреализъм</Option>
+      <Option Id="O3" IsCorrect="false">Рококо</Option>
+      <Option Id="O4" IsCorrect="false">Класицизъм</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D4_17" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Как се нарича техниката на силен контраст между светлина и сянка, развита от Караваджо и Рембранд?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Сфумато</Option>
+      <Option Id="O2" IsCorrect="true">Киароскуро (светлосянка)</Option>
+      <Option Id="O3" IsCorrect="false">Пуантилизъм</Option>
+      <Option Id="O4" IsCorrect="false">Импулсионизъм</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D4_18" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Коя техника използва малки точки чист цвят, които се сливат в окото на зрителя (Жорж Сьора)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Кубизъм</Option>
+      <Option Id="O2" IsCorrect="true">Пуантилизъм</Option>
+      <Option Id="O3" IsCorrect="false">Дадаизъм</Option>
+      <Option Id="O4" IsCorrect="false">Футуризъм</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D4_19" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Кой виенски художник е автор на прочутата златна картина 'Целувката'?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Оскар Кокошка</Option>
+      <Option Id="O2" IsCorrect="true">Густав Климт</Option>
+      <Option Id="O3" IsCorrect="false">Алфонс Муха</Option>
+      <Option Id="O4" IsCorrect="false">Егон Шиле</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D4_20" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>В коя епоха възниква линейната перспектива в европейската живопис?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Средновековие</Option>
+      <Option Id="O2" IsCorrect="true">Ренесанс</Option>
+      <Option Id="O3" IsCorrect="false">Романтизъм</Option>
+      <Option Id="O4" IsCorrect="false">Античност</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D5_21" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Как се нарича техниката на Леонардо да Винчи за меко, димно преливане на контурите без резки линии?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Импасто</Option>
+      <Option Id="O2" IsCorrect="true">Сфумато</Option>
+      <Option Id="O3" IsCorrect="false">Гризайл</Option>
+      <Option Id="O4" IsCorrect="false">Темпера</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D5_22" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой руски художник е автор на 'Черният квадрат' и основател на супрематизма?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Василий Кандински</Option>
+      <Option Id="O2" IsCorrect="true">Казимир Малевич</Option>
+      <Option Id="O3" IsCorrect="false">Марк Шагал</Option>
+      <Option Id="O4" IsCorrect="false">Иля Репин</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D5_23" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой е създателят на школата 'Баухаус' във Ваймар през 1919 г.?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Льо Корбюзие</Option>
+      <Option Id="O2" IsCorrect="true">Валтер Гропиус</Option>
+      <Option Id="O3" IsCorrect="false">Франк Лойд Райт</Option>
+      <Option Id="O4" IsCorrect="false">Мис ван дер Рое</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D5_24" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Как се нарича монохромната живопис, изпълнена изцяло в нюанси на сивото?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Гризайл</Option>
+      <Option Id="O2" IsCorrect="false">Акварел</Option>
+      <Option Id="O3" IsCorrect="false">Гваш</Option>
+      <Option Id="O4" IsCorrect="false">Енкаустика</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_SC4_D5_25" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Кой древногръцки скулптор е автор на 'Дискохвъргач' (Дискобол)?</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Фидий</Option>
+      <Option Id="O2" IsCorrect="true">Мирон</Option>
+      <Option Id="O3" IsCorrect="false">Поликлет</Option>
+      <Option Id="O4" IsCorrect="false">Праксител</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_01" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички основни (първични) цветове.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Червен</Option>
+      <Option Id="O2" IsCorrect="true">Жълт</Option>
+      <Option Id="O3" IsCorrect="true">Син</Option>
+      <Option Id="O4" IsCorrect="false">Зелен</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_02" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички материали, които се използват за рисуване.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Молив</Option>
+      <Option Id="O2" IsCorrect="true">Въглен</Option>
+      <Option Id="O3" IsCorrect="true">Пастел</Option>
+      <Option Id="O4" IsCorrect="false">Чук</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_03" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички студени цветове.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Син</Option>
+      <Option Id="O2" IsCorrect="true">Зелен</Option>
+      <Option Id="O3" IsCorrect="true">Лилав</Option>
+      <Option Id="O4" IsCorrect="false">Оранжев</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_04" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички топли цветове.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Червен</Option>
+      <Option Id="O2" IsCorrect="true">Жълт</Option>
+      <Option Id="O3" IsCorrect="true">Оранжев</Option>
+      <Option Id="O4" IsCorrect="false">Син</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_05" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Изберете всички жанрове в изобразителното изкуство.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Портрет</Option>
+      <Option Id="O2" IsCorrect="true">Пейзаж</Option>
+      <Option Id="O3" IsCorrect="true">Натюрморт</Option>
+      <Option Id="O4" IsCorrect="false">Уравнение</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_06" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички известни художници от епохата на Ренесанса.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Леонардо да Винчи</Option>
+      <Option Id="O2" IsCorrect="true">Микеланджело</Option>
+      <Option Id="O3" IsCorrect="true">Рафаело</Option>
+      <Option Id="O4" IsCorrect="false">Анди Уорхол</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_07" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички видове изобразително изкуство.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Живопис</Option>
+      <Option Id="O2" IsCorrect="true">Графика</Option>
+      <Option Id="O3" IsCorrect="true">Скулптура</Option>
+      <Option Id="O4" IsCorrect="false">Биология</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_08" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички бои, които се разреждат с вода.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Акварел</Option>
+      <Option Id="O2" IsCorrect="true">Темпера</Option>
+      <Option Id="O3" IsCorrect="true">Гваш</Option>
+      <Option Id="O4" IsCorrect="false">Маслени бои</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_09" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички световноизвестни художествени музеи.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Лувър</Option>
+      <Option Id="O2" IsCorrect="true">Ермитаж</Option>
+      <Option Id="O3" IsCorrect="true">Прадо</Option>
+      <Option Id="O4" IsCorrect="false">Колизеум</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_10" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Изберете всички произведения на Леонардо да Винчи.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Мона Лиза</Option>
+      <Option Id="O2" IsCorrect="true">Тайната вечеря</Option>
+      <Option Id="O3" IsCorrect="true">Дамата с хермелина</Option>
+      <Option Id="O4" IsCorrect="false">Звездна нощ</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_11" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички художници импресионисти.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Клод Моне</Option>
+      <Option Id="O2" IsCorrect="true">Пиер-Огюст Реноар</Option>
+      <Option Id="O3" IsCorrect="true">Едгар Дега</Option>
+      <Option Id="O4" IsCorrect="false">Салвадор Дали</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_12" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички изявени български художници.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Владимир Димитров – Майстора</Option>
+      <Option Id="O2" IsCorrect="true">Златю Бояджиев</Option>
+      <Option Id="O3" IsCorrect="true">Цанко Лавренов</Option>
+      <Option Id="O4" IsCorrect="false">Клод Моне</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_13" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички графични техники.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Офорт</Option>
+      <Option Id="O2" IsCorrect="true">Литография</Option>
+      <Option Id="O3" IsCorrect="true">Ксилография (гравюра на дърво)</Option>
+      <Option Id="O4" IsCorrect="false">Фреска</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_14" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички архитектурни стилове.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Готика</Option>
+      <Option Id="O2" IsCorrect="true">Барок</Option>
+      <Option Id="O3" IsCorrect="true">Романтизъм (като архитектурен стил от XII в. — романски)</Option>
+      <Option Id="O4" IsCorrect="false">Кубизъм</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_15" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Изберете всички елементи на композицията в рисунката.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Перспектива</Option>
+      <Option Id="O2" IsCorrect="true">Пропорции</Option>
+      <Option Id="O3" IsCorrect="true">Контраст</Option>
+      <Option Id="O4" IsCorrect="false">Химична валентност</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_16" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички представители на сюрреализма.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Салвадор Дали</Option>
+      <Option Id="O2" IsCorrect="true">Рене Магрит</Option>
+      <Option Id="O3" IsCorrect="true">Макс Ернст</Option>
+      <Option Id="O4" IsCorrect="false">Рембранд</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_17" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички художници от нидерландския Златен век.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Рембранд ван Рейн</Option>
+      <Option Id="O2" IsCorrect="true">Йоханес Вермеер</Option>
+      <Option Id="O3" IsCorrect="true">Франс Халс</Option>
+      <Option Id="O4" IsCorrect="false">Анри Матис</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_18" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички техники, характерни за Високия Ренесанс.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Линейна перспектива</Option>
+      <Option Id="O2" IsCorrect="true">Сфумато</Option>
+      <Option Id="O3" IsCorrect="true">Анатомична точност</Option>
+      <Option Id="O4" IsCorrect="false">Поп-арт ситопечат</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_19" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички авангардни течения от XX век.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Кубизъм</Option>
+      <Option Id="O2" IsCorrect="true">Футуризъм</Option>
+      <Option Id="O3" IsCorrect="true">Абстрактен експресионизъм</Option>
+      <Option Id="O4" IsCorrect="false">Древногръцка архаика</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_20" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Изберете всички творби на Микеланджело.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Таванът на Сикстинската капела</Option>
+      <Option Id="O2" IsCorrect="true">Пиета</Option>
+      <Option Id="O3" IsCorrect="true">Давид</Option>
+      <Option Id="O4" IsCorrect="false">Раждането на Венера</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_21" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички пионери на абстрактното изкуство.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Василий Кандински</Option>
+      <Option Id="O2" IsCorrect="true">Казимир Малевич</Option>
+      <Option Id="O3" IsCorrect="true">Пийт Мондриан</Option>
+      <Option Id="O4" IsCorrect="false">Караваджо</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_22" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички представители на Северния Ренесанс.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Ян ван Ейк</Option>
+      <Option Id="O2" IsCorrect="true">Албрехт Дюрер</Option>
+      <Option Id="O3" IsCorrect="true">Питер Брьогел Стария</Option>
+      <Option Id="O4" IsCorrect="false">Сандро Ботичели</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_23" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички древногръцки архитектурни ордери.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Дорийски</Option>
+      <Option Id="O2" IsCorrect="true">Йонийски</Option>
+      <Option Id="O3" IsCorrect="true">Коринтски</Option>
+      <Option Id="O4" IsCorrect="false">Готически</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_24" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички техники в иконописта и средновековната живопис.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Яйчена темпера</Option>
+      <Option Id="O2" IsCorrect="true">Златен варак (позлата)</Option>
+      <Option Id="O3" IsCorrect="true">Енкаустика</Option>
+      <Option Id="O4" IsCorrect="false">Аерограф</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_25" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Изберете всички художници от течението Ар Нуво / Сецесион.</Prompt>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Алфонс Муха</Option>
+      <Option Id="O2" IsCorrect="true">Густав Климт</Option>
+      <Option Id="O3" IsCorrect="true">Анри дьо Тулуз-Лотрек</Option>
+      <Option Id="O4" IsCorrect="false">Джаксън Полък</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_NR_D1_01" Knowledge="Art" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко основни (първични) цвята има в традиционния цветен кръг?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D1_02" Knowledge="Art" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко цвята има в дъгата (традиционно)?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D1_03" Knowledge="Art" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко измерения има една плоска картина (ширина и височина)?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D1_04" Knowledge="Art" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко измерения има една скулптура?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D1_05" Knowledge="Art" Kind="NumericRange" Difficulty="1">
+    <Prompt>Колко хора са изобразени на портрета 'Мона Лиза'?</Prompt>
+    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D2_06" Knowledge="Art" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко апостоли са изобразени около Исус Христос в 'Тайната вечеря' на Леонардо?</Prompt>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D2_07" Knowledge="Art" Kind="NumericRange" Difficulty="2">
+    <Prompt>В кой век е живял и творил Леонардо да Винчи (15-и или 16-и; въведете 15 или 16)?</Prompt>
+    <RangeAnswer MinValue="15" MaxValue="16" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D2_08" Knowledge="Art" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко струни има стандартната класическа китара?</Prompt>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D2_09" Knowledge="Art" Kind="NumericRange" Difficulty="2">
+    <Prompt>Колко музикални ноти има в основната диатонична гама (до, ре, ми, фа, сол, ла, си)?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D2_10" Knowledge="Art" Kind="NumericRange" Difficulty="2">
+    <Prompt>В кой век е създаден импресионизмът във Франция?</Prompt>
+    <RangeAnswer MinValue="19" MaxValue="19" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D3_11" Knowledge="Art" Kind="NumericRange" Difficulty="3">
+    <Prompt>В коя година е завършена 'Герника' на Пабло Пикасо (1936–1938)?</Prompt>
+    <RangeAnswer MinValue="1936" MaxValue="1938" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D3_12" Knowledge="Art" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко части (пана) има един триптих?</Prompt>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D3_13" Knowledge="Art" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко части (пана) има един диптих?</Prompt>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D3_14" Knowledge="Art" Kind="NumericRange" Difficulty="3">
+    <Prompt>В коя година е открита Боянската църква с прочутите стенописи (1258–1260)?</Prompt>
+    <RangeAnswer MinValue="1258" MaxValue="1260" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D3_15" Knowledge="Art" Kind="NumericRange" Difficulty="3">
+    <Prompt>Колко години приблизително Микеланджело изографисва тавана на Сикстинската капела?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D4_16" Knowledge="Art" Kind="NumericRange" Difficulty="4">
+    <Prompt>В коя година е основана школата 'Баухаус' (1918–1920)?</Prompt>
+    <RangeAnswer MinValue="1918" MaxValue="1920" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D4_17" Knowledge="Art" Kind="NumericRange" Difficulty="4">
+    <Prompt>Приблизително колко е златното сечение φ, умножено по 100 (161–162)?</Prompt>
+    <RangeAnswer MinValue="161" MaxValue="162" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D4_18" Knowledge="Art" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко части има полиптихът (минимум 4 или повече; въведете 4)?</Prompt>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D4_19" Knowledge="Art" Kind="NumericRange" Difficulty="4">
+    <Prompt>В коя година Винсент ван Гог рисува 'Звездна нощ' (1888–1890)?</Prompt>
+    <RangeAnswer MinValue="1888" MaxValue="1890" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D4_20" Knowledge="Art" Kind="NumericRange" Difficulty="4">
+    <Prompt>Колко канонични глави (пропорции) се съдържат в идеалната човешка фигура според Поликлет?</Prompt>
+    <RangeAnswer MinValue="7" MaxValue="8" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D5_21" Knowledge="Art" Kind="NumericRange" Difficulty="5">
+    <Prompt>В коя година Казимир Малевич представя 'Черният квадрат' (1914–1916)?</Prompt>
+    <RangeAnswer MinValue="1914" MaxValue="1916" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D5_22" Knowledge="Art" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко е приблизителната височина в метри на статуята 'Давид' на Микеланджело (5 м)?</Prompt>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D5_23" Knowledge="Art" Kind="NumericRange" Difficulty="5">
+    <Prompt>В кой век се развива италианското Куатроченто (Ранен Ренесанс)?</Prompt>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D5_24" Knowledge="Art" Kind="NumericRange" Difficulty="5">
+    <Prompt>В кой век се развива италианското Чинкуеченто (Висок Ренесанс)?</Prompt>
+    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_NR_D5_25" Knowledge="Art" Kind="NumericRange" Difficulty="5">
+    <Prompt>Колко музикални знака (бемоли/диези) има в тоналността До мажор?</Prompt>
+    <RangeAnswer MinValue="0" MaxValue="0" Inclusive="true"/>
+  </Question>
+  <Question Id="ART_SA_D1_01" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича картината, изобразяваща лицето или фигурата на човек? (една дума)</Prompt>
+    <ShortAnswer Expected="портрет" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D1_02" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича дъската, върху която художникът смесва боите си? (една дума)</Prompt>
+    <ShortAnswer Expected="палитра" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D1_03" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича стойката, върху която се поставя платното при рисуване? (една дума)</Prompt>
+    <ShortAnswer Expected="статив" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D1_04" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича изобразяването на неподвижни предмети като плодове, цветя и съдове? (една дума)</Prompt>
+    <ShortAnswer Expected="натюрморт" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D1_05" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Как се нарича рисунка на природата, планини, море или град? (една дума)</Prompt>
+    <ShortAnswer Expected="пейзаж" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D2_06" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича стенната живопис върху влажна мазилка? (една дума)</Prompt>
+    <ShortAnswer Expected="фреска" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D2_07" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича образът на светец в православното изкуство? (една дума)</Prompt>
+    <ShortAnswer Expected="икона" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D2_08" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича триизмерната художествена творба от камък, дърво или метал? (една дума)</Prompt>
+    <ShortAnswer Expected="скулптура" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D2_09" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича бързата, предварителна рисунка с молив или въглен? (една дума)</Prompt>
+    <ShortAnswer Expected="скица" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D2_10" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Как се нарича изображението, съставено от малки цветни камъчета или стъкълца? (една дума)</Prompt>
+    <ShortAnswer Expected="мозайка" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D3_11" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича изкуството на проектиране и строеж на сгради? (една дума)</Prompt>
+    <ShortAnswer Expected="архитектура" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D3_12" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича хумористичната рисунка, преувеличаваща чертите на човек? (една дума)</Prompt>
+    <ShortAnswer Expected="карикатура" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D3_13" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича картината с морски сюжет? (една дума)</Prompt>
+    <ShortAnswer Expected="марина" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D3_14" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича портретът, който художникът рисува на самия себе си? (една дума)</Prompt>
+    <ShortAnswer Expected="автопортрет" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D3_15" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Как се нарича техниката на залепване на различни материали (хартия, плат) върху основа? (една дума)</Prompt>
+    <ShortAnswer Expected="колаж" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D4_16" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича скулптурното изображение, което изпъква върху плоска основа? (една дума)</Prompt>
+    <ShortAnswer Expected="релеф" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D4_17" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича италианската техника за меко преливане на светлосенките при Леонардо? (една дума)</Prompt>
+    <ShortAnswer Expected="сфумато" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D4_18" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича изкуството на гравиране върху метална плоча с киселина? (една дума)</Prompt>
+    <ShortAnswer Expected="офорт" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D4_19" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича орнаменталният стъклопис в готическите катедрали? (една дума)</Prompt>
+    <ShortAnswer Expected="витраж" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D4_20" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Как се нарича изкуството на красивото ръкописно писмо? (една дума)</Prompt>
+    <ShortAnswer Expected="калиграфия" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D5_21" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича дебелият, релефен слой боя, нанесен с четка или шпатула? (една дума)</Prompt>
+    <ShortAnswer Expected="импасто" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D5_22" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича монохромната живопис в сиви тонове? (една дума)</Prompt>
+    <ShortAnswer Expected="гризайл" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D5_23" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича древногръцката поза с тежестта на тялото върху единия крак? (една дума)</Prompt>
+    <ShortAnswer Expected="контрапост" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D5_24" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича техниката на рисуване с разтопен цветен восък? (една дума)</Prompt>
+    <ShortAnswer Expected="енкаустика" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_SA_D5_25" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Как се нарича художественото течение, основано от Казимир Малевич? (една дума)</Prompt>
+    <ShortAnswer Expected="супрематизъм" CaseSensitive="false"/>
+  </Question>
+  <Question Id="ART_TF_D1_01" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Смесването на червено и жълто дава оранжево.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D1_02" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Акварелните бои се разреждат с терпентин.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D1_03" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Леонардо да Винчи е италиански художник.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D1_04" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Натюрмортът изобразява само диви животни в движение.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D1_05" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Черното и бялото се наричат ахроматични цветове.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D2_06" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Винсент ван Гог е роден в Нидерландия.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D2_07" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Статуята 'Давид' на Микеланджело е изработена от дърво.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D2_08" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Зеленото е допълнителен (комплементарен) цвят на червеното.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D2_09" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Лувърът се намира в Мадрид.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D2_10" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Графиката използва линии, щрихи и петна върху хартия.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D3_11" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Импресионистите често рисуват на открито (пленер), за да уловят светлината.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D3_12" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Пабло Пикасо е живял през XVI век.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D3_13" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Боянската църква е известна със своите предренесансови стенописи от 1259 г.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D3_14" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Триптихът се състои от пет свързани картини.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D3_15" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Линейната перспектива създава илюзия за дълбочина върху плоска повърхност.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D4_16" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Сюрреализмът черпи вдъхновение от сънищата и психоанализата.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D4_17" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Готическата архитектура се отличава с ниски, дебели стени без прозорци.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D4_18" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Густав Климт е водеща фигура на Виенския сецесион.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D4_19" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Киароскуро означава използване единствено на пастелни цветове без сенки.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D4_20" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Златното сечение се използва като принцип за хармонични пропорции в изкуството.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D5_21" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Енкаустиката е древна техника на живопис с нагрят восък и пигменти.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D5_22" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Контрапостът е измислен едва през XX век от кубистите.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D5_23" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Школата 'Баухаус' обединява изящните изкуства, занаятите и индустриалния дизайн.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="ART_TF_D5_24" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Във фреската боята се нанася върху напълно изсъхнала мазилка.</Prompt>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="ART_TF_D5_25" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Василий Кандински свързва цветовете и формите с музикалните звуци.</Prompt>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+</Questions>

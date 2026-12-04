@@ -50,7 +50,7 @@ public class BattleCombatCatalog : MonoBehaviour
         string key = id;
         if (hero)
         {
-            foreach (HeroAlias alias in heroIdAliases)
+            foreach (HeroAlias alias in heroIdAliases ?? Array.Empty<HeroAlias>())
                 if (alias != null && alias.SelectionHeroId == id) { key = alias.XmlHeroId; break; }
         }
         if (!dict.TryGetValue(key ?? "", out XElement definition))
@@ -68,12 +68,30 @@ public class BattleCombatCatalog : MonoBehaviour
         if (stats == null) stats = unit.gameObject.AddComponent<BattleCombatStats>();
         XElement defense = definition.Element("Defense");
         stats.Configure((string)definition.Attribute("Id"), (string)definition.Element("Knowledge"),
-            (string)definition.Element("Class"), (int?)statsElement.Attribute("MaxHp") ?? 1,
+            (string)(definition.Element("Class") ?? definition.Element("Role")), (int?)statsElement.Attribute("MaxHp") ?? 1,
             (int?)statsElement.Attribute("AttackDamage") ?? 0,
             (int?)statsElement.Attribute("DodgeChancePercent") ?? 0,
             (int?)statsElement.Attribute("CounterChancePercent") ?? 0,
             (int?)statsElement.Attribute("CounterDamagePercent") ?? (int?)defense?.Attribute("CounterDamagePercent") ?? 0,
             (string)defense?.Attribute("Reaction") ?? "");
+        if (hero)
+        {
+            stats.SetHeroDefense((int?)defense?.Attribute("DamageTakenPercent") ?? 100);
+        }
+        else
+        {
+            XElement ai = definition.Element("TargetingAI");
+            XElement rage = definition.Element("EnragedPhase");
+            stats.SetEnemyBehavior(
+                (int?)ai?.Attribute("LowHpThresholdPercent") ?? 30,
+                (int?)ai?.Attribute("LowHpTargetChancePercent") ?? 70,
+                (string)ai?.Attribute("PreferredTargetClasses") ?? "",
+                (int?)ai?.Attribute("PreferredClassChancePercent") ?? 0,
+                (bool?)rage?.Attribute("Enabled") ?? false,
+                (int?)rage?.Attribute("HpThresholdPercent") ?? 25,
+                (int?)rage?.Attribute("DamageBonusPercent") ?? 20,
+                (int?)rage?.Attribute("DefenseReductionPercent") ?? 0);
+        }
         return true;
     }
 }

@@ -3,7 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-// Combat V2: question-gated hero attacks, HP, enemy Dodge/Counter; abilities and Mana are next.
+// Combat V3: preserves hero turns; adds XML enemy AI, timed defense and Hero Dodge/Counter.
 public class BattleTurnManager : MonoBehaviour
 {
     [Header("Existing Scene Systems")]
@@ -23,6 +23,8 @@ public class BattleTurnManager : MonoBehaviour
     [SerializeField] private BattleQuestionPanel questionPanel;
     [SerializeField] private BattleHeroActionPanel actionPanel;
     [SerializeField] private BattleTargetSelector targetSelector;
+    [SerializeField] private BattleReactionPanel reactionPanel;
+    [SerializeField, Min(0.1f)] private float defenseReactionSeconds = 2.5f;
     [SerializeField, Range(1, 5)] private int questionDifficulty = 1;
     [SerializeField, Min(0.1f)] private float reactionDuration = 0.45f;
 
@@ -61,6 +63,7 @@ public class BattleTurnManager : MonoBehaviour
         if (questionPanel == null) questionPanel = FindFirstObjectByType<BattleQuestionPanel>();
         if (actionPanel == null) actionPanel = FindFirstObjectByType<BattleHeroActionPanel>();
         if (targetSelector == null) targetSelector = FindFirstObjectByType<BattleTargetSelector>();
+        if (reactionPanel == null) reactionPanel = FindFirstObjectByType<BattleReactionPanel>();
     }
 
     private void OnEnable()
@@ -277,11 +280,128 @@ public class BattleTurnManager : MonoBehaviour
 
     private IEnumerator EnemyTurn(BattleUnit actor)
     {
-        var targets = new List<BattleUnit>();
-        foreach (BattleUnit h in heroes) if (h != null && h.IsAlive) targets.Add(h);
-        if (targets.Count == 0) yield break;
-        BattleUnit target = targets[UnityEngine.Random.Range(0, targets.Count)];
-        yield return AnimateAndStrike(actor, new List<BattleUnit> { target });
+        BattleUnit target = ChooseEnemyTarget(actor);
+        if (target == null) yield break;
+        BattleCombatStats attacker = actor.GetComponent<BattleCombatStats>();
+        BattleCombatStats defender = target.GetComponent<BattleCombatStats>();
+        if (attacker == null || defender == null)
+        {
+            Debug.LogError("Enemy or targeted Hero has no XML combat stats.", this);
+            yield break;
+        }
+
+        // Enemy movement and Attack animation stay exactly as in V2.
+        BattleCharacterMovement movement = actor.GetComponent<BattleCharacterMovement>();
+        if (movement != null) yield return movement.ApproachCombatTarget(ResolveDestination(actor));
+        if (!actor.IsAlive || !stageManager.IsInBattle || !target.IsAlive) yield break;
+        actor.Animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
+
+        // 1) Timed key press; 2) question from ENEMY knowledge, only if key succeeded.
+        bool succeededKey = false;
+        bool correctAnswer = false;
+        if (reactionPanel != null)
+        {
+            reactionPanel.Begin(defenseReactionSeconds);
+            while (!reactionPanel.IsResolved && stageManager.IsInBattle && actor.IsAlive && target.IsAlive)
+                yield return null;
+            succeededKey = reactionPanel.IsResolved && reactionPanel.Succeeded;
+            reactionPanel.Hide();
+        }
+        else Debug.LogWarning("BattleReactionPanel is missing: defense fails, full damage applies.", this);
+
+        if (succeededKey && questionBank != null && questionPanel != null &&
+            questionBank.HasQuestions(attacker.Knowledge))
+        {
+            BattleQuestionBank.Question q = questionBank.Draw(attacker.Knowledge, questionDifficulty);
+            if (q != null)
+            {
+                bool answered = false;
+                questionPanel.Show(q, correct => { correctAnswer = correct; answered = true; });
+                while (!answered && stageManager.IsInBattle && actor.IsAlive && target.IsAlive)
+                    yield return null;
+                questionPanel.CloseWithoutResult();
+                if (!answered) yield break;
+            }
+        }
+        else if (succeededKey)
+            Debug.LogWarning($"No defense question available for ENEMY knowledge '{attacker.Knowledge}'. Full damage will apply.", this);
+
+        if (!actor.IsAlive || !target.IsAlive || !stageManager.IsInBattle) yield break;
+
+        int incomingDamage = attacker.EffectiveDamage;
+        string reaction = (defender.DefenseReaction ?? "").Trim();
+        if (succeededKey && correctAnswer &&
+            string.Equals(reaction, "Dodge", StringComparison.OrdinalIgnoreCase))
+        {
+            int reducedDamage = Mathf.RoundToInt(incomingDamage * defender.DefenseDamageTakenPercent / 100f);
+            target.Animation?.SetMotion(BattleCharacterAnimator.Motion.Dodge);
+            defender.TakeDamage(reducedDamage);
+            Debug.Log($"Successful Dodge defense: {target.name} receives {reducedDamage}/{incomingDamage} damage.", this);
+            yield return new WaitForSeconds(reactionDuration);
+        }
+        else if (succeededKey && correctAnswer &&
+            string.Equals(reaction, "CounterAttack", StringComparison.OrdinalIgnoreCase))
+        {
+            target.Animation?.SetMotion(BattleCharacterAnimator.Motion.CounterAttack);
+            int counterDamage = Mathf.RoundToInt(defender.Damage * defender.CounterDamagePercent / 100f);
+            Debug.Log($"Successful CounterAttack: {target.name} takes 0 and counters for {counterDamage}.", this);
+            yield return new WaitForSeconds(reactionDuration);
+            if (target.IsAlive && actor.IsAlive) attacker.TakeDamage(counterDamage);
+        }
+        else
+        {
+            target.Animation?.SetMotion(BattleCharacterAnimator.Motion.Hit);
+            defender.TakeDamage(incomingDamage);
+            Debug.Log($"Failed defensive reaction: {target.name} takes full {incomingDamage} damage.", this);
+            yield return new WaitForSeconds(reactionDuration);
+        }
+
+        if (target != null && target.IsAlive)
+            target.Animation?.SetMotion(BattleCharacterAnimator.Motion.Idle);
+        if (actor != null && actor.IsAlive && stageManager.IsInBattle && movement != null)
+            yield return movement.ReturnFromCombatTarget();
+    }
+
+    // Preferred-class roll is first; if that does not select a target,
+    // the most injured Hero (by HP %) receives a 70%-style targeting roll.
+    // Otherwise select a uniformly random alive Hero.
+    private BattleUnit ChooseEnemyTarget(BattleUnit enemy)
+    {
+        var alive = new List<BattleUnit>();
+        foreach (BattleUnit hero in heroes)
+            if (hero != null && hero.IsAlive && hero.GetComponent<BattleCombatStats>() != null)
+                alive.Add(hero);
+        if (alive.Count == 0) return null;
+
+        BattleCombatStats ai = enemy.GetComponent<BattleCombatStats>();
+        if (ai == null) return alive[UnityEngine.Random.Range(0, alive.Count)];
+
+        var preferred = new List<BattleUnit>();
+        string[] classes = ai.PreferredTargetClasses.Split(',');
+        foreach (BattleUnit hero in alive)
+        {
+            string className = hero.GetComponent<BattleCombatStats>().ClassName;
+            foreach (string value in classes)
+                if (!string.IsNullOrWhiteSpace(value) &&
+                    string.Equals(value.Trim(), className, StringComparison.OrdinalIgnoreCase))
+                {
+                    preferred.Add(hero);
+                    break;
+                }
+        }
+        if (preferred.Count > 0 && UnityEngine.Random.Range(0, 100) < ai.PreferredClassChancePercent)
+            return preferred[UnityEngine.Random.Range(0, preferred.Count)];
+
+        BattleUnit weakest = alive[0];
+        foreach (BattleUnit hero in alive)
+            if (hero.GetComponent<BattleCombatStats>().HpPercent <
+                weakest.GetComponent<BattleCombatStats>().HpPercent)
+                weakest = hero;
+        if (weakest.GetComponent<BattleCombatStats>().HpPercent < ai.LowHpThresholdPercent &&
+            UnityEngine.Random.Range(0, 100) < ai.LowHpTargetChancePercent)
+            return weakest;
+
+        return alive[UnityEngine.Random.Range(0, alive.Count)];
     }
 
     private IEnumerator AnimateAndStrike(BattleUnit actor, List<BattleUnit> targets)
@@ -299,7 +419,7 @@ public class BattleTurnManager : MonoBehaviour
             if (target == null || !target.IsAlive) continue;
             BattleCombatStats defender = target.GetComponent<BattleCombatStats>();
             if (defender == null) continue;
-            bool dodge = UnityEngine.Random.Range(0, 100) < defender.DodgePercent;
+            bool dodge = UnityEngine.Random.Range(0, 100) < defender.EffectiveDodgePercent;
             if (dodge)
             {
                 target.Animation?.SetMotion(BattleCharacterAnimator.Motion.Dodge);
@@ -308,16 +428,16 @@ public class BattleTurnManager : MonoBehaviour
             else
             {
                 target.Animation?.SetMotion(BattleCharacterAnimator.Motion.Hit);
-                defender.TakeDamage(attacker.Damage);
+                defender.TakeDamage(attacker.EffectiveDamage);
                 yield return new WaitForSeconds(reactionDuration);
             }
             if (target != null && target.IsAlive)
                 target.Animation?.SetMotion(BattleCharacterAnimator.Motion.Idle);
             if (!dodge && target != null && target.IsAlive && actor.IsAlive &&
-                UnityEngine.Random.Range(0, 100) < defender.CounterPercent)
+                UnityEngine.Random.Range(0, 100) < defender.EffectiveCounterPercent)
             {
                 target.Animation?.SetMotion(BattleCharacterAnimator.Motion.CounterAttack);
-                int counterDamage = Mathf.RoundToInt(attacker.Damage * defender.CounterDamagePercent / 100f);
+                int counterDamage = Mathf.RoundToInt(attacker.EffectiveDamage * defender.CounterDamagePercent / 100f);
                 yield return new WaitForSeconds(reactionDuration);
                 attacker.TakeDamage(counterDamage);
                 if (target != null && target.IsAlive)
@@ -407,6 +527,7 @@ public class BattleTurnManager : MonoBehaviour
         actionPanel?.Hide();
         targetSelector?.Close();
         questionPanel?.CloseWithoutResult();
+        reactionPanel?.Hide();
         foreach (BattleUnit unit in heroes) CleanUnit(unit);
         foreach (BattleUnit unit in enemies) CleanUnit(unit);
         heroes.Clear(); enemies.Clear(); upcomingTurns.Clear(); playedTurns.Clear();
