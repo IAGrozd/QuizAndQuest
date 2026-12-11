@@ -1,92 +1,94 @@
 <?xml version="1.0" encoding="utf-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
 
-  <xs:simpleType name="AbilityKindType">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="NormalAttack" />
-      <xs:enumeration value="SpecialAbility" />
-      <xs:enumeration value="DefenseReaction" />
-    </xs:restriction>
-  </xs:simpleType>
+	<xs:simpleType name="AbilityKindType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="NormalAttack" />
+			<xs:enumeration value="SpecialAbility" />
+			<xs:enumeration value="DefenseReaction" />
+		</xs:restriction>
+	</xs:simpleType>
 
-  <xs:simpleType name="EffectType">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="Damage" />
-      <xs:enumeration value="Shield" />
-      <xs:enumeration value="Taunt" />
-      <xs:enumeration value="Stealth" />
-      <xs:enumeration value="Heal" />
-      <xs:enumeration value="Buff" />
-      <xs:enumeration value="Poison" />
-      <xs:enumeration value="Resurrect" />
-      <xs:enumeration value="Transform" />
-    </xs:restriction>
-  </xs:simpleType>
+	<xs:simpleType name="EffectType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Damage" />
+			<xs:enumeration value="Shield" />
+			<xs:enumeration value="Taunt" />
+			<xs:enumeration value="Stealth" />
+			<xs:enumeration value="BlockAttack" />
+			<xs:enumeration value="Heal" />
+			<xs:enumeration value="Buff" />
+			<xs:enumeration value="Poison" />
+			<xs:enumeration value="Resurrect" />
+			<xs:enumeration value="Transform" />
+		</xs:restriction>
+	</xs:simpleType>
 
-  <xs:simpleType name="TargetScopeType">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="SingleEnemy" />
-      <xs:enumeration value="MultipleEnemies" />
-      <xs:enumeration value="SingleAlly" />
-      <xs:enumeration value="OtherAllies" />
-      <xs:enumeration value="Self" />
-      <xs:enumeration value="AttackerEnemy" />
-      <xs:enumeration value="AllAllies" />
-    </xs:restriction>
-  </xs:simpleType>
+	<xs:simpleType name="TargetScopeType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="SingleEnemy" />
+			<xs:enumeration value="MultipleEnemies" />
+			<xs:enumeration value="SingleAlly" />
+			<xs:enumeration value="OtherAllies" />
+			<xs:enumeration value="Self" />
+			<xs:enumeration value="AttackerEnemy" />
+			<xs:enumeration value="AllAllies" />
+		</xs:restriction>
+	</xs:simpleType>
 
-  <xs:simpleType name="DurationUnitType">
-    <xs:restriction base="xs:string">
-      <xs:enumeration value="Instant" />
-      <xs:enumeration value="Turns" />
-      <xs:enumeration value="UntilNextAction" />
-      <xs:enumeration value="UntilDeathOrRevive" />
-      <xs:enumeration value="UntilBattleEndOrSwitch" />
-    </xs:restriction>
-  </xs:simpleType>
+	<xs:simpleType name="DurationUnitType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Instant" />
+			<xs:enumeration value="Turns" />
+			<xs:enumeration value="UntilNextAction" />
+			<xs:enumeration value="UntilDeathOrRevive" />
+			<xs:enumeration value="UntilBattleEndOrSwitch" />
+			<xs:enumeration value="UntilStageEnd" />
+		</xs:restriction>
+	</xs:simpleType>
 
-  <xs:element name="Abilities">
-    <xs:complexType>
-      <xs:sequence>
-        <xs:element name="Ability" minOccurs="1" maxOccurs="unbounded">
-          <xs:complexType>
-            <xs:sequence>
-              <xs:element name="Name" type="xs:string" minOccurs="1" maxOccurs="1" />
-              <xs:element name="Description" type="xs:string" minOccurs="0" maxOccurs="1" />
-              <xs:element name="Cost" minOccurs="1" maxOccurs="1">
-                <xs:complexType>
-                  <xs:attribute name="Mana" type="xs:nonNegativeInteger" use="required" />
-                  <xs:attribute name="ManaEscalationPerUse" type="xs:nonNegativeInteger" use="optional" default="0" />
-                  <xs:attribute name="UsesManaRegen" type="xs:boolean" use="optional" default="false" />
-                </xs:complexType>
-              </xs:element>
-              <xs:element name="Targeting" minOccurs="1" maxOccurs="1">
-                <xs:complexType>
-                  <xs:attribute name="Scope" type="TargetScopeType" use="required" />
-                  <xs:attribute name="MaxTargets" type="xs:positiveInteger" use="optional" default="1" />
-                </xs:complexType>
-              </xs:element>
-              <xs:element name="Duration" minOccurs="1" maxOccurs="1">
-                <xs:complexType>
-                  <xs:attribute name="Unit" type="DurationUnitType" use="required" />
-                  <xs:attribute name="Value" type="xs:integer" use="required" />
-                </xs:complexType>
-              </xs:element>
-              <xs:element name="Effect" minOccurs="1" maxOccurs="1">
-                <xs:complexType>
-                  <xs:attribute name="Type" type="EffectType" use="required" />
-                  <xs:attribute name="Value" type="xs:decimal" use="required" />
-                  <xs:attribute name="SecondaryValue" type="xs:decimal" use="optional" default="0" />
-                </xs:complexType>
-              </xs:element>
-            </xs:sequence>
+	<xs:element name="Abilities">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="Ability" minOccurs="1" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Name" type="xs:string" minOccurs="1" maxOccurs="1" />
+							<xs:element name="Description" type="xs:string" minOccurs="0" maxOccurs="1" />
+							<xs:element name="Cost" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:attribute name="Mana" type="xs:nonNegativeInteger" use="required" />
+									<xs:attribute name="ManaEscalationPerUse" type="xs:nonNegativeInteger" use="optional" default="0" />
+									<xs:attribute name="UsesManaRegen" type="xs:boolean" use="optional" default="false" />
+								</xs:complexType>
+							</xs:element>
+							<xs:element name="Targeting" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:attribute name="Scope" type="TargetScopeType" use="required" />
+									<xs:attribute name="MaxTargets" type="xs:positiveInteger" use="optional" default="1" />
+								</xs:complexType>
+							</xs:element>
+							<xs:element name="Duration" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:attribute name="Unit" type="DurationUnitType" use="required" />
+									<xs:attribute name="Value" type="xs:integer" use="required" />
+								</xs:complexType>
+							</xs:element>
+							<xs:element name="Effect" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:attribute name="Type" type="EffectType" use="required" />
+									<xs:attribute name="Value" type="xs:decimal" use="required" />
+									<xs:attribute name="SecondaryValue" type="xs:decimal" use="optional" default="0" />
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
 
-            <xs:attribute name="Id" type="xs:string" use="required" />
-            <xs:attribute name="Kind" type="AbilityKindType" use="required" />
-          </xs:complexType>
-        </xs:element>
-      </xs:sequence>
-    </xs:complexType>
-  </xs:element>
+						<xs:attribute name="Id" type="xs:string" use="required" />
+						<xs:attribute name="Kind" type="AbilityKindType" use="required" />
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
 
 </xs:schema>

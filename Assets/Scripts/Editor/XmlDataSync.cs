@@ -20,10 +20,14 @@ public static class XmlDataSync
         if (hero == null) throw new InvalidDataException("Hero ID not found: " + component.heroId);
         Undo.RecordObject(component, "Load Hero from XML");
         component.displayName = hero.Name;
-        component.classId = hero.ClassId;
-        component.knowledgeId = hero.KnowledgeId;
-        component.maxHP = hero.MaxHP;
-        component.damage = hero.Damage;
+        component.classId = hero.Class;
+        component.knowledgeId = hero.Knowledge;
+        component.avatarPath = hero.Avatar;
+        if (hero.Stats != null)
+        {
+            component.maxHP = hero.Stats.MaxHp;
+            component.damage = hero.Stats.AttackDamage;
+        }
         EditorUtility.SetDirty(component);
     }
 
@@ -33,10 +37,12 @@ public static class XmlDataSync
         var hero = document.Heroes.FirstOrDefault(x => x.Id == component.heroId);
         if (hero == null) throw new InvalidDataException("Hero ID not found: " + component.heroId);
         hero.Name = component.displayName;
-        hero.ClassId = component.classId;
-        hero.KnowledgeId = component.knowledgeId;
-        hero.MaxHP = component.maxHP;
-        hero.Damage = component.damage;
+        hero.Class = component.classId;
+        hero.Knowledge = component.knowledgeId;
+        hero.Avatar = component.avatarPath;
+        if (hero.Stats == null) hero.Stats = new HeroStatsData();
+        hero.Stats.MaxHp = component.maxHP;
+        hero.Stats.AttackDamage = component.damage;
         DataManager.ValidateHero(hero);
         XmlLoader.Write(HeroFile, document);
         try { XmlValidator.Validate(HeroFile, HeroSchema); }

@@ -37,10 +37,12 @@ public sealed class DataManager
 
     public static void ValidateHero(HeroDefinition h)
     {
-        if (h == null || string.IsNullOrWhiteSpace(h.Id) || string.IsNullOrWhiteSpace(h.ClassId) || string.IsNullOrWhiteSpace(h.KnowledgeId))
-            throw new InvalidDataException("Hero needs ID, ClassId and KnowledgeId.");
-        if (h.MaxHP <= 0 || h.Damage < 0) throw new InvalidDataException("Invalid stats for hero " + h.Id);
+        if (h == null || string.IsNullOrWhiteSpace(h.Id) || string.IsNullOrWhiteSpace(h.Class) || string.IsNullOrWhiteSpace(h.Knowledge))
+            throw new InvalidDataException("Hero needs Id, Class and Knowledge.");
+        if (h.Stats == null || h.Stats.MaxHp <= 0 || h.Stats.AttackDamage < 0)
+            throw new InvalidDataException("Invalid stats for hero " + h.Id);
     }
+
     public static void ValidateEnemy(EnemyDefinition e)
     {
         if (e == null || string.IsNullOrWhiteSpace(e.Id) || string.IsNullOrWhiteSpace(e.KnowledgeId))

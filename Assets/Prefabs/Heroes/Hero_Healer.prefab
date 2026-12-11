@@ -347,7 +347,15 @@ PrefabInstance:
     - target: {fileID: 5866666021909216657, guid: e669a9586612e9347926fbe6ebabb82f, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 26cb5446ce6c0484882806ef271a7e61, type: 2}
+      objectReference: {fileID: 9100000, guid: 99022a1fd6e85e27b71d3850d02ab2e4, type: 2}
+    - target: {fileID: 5866666021909216657, guid: e669a9586612e9347926fbe6ebabb82f, type: 3}
+      propertyPath: m_AnimatePhysics
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: e669a9586612e9347926fbe6ebabb82f, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5973064604786454726, guid: e669a9586612e9347926fbe6ebabb82f, type: 3}
       propertyPath: m_Layer
       value: 3

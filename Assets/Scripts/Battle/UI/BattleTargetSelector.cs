@@ -15,6 +15,13 @@ public class BattleTargetSelector : MonoBehaviour
     private readonly List<BattleUnit> selected = new List<BattleUnit>();
     private int maxTargets;
     public bool IsSelecting => callback != null;
+    // Fires immediately whenever a target is selected/deselected (before Confirm).
+    public event Action<List<BattleUnit>> OnSelectionChanged;
+
+    private void NotifySelectionChanged()
+    {
+        OnSelectionChanged?.Invoke(new List<BattleUnit>(selected));
+    }
 
     private void Awake()
     {
@@ -27,6 +34,7 @@ public class BattleTargetSelector : MonoBehaviour
         eligible.Clear(); selected.Clear();
         foreach (BattleUnit unit in available) if (unit != null && unit.IsAlive) eligible.Add(unit);
         maxTargets = Mathf.Max(1, maximum); callback = onSelected;
+        NotifySelectionChanged();
         if (battleCamera == null) battleCamera = Camera.main;
         if (selectionHintPanel != null) selectionHintPanel.SetActive(true);
         if (confirmMultiTargetButton != null) confirmMultiTargetButton.gameObject.SetActive(maxTargets > 1);
@@ -39,9 +47,10 @@ public class BattleTargetSelector : MonoBehaviour
         if (!Physics.Raycast(ray, out RaycastHit hit, 1000f, ~0, QueryTriggerInteraction.Collide)) return;
         BattleUnit clicked = hit.collider.GetComponentInParent<BattleUnit>();
         if (clicked == null || !eligible.Contains(clicked) || !clicked.IsAlive) return;
-        if (maxTargets == 1) { selected.Add(clicked); Confirm(); return; }
+        if (maxTargets == 1) { selected.Add(clicked); NotifySelectionChanged(); Confirm(); return; }
         if (selected.Contains(clicked)) selected.Remove(clicked);
         else if (selected.Count < maxTargets) selected.Add(clicked);
+        NotifySelectionChanged();
         Debug.Log($"Targets selected: {selected.Count}/{maxTargets}", this);
     }
     public void Confirm()

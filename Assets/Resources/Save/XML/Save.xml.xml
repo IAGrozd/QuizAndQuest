@@ -8,8 +8,8 @@
 
   <UnlockedHeroes>
     <Hero Id="Hero_Vanguard" />
-    <Hero Id="Tank_Bastion" />
-    <Hero Id="Assassin_Shadow" />
+    <Hero Id="Hero_Tank" />
+    <Hero Id="Hero_Assassin" />
   </UnlockedHeroes>
 
   <UnlockedItems>

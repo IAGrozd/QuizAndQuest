@@ -1,7 +1,8 @@
-
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 public class HeroSelectionUI : MonoBehaviour
 {
@@ -13,36 +14,44 @@ public class HeroSelectionUI : MonoBehaviour
         public Button Button;
     }
 
-    [Header("Available Heroes")]
+    [Header("Available Heroes - keep the existing 7 English entries as prefab references")]
     [SerializeField] private HeroButtonEntry[] heroes;
+
+    [Header("All Knowledge Areas - automatically find 7 buttons in each section")]
+    [SerializeField] private bool autoRegisterAllKnowledgeAreas = true;
+    [Tooltip("Assign HeroesScrollView / Viewport / Content, or leave empty for auto-search under this object.")]
+    [SerializeField] private Transform contentRoot;
+    [Tooltip("The order must match the ten sections under Content.")]
+    [SerializeField]
+    private string[] knowledgeAreas =
+    {
+        "English", "Mathematics", "History", "Geography", "Physics",
+        "Sport", "Biology", "Chemistry", "Logic", "Art & Culture"
+    };
 
     [Header("Button Colors")]
     [SerializeField] private Color normalColor = Color.white;
-    [SerializeField]
-    private Color selectedColor =
-        new Color(0.5f, 1f, 0.5f, 1f);
+    [SerializeField] private Color selectedColor = new Color(0.5f, 1f, 0.5f, 1f);
 
     private GameManager gameManager;
+    private readonly List<HeroButtonEntry> activeHeroes = new List<HeroButtonEntry>();
 
     private void Start()
     {
         gameManager = GameManager.Instance;
-
         if (gameManager == null)
         {
             Debug.LogError("HeroSelectionUI: GameManager missing!", this);
             return;
         }
 
-        for (int i = 0; i < heroes.Length; i++)
+        BuildButtonEntries();
+        for (int i = 0; i < activeHeroes.Count; i++)
         {
-            if (heroes[i] == null || heroes[i].Button == null)
-                continue;
-
-            int index = i;
-            heroes[i].Button.onClick.AddListener(
-                () => ToggleHero(index)
-            );
+            HeroButtonEntry entry = activeHeroes[i];
+            // Capture the entry, not the loop index: exactly one listener per discovered button.
+            if (entry != null && entry.Button != null)
+                entry.Button.onClick.AddListener(() => ToggleHero(entry));
         }
 
         gameManager.OnHeroSelectionChanged += RefreshUI;
@@ -53,88 +62,180 @@ public class HeroSelectionUI : MonoBehaviour
     {
         if (gameManager != null)
             gameManager.OnHeroSelectionChanged -= RefreshUI;
-
-        // Do not remove other listeners from the buttons.
+        // Intentionally do not remove other components' listeners.
     }
 
-    private void ToggleHero(int index)
+    private void BuildButtonEntries()
     {
-        if (gameManager == null ||
-            heroes == null ||
-            index < 0 ||
-            index >= heroes.Length)
+        activeHeroes.Clear();
+        if (heroes == null) return;
+
+        // The original seven inspector references are the authoritative class->prefab mapping.
+        var prefabsByClass = new Dictionary<string, GameObject>(StringComparer.OrdinalIgnoreCase);
+        var originalIdsByClass = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        foreach (HeroButtonEntry entry in heroes)
+        {
+            if (entry == null || entry.Button == null || entry.HeroPrefab == null) continue;
+            string heroClass = ClassFromButton(entry.Button.name);
+            if (string.IsNullOrEmpty(heroClass)) continue;
+            prefabsByClass[heroClass] = entry.HeroPrefab;
+            originalIdsByClass[heroClass] = entry.HeroId;
+        }
+
+        if (!autoRegisterAllKnowledgeAreas)
+        {
+            foreach (HeroButtonEntry entry in heroes)
+                if (entry != null) activeHeroes.Add(entry);
             return;
+        }
 
-        HeroButtonEntry hero = heroes[index];
-
-        if (hero == null ||
-            hero.HeroPrefab == null ||
-            string.IsNullOrWhiteSpace(hero.HeroId))
+        if (contentRoot == null)
+        {
+            foreach (Transform t in GetComponentsInChildren<Transform>(true))
+                if (t.name == "Content" && t.parent != null && t.parent.name == "Viewport")
+                {
+                    contentRoot = t;
+                    break;
+                }
+        }
+        if (contentRoot == null)
+        {
+            Debug.LogWarning("HeroSelectionUI: Content root not found, using original 7 Inspector buttons.", this);
+            foreach (HeroButtonEntry entry in heroes)
+                if (entry != null) activeHeroes.Add(entry);
             return;
+        }
 
-        // Remove hero if already selected.
+        int sectionIndex = 0;
+        foreach (Transform section in contentRoot)
+        {
+            // Ignore non-zone children and preserve the original section order.
+            var foundButtons = section.GetComponentsInChildren<Button>(true);
+            int validCount = 0;
+            foreach (Button button in foundButtons)
+                if (!string.IsNullOrEmpty(ClassFromButton(button.name))) validCount++;
+            if (validCount == 0) continue;
+
+            if (knowledgeAreas == null || sectionIndex >= knowledgeAreas.Length)
+            {
+                Debug.LogError("HeroSelectionUI: More knowledge sections than configured Knowledge Areas!", this);
+                break;
+            }
+            string knowledge = knowledgeAreas[sectionIndex].Trim();
+            string idZone = ToIdPart(knowledge);
+            UpdateSectionTitle(section, knowledge);
+            Debug.Log($"HeroSelectionUI: section '{section.name}' -> '{knowledge}', ID prefix 'Hero_{idZone}_'.", section);
+            sectionIndex++;
+
+            foreach (Button button in foundButtons)
+            {
+                string heroClass = ClassFromButton(button.name);
+                if (string.IsNullOrEmpty(heroClass)) continue;
+                if (!prefabsByClass.TryGetValue(heroClass, out GameObject prefab))
+                {
+                    Debug.LogWarning($"HeroSelectionUI: No prefab mapping for class {heroClass}.", button);
+                    continue;
+                }
+                string heroId = knowledge.Equals("English", StringComparison.OrdinalIgnoreCase)
+                    ? (heroClass == "Hero" ? "Hero_Hero" : originalIdsByClass[heroClass])
+                    : $"Hero_{idZone}_{heroClass}";
+                activeHeroes.Add(new HeroButtonEntry
+                {
+                    HeroId = heroId,
+                    HeroPrefab = prefab,
+                    Button = button
+                });
+
+                // Do not change the prefab or click event in the scene; only map its unique ID.
+                if (gameManager.Data != null && !gameManager.Data.Heroes.ContainsKey(heroId) &&
+                    !heroId.Equals("Hero_Hero", StringComparison.OrdinalIgnoreCase))
+                    Debug.LogWarning($"HeroSelectionUI: '{heroId}' is missing in StreamingAssets Heroes.xml", button);
+            }
+        }
+        Debug.Log($"HeroSelectionUI: Registered {activeHeroes.Count} buttons across {sectionIndex} knowledge areas.", this);
+    }
+
+    private static string ClassFromButton(string name)
+    {
+        const string prefix = "HeroButton_";
+        if (!name.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) return null;
+        string nameClass = name.Substring(prefix.Length).Trim();
+        switch (nameClass.ToLowerInvariant())
+        {
+            case "hero": return "Hero";
+            case "tank": return "Tank";
+            case "mage": return "Mage";
+            case "assassin": return "Assassin";
+            case "healer": return "Healer";
+            case "undead": return "Undead";
+            case "druid": return "Druid";
+            default: return null;
+        }
+    }
+
+    private static string ToIdPart(string name)
+    {
+        // Only ASCII letters/digits remain in Hero IDs; readable IDs for complex zone names.
+        if (name.Equals("Logic & Critical Thinking", StringComparison.OrdinalIgnoreCase) ||
+            name.Equals("Logic", StringComparison.OrdinalIgnoreCase)) return "Logic";
+        if (name.Equals("Art & Culture", StringComparison.OrdinalIgnoreCase)) return "ArtCulture";
+        return name.Replace(" ", "").Replace("&", "");
+    }
+
+    private static void UpdateSectionTitle(Transform section, string knowledge)
+    {
+        foreach (Transform child in section)
+        {
+            if (!child.name.EndsWith("Title", StringComparison.OrdinalIgnoreCase)) continue;
+            TMP_Text title = child.GetComponent<TMP_Text>();
+            if (title != null) title.text = knowledge;
+        }
+    }
+
+    private void ToggleHero(HeroButtonEntry hero)
+    {
+        if (gameManager == null || hero == null || hero.HeroPrefab == null ||
+            string.IsNullOrWhiteSpace(hero.HeroId)) return;
+
         for (int i = 0; i < 3; i++)
         {
             HeroSelectionSlot slot = gameManager.GetSelectedHero(i);
-
-            if (slot != null && slot.HeroId == hero.HeroId)
+            if (slot != null && string.Equals(slot.HeroId, hero.HeroId, StringComparison.OrdinalIgnoreCase))
             {
                 gameManager.ClearSelectedHero(i);
                 return;
             }
         }
-
-        // Add hero to the first empty slot.
         for (int i = 0; i < 3; i++)
         {
             HeroSelectionSlot slot = gameManager.GetSelectedHero(i);
-
             if (slot != null && slot.Prefab == null)
             {
-                gameManager.SetSelectedHero(
-                    i,
-                    hero.HeroId,
-                    hero.HeroPrefab
-                );
-
+                gameManager.SetSelectedHero(i, hero.HeroId, hero.HeroPrefab);
                 return;
             }
         }
-
         Debug.Log("HeroSelectionUI: All 3 hero slots are occupied.");
     }
 
     private void RefreshUI()
     {
-        if (gameManager == null || heroes == null)
-            return;
-
-        foreach (HeroButtonEntry hero in heroes)
+        if (gameManager == null) return;
+        foreach (HeroButtonEntry hero in activeHeroes)
         {
-            if (hero == null || hero.Button == null)
-                continue;
-
+            if (hero == null || hero.Button == null) continue;
             bool isSelected = false;
-
             for (int i = 0; i < 3; i++)
             {
                 HeroSelectionSlot slot = gameManager.GetSelectedHero(i);
-
-                if (slot != null && slot.HeroId == hero.HeroId)
+                if (slot != null && string.Equals(slot.HeroId, hero.HeroId, StringComparison.OrdinalIgnoreCase))
                 {
                     isSelected = true;
                     break;
                 }
             }
-
-            Image buttonImage = hero.Button.targetGraphic as Image;
-
-            if (buttonImage != null)
-            {
-                buttonImage.color = isSelected
-                    ? selectedColor
-                    : normalColor;
-            }
+            Image image = hero.Button.targetGraphic as Image;
+            if (image != null) image.color = isSelected ? selectedColor : normalColor;
         }
     }
 }

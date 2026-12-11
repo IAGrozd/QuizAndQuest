@@ -54,6 +54,24 @@ public class BattleCharacterMovement : MonoBehaviour
         animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
     }
 
+    // Attack destination can be computed dynamically from the selected enemy's spawn point.
+    // Existing Transform overload stays intact for enemy attacks and older callers.
+    public IEnumerator ApproachCombatTarget(Vector3 worldPoint, Transform faceTarget = null)
+    {
+        if (animation == null) animation = GetComponent<BattleCharacterAnimator>();
+        animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
+        yield return MoveTo(worldPoint);
+
+        if (faceTarget != null)
+        {
+            Vector3 direction = faceTarget.position - transform.position;
+            direction.y = 0f;
+            if (direction.sqrMagnitude > 0.0001f)
+                transform.rotation = Quaternion.LookRotation(direction);
+        }
+        animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
+    }
+
     public IEnumerator ReturnFromCombatTarget()
     {
         var unit = GetComponent<BattleUnit>();
@@ -76,7 +94,7 @@ public class BattleCharacterMovement : MonoBehaviour
             if (direction.sqrMagnitude > 0.0001f)
                 transform.rotation = Quaternion.RotateTowards(transform.rotation,
                     Quaternion.LookRotation(direction), rotationSpeed * Time.deltaTime);
-            transform.position = Vector3.MoveTowards(transform.position, destination, speed * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, destination, speed * 2 * Time.deltaTime);
             yield return null;
         }
         transform.position = destination;

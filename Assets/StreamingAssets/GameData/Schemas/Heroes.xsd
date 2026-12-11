@@ -1,15 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
-  <xs:element name="Heroes">
-    <xs:complexType><xs:sequence>
-      <xs:element name="Hero" minOccurs="0" maxOccurs="unbounded"><xs:complexType><xs:sequence>
-        <xs:element name="Name" type="xs:string"/>
-        <xs:element name="ClassId" type="xs:string"/>
-        <xs:element name="KnowledgeId" type="xs:string"/>
-        <xs:element name="MaxHP" type="xs:positiveInteger"/>
-        <xs:element name="Damage" type="xs:nonNegativeInteger"/>
-        <xs:element name="Abilities"><xs:complexType><xs:sequence><xs:element name="AbilityId" type="xs:string" minOccurs="0" maxOccurs="unbounded"/></xs:sequence></xs:complexType></xs:element>
-      </xs:sequence><xs:attribute name="id" type="xs:string" use="required"/></xs:complexType></xs:element>
-    </xs:sequence></xs:complexType>
-  </xs:element>
+
+	<xs:simpleType name="HeroClassType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Hero" />
+			<xs:enumeration value="Tank" />
+			<xs:enumeration value="Assassin" />
+			<xs:enumeration value="Mage" />
+			<xs:enumeration value="Healer" />
+			<xs:enumeration value="Undead" />
+			<xs:enumeration value="Druid" />
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="DefenseReactionType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="None" />
+			<xs:enumeration value="Dodge" />
+			<xs:enumeration value="CounterAttack" />
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="PercentageType">
+		<xs:restriction base="xs:decimal">
+			<xs:minInclusive value="0" />
+			<xs:maxInclusive value="100" />
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:element name="Heroes">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="Hero" minOccurs="1" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Name" type="xs:string" minOccurs="1" maxOccurs="1" />
+							<xs:element name="Class" type="HeroClassType" minOccurs="1" maxOccurs="1" />
+							<xs:element name="Knowledge" type="xs:string" minOccurs="1" maxOccurs="1" />
+							<xs:element name="PrefabId" type="xs:string" minOccurs="1" maxOccurs="1" />
+							<xs:element name="Avatar" type="xs:string" minOccurs="0" maxOccurs="1" />
+
+							<xs:element name="Stats" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:attribute name="MaxHp" type="xs:positiveInteger" use="required" />
+									<xs:attribute name="AttackDamage" type="xs:nonNegativeInteger" use="required" />
+									<xs:attribute name="SpecialManaCost" type="xs:nonNegativeInteger" use="required" />
+								</xs:complexType>
+							</xs:element>
+
+							<xs:element name="Defense" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:attribute name="Reaction" type="DefenseReactionType" use="required" />
+									<xs:attribute name="DamageTakenPercent" type="PercentageType" use="required" />
+									<xs:attribute name="CounterDamagePercent" type="PercentageType" use="required" />
+									<xs:attribute name="ManaRegenOnCounter" type="xs:nonNegativeInteger" use="optional" default="0" />
+								</xs:complexType>
+							</xs:element>
+
+							<xs:element name="SpecialAbility" minOccurs="1" maxOccurs="1">
+								<xs:complexType>
+									<xs:attribute name="Id" type="xs:string" use="required" />
+									<xs:attribute name="PowerPercent" type="xs:decimal" use="optional" default="0" />
+									<xs:attribute name="DurationTurns" type="xs:integer" use="optional" default="1" />
+									<xs:attribute name="MultiTargetCount" type="xs:positiveInteger" use="optional" default="1" />
+									<xs:attribute name="ManaCostEscalation" type="xs:nonNegativeInteger" use="optional" default="0" />
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+
+						<xs:attribute name="Id" type="xs:string" use="required" />
+						<xs:attribute name="UnlockedByDefault" type="xs:boolean" use="optional" default="false" />
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
 </xs:schema>

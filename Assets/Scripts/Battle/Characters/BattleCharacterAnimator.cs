@@ -8,6 +8,16 @@ public class BattleCharacterAnimator : MonoBehaviour
     [SerializeField] private Animator animator;
     public Motion Current { get; private set; } = Motion.Idle;
 
+    public Animator CurrentAnimator => animator;
+
+    // Called only when Druid switches its visible rig. Keeps the same BattleCharacterAnimator.
+    public void UseAnimator(Animator nextAnimator)
+    {
+        if (nextAnimator == null) return;
+        animator = nextAnimator;
+        SetMotion(Current);
+    }
+
     private static readonly string[] Names =
         { "Idle", "Walking", "Attack", "Ability", "Dodge", "Hit", "Death", "Victory", "CounterAttack" };
 

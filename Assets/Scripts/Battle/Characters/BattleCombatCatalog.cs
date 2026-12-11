@@ -26,6 +26,11 @@ public class BattleCombatCatalog : MonoBehaviour
     {
         Load(heroesXml, "Hero", heroes);
         Load(englishEnemiesXml, "Enemy", enemies);
+        if (heroes.Count != 70)
+            Debug.LogError($"BattleCombatCatalog: Loaded {heroes.Count} heroes; expected 70. " +
+                "Check BattleCombatCatalog > Heroes Xml (must be the updated Resources/Heroes/XML/Heroes.xml).", this);
+        else
+            Debug.Log("BattleCombatCatalog: Loaded 70 hero definitions.", this);
     }
 
     private void Load(TextAsset asset, string tag, Dictionary<string, XElement> result)
@@ -53,7 +58,17 @@ public class BattleCombatCatalog : MonoBehaviour
             foreach (HeroAlias alias in heroIdAliases ?? Array.Empty<HeroAlias>())
                 if (alias != null && alias.SelectionHeroId == id) { key = alias.XmlHeroId; break; }
         }
-        if (!dict.TryGetValue(key ?? "", out XElement definition))
+        // Each knowledge-area hero shares a prefab with other areas. Searching heroes
+        // by prefab is unsafe: a Logic Mage could silently load the English Mage XML.
+        // Compatibility with old saved IDs, including the renamed Logic area.
+        if (hero && string.Equals(key, "Hero_Knight", StringComparison.OrdinalIgnoreCase))
+            key = "Hero_Hero";
+        if (hero && !string.IsNullOrEmpty(key))
+            key = key.Replace("Hero_LogicCriticalThinking_", "Hero_Logic_")
+                     .Replace("Hero_ArtAndCulture_", "Hero_ArtCulture_");
+
+        XElement definition;
+        if (!dict.TryGetValue(key ?? "", out definition) && !hero)
             definition = dict.Values.FirstOrDefault(e =>
                 string.Equals((string)e.Element("PrefabId"), prefabName, StringComparison.OrdinalIgnoreCase)
                 || string.Equals((string)e.Attribute("Id"), prefabName, StringComparison.OrdinalIgnoreCase));
@@ -77,6 +92,8 @@ public class BattleCombatCatalog : MonoBehaviour
         if (hero)
         {
             stats.SetHeroDefense((int?)defense?.Attribute("DamageTakenPercent") ?? 100);
+            Debug.Log($"Hero XML mapped: selected '{id}' -> '{stats.DefinitionId}', " +
+                $"Class='{stats.ClassName}', Knowledge='{stats.Knowledge}'.", unit);
         }
         else
         {

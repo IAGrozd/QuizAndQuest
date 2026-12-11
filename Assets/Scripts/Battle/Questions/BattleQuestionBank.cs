@@ -7,7 +7,8 @@ using UnityEngine;
 
 public class BattleQuestionBank : MonoBehaviour
 {
-    [Serializable] public class Question
+    [Serializable]
+    public class Question
     {
         public string Id, Knowledge, Kind, Prompt;
         public int Difficulty;
@@ -89,16 +90,33 @@ public class BattleQuestionBank : MonoBehaviour
         Debug.Log($"BattleQuestionBank: {questions.Count} loaded questions", this);
     }
 
+    // Heroes.xml uses display-area names while question XML uses short bank names.
+    // Normalize only known aliases; NEVER substitute English as a fallback.
+    private static string CanonicalKnowledge(string knowledge)
+    {
+        string value = (knowledge ?? "").Trim();
+        if (value.Equals("Sport", StringComparison.OrdinalIgnoreCase) ||
+            value.Equals("Sports", StringComparison.OrdinalIgnoreCase)) return "Sports";
+        if (value.Equals("Art & Culture", StringComparison.OrdinalIgnoreCase) ||
+            value.Equals("Art", StringComparison.OrdinalIgnoreCase)) return "Art";
+        if (value.Equals("Logic & Critical Thinking", StringComparison.OrdinalIgnoreCase) ||
+            value.Equals("Logic", StringComparison.OrdinalIgnoreCase)) return "Logic";
+        return value;
+    }
+
+    private static bool KnowledgeMatches(string questionKnowledge, string requestedKnowledge) =>
+        string.Equals(CanonicalKnowledge(questionKnowledge), CanonicalKnowledge(requestedKnowledge),
+            StringComparison.OrdinalIgnoreCase);
+
     public bool HasQuestions(string knowledge) => questions.Any(q =>
-        string.Equals(q.Knowledge, knowledge, StringComparison.OrdinalIgnoreCase));
+        KnowledgeMatches(q.Knowledge, knowledge));
 
     public Question Draw(string knowledge, int difficulty)
     {
-        List<Question> matches = questions.Where(q => string.Equals(q.Knowledge, knowledge,
-            StringComparison.OrdinalIgnoreCase) && q.Difficulty == difficulty).ToList();
+        List<Question> matches = questions.Where(q => KnowledgeMatches(q.Knowledge, knowledge)
+            && q.Difficulty == difficulty).ToList();
         if (matches.Count == 0)
-            matches = questions.Where(q => string.Equals(q.Knowledge, knowledge,
-                StringComparison.OrdinalIgnoreCase)).ToList();
+            matches = questions.Where(q => KnowledgeMatches(q.Knowledge, knowledge)).ToList();
         if (matches.Count == 0) return null;
         List<Question> unused = matches.Where(q => !recentlyUsed.Contains(q.Id)).ToList();
         if (unused.Count == 0) { foreach (Question q in matches) recentlyUsed.Remove(q.Id); unused = matches; }

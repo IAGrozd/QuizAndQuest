@@ -26,6 +26,15 @@ public class StageEnemySpawner : MonoBehaviour
     private readonly HashSet<GameObject> aliveEnemies =
         new HashSet<GameObject>();
 
+    // Preserve which scene spawn point produced each runtime enemy.
+    private readonly Dictionary<GameObject, Transform> enemySpawnPoints = new Dictionary<GameObject, Transform>();
+
+    public Transform GetSpawnPointForEnemy(GameObject enemy)
+    {
+        if (enemy == null) return null;
+        return enemySpawnPoints.TryGetValue(enemy, out Transform point) ? point : null;
+    }
+
     private int activeStageId = -1;
     private bool stageCleared;
 
@@ -140,6 +149,7 @@ public class StageEnemySpawner : MonoBehaviour
             identity.SetPrefabName(setup.EnemyPrefabs[i].name);
 
             aliveEnemies.Add(enemy);
+            enemySpawnPoints[enemy] = point;
         }
 
         Debug.Log($"Stage {stageId}: Spawned {count} enemies.");
@@ -151,6 +161,7 @@ public class StageEnemySpawner : MonoBehaviour
         if (enemy == null || !aliveEnemies.Remove(enemy))
             return;
 
+        enemySpawnPoints.Remove(enemy);
         Debug.Log($"Enemies remaining: {aliveEnemies.Count}");
 
         if (aliveEnemies.Count == 0 && !stageCleared)
@@ -169,6 +180,7 @@ public class StageEnemySpawner : MonoBehaviour
         }
 
         aliveEnemies.Clear();
+        enemySpawnPoints.Clear();
         activeStageId = -1;
         stageCleared = false;
     }

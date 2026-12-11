@@ -45,6 +45,9 @@ public class BattleCombatStats : MonoBehaviour
         CounterPercent = Mathf.Clamp(counter, 0, 100);
         CounterDamagePercent = Mathf.Max(0, counterDamage);
         DefenseReaction = defenseReaction;
+        // Dynamically spawned heroes/enemies receive feedback without prefab changes.
+        if (GetComponent<BattleCombatFeedback>() == null)
+            gameObject.AddComponent<BattleCombatFeedback>();
     }
 
     public void SetHeroDefense(int damageTakenPercent)
@@ -65,15 +68,52 @@ public class BattleCombatStats : MonoBehaviour
         EnrageDefenseReductionPercent = Mathf.Clamp(defenseReduction, 0, 100);
     }
 
-    public void TakeDamage(int amount)
+    // reduced=true only when a game mechanic mitigated an attack (e.g. Dodge defense).
+    public void TakeDamage(int amount, bool reduced = false)
     {
         var unit = GetComponent<BattleUnit>();
         if (unit == null || !unit.IsAlive || amount <= 0) return;
         bool wasEnraged = IsEnraged;
+        int previousHp = Hp;
         Hp = Mathf.Max(0, Hp - amount);
+        int actualDamage = previousHp - Hp;
+        var feedback = GetComponent<BattleCombatFeedback>();
+        if (feedback == null) feedback = gameObject.AddComponent<BattleCombatFeedback>();
+        feedback.ShowDamage(actualDamage, reduced);
         Debug.Log($"{name} took {amount} damage (HP {Hp}/{MaxHp})", this);
         if (Hp == 0) unit.SetAlive(false);
         else if (!wasEnraged && IsEnraged)
             Debug.Log($"{name} entered ENRAGED PHASE (+{EnrageDamageBonusPercent}% damage, -{EnrageDefenseReductionPercent}% defense).", this);
+    }
+
+    // Undead ritual: called synchronously from BattleUnit.OnDied before turn queue removal.
+    public bool Revive(int hpPercent)
+    {
+        BattleUnit unit = GetComponent<BattleUnit>();
+        if (unit == null || unit.IsAlive || Hp != 0) return false;
+        Hp = Mathf.Clamp(Mathf.RoundToInt(MaxHp * hpPercent / 100f), 1, MaxHp);
+        unit.SetAlive(true);
+        var feedback = GetComponent<BattleCombatFeedback>();
+        if (feedback == null) feedback = gameObject.AddComponent<BattleCombatFeedback>();
+        feedback.ShowHeal(Hp);
+        return true;
+    }
+
+    // Ready for upcoming healer abilities; returns actually restored HP.
+    public int Heal(int amount)
+    {
+        BattleUnit unit = GetComponent<BattleUnit>();
+        if (amount <= 0 || Hp <= 0 || (unit != null && !unit.IsAlive)) return 0;
+        int previousHp = Hp;
+        Hp = Mathf.Min(MaxHp, Hp + amount);
+        int restored = Hp - previousHp;
+        if (restored > 0)
+        {
+            var feedback = GetComponent<BattleCombatFeedback>();
+            if (feedback == null) feedback = gameObject.AddComponent<BattleCombatFeedback>();
+            feedback.ShowHeal(restored);
+            Debug.Log($"{name} healed {restored} HP (HP {Hp}/{MaxHp})", this);
+        }
+        return restored;
     }
 }

@@ -228,6 +228,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 36eead6eefdccf84396c32689b376e08, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 0ee17ad610e45e0da7a23a63ae8254d7, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 36eead6eefdccf84396c32689b376e08, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7363479242261063072, guid: 36eead6eefdccf84396c32689b376e08, type: 3}
       propertyPath: m_Layer
       value: 6

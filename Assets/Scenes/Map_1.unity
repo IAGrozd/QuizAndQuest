@@ -7089,37 +7089,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5345566395739117888, guid: a8709ae2ec0fed74e97b83dfcab1f2d5, type: 3}
   m_PrefabInstance: {fileID: 324499206}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &324638400
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 324638401}
-  m_Layer: 0
-  m_Name: HeroAttackTarget
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &324638401
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 324638400}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &325880180
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8835,6 +8804,8 @@ GameObject:
   - component: {fileID: 439936944}
   - component: {fileID: 439936946}
   - component: {fileID: 439936945}
+  - component: {fileID: 439936947}
+  - component: {fileID: 439936948}
   m_Layer: 0
   m_Name: CombatData
   m_TagString: Untagged
@@ -8871,6 +8842,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BattleQuestionBank
   questionXmlFiles:
   - {fileID: 4900000, guid: 807a47d95999a6243b3caa468ca3c8c4, type: 3}
+  - {fileID: 4900000, guid: 5f9b89422fe5c034eb777019dceaf1af, type: 3}
+  - {fileID: 4900000, guid: cfd8565a37e39df4cae13db3b07ae3c5, type: 3}
+  - {fileID: 4900000, guid: dcaf46a4b89ef0343bfa9515e4b5f132, type: 3}
+  - {fileID: 4900000, guid: 3a3cb7ae770d0b241bf2212e2bafa210, type: 3}
+  - {fileID: 4900000, guid: 37c19ae4aa903b24c827b1a685df9bb1, type: 3}
+  - {fileID: 4900000, guid: de7736f7cae04d84f8fb7b1edcbe5df7, type: 3}
+  - {fileID: 4900000, guid: 4452ef33d74425d469597ca9047fdf30, type: 3}
+  - {fileID: 4900000, guid: 03702906fefdc604fbf579296e81c3ca, type: 3}
+  - {fileID: 4900000, guid: 8adb0f0c672415745b6f491664a067e5, type: 3}
 --- !u!114 &439936946
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8883,9 +8863,40 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c0d6355e3cb9dd4aa4483ac22ff2c8e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BattleCombatCatalog
-  heroesXml: {fileID: 4900000, guid: e21925c0138068a45960097ce748f0fb, type: 3}
+  heroesXml: {fileID: 4900000, guid: 99627a0bae34bcc428e81acbd4e4d2a9, type: 3}
   englishEnemiesXml: {fileID: 4900000, guid: e167afb2d1895a64e91c4d9910291dd0, type: 3}
-  heroIdAliases: []
+  heroIdAliases:
+  - SelectionHeroId: Hero_Hero
+    XmlHeroId: Hero_Knight
+--- !u!114 &439936947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439936943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 674adbe0a9d9a4d499307fa51dcb5d8c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleManaManager
+  baseMaxMana: 100
+  startManaPercent: 100
+  sameKnowledgeBonusPercent: 20
+--- !u!114 &439936948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 439936943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3bf72dc34f071942a0231e69c29afac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleAbilityCatalog
+  abilitiesXml: {fileID: 4900000, guid: 1f87c5a284e536841ba38d4963708b65, type: 3}
+  heroesXml: {fileID: 4900000, guid: 99627a0bae34bcc428e81acbd4e4d2a9, type: 3}
 --- !u!1001 &441185721
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33855,37 +33866,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5345566395739117888, guid: a8709ae2ec0fed74e97b83dfcab1f2d5, type: 3}
   m_PrefabInstance: {fileID: 1584185478}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1587030269
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1587030270}
-  m_Layer: 0
-  m_Name: EnemyAttackTarget
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1587030270
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1587030269}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1587201061
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38582,7 +38562,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1827114050}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -45816,6 +45796,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2104302222}
   - component: {fileID: 2104302223}
+  - component: {fileID: 2104302224}
+  - component: {fileID: 2104302225}
   m_Layer: 0
   m_Name: BattleTurnSystem
   m_TagString: Untagged
@@ -45853,6 +45835,8 @@ MonoBehaviour:
   stageManager: {fileID: 1827114055}
   heroSpawner: {fileID: 8767801448046099870}
   enemySpawner: {fileID: 1370382877}
+  manaManager: {fileID: 439936947}
+  abilityCatalog: {fileID: 439936948}
   defaultHeroAttackPoint: {fileID: 1827114054}
   defaultEnemyAttackPoint: {fileID: 1827114054}
   heroAttackPoints:
@@ -45864,11 +45848,29 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  heroMeleeDistance: 6
+  tankMeleeDistance: 6
+  assassinMeleeDistance: 4
+  mageMeleeDistance: 1
+  healerMeleeDistance: 3
+  undeadMeleeDistance: 3
+  druidMeleeDistance: 3
+  rangedHeroAttackPoint: {fileID: 1827114054}
+  rangedHeroClasses:
+  - Mage
+  bruteAttackDistance: 4
+  berserkerAttackDistance: 4
+  banditAttackDistance: 4
+  tricksterAttackDistance: 4
+  sorcererAttackDistance: 4
+  shamanAttackDistance: 4
+  defaultEnemyClassAttackDistance: 4
   combatCatalog: {fileID: 439936946}
   questionBank: {fileID: 439936945}
   questionPanel: {fileID: 4546715562894393979}
   actionPanel: {fileID: 4546715562894393980}
   targetSelector: {fileID: 4546715562894393978}
+  enemyOutlineHighlighter: {fileID: 2104302224}
   reactionPanel: {fileID: 4546715562894393981}
   defenseReactionSeconds: 2.5
   questionDifficulty: 1
@@ -45876,6 +45878,42 @@ MonoBehaviour:
   previewTurnCount: 15
   refillAfterPlayed: 6
   logTurns: 1
+--- !u!114 &2104302224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2104302221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 608e96b6879f895479769857116de52a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleEnemyOutlineHighlighter
+  outlineMaterial: {fileID: 2100000, guid: 47f207dab73c42446a4afe4c58fd6c20, type: 2}
+  hoverRayDistance: 250
+  raycastLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &2104302225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2104302221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af0374e435adc08429c0870aa1b55383, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BattleEnemyHPTooltip
+  highlighter: {fileID: 0}
+  cursorOffset: {x: 22, y: -18}
+  panelSize: {x: 240, y: 78}
+  backgroundColor: {r: 0.055, g: 0.075, b: 0.09, a: 0.93}
+  healthColor: {r: 0.84, g: 0.2, b: 0.23, a: 1}
+  healthBackgroundColor: {r: 0.25, g: 0.12, b: 0.14, a: 1}
+  sortingOrder: 150
 --- !u!1001 &2105875507
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46769,62 +46807,10 @@ PrefabInstance:
       propertyPath: battleCamera
       value: 
       objectReference: {fileID: 854783751}
-    - target: {fileID: 1643256147323249400, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2141300015728301723, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2727207819465162371, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2727207819465162371, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2727207819465162371, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2727207819465162371, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2727207819465162371, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2727207819465162371, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655070688327116642, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655070688327116642, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655070688327116642, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655070688327116642, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655070688327116642, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5655070688327116642, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
+    - target: {fileID: 3671708328815391762, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
+      propertyPath: manaManager
+      value: 
+      objectReference: {fileID: 439936947}
     - target: {fileID: 8160851508333353660, guid: ead5c32a8f03fab4692e35d333962d92, type: 3}
       propertyPath: m_Name
       value: Canvas_BattleBanner
@@ -46934,6 +46920,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.y
       value: 90
       objectReference: {fileID: 0}
+    - target: {fileID: 3558053669616021569, guid: cae98f97d98bd6c4fba668079d8b6882, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3784648142827030028, guid: cae98f97d98bd6c4fba668079d8b6882, type: 3}
       propertyPath: m_LocalRotation.w
       value: 0.7071068
@@ -46994,6 +46984,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6742472871017950819, guid: cae98f97d98bd6c4fba668079d8b6882, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7336909748233872987, guid: cae98f97d98bd6c4fba668079d8b6882, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -47032,5 +47030,3 @@ SceneRoots:
   - {fileID: 1072300851}
   - {fileID: 4546715562894393977}
   - {fileID: 407161027}
-  - {fileID: 324638401}
-  - {fileID: 1587030270}

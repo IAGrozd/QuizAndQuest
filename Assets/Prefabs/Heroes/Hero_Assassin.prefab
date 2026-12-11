@@ -313,9 +313,21 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
+      propertyPath: m_Avatar
+      value: 
+      objectReference: {fileID: 9000000, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
+    - target: {fileID: 5866666021909216657, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: 3a916cf83d5a5224ab3d5f85974c8d06, type: 2}
+      objectReference: {fileID: 9100000, guid: 36d4a873a51a54df8359389f94759770, type: 2}
+    - target: {fileID: 5866666021909216657, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
+      propertyPath: m_AnimatePhysics
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5957896958111546431, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
       propertyPath: m_Layer
       value: 3
@@ -407,6 +419,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
       insertIndex: -1
       addedObject: {fileID: -8426645498600195073}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -9084678043945973965}
   m_SourcePrefab: {fileID: 100100000, guid: e4b49796a1f681140b5db8620ebeee9d, type: 3}
 --- !u!1 &3896187581623243013 stripped
 GameObject:
@@ -436,3 +451,30 @@ CapsuleCollider:
   m_Height: 1.16
   m_Direction: 1
   m_Center: {x: 0, y: 0.37, z: 0}
+--- !u!54 &-9084678043945973965
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3896187581623243013}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 0
+  m_ImplicitTensor: 0
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0

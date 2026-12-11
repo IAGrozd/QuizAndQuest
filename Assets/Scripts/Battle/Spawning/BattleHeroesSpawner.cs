@@ -71,6 +71,15 @@ public class BattleHeroesSpawner : MonoBehaviour
         hasSpawned = true;
     }
 
+    // Return the original spawn transform for a specific hero slot.
+    // Unlike the hero's current position, this stays fixed during attacks.
+    public Transform GetSpawnPointForHero(int slotIndex)
+    {
+        if (spawnPoints == null || slotIndex < 0 || slotIndex >= spawnPoints.Length)
+            return null;
+        return spawnPoints[slotIndex];
+    }
+
     public GameObject GetSpawnedHero(int slotIndex)
     {
         if (slotIndex < 0 || slotIndex >= spawnedHeroes.Length)
