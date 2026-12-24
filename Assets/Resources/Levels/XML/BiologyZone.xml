@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="BiologyZone" MapId="6">
+  <!-- Main 26 -->
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Bandit_Mutant" /></Stage>
+  </Level>
+  <!-- Main 27 -->
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Bandit_Mutant" /><Enemy Id="Bandit_Mutant" /></Stage>
+    <Stage Id="2"><Enemy Id="Shaman_MushroomHealer" /></Stage>
+  </Level>
+  <!-- Main 28 -->
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Bandit_Mutant" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_Werewolf" /><Enemy Id="Shaman_MushroomHealer" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Mutant" /><Enemy Id="Berserker_Werewolf" /><Enemy Id="Bandit_Mutant" /></Stage>
+  </Level>
+  <!-- Main 29 -->
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Berserker_Werewolf" /><Enemy Id="Bandit_Mutant" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Mutant" /><Enemy Id="Bandit_Mutant" /></Stage>
+    <Stage Id="3"><Enemy Id="Berserker_Werewolf" /><Enemy Id="Shaman_MushroomHealer" /></Stage>
+    <Stage Id="4"><Enemy Id="Shaman_MushroomHealer" /><Enemy Id="Bandit_Mutant" /><Enemy Id="Berserker_Werewolf" /><Enemy Id="Berserker_Werewolf" /></Stage>
+  </Level>
+  <!-- Main 30 -->
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Bandit_Mutant" /><Enemy Id="Shaman_MushroomHealer" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_Werewolf" /><Enemy Id="Berserker_Werewolf" /></Stage>
+    <Stage Id="3"><Enemy Id="Shaman_MushroomHealer" /><Enemy Id="Berserker_Werewolf" /><Enemy Id="Bandit_Mutant" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_Mutant" /><Enemy Id="Berserker_Werewolf" /><Enemy Id="Bandit_Mutant" /><Enemy Id="Shaman_MushroomHealer" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_MutationKing" /></Stage>
+  </Level>
+  <!-- Bonus 1 -->
+  <Level Id="6">
+    <Stage Id="1"><Enemy Id="Berserker_Werewolf" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_Werewolf" /><Enemy Id="Shaman_MushroomHealer" /></Stage>
+  </Level>
+  <!-- Bonus 2 -->
+  <Level Id="7">
+    <Stage Id="1"><Enemy Id="Shaman_MushroomHealer" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Mutant" /><Enemy Id="Berserker_Werewolf" /></Stage>
+    <Stage Id="3"><Enemy Id="Berserker_Werewolf" /><Enemy Id="Berserker_Werewolf" /><Enemy Id="Shaman_MushroomHealer" /></Stage>
+  </Level>
+</Zone>

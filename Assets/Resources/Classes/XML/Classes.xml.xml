@@ -3,7 +3,7 @@
          xsi:noNamespaceSchemaLocation="../../Classes/XSD/Classes.xsd.xml">
 
   <Class Id="Hero">
-    <Name>Герой</Name>
+    <Name>Knight</Name>
     <NormalAttack ManaCost="0"
                   TargetsMultiple="false"
                   AppliesDamageOverTime="false"
@@ -17,7 +17,7 @@
   </Class>
 
   <Class Id="Tank">
-    <Name>Танк</Name>
+    <Name>Tank</Name>
     <NormalAttack ManaCost="0"
                   TargetsMultiple="false"
                   AppliesDamageOverTime="false"
@@ -31,7 +31,7 @@
   </Class>
 
   <Class Id="Assassin">
-    <Name>Асасин</Name>
+    <Name>Assassin</Name>
     <NormalAttack ManaCost="0"
                   TargetsMultiple="false"
                   AppliesDamageOverTime="false"
@@ -45,7 +45,7 @@
   </Class>
 
   <Class Id="Mage">
-    <Name>Магьосник</Name>
+    <Name>Mage</Name>
     <NormalAttack ManaCost="0"
                   TargetsMultiple="true"
                   AppliesDamageOverTime="false"
@@ -59,7 +59,7 @@
   </Class>
 
   <Class Id="Healer">
-    <Name>Лечител</Name>
+    <Name>Healer</Name>
     <NormalAttack ManaCost="0"
                   TargetsMultiple="false"
                   AppliesDamageOverTime="false"
@@ -73,7 +73,7 @@
   </Class>
 
   <Class Id="Undead">
-    <Name>Немъртъв</Name>
+    <Name>Undead</Name>
     <NormalAttack ManaCost="0"
                   TargetsMultiple="false"
                   AppliesDamageOverTime="true"
@@ -87,7 +87,7 @@
   </Class>
 
   <Class Id="Druid">
-    <Name>Друид</Name>
+    <Name>Druid</Name>
     <NormalAttack ManaCost="0"
                   TargetsMultiple="false"
                   AppliesDamageOverTime="false"

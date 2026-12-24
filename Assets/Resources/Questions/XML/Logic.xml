@@ -1,753 +1,1128 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Logic">
-  <Question Id="LOGIC_SC4_D1_01" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кое число следва в редицата: 2, 4, 6, 8, ___?</Prompt>
+  <Question Id="LOG_SC4_D1_001" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>If every robin is a bird, what group must every robin belong to?</Prompt>
+    <Explanation>Every member of the robin group belongs to the bird group.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">9</Option>
-      <Option Id="O2" IsCorrect="true">10</Option>
-      <Option Id="O3" IsCorrect="false">11</Option>
-      <Option Id="O4" IsCorrect="false">12</Option>
+      <Option Id="O1" IsCorrect="false">Fish</Option>
+      <Option Id="O2" IsCorrect="true">Birds</Option>
+      <Option Id="O3" IsCorrect="false">Rectangles</Option>
+      <Option Id="O4" IsCorrect="false">Trees</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D1_02" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Ако всички котки са животни и Томи е котка, какво следва логически?</Prompt>
+  <Question Id="LOG_SC4_D1_002" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>If every square is a rectangle, what group must every square belong to?</Prompt>
+    <Explanation>Four right angles make every square a rectangle.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Томи е куче</Option>
-      <Option Id="O2" IsCorrect="true">Томи е животно</Option>
-      <Option Id="O3" IsCorrect="false">Всички животни са котки</Option>
-      <Option Id="O4" IsCorrect="false">Томи не е животно</Option>
+      <Option Id="O1" IsCorrect="false">Trees</Option>
+      <Option Id="O2" IsCorrect="true">Rectangles</Option>
+      <Option Id="O3" IsCorrect="false">Birds</Option>
+      <Option Id="O4" IsCorrect="false">Instruments</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D1_03" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кое от следните не принадлежи към групата: ябълка, банан, морков, круша?</Prompt>
+  <Question Id="LOG_SC4_D1_003" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>If every oak is a tree, what group must every oak belong to?</Prompt>
+    <Explanation>Oaks are a subset of trees.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Ябълка</Option>
-      <Option Id="O2" IsCorrect="true">Морков</Option>
-      <Option Id="O3" IsCorrect="false">Банан</Option>
-      <Option Id="O4" IsCorrect="false">Круша</Option>
+      <Option Id="O1" IsCorrect="false">Fish</Option>
+      <Option Id="O2" IsCorrect="false">Rectangles</Option>
+      <Option Id="O3" IsCorrect="true">Trees</Option>
+      <Option Id="O4" IsCorrect="false">Instruments</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D1_04" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Ако днес е сряда, какъв ден ще бъде след 3 дни?</Prompt>
+  <Question Id="LOG_SC4_D1_004" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>If every salmon is a fish, what group must every salmon belong to?</Prompt>
+    <Explanation>The premise places every salmon in the fish group.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Петък</Option>
-      <Option Id="O2" IsCorrect="true">Събота</Option>
-      <Option Id="O3" IsCorrect="false">Неделя</Option>
-      <Option Id="O4" IsCorrect="false">Понеделник</Option>
+      <Option Id="O1" IsCorrect="true">Fish</Option>
+      <Option Id="O2" IsCorrect="false">Rectangles</Option>
+      <Option Id="O3" IsCorrect="false">Trees</Option>
+      <Option Id="O4" IsCorrect="false">Birds</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D1_05" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кое е по-тежко: 1 килограм желязо или 1 килограм памук?</Prompt>
+  <Question Id="LOG_SC4_D1_005" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>If every violin is a musical instrument, what group must every violin belong to?</Prompt>
+    <Explanation>Violins form a subset of instruments.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Желязото</Option>
-      <Option Id="O2" IsCorrect="true">Тежат еднакво</Option>
-      <Option Id="O3" IsCorrect="false">Памукът</Option>
-      <Option Id="O4" IsCorrect="false">Зависи от формата</Option>
+      <Option Id="O1" IsCorrect="false">Birds</Option>
+      <Option Id="O2" IsCorrect="false">Rectangles</Option>
+      <Option Id="O3" IsCorrect="false">Trees</Option>
+      <Option Id="O4" IsCorrect="true">Instruments</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D2_06" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кое число следва в редицата: 1, 1, 2, 3, 5, 8, ___?</Prompt>
+  <Question Id="LOG_SC4_D1_006" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which term describes a conclusion that must follow from its premises?</Prompt>
+    <Explanation>A deductive conclusion must follow from its premises.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">11</Option>
-      <Option Id="O2" IsCorrect="true">13</Option>
-      <Option Id="O3" IsCorrect="false">15</Option>
-      <Option Id="O4" IsCorrect="false">10</Option>
+      <Option Id="O1" IsCorrect="false">Induction</Option>
+      <Option Id="O2" IsCorrect="true">Deduction</Option>
+      <Option Id="O3" IsCorrect="false">Circular reasoning</Option>
+      <Option Id="O4" IsCorrect="false">Ad hominem</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D2_07" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Иван е по-висок от Петър, а Петър е по-висок от Георги. Кой е най-нисък?</Prompt>
+  <Question Id="LOG_SC4_D1_007" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which term describes reasoning from observations toward a general rule?</Prompt>
+    <Explanation>Induction generalises from observed cases.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Иван</Option>
-      <Option Id="O2" IsCorrect="true">Георги</Option>
-      <Option Id="O3" IsCorrect="false">Петър</Option>
-      <Option Id="O4" IsCorrect="false">Не може да се определи</Option>
+      <Option Id="O1" IsCorrect="false">False cause</Option>
+      <Option Id="O2" IsCorrect="true">Induction</Option>
+      <Option Id="O3" IsCorrect="false">Deduction</Option>
+      <Option Id="O4" IsCorrect="false">Ad hominem</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D2_08" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>В състезание изпреварваш втория. На кое място си сега?</Prompt>
+  <Question Id="LOG_SC4_D1_008" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which term describes assuming the conclusion you are trying to prove?</Prompt>
+    <Explanation>Circular reasoning uses its conclusion as support.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Първо</Option>
-      <Option Id="O2" IsCorrect="true">Второ</Option>
-      <Option Id="O3" IsCorrect="false">Трето</Option>
-      <Option Id="O4" IsCorrect="false">Четвърто</Option>
+      <Option Id="O1" IsCorrect="true">Circular reasoning</Option>
+      <Option Id="O2" IsCorrect="false">False cause</Option>
+      <Option Id="O3" IsCorrect="false">Induction</Option>
+      <Option Id="O4" IsCorrect="false">Ad hominem</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D2_09" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кое число липсва: 3, 6, 12, 24, ___?</Prompt>
+  <Question Id="LOG_SC4_D1_009" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which term describes confusing correlation with a causal link?</Prompt>
+    <Explanation>Two things can vary together because of a third factor.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">36</Option>
-      <Option Id="O2" IsCorrect="true">48</Option>
-      <Option Id="O3" IsCorrect="false">30</Option>
-      <Option Id="O4" IsCorrect="false">42</Option>
+      <Option Id="O1" IsCorrect="false">Circular reasoning</Option>
+      <Option Id="O2" IsCorrect="true">False cause</Option>
+      <Option Id="O3" IsCorrect="false">Ad hominem</Option>
+      <Option Id="O4" IsCorrect="false">Induction</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D2_10" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Бащата на Мария има 5 дъщери: Лала, Леле, Лили, Лоло и ___?</Prompt>
+  <Question Id="LOG_SC4_D1_010" Knowledge="Logic" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which term describes attacking a person instead of their argument?</Prompt>
+    <Explanation>An attack on the speaker leaves the argument unanswered.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Лулу</Option>
-      <Option Id="O2" IsCorrect="true">Мария</Option>
-      <Option Id="O3" IsCorrect="false">Лилиана</Option>
-      <Option Id="O4" IsCorrect="false">Елена</Option>
+      <Option Id="O1" IsCorrect="false">Deduction</Option>
+      <Option Id="O2" IsCorrect="false">Induction</Option>
+      <Option Id="O3" IsCorrect="false">Circular reasoning</Option>
+      <Option Id="O4" IsCorrect="true">Ad hominem</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D3_11" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Ако твърдението 'Ако вали, улицата е мокра' е вярно, кое от следните е логически еквивалентно (контрапозиция)?</Prompt>
+  <Question Id="LOG_SC4_D2_011" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which fallacy presents only two options when more exist?</Prompt>
+    <Explanation>A false dilemma hides other choices.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Ако улицата е мокра, вали</Option>
-      <Option Id="O2" IsCorrect="true">Ако улицата не е мокра, не вали</Option>
-      <Option Id="O3" IsCorrect="false">Ако не вали, улицата не е мокра</Option>
-      <Option Id="O4" IsCorrect="false">Улицата винаги е суха</Option>
+      <Option Id="O1" IsCorrect="false">Slippery slope</Option>
+      <Option Id="O2" IsCorrect="false">Straw man</Option>
+      <Option Id="O3" IsCorrect="true">False dilemma</Option>
+      <Option Id="O4" IsCorrect="false">Bandwagon</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_SC4_D3_12" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кое число следва: 1, 4, 9, 16, 25, ___?</Prompt>
+  <Question Id="LOG_SC4_D2_012" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which fallacy distorts an opponent's argument to make it easier to attack?</Prompt>
+    <Explanation>A straw man replaces the claim with a distorted version.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">False dilemma</Option>
+      <Option Id="O2" IsCorrect="true">Straw man</Option>
+      <Option Id="O3" IsCorrect="false">Bandwagon</Option>
+      <Option Id="O4" IsCorrect="false">Hasty generalization</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_013" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which fallacy assumes one small step must cause an extreme outcome?</Prompt>
+    <Explanation>The supposed chain of consequences lacks support.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Bandwagon</Option>
+      <Option Id="O2" IsCorrect="false">Hasty generalization</Option>
+      <Option Id="O3" IsCorrect="true">Slippery slope</Option>
+      <Option Id="O4" IsCorrect="false">False dilemma</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_014" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which fallacy treats popularity as proof of truth?</Prompt>
+    <Explanation>Popularity alone cannot establish truth.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Bandwagon</Option>
+      <Option Id="O2" IsCorrect="false">Hasty generalization</Option>
+      <Option Id="O3" IsCorrect="false">False dilemma</Option>
+      <Option Id="O4" IsCorrect="false">Slippery slope</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_015" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which fallacy makes a broad claim from too few examples?</Prompt>
+    <Explanation>A small sample may poorly represent the whole group.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Hasty generalization</Option>
+      <Option Id="O2" IsCorrect="false">Straw man</Option>
+      <Option Id="O3" IsCorrect="false">Bandwagon</Option>
+      <Option Id="O4" IsCorrect="false">False dilemma</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_016" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the logical opposite of 'all'?</Prompt>
+    <Explanation>One exception disproves all.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">At least one</Option>
+      <Option Id="O2" IsCorrect="false">At least once</Option>
+      <Option Id="O3" IsCorrect="true">Not all</Option>
+      <Option Id="O4" IsCorrect="false">Sometimes not</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_017" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the logical opposite of 'none'?</Prompt>
+    <Explanation>One example disproves none.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Sometimes not</Option>
+      <Option Id="O2" IsCorrect="false">At least once</Option>
+      <Option Id="O3" IsCorrect="false">At least one not</Option>
+      <Option Id="O4" IsCorrect="true">At least one</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_018" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the logical opposite of 'always'?</Prompt>
+    <Explanation>A single exception disproves always.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Not all</Option>
+      <Option Id="O2" IsCorrect="false">At least one</Option>
+      <Option Id="O3" IsCorrect="false">At least one not</Option>
+      <Option Id="O4" IsCorrect="true">Sometimes not</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_019" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the logical opposite of 'never'?</Prompt>
+    <Explanation>One occurrence disproves never.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">At least one not</Option>
+      <Option Id="O2" IsCorrect="false">At least one</Option>
+      <Option Id="O3" IsCorrect="true">At least once</Option>
+      <Option Id="O4" IsCorrect="false">Sometimes not</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D2_020" Knowledge="Logic" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the logical opposite of 'both'?</Prompt>
+    <Explanation>If either condition fails, both cannot hold together.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Sometimes not</Option>
+      <Option Id="O2" IsCorrect="false">At least one</Option>
+      <Option Id="O3" IsCorrect="true">At least one not</Option>
+      <Option Id="O4" IsCorrect="false">At least once</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_021" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>If a statement is true and its negation is false, which principle is illustrated?</Prompt>
+    <Explanation>A claim and its negation cannot both hold in classical logic.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Counterexample</Option>
+      <Option Id="O2" IsCorrect="false">Conclusion</Option>
+      <Option Id="O3" IsCorrect="false">Axiom</Option>
+      <Option Id="O4" IsCorrect="true">Non-contradiction</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_022" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a proposed explanation that can be tested called?</Prompt>
+    <Explanation>A hypothesis makes a testable proposal.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Counterexample</Option>
+      <Option Id="O2" IsCorrect="true">Hypothesis</Option>
+      <Option Id="O3" IsCorrect="false">Axiom</Option>
+      <Option Id="O4" IsCorrect="false">Non-contradiction</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_023" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is an example that disproves a universal claim called?</Prompt>
+    <Explanation>One exception defeats a universal statement.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Hypothesis</Option>
+      <Option Id="O2" IsCorrect="false">Conclusion</Option>
+      <Option Id="O3" IsCorrect="true">Counterexample</Option>
+      <Option Id="O4" IsCorrect="false">Non-contradiction</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_024" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a statement accepted as a starting point in a formal system called?</Prompt>
+    <Explanation>An axiom serves as a starting assumption.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Counterexample</Option>
+      <Option Id="O2" IsCorrect="true">Axiom</Option>
+      <Option Id="O3" IsCorrect="false">Hypothesis</Option>
+      <Option Id="O4" IsCorrect="false">Conclusion</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_025" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is an argument's final supported claim called?</Prompt>
+    <Explanation>The premises support the conclusion.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Conclusion</Option>
+      <Option Id="O2" IsCorrect="false">Counterexample</Option>
+      <Option Id="O3" IsCorrect="false">Axiom</Option>
+      <Option Id="O4" IsCorrect="false">Hypothesis</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_026" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What kind of diagram uses overlapping circles to represent sets?</Prompt>
+    <Explanation>Overlaps show shared membership.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Logic grid</Option>
+      <Option Id="O2" IsCorrect="false">Flowchart</Option>
+      <Option Id="O3" IsCorrect="false">Truth table</Option>
+      <Option Id="O4" IsCorrect="true">Venn diagram</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_027" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What diagram uses arrows and boxes to show a process?</Prompt>
+    <Explanation>Arrows show the order of steps.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Decision tree</Option>
+      <Option Id="O2" IsCorrect="false">Truth table</Option>
+      <Option Id="O3" IsCorrect="true">Flowchart</Option>
+      <Option Id="O4" IsCorrect="false">Venn diagram</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_028" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What chart shows branches of possible choices?</Prompt>
+    <Explanation>Each branch represents a different choice.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Logic grid</Option>
+      <Option Id="O2" IsCorrect="false">Venn diagram</Option>
+      <Option Id="O3" IsCorrect="true">Decision tree</Option>
+      <Option Id="O4" IsCorrect="false">Flowchart</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_029" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What grid helps eliminate possibilities in a logic puzzle?</Prompt>
+    <Explanation>Crossing out impossible pairs narrows the matches.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Truth table</Option>
+      <Option Id="O2" IsCorrect="true">Logic grid</Option>
+      <Option Id="O3" IsCorrect="false">Flowchart</Option>
+      <Option Id="O4" IsCorrect="false">Decision tree</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D3_030" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What table lists truth values of logical expressions?</Prompt>
+    <Explanation>Each row covers one assignment of truth values.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Truth table</Option>
+      <Option Id="O2" IsCorrect="false">Venn diagram</Option>
+      <Option Id="O3" IsCorrect="false">Decision tree</Option>
+      <Option Id="O4" IsCorrect="false">Logic grid</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D4_031" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>In logic, which operator means 'both conditions are true'?</Prompt>
+    <Explanation>AND requires two true inputs.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">XOR</Option>
+      <Option Id="O2" IsCorrect="false">NOT</Option>
+      <Option Id="O3" IsCorrect="true">AND</Option>
+      <Option Id="O4" IsCorrect="false">OR</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D4_032" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which operator means 'at least one condition is true'?</Prompt>
+    <Explanation>OR allows either or both to be true.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Implication</Option>
+      <Option Id="O2" IsCorrect="false">XOR</Option>
+      <Option Id="O3" IsCorrect="false">NOT</Option>
+      <Option Id="O4" IsCorrect="true">OR</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D4_033" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which operator reverses a truth value?</Prompt>
+    <Explanation>NOT swaps true and false.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">OR</Option>
+      <Option Id="O2" IsCorrect="false">XOR</Option>
+      <Option Id="O3" IsCorrect="false">Implication</Option>
+      <Option Id="O4" IsCorrect="true">NOT</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D4_034" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which operator is true when exactly one of two conditions is true?</Prompt>
+    <Explanation>XOR excludes the case where both are true.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">XOR</Option>
+      <Option Id="O2" IsCorrect="false">AND</Option>
+      <Option Id="O3" IsCorrect="false">Implication</Option>
+      <Option Id="O4" IsCorrect="false">NOT</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D4_035" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which conditional operator is often written 'if ... then'?</Prompt>
+    <Explanation>If P then Q fails only when P is true and Q is false.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">NOT</Option>
+      <Option Id="O2" IsCorrect="false">OR</Option>
+      <Option Id="O3" IsCorrect="true">Implication</Option>
+      <Option Id="O4" IsCorrect="false">AND</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D4_036" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which number is next: 1, 4, 9, 16, ...?</Prompt>
+    <Explanation>These are consecutive squares, so use 5 × 5.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">30</Option>
-      <Option Id="O2" IsCorrect="true">36</Option>
-      <Option Id="O3" IsCorrect="false">32</Option>
-      <Option Id="O4" IsCorrect="false">49</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D3_13" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>В кутия има 5 червени и 5 сини чорапа. Колко най-малко чорапа трябва да извадиш на тъмно, за да си сигурен, че имаш чифт от един цвят?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">2</Option>
-      <Option Id="O2" IsCorrect="true">3</Option>
-      <Option Id="O3" IsCorrect="false">5</Option>
-      <Option Id="O4" IsCorrect="false">6</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D3_14" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Ако 5 машини правят 5 детайла за 5 минути, за колко минути 100 машини ще направят 100 детайла?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">100 минути</Option>
-      <Option Id="O2" IsCorrect="true">5 минути</Option>
-      <Option Id="O3" IsCorrect="false">20 минути</Option>
-      <Option Id="O4" IsCorrect="false">1 минута</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D3_15" Knowledge="Logic" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Коя е следващата буква в поредицата: П, В, С, Ч, П, С, ___?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">П</Option>
-      <Option Id="O2" IsCorrect="true">Н (Неделя)</Option>
-      <Option Id="O3" IsCorrect="false">В</Option>
-      <Option Id="O4" IsCorrect="false">Ч</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D4_16" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>В логиката на съжденията кога импликацията (P → Q) е НЕВЯРНА?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">Когато P е невярно, а Q е вярно</Option>
-      <Option Id="O2" IsCorrect="true">Когато P е вярно, а Q е невярно</Option>
-      <Option Id="O3" IsCorrect="false">Когато и двете са неверни</Option>
-      <Option Id="O4" IsCorrect="false">Когато и двете са верни</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D4_17" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Според законите на Де Морган, на какво е равно отрицанието ¬(A ∧ B)?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">¬A ∧ ¬B</Option>
-      <Option Id="O2" IsCorrect="true">¬A ∨ ¬B</Option>
-      <Option Id="O3" IsCorrect="false">A ∨ B</Option>
-      <Option Id="O4" IsCorrect="false">A ∧ ¬B</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D4_18" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Трима души казват: А: 'Б лъже', Б: 'В лъже', В: 'А и Б лъжат'. Кой казва истината?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">А</Option>
-      <Option Id="O2" IsCorrect="true">Б</Option>
-      <Option Id="O3" IsCorrect="false">В</Option>
-      <Option Id="O4" IsCorrect="false">Никой</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D4_19" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Охлюв се катери по 10-метров стълб. Денем се качва с 3 м, а нощем се свлича с 2 м. На кой ден ще стигне върха?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">На 10-ия ден</Option>
-      <Option Id="O2" IsCorrect="true">На 8-ия ден</Option>
-      <Option Id="O3" IsCorrect="false">На 7-ия ден</Option>
-      <Option Id="O4" IsCorrect="false">На 9-ия ден</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D4_20" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кое число липсва: 2, 6, 12, 20, 30, ___?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">40</Option>
-      <Option Id="O2" IsCorrect="true">42</Option>
-      <Option Id="O3" IsCorrect="false">36</Option>
-      <Option Id="O4" IsCorrect="false">44</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D5_21" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Как се нарича логическата грешка, при която от (P → Q) и Q се заключава P?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">Modus Ponens</Option>
-      <Option Id="O2" IsCorrect="true">Утвърждаване на консеквента</Option>
-      <Option Id="O3" IsCorrect="false">Modus Tollens</Option>
-      <Option Id="O4" IsCorrect="false">Закон за изключеното трето</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D5_22" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Ако нито един A не е B, и всички C са A, какво следва задължително?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">Всички B са C</Option>
-      <Option Id="O2" IsCorrect="true">Нито един C не е B</Option>
-      <Option Id="O3" IsCorrect="false">Някои C са B</Option>
-      <Option Id="O4" IsCorrect="false">Всички A са C</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D5_23" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Имате 9 еднакви на вид монети, една от които е по-лека. Колко най-малко претегляния с везна с две блюда са нужни, за да я откриете със сигурност?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">3</Option>
-      <Option Id="O2" IsCorrect="true">2</Option>
-      <Option Id="O3" IsCorrect="false">4</Option>
-      <Option Id="O4" IsCorrect="false">1</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D5_24" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>В логиката какво представлява тавтологията?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">Формула, която е винаги невярна</Option>
-      <Option Id="O2" IsCorrect="true">Формула, която е вярна при всички възможни стойности на променливите</Option>
-      <Option Id="O3" IsCorrect="false">Противоречив извод</Option>
-      <Option Id="O4" IsCorrect="false">Кръгово определение</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_SC4_D5_25" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко най-малко разреза са нужни, за да разделите куб 3×3×3 на 27 единични кубчета 1×1×1 (ако пренареждате парчетата)?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">9</Option>
-      <Option Id="O2" IsCorrect="true">6</Option>
-      <Option Id="O3" IsCorrect="false">12</Option>
-      <Option Id="O4" IsCorrect="false">8</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D1_01" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички числа, които продължават правилно модела на нарастване: 10, 20, 30, ...</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">40</Option>
-      <Option Id="O2" IsCorrect="true">50</Option>
+      <Option Id="O2" IsCorrect="false">48</Option>
       <Option Id="O3" IsCorrect="false">35</Option>
-      <Option Id="O4" IsCorrect="true">60</Option>
+      <Option Id="O4" IsCorrect="true">25</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D1_02" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички верни логически изводи от: 'Всички птици имат пера. Орелът е птица.'</Prompt>
+  <Question Id="LOG_SC4_D4_037" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which number is next: 2, 6, 12, 20, ...?</Prompt>
+    <Explanation>Multiply consecutive integers, ending with 5 × 6.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Орелът има пера</Option>
-      <Option Id="O2" IsCorrect="false">Всичко с пера е орел</Option>
-      <Option Id="O3" IsCorrect="true">Ако нещо няма пера, то не е орел</Option>
-      <Option Id="O4" IsCorrect="true">Орелът е птица</Option>
+      <Option Id="O1" IsCorrect="false">8</Option>
+      <Option Id="O2" IsCorrect="true">30</Option>
+      <Option Id="O3" IsCorrect="false">48</Option>
+      <Option Id="O4" IsCorrect="false">35</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D1_03" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички двойки антоними (противоположни понятия).</Prompt>
+  <Question Id="LOG_SC4_D4_038" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which number is next: 3, 6, 12, 24, ...?</Prompt>
+    <Explanation>Double 24.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Ден — Нощ</Option>
-      <Option Id="O2" IsCorrect="true">Горе — Долу</Option>
-      <Option Id="O3" IsCorrect="false">Висок — Дълъг</Option>
-      <Option Id="O4" IsCorrect="true">Истина — Лъжа</Option>
+      <Option Id="O1" IsCorrect="true">48</Option>
+      <Option Id="O2" IsCorrect="false">25</Option>
+      <Option Id="O3" IsCorrect="false">8</Option>
+      <Option Id="O4" IsCorrect="false">35</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D1_04" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички предмети, които служат за измерване на време.</Prompt>
+  <Question Id="LOG_SC4_D4_039" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which number is next: 1, 1, 2, 3, 5, ...?</Prompt>
+    <Explanation>Add the previous two terms, 3 + 5.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Часовник</Option>
-      <Option Id="O2" IsCorrect="true">Пясъчен часовник</Option>
-      <Option Id="O3" IsCorrect="true">Хронометър</Option>
-      <Option Id="O4" IsCorrect="false">Термометър</Option>
+      <Option Id="O1" IsCorrect="false">25</Option>
+      <Option Id="O2" IsCorrect="false">48</Option>
+      <Option Id="O3" IsCorrect="true">8</Option>
+      <Option Id="O4" IsCorrect="false">30</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D1_05" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички четни числа между 1 и 9.</Prompt>
+  <Question Id="LOG_SC4_D4_040" Knowledge="Logic" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which number is next: 7, 14, 21, 28, ...?</Prompt>
+    <Explanation>Add seven to 28.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">2</Option>
-      <Option Id="O2" IsCorrect="true">4</Option>
-      <Option Id="O3" IsCorrect="true">6</Option>
-      <Option Id="O4" IsCorrect="false">7</Option>
+      <Option Id="O1" IsCorrect="false">30</Option>
+      <Option Id="O2" IsCorrect="false">25</Option>
+      <Option Id="O3" IsCorrect="false">48</Option>
+      <Option Id="O4" IsCorrect="true">35</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D2_06" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички членове на редицата на Фибоначи.</Prompt>
+  <Question Id="LOG_SC4_D5_041" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the odd one out: triangle, square, circle, pentagon?</Prompt>
+    <Explanation>A circle has no straight sides.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">1</Option>
-      <Option Id="O2" IsCorrect="true">2</Option>
-      <Option Id="O3" IsCorrect="true">3</Option>
-      <Option Id="O4" IsCorrect="false">4</Option>
+      <Option Id="O1" IsCorrect="true">Circle</Option>
+      <Option Id="O2" IsCorrect="false">June</Option>
+      <Option Id="O3" IsCorrect="false">Plastic</Option>
+      <Option Id="O4" IsCorrect="false">Carrot</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D2_07" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички валидни силогизми.</Prompt>
+  <Question Id="LOG_SC4_D5_042" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the odd one out: apple, pear, plum, carrot?</Prompt>
+    <Explanation>A carrot is a root vegetable.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Всички A са B. Всички B са C. =&gt; Всички A са C.</Option>
-      <Option Id="O2" IsCorrect="true">Нито един A не е B. X е A. =&gt; X не е B.</Option>
-      <Option Id="O3" IsCorrect="false">Някои A са B. Някои B са C. =&gt; Всички A са C.</Option>
-      <Option Id="O4" IsCorrect="true">Всички риби плуват. Пъстървата е риба. =&gt; Пъстървата плува.</Option>
+      <Option Id="O1" IsCorrect="false">Circle</Option>
+      <Option Id="O2" IsCorrect="false">Trumpet</Option>
+      <Option Id="O3" IsCorrect="false">June</Option>
+      <Option Id="O4" IsCorrect="true">Carrot</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D2_08" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички числа, които се делят едновременно на 2 и на 3.</Prompt>
+  <Question Id="LOG_SC4_D5_043" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the odd one out: copper, iron, gold, plastic?</Prompt>
+    <Explanation>The others are metals.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">June</Option>
+      <Option Id="O2" IsCorrect="false">Carrot</Option>
+      <Option Id="O3" IsCorrect="true">Plastic</Option>
+      <Option Id="O4" IsCorrect="false">Circle</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D5_044" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the odd one out: violin, cello, viola, trumpet?</Prompt>
+    <Explanation>The trumpet is brass while the others have strings.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Carrot</Option>
+      <Option Id="O2" IsCorrect="false">June</Option>
+      <Option Id="O3" IsCorrect="true">Trumpet</Option>
+      <Option Id="O4" IsCorrect="false">Circle</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D5_045" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the odd one out: January, March, May, June?</Prompt>
+    <Explanation>June has 30 days while the others have 31.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Plastic</Option>
+      <Option Id="O2" IsCorrect="false">Trumpet</Option>
+      <Option Id="O3" IsCorrect="true">June</Option>
+      <Option Id="O4" IsCorrect="false">Carrot</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D5_046" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the next letter in the series A, C, E, G, ...?</Prompt>
+    <Explanation>Skip one letter after G.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">P</Option>
+      <Option Id="O2" IsCorrect="false">M</Option>
+      <Option Id="O3" IsCorrect="false">O</Option>
+      <Option Id="O4" IsCorrect="true">I</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D5_047" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the next letter in the series Z, X, V, T, ...?</Prompt>
+    <Explanation>Move backwards two letters from T.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">P</Option>
+      <Option Id="O2" IsCorrect="false">M</Option>
+      <Option Id="O3" IsCorrect="true">R</Option>
+      <Option Id="O4" IsCorrect="false">O</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D5_048" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the next letter in the series B, D, G, K, ...?</Prompt>
+    <Explanation>The jumps grow from 2 to 3 to 4, then 5.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">O</Option>
+      <Option Id="O2" IsCorrect="false">M</Option>
+      <Option Id="O3" IsCorrect="true">P</Option>
+      <Option Id="O4" IsCorrect="false">R</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D5_049" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the next letter in the series A, B, C, E, H, ...?</Prompt>
+    <Explanation>Add letter positions 5 and 8 to get 13.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">P</Option>
+      <Option Id="O2" IsCorrect="false">R</Option>
+      <Option Id="O3" IsCorrect="true">M</Option>
+      <Option Id="O4" IsCorrect="false">O</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_SC4_D5_050" Knowledge="Logic" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the next letter in the series C, F, I, L, ...?</Prompt>
+    <Explanation>Advance three letters from L.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">I</Option>
+      <Option Id="O2" IsCorrect="true">O</Option>
+      <Option Id="O3" IsCorrect="false">P</Option>
+      <Option Id="O4" IsCorrect="false">M</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D1_001" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all recognized logical fallacies.</Prompt>
+    <Explanation>Fallacies are errors in the way a claim is supported.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Straw man</Option>
+      <Option Id="O2" IsCorrect="false">Formal deduction</Option>
+      <Option Id="O3" IsCorrect="true">Hasty generalization</Option>
+      <Option Id="O4" IsCorrect="false">Sound proof</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D1_002" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all logical connectives.</Prompt>
+    <Explanation>Connectives combine or modify statements.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">AVERAGE</Option>
+      <Option Id="O2" IsCorrect="false">SQUARE ROOT</Option>
+      <Option Id="O3" IsCorrect="true">OR</Option>
+      <Option Id="O4" IsCorrect="true">AND</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D2_003" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all statements true for every square.</Prompt>
+    <Explanation>A square has four equal sides and four right angles.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">It is always a circle</Option>
+      <Option Id="O2" IsCorrect="false">It has five corners</Option>
+      <Option Id="O3" IsCorrect="true">It has equal diagonals</Option>
+      <Option Id="O4" IsCorrect="true">It has four sides</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D2_004" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all examples of deductive reasoning.</Prompt>
+    <Explanation>Deduction draws a necessary consequence from premises.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">All squares are quadrilaterals therefore this square is a quadrilateral</Option>
+      <Option Id="O2" IsCorrect="false">It rained yesterday therefore it will rain tomorrow</Option>
+      <Option Id="O3" IsCorrect="false">My friend liked it therefore everyone will like it</Option>
+      <Option Id="O4" IsCorrect="true">All triangles have three sides therefore this triangle has three sides</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D3_005" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all examples of possible counterexamples to 'all birds can fly'.</Prompt>
+    <Explanation>One flightless bird disproves the universal claim.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Swallow</Option>
+      <Option Id="O2" IsCorrect="false">Robin</Option>
+      <Option Id="O3" IsCorrect="true">Penguin</Option>
+      <Option Id="O4" IsCorrect="true">Emu</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D3_006" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all valid ways to test a claim.</Prompt>
+    <Explanation>Testing requires evidence that could confirm or refute the claim.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Guess randomly</Option>
+      <Option Id="O2" IsCorrect="true">Check assumptions</Option>
+      <Option Id="O3" IsCorrect="false">Attack the speaker</Option>
+      <Option Id="O4" IsCorrect="true">Examine evidence</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D4_007" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all examples of mathematical propositions.</Prompt>
+    <Explanation>A proposition has a definite truth value.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">7 is odd</Option>
+      <Option Id="O2" IsCorrect="false">Close the window</Option>
+      <Option Id="O3" IsCorrect="false">Run faster</Option>
+      <Option Id="O4" IsCorrect="true">3 is greater than 1</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D4_008" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all values satisfying x &gt; 5.</Prompt>
+    <Explanation>Only numbers strictly above five qualify.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">11</Option>
+      <Option Id="O2" IsCorrect="false">3</Option>
+      <Option Id="O3" IsCorrect="false">0</Option>
+      <Option Id="O4" IsCorrect="true">8</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D5_009" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all values divisible by both 2 and 3.</Prompt>
+    <Explanation>A multiple of six is divisible by both two and three.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">8</Option>
+      <Option Id="O2" IsCorrect="true">6</Option>
+      <Option Id="O3" IsCorrect="true">12</Option>
+      <Option Id="O4" IsCorrect="false">14</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D5_010" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all numbers in the sequence 1,4,9,16,25,...</Prompt>
+    <Explanation>Each term equals an integer multiplied by itself.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">70</Option>
+      <Option Id="O2" IsCorrect="true">49</Option>
+      <Option Id="O3" IsCorrect="true">36</Option>
+      <Option Id="O4" IsCorrect="false">30</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D1_011" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are recognized logical fallacies?</Prompt>
+    <Explanation>Fallacies are errors in the way a claim is supported.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Hasty generalization</Option>
+      <Option Id="O2" IsCorrect="false">Formal deduction</Option>
+      <Option Id="O3" IsCorrect="false">Counterexample</Option>
+      <Option Id="O4" IsCorrect="true">Ad hominem</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D1_012" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are logical connectives?</Prompt>
+    <Explanation>Connectives combine or modify statements.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">PERCENTAGE</Option>
+      <Option Id="O2" IsCorrect="true">AND</Option>
+      <Option Id="O3" IsCorrect="true">OR</Option>
+      <Option Id="O4" IsCorrect="false">AVERAGE</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D2_013" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are statements true for every square?</Prompt>
+    <Explanation>A square has four equal sides and four right angles.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">It is a rectangle</Option>
+      <Option Id="O2" IsCorrect="false">It has no angles</Option>
+      <Option Id="O3" IsCorrect="true">It has four sides</Option>
+      <Option Id="O4" IsCorrect="false">It has five corners</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D2_014" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are examples of deductive reasoning?</Prompt>
+    <Explanation>Deduction draws a necessary consequence from premises.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">All dogs are mammals therefore this dog is a mammal</Option>
+      <Option Id="O2" IsCorrect="true">All squares are quadrilaterals therefore this square is a quadrilateral</Option>
+      <Option Id="O3" IsCorrect="false">Most birds I saw fly therefore all birds fly</Option>
+      <Option Id="O4" IsCorrect="false">This sample is red therefore all samples are red</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D3_015" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are examples of possible counterexamples to 'all birds can fly'?</Prompt>
+    <Explanation>One flightless bird disproves the universal claim.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Emu</Option>
+      <Option Id="O2" IsCorrect="false">Robin</Option>
+      <Option Id="O3" IsCorrect="false">Eagle</Option>
+      <Option Id="O4" IsCorrect="true">Ostrich</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D3_016" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are valid ways to test a claim?</Prompt>
+    <Explanation>Testing requires evidence that could confirm or refute the claim.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Attack the speaker</Option>
+      <Option Id="O2" IsCorrect="true">Check assumptions</Option>
+      <Option Id="O3" IsCorrect="false">Change the conclusion secretly</Option>
+      <Option Id="O4" IsCorrect="true">Examine evidence</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D4_017" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are examples of mathematical propositions?</Prompt>
+    <Explanation>A proposition has a definite truth value.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">7 is odd</Option>
+      <Option Id="O2" IsCorrect="false">Please sit down</Option>
+      <Option Id="O3" IsCorrect="true">5 is prime</Option>
+      <Option Id="O4" IsCorrect="false">Close the window</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D4_018" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are values satisfying x &gt; 5?</Prompt>
+    <Explanation>Only numbers strictly above five qualify.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">6</Option>
-      <Option Id="O2" IsCorrect="true">12</Option>
+      <Option Id="O2" IsCorrect="true">11</Option>
+      <Option Id="O3" IsCorrect="false">0</Option>
+      <Option Id="O4" IsCorrect="false">5</Option>
+    </Options>
+  </Question>
+  <Question Id="LOG_MC_D5_019" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are values divisible by both 2 and 3?</Prompt>
+    <Explanation>A multiple of six is divisible by both two and three.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">10</Option>
+      <Option Id="O2" IsCorrect="false">8</Option>
       <Option Id="O3" IsCorrect="true">18</Option>
-      <Option Id="O4" IsCorrect="false">15</Option>
+      <Option Id="O4" IsCorrect="true">12</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D2_09" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички фигури, които могат да се начертаят с една непрекъсната линия без вдигане на молива и без повтаряне на отсечка.</Prompt>
+  <Question Id="LOG_MC_D5_020" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are numbers in the sequence 1,4,9,16,25,?</Prompt>
+    <Explanation>Each term equals an integer multiplied by itself.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Окръжност</Option>
-      <Option Id="O2" IsCorrect="true">Триъгълник</Option>
-      <Option Id="O3" IsCorrect="true">Квадрат</Option>
-      <Option Id="O4" IsCorrect="false">Кръст от две пресичащи се отсечки с 4 края</Option>
+      <Option Id="O1" IsCorrect="true">49</Option>
+      <Option Id="O2" IsCorrect="false">70</Option>
+      <Option Id="O3" IsCorrect="false">42</Option>
+      <Option Id="O4" IsCorrect="true">81</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D2_10" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички правилни твърдения за дните от седмицата.</Prompt>
+  <Question Id="LOG_MC_D1_021" Knowledge="Logic" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Choose the recognized logical fallacies.</Prompt>
+    <Explanation>Fallacies are errors in the way a claim is supported.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">След петък идва събота</Option>
-      <Option Id="O2" IsCorrect="true">Преди понеделник е неделя</Option>
-      <Option Id="O3" IsCorrect="true">Седмицата има 7 дни</Option>
-      <Option Id="O4" IsCorrect="false">Два дни след сряда е събота</Option>
+      <Option Id="O1" IsCorrect="false">Valid inference</Option>
+      <Option Id="O2" IsCorrect="false">Sound proof</Option>
+      <Option Id="O3" IsCorrect="true">Straw man</Option>
+      <Option Id="O4" IsCorrect="true">Hasty generalization</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D3_11" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички логически операции (съюзи) в булевата алгебра.</Prompt>
+  <Question Id="LOG_MC_D2_022" Knowledge="Logic" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Choose the statements true for every square.</Prompt>
+    <Explanation>A square has four equal sides and four right angles.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Конюнкция (И / AND)</Option>
-      <Option Id="O2" IsCorrect="true">Дизюнкция (ИЛИ / OR)</Option>
-      <Option Id="O3" IsCorrect="true">Отрицание (НЕ / NOT)</Option>
-      <Option Id="O4" IsCorrect="false">Усредняване</Option>
+      <Option Id="O1" IsCorrect="false">It has no angles</Option>
+      <Option Id="O2" IsCorrect="true">It has four right angles</Option>
+      <Option Id="O3" IsCorrect="false">It is always a circle</Option>
+      <Option Id="O4" IsCorrect="true">It has equal diagonals</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D3_12" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички твърдения, които са логически еквивалентни на 'Не е вярно, че (P или Q)'.</Prompt>
+  <Question Id="LOG_MC_D3_023" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Choose the examples of possible counterexamples to 'all birds can fly'.</Prompt>
+    <Explanation>One flightless bird disproves the universal claim.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Нито P, нито Q</Option>
-      <Option Id="O2" IsCorrect="true">¬P ∧ ¬Q</Option>
-      <Option Id="O3" IsCorrect="false">¬P ∨ ¬Q</Option>
-      <Option Id="O4" IsCorrect="true">P е невярно и Q е невярно</Option>
+      <Option Id="O1" IsCorrect="false">Robin</Option>
+      <Option Id="O2" IsCorrect="true">Ostrich</Option>
+      <Option Id="O3" IsCorrect="false">Eagle</Option>
+      <Option Id="O4" IsCorrect="true">Penguin</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D3_13" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички числа, които са едновременно квадрат и куб на естествено число.</Prompt>
+  <Question Id="LOG_MC_D4_024" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Choose the examples of mathematical propositions.</Prompt>
+    <Explanation>A proposition has a definite truth value.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">1</Option>
-      <Option Id="O2" IsCorrect="true">64</Option>
-      <Option Id="O3" IsCorrect="false">16</Option>
-      <Option Id="O4" IsCorrect="true">729</Option>
+      <Option Id="O1" IsCorrect="true">3 is greater than 1</Option>
+      <Option Id="O2" IsCorrect="false">Close the window</Option>
+      <Option Id="O3" IsCorrect="false">Please sit down</Option>
+      <Option Id="O4" IsCorrect="true">2 is even</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D3_14" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички условия, при които конюнкцията (A ∧ B ∧ C) е вярна.</Prompt>
+  <Question Id="LOG_MC_D5_025" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Choose the values divisible by both 2 and 3.</Prompt>
+    <Explanation>A multiple of six is divisible by both two and three.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">A е вярно</Option>
-      <Option Id="O2" IsCorrect="true">B е вярно</Option>
-      <Option Id="O3" IsCorrect="true">C е вярно</Option>
-      <Option Id="O4" IsCorrect="false">Поне едно от трите е невярно</Option>
+      <Option Id="O1" IsCorrect="false">10</Option>
+      <Option Id="O2" IsCorrect="false">14</Option>
+      <Option Id="O3" IsCorrect="true">12</Option>
+      <Option Id="O4" IsCorrect="true">18</Option>
     </Options>
   </Question>
-  <Question Id="LOGIC_MC_D3_15" Knowledge="Logic" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички класически логически закони на мисленето.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Закон за тъждеството</Option>
-      <Option Id="O2" IsCorrect="true">Закон за непротиворечието</Option>
-      <Option Id="O3" IsCorrect="true">Закон за изключеното трето</Option>
-      <Option Id="O4" IsCorrect="false">Закон за гравитацията</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D4_16" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички валидни правила за извод в пропозиционалната логика.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Modus Ponens: (P → Q), P ⊢ Q</Option>
-      <Option Id="O2" IsCorrect="true">Modus Tollens: (P → Q), ¬Q ⊢ ¬P</Option>
-      <Option Id="O3" IsCorrect="true">Хипотетичен силогизъм: (P → Q), (Q → R) ⊢ (P → R)</Option>
-      <Option Id="O4" IsCorrect="false">Отричане на антецедента: (P → Q), ¬P ⊢ ¬Q</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D4_17" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички формули, които са тавтологии.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">P ∨ ¬P</Option>
-      <Option Id="O2" IsCorrect="true">(P ∧ Q) → P</Option>
-      <Option Id="O3" IsCorrect="true">P → (P ∨ Q)</Option>
-      <Option Id="O4" IsCorrect="false">P ∧ ¬P</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D4_18" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички комбинации от истинностни стойности, при които (P ↔ Q) е вярно.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">P = вярно, Q = вярно</Option>
-      <Option Id="O2" IsCorrect="true">P = невярно, Q = невярно</Option>
-      <Option Id="O3" IsCorrect="false">P = вярно, Q = невярно</Option>
-      <Option Id="O4" IsCorrect="false">P = невярно, Q = вярно</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D4_19" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички свойства на релацията на еквивалентност.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Рефлексивност</Option>
-      <Option Id="O2" IsCorrect="true">Симетричност</Option>
-      <Option Id="O3" IsCorrect="true">Транзитивност</Option>
-      <Option Id="O4" IsCorrect="false">Антисиметричност</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D4_20" Knowledge="Logic" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички неформални логически заблуди (софизми).</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Ad hominem (атака срещу личността)</Option>
-      <Option Id="O2" IsCorrect="true">Сламено плашило (Straw man)</Option>
-      <Option Id="O3" IsCorrect="true">Позоваване на авторитет без аргумент</Option>
-      <Option Id="O4" IsCorrect="false">Математическа индукция</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D5_21" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички верни преобразувания в логиката на предикатите.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">¬∀x P(x) ≡ ∃x ¬P(x)</Option>
-      <Option Id="O2" IsCorrect="true">¬∃x P(x) ≡ ∀x ¬P(x)</Option>
-      <Option Id="O3" IsCorrect="true">∀x (P(x) ∧ Q(x)) ≡ (∀x P(x)) ∧ (∀x Q(x))</Option>
-      <Option Id="O4" IsCorrect="false">∃x (P(x) ∧ Q(x)) ≡ (∃x P(x)) ∧ (∃x Q(x))</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D5_22" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички пълни функционални системи в булевата логика (чрез които може да се изрази всяка булева функция).</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">{NAND (шрих на Шефер)}</Option>
-      <Option Id="O2" IsCorrect="true">{NOR (стрелка на Пирс)}</Option>
-      <Option Id="O3" IsCorrect="true">{AND, OR, NOT}</Option>
-      <Option Id="O4" IsCorrect="false">{AND, OR} без отрицание</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D5_23" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички свойства на формалните системи, изследвани от Курт Гьодел.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Непротиворечивост</Option>
-      <Option Id="O2" IsCorrect="true">Пълнота</Option>
-      <Option Id="O3" IsCorrect="true">Неразрешимост на определени твърдения</Option>
-      <Option Id="O4" IsCorrect="false">Химична стабилност</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D5_24" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички противоречия (формули, които винаги приемат стойност Лъжа).</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">P ∧ ¬P</Option>
-      <Option Id="O2" IsCorrect="true">(P → Q) ∧ (P ∧ ¬Q)</Option>
-      <Option Id="O3" IsCorrect="true">(P ↔ ¬P)</Option>
-      <Option Id="O4" IsCorrect="false">P → P</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_MC_D5_25" Knowledge="Logic" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички верни твърдения за графовете на Ойлер.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Свързан граф има Ойлеров цикъл точно когато всички върхове са от четна степен</Option>
-      <Option Id="O2" IsCorrect="true">Свързан граф има Ойлеров път точно когато има 0 или 2 върха от нечетна степен</Option>
-      <Option Id="O3" IsCorrect="false">Всеки граф с 4 върха има Ойлеров цикъл</Option>
-      <Option Id="O4" IsCorrect="true">Броят на върховете от нечетна степен във всеки граф е четен</Option>
-    </Options>
-  </Question>
-  <Question Id="LOGIC_NR_D1_01" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
-    <Prompt>Кое число следва: 5, 10, 15, 20, ___?</Prompt>
-    <RangeAnswer MinValue="25" MaxValue="25" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D1_02" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко месеца в годината имат 28 дни?</Prompt>
-    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D1_03" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
-    <Prompt>Ако имаш 3 ябълки и вземеш 2 от тях, колко ябълки имаш?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D1_04" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
-    <Prompt>Кое число следва: 100, 90, 80, 70, ___?</Prompt>
-    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D1_05" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко ъгъла остават на квадратна маса, ако отрежеш един от ъглите ѝ по права линия?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D2_06" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
-    <Prompt>Кое число следва в редицата на Фибоначи: 1, 1, 2, 3, 5, 8, 13, ___?</Prompt>
-    <RangeAnswer MinValue="21" MaxValue="21" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D2_07" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
-    <Prompt>Фермер има 17 овце. Всички освен 9 умират. Колко овце остават?</Prompt>
-    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D2_08" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко пъти се среща цифрата 9 в числата от 1 до 100?</Prompt>
-    <RangeAnswer MinValue="20" MaxValue="20" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D2_09" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
-    <Prompt>В стая има 4 ъгъла. Във всеки ъгъл седи по една котка. Срещу всяка котка има по 3 котки. Колко котки има общо в стаята?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D2_10" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
-    <Prompt>Кое число липсва: 1, 3, 6, 10, 15, ___?</Prompt>
-    <RangeAnswer MinValue="21" MaxValue="21" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D3_11" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко най-малко души трябва да има в една група, за да сте сигурни, че поне двама са родени в един и същ месец?</Prompt>
-    <RangeAnswer MinValue="13" MaxValue="13" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D3_12" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
-    <Prompt>Топка и бухалка струват общо 110 лв. Бухалката струва със 100 лв. повече от топката. Колко лева струва топката?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D3_13" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко различни булеви функции от 2 променливи съществуват (2⁴)?</Prompt>
-    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D3_14" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко хода са нужни за решаване на Ханойската кула с 3 диска (2³ - 1)?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D3_15" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
-    <Prompt>В езеро лилиите удвояват площта си всеки ден. За 48 дни покриват цялото езеро. На кой ден са покрили половината езеро?</Prompt>
-    <RangeAnswer MinValue="47" MaxValue="47" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D4_16" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко реда има таблицата за истинност на булев израз с 4 променливи (2⁴)?</Prompt>
-    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D4_17" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко хода минимум са нужни за Ханойската кула с 4 диска (2⁴ - 1)?</Prompt>
-    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D4_18" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
-    <Prompt>На турнир с директна елиминация участват 64 играчи. Колко мача общо трябва да се изиграят, за да се излъчи победителят?</Prompt>
-    <RangeAnswer MinValue="63" MaxValue="63" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D4_19" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
-    <Prompt>Имате 27 монети, една от които е по-лека. Колко най-малко претегляния с везна с две блюда са нужни, за да я намерите?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D4_20" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко върха от нечетна степен има графът на Кьонигсбергските мостове?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D5_21" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко различни булеви функции от 3 променливи съществуват (2⁸)?</Prompt>
-    <RangeAnswer MinValue="256" MaxValue="256" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D5_22" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко е минималният брой цветове, достатъчен за оцветяване на всяка планарна карта така, че съседните области да са с различен цвят?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D5_23" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко претегляния минимум с везна с две блюда са нужни за откриване на 1 по-лека монета измежду 81 монети?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D5_24" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко ребра има пълният граф K₅ с 5 върха?</Prompt>
-    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_NR_D5_25" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко са подмножествата на множество с 5 елемента (2⁵)?</Prompt>
-    <RangeAnswer MinValue="32" MaxValue="32" Inclusive="true"/>
-  </Question>
-  <Question Id="LOGIC_SA_D1_01" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Какво се чупи веднага щом произнесеш името му? (една дума)</Prompt>
-    <ShortAnswer Expected="тишина" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D1_02" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Какво винаги върви напред, но никога не се връща назад? (една дума)</Prompt>
-    <ShortAnswer Expected="време" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D1_03" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича твърдение, което винаги отговаря на действителността? (една дума)</Prompt>
-    <ShortAnswer Expected="истина" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D1_04" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича умишленото изкривяване на истината? (една дума)</Prompt>
-    <ShortAnswer Expected="лъжа" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D1_05" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Какво става по-мокро, колкото повече суши? (една дума)</Prompt>
-    <ShortAnswer Expected="кърпа" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D2_06" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича логическото разсъждение от общото към частното? (една дума)</Prompt>
-    <ShortAnswer Expected="дедукция" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D2_07" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича логическото разсъждение от частни случаи към общ извод? (една дума)</Prompt>
-    <ShortAnswer Expected="индукция" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D2_08" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича загадка, чийто отговор изисква съобразителност? (една дума)</Prompt>
-    <ShortAnswer Expected="гатанка" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D2_09" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Колкото повече взимаш от него, толкова по-голямо става. Какво е то? (една дума)</Prompt>
-    <ShortAnswer Expected="дупка" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D2_10" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича твърдение, което се приема без доказателство в основата на теория? (една дума)</Prompt>
-    <ShortAnswer Expected="аксиома" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D3_11" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича твърдение, което изисква логическо доказателство? (една дума)</Prompt>
-    <ShortAnswer Expected="теорема" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D3_12" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича привидно вярно разсъждение, водещо до противоречие? (една дума)</Prompt>
-    <ShortAnswer Expected="парадокс" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D3_13" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича класическото дедуктивно умозаключение от две предпоставки и заключение? (една дума)</Prompt>
-    <ShortAnswer Expected="силогизъм" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D3_14" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича логическата операция 'И' (∧)? (една дума)</Prompt>
-    <ShortAnswer Expected="конюнкция" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D3_15" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича логическата операция 'ИЛИ' (∨)? (една дума)</Prompt>
-    <ShortAnswer Expected="дизюнкция" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D4_16" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича формула, която е вярна при всички възможни стойности на аргументите? (една дума)</Prompt>
-    <ShortAnswer Expected="тавтология" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D4_17" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича формула, която е невярна при всички възможни стойности на аргументите? (една дума)</Prompt>
-    <ShortAnswer Expected="противоречие" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D4_18" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича логическата връзка 'ако..., то...' (→)? (една дума)</Prompt>
-    <ShortAnswer Expected="импликация" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D4_19" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича предположение, което все още не е нито доказано, нито опровергано? (една дума)</Prompt>
-    <ShortAnswer Expected="хипотеза" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D4_20" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича умишлено заблуждаващ логически аргумент? (една дума)</Prompt>
-    <ShortAnswer Expected="софизъм" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D5_21" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича изразът (∀ или ∃), указващ обхвата на променливата в предикатната логика? (една дума)</Prompt>
-    <ShortAnswer Expected="квантор" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D5_22" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича методът за доказателство чрез допускане на противното — 'reductio ad ...'? (една дума)</Prompt>
-    <ShortAnswer Expected="absurdum" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D5_23" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича функция с изход 0 или 1, кръстена на Джордж Бул? (една дума)</Prompt>
-    <ShortAnswer Expected="булева" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D5_24" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича бинарната логическа операция, която е отрицание на конюнкцията (NAND)? (една дума)</Prompt>
-    <ShortAnswer Expected="шрих" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_SA_D5_25" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича цикъл в граф, който минава през всеки връх точно по веднъж? (една дума)</Prompt>
-    <ShortAnswer Expected="хамилтонов" CaseSensitive="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D1_01" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Ако всички A са B и X е A, то X задължително е B.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D1_02" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Отрицанието на 'Всички котки са черни' е 'Нито една котка не е черна'.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D1_03" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Две отрицания на едно и също булево твърдение връщат изходната стойност.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D1_04" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Ако вали, значи със сигурност е зима.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D1_05" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Всяко число, което се дели на 4, се дели и на 2.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D2_06" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Твърдението 'P и не-P' може да бъде вярно в класическата логика.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D2_07" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Ако нито един рицар не лъже и Артур е рицар, то Артур не лъже.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D2_08" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Обратното твърдение на всяка вярна импликация също винаги е вярно.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D2_09" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Принципът на Дирихле (чекмеджетата) гласи, че ако разпределим n+1 предмета в n кутии, поне една кутия има поне 2 предмета.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D2_10" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Всички квадрати са правоъгълници, но не всички правоъгълници са квадрати.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D3_11" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Импликацията P → Q е логически еквивалентна на ¬P ∨ Q.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D3_12" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Ако P → Q е вярно и Q е вярно, то P задължително е вярно.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D3_13" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Контрапозицията (¬Q → ¬P) има винаги същата истинностна стойност като (P → Q).</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D3_14" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
-    <Prompt>В редицата 2, 4, 8, 16 следващото число е 24.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D3_15" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Законите на Де Морган свързват конюнкцията и дизюнкцията чрез отрицание.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D4_16" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Еквивалентността (P ↔ Q) е вярна точно когато P и Q имат еднакви истинностни стойности.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D4_17" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Всяка изпълнима булева формула е тавтология.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D4_18" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Modus Tollens позволява от (P → Q) и ¬Q да изведем ¬P.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D4_19" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Отрицанието на 'Съществува x такова, че P(x)' е 'Съществува x такова, че ¬P(x)'.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D4_20" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Всяко дърво (свързан ацикличен граф) с n върха има точно n - 1 ребра.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D5_21" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Теоремата за непълнота на Гьодел доказва, че всяка достатъчно богата непротиворечива аритметична система съдържа недоказуеми в нея истинни твърдения.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D5_22" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Конюнктивната нормална форма (КНФ) е дизюнкция от конюнкции.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D5_23" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Графът на Петерсен е непланарен граф.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="LOGIC_TF_D5_24" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Операцията XOR (изключващо ИЛИ) връща истина, когато и двата входа са истина.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="LOGIC_TF_D5_25" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
-    <Prompt>В класическата пропозиционална логика семантичното следване и синтактичната изводимост съвпадат (теорема за пълнота).</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="LOG_TF_D1_001" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A valid deductive argument cannot have true premises and a false conclusion.</Prompt>
+    <Explanation>Validity rules out true premises leading to a false conclusion.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D1_002" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A valid deductive argument may have true premises and a false conclusion.</Prompt>
+    <Explanation>Validity rules out true premises leading to a false conclusion.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D1_003" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A true conclusion does not necessarily mean the argument is valid.</Prompt>
+    <Explanation>A conclusion may happen to be true even when the reasoning fails.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D1_004" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A true conclusion always proves an argument is valid.</Prompt>
+    <Explanation>A conclusion may happen to be true even when the reasoning fails.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D1_005" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>If P is true and Q is false, P AND Q is false.</Prompt>
+    <Explanation>AND requires both inputs to be true.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D1_006" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>If P is true and Q is false, P AND Q is true.</Prompt>
+    <Explanation>AND requires both inputs to be true.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D1_007" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>If P is false and Q is true, P OR Q is true.</Prompt>
+    <Explanation>OR needs just one true input.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D1_008" Knowledge="Logic" Kind="TrueFalse" Difficulty="1">
+    <Prompt>If P is false and Q is true, P OR Q is false.</Prompt>
+    <Explanation>OR needs just one true input.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D2_009" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>NOT NOT P has the same truth value as P in classical logic.</Prompt>
+    <Explanation>Negating twice restores the original truth value.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D2_010" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>NOT NOT P always has the opposite truth value from P.</Prompt>
+    <Explanation>Negating twice restores the original truth value.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D2_011" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A counterexample can disprove a universal claim.</Prompt>
+    <Explanation>One exception disproves a universal claim, while one example cannot establish it.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D2_012" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>One supporting example is enough to prove every universal claim.</Prompt>
+    <Explanation>One exception disproves a universal claim, while one example cannot establish it.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D2_013" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Correlation does not by itself prove causation.</Prompt>
+    <Explanation>A third factor can explain a correlation.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D2_014" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>If two things are correlated, one must cause the other.</Prompt>
+    <Explanation>A third factor can explain a correlation.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D2_015" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A syllogism is a type of deductive argument.</Prompt>
+    <Explanation>A syllogism draws a conclusion from two premises.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D2_016" Knowledge="Logic" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A syllogism is a type of chemical reaction.</Prompt>
+    <Explanation>A syllogism draws a conclusion from two premises.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D3_017" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A contradiction cannot be true under classical logic.</Prompt>
+    <Explanation>A contradiction is false under every assignment.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D3_018" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A contradiction is always true under classical logic.</Prompt>
+    <Explanation>A contradiction is false under every assignment.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D3_019" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A tautology is true under every truth-value assignment.</Prompt>
+    <Explanation>A tautology holds for all truth assignments.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D3_020" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A tautology is false under every truth-value assignment.</Prompt>
+    <Explanation>A tautology holds for all truth assignments.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D3_021" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A Venn diagram can illustrate intersections of sets.</Prompt>
+    <Explanation>Overlapping regions can represent shared categories.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D3_022" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A Venn diagram can only represent numbers, not categories.</Prompt>
+    <Explanation>Overlapping regions can represent shared categories.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D3_023" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The negation of 'all cats are black' is 'at least one cat is not black'.</Prompt>
+    <Explanation>One non-black cat is enough to disprove the claim.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D3_024" Knowledge="Logic" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The negation of 'all cats are black' is 'no cats exist'.</Prompt>
+    <Explanation>One non-black cat is enough to disprove the claim.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D4_025" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>In classical logic, P OR NOT P is always true.</Prompt>
+    <Explanation>P and its negation cannot both hold.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D4_026" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>In classical logic, P AND NOT P is always true.</Prompt>
+    <Explanation>P and its negation cannot both hold.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D4_027" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>If all A are B, it does not follow that all B are A.</Prompt>
+    <Explanation>All squares are rectangles, yet some rectangles are not squares.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D4_028" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>If all A are B, then all B must be A.</Prompt>
+    <Explanation>All squares are rectangles, yet some rectangles are not squares.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D4_029" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>A premise is a statement supporting an argument.</Prompt>
+    <Explanation>Premises support the conclusion.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D4_030" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>A premise is necessarily the final conclusion of an argument.</Prompt>
+    <Explanation>Premises support the conclusion.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D4_031" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>An analogy can be suggestive without proving a claim.</Prompt>
+    <Explanation>Similarities suggest a conclusion without guaranteeing it.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D4_032" Knowledge="Logic" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Every analogy logically proves its conclusion.</Prompt>
+    <Explanation>Similarities suggest a conclusion without guaranteeing it.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D5_033" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>An ad hominem attack targets a person rather than the argument.</Prompt>
+    <Explanation>Ad hominem targets the speaker instead of the reasoning.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D5_034" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>An ad hominem argument is a mathematical proof.</Prompt>
+    <Explanation>Ad hominem targets the speaker instead of the reasoning.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D5_035" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A false dilemma ignores other possible options.</Prompt>
+    <Explanation>A false dilemma leaves out valid alternatives.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D5_036" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A false dilemma always lists every possible option.</Prompt>
+    <Explanation>A false dilemma leaves out valid alternatives.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D5_037" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A sound deductive argument is valid and has true premises.</Prompt>
+    <Explanation>Soundness requires validity and true premises.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D5_038" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A sound argument can have false premises by definition.</Prompt>
+    <Explanation>Soundness requires validity and true premises.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_TF_D5_039" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>In an exclusive OR, exactly one input must be true.</Prompt>
+    <Explanation>Exclusive OR requires exactly one true input.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="LOG_TF_D5_040" Knowledge="Logic" Kind="TrueFalse" Difficulty="5">
+    <Prompt>In an exclusive OR, both inputs must be true.</Prompt>
+    <Explanation>Exclusive OR requires exactly one true input.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="LOG_NR_D1_001" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
+    <Prompt>What number comes next: 4, 8, 12, 16, ...?</Prompt>
+    <Explanation>Add four to 16.</Explanation>
+    <RangeAnswer MinValue="20" MaxValue="20" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D1_002" Knowledge="Logic" Kind="NumericRange" Difficulty="1">
+    <Prompt>What number comes next: 1, 3, 6, 10, ...?</Prompt>
+    <Explanation>The successive gaps are 2, 3, 4 and then 5.</Explanation>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D2_003" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
+    <Prompt>What number comes next: 2, 4, 8, 16, ...?</Prompt>
+    <Explanation>Double the previous term.</Explanation>
+    <RangeAnswer MinValue="32" MaxValue="32" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D2_004" Knowledge="Logic" Kind="NumericRange" Difficulty="2">
+    <Prompt>What number comes next: 1, 2, 4, 7, 11, ...?</Prompt>
+    <Explanation>The gaps grow by one, so add five.</Explanation>
+    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D3_005" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
+    <Prompt>What number comes next: 81, 27, 9, 3, ...?</Prompt>
+    <Explanation>Divide the previous term by three.</Explanation>
+    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D3_006" Knowledge="Logic" Kind="NumericRange" Difficulty="3">
+    <Prompt>If three boxes each hold four balls, how many balls are there?</Prompt>
+    <Explanation>Multiply three boxes by four balls.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D4_007" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many true/false assignments are possible for three propositions?</Prompt>
+    <Explanation>Each of three statements has two choices, giving 2 × 2 × 2.</Explanation>
+    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D4_008" Knowledge="Logic" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many subsets does a set of four distinct elements have?</Prompt>
+    <Explanation>Each of four elements can be in or out, giving 2 to the fourth power.</Explanation>
+    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D5_009" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
+    <Prompt>What is the smallest positive integer divisible by both 4 and 6?</Prompt>
+    <Explanation>12 is both 3 × 4 and 2 × 6.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_NR_D5_010" Knowledge="Logic" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many ways can two distinct objects be ordered?</Prompt>
+    <Explanation>The orders are AB and BA.</Explanation>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true" />
+  </Question>
+  <Question Id="LOG_SA_D1_001" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is a statement that is either true or false called?</Prompt>
+    <Explanation>A proposition can be true or false.</Explanation>
+    <ShortAnswer Expected="Proposition" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D1_002" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the opposite of a logical proposition called?</Prompt>
+    <Explanation>Negation reverses the truth value.</Explanation>
+    <ShortAnswer Expected="Negation" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D1_003" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Which logical connective joins two statements that must both hold?</Prompt>
+    <Explanation>Both inputs must hold.</Explanation>
+    <ShortAnswer Expected="AND" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D1_004" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Which connective is true if either or both statements hold?</Prompt>
+    <Explanation>Either input suffices.</Explanation>
+    <ShortAnswer Expected="OR" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D1_005" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is an argument where the conclusion necessarily follows called?</Prompt>
+    <Explanation>Valid reasoning preserves truth from premises to conclusion.</Explanation>
+    <ShortAnswer Expected="Valid" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D2_006" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is a statement used to support a conclusion called?</Prompt>
+    <Explanation>A premise supplies support for a conclusion.</Explanation>
+    <ShortAnswer Expected="Premise" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D2_007" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is an example disproving a claim called?</Prompt>
+    <Explanation>One counterexample rules out a universal claim.</Explanation>
+    <ShortAnswer Expected="Counterexample" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D2_008" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is a circular argument also known as?</Prompt>
+    <Explanation>The reasoning assumes what it needs to prove.</Explanation>
+    <ShortAnswer Expected="Begging the question" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D2_009" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is a chain of reasoning that reaches a conclusion called?</Prompt>
+    <Explanation>Inference draws a new claim from existing ones.</Explanation>
+    <ShortAnswer Expected="Inference" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D2_010" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is an argument's final claim called?</Prompt>
+    <Explanation>The conclusion is what the premises support.</Explanation>
+    <ShortAnswer Expected="Conclusion" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D3_011" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which word describes an argument with no logical contradiction?</Prompt>
+    <Explanation>Consistent statements can all be true together.</Explanation>
+    <ShortAnswer Expected="Consistent" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D3_012" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What reasoning starts from a general rule and applies it to a case?</Prompt>
+    <Explanation>Deduction leads to a necessary consequence.</Explanation>
+    <ShortAnswer Expected="Deduction" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D3_013" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What reasoning infers a general pattern from observations?</Prompt>
+    <Explanation>Induction generalises from examples.</Explanation>
+    <ShortAnswer Expected="Induction" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D3_014" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the technical name for 'if P, then Q'?</Prompt>
+    <Explanation>Implication links an if clause to a then clause.</Explanation>
+    <ShortAnswer Expected="Implication" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D3_015" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which word means the logical relation 'if and only if'?</Prompt>
+    <Explanation>A biconditional requires implication in both directions.</Explanation>
+    <ShortAnswer Expected="Biconditional" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D4_016" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the set of all possibilities in a probability problem called?</Prompt>
+    <Explanation>The sample space contains every possible outcome.</Explanation>
+    <ShortAnswer Expected="Sample space" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D4_017" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is a claim requiring proof called?</Prompt>
+    <Explanation>A conjecture awaits proof or disproof.</Explanation>
+    <ShortAnswer Expected="Conjecture" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D4_018" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is an initial principle assumed without proof called?</Prompt>
+    <Explanation>An axiom is accepted as a starting point.</Explanation>
+    <ShortAnswer Expected="Axiom" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D4_019" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is a proof by assuming the opposite and reaching impossibility called?</Prompt>
+    <Explanation>A contradiction cannot be true.</Explanation>
+    <ShortAnswer Expected="Contradiction" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D4_020" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the logical principle that a proposition cannot be both true and false?</Prompt>
+    <Explanation>A claim and its negation cannot both hold.</Explanation>
+    <ShortAnswer Expected="Non-contradiction" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D5_021" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which word describes a reasoning error?</Prompt>
+    <Explanation>A fallacy is a flaw in reasoning.</Explanation>
+    <ShortAnswer Expected="Fallacy" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D5_022" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is a truth-table row's assignment of true or false values called?</Prompt>
+    <Explanation>A valuation assigns truth values to variables.</Explanation>
+    <ShortAnswer Expected="Valuation" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D5_023" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the common name for exclusive OR?</Prompt>
+    <Explanation>Exactly one input must be true.</Explanation>
+    <ShortAnswer Expected="XOR" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D5_024" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the diagram with overlapping circles for sets called?</Prompt>
+    <Explanation>Venn diagrams use regions to show set relationships.</Explanation>
+    <ShortAnswer Expected="Venn" CaseSensitive="false" />
+  </Question>
+  <Question Id="LOG_SA_D5_025" Knowledge="Logic" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the name for a logically true statement under all interpretations?</Prompt>
+    <Explanation>A tautology is true in every case.</Explanation>
+    <ShortAnswer Expected="Tautology" CaseSensitive="false" />
   </Question>
 </Questions>

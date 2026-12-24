@@ -18,11 +18,14 @@
                   <xs:attribute name="Id" type="xs:token" use="required"/>
                   <xs:attribute name="Kind" type="LevelKind" use="required"/>
                   <xs:attribute name="MainNumber" type="xs:positiveInteger" use="optional"/>
+                  <xs:attribute name="Battle" type="xs:positiveInteger"/>
+                  <xs:attribute name="Encounter" type="xs:positiveInteger"/>
                   <xs:attribute name="Requires" type="xs:token" use="optional"/>
                 </xs:complexType>
               </xs:element>
             </xs:sequence>
             <xs:attribute name="Id" type="xs:token" use="required"/>
+            <xs:attribute name="AreaId" type="xs:NCName" use="required"/>
             <xs:attribute name="Name" type="xs:string" use="required"/>
           </xs:complexType>
         </xs:element>

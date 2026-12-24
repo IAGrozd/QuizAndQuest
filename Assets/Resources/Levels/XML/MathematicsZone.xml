@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="MathematicsZone" MapId="7">
+  <!-- Main 31 -->
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Berserker_GeometricGuardian" /></Stage>
+  </Level>
+  <!-- Main 32 -->
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Sorcerer_MathWizard" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Berserker_GeometricGuardian" /></Stage>
+  </Level>
+  <!-- Main 33 -->
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Sorcerer_MathWizard" /></Stage>
+    <Stage Id="2"><Enemy Id="Sorcerer_MathWizard" /><Enemy Id="Brute_StoneGolem" /></Stage>
+    <Stage Id="3"><Enemy Id="Brute_StoneGolem" /><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Berserker_GeometricGuardian" /></Stage>
+  </Level>
+  <!-- Main 34 -->
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Berserker_GeometricGuardian" /></Stage>
+    <Stage Id="2"><Enemy Id="Sorcerer_MathWizard" /><Enemy Id="Brute_StoneGolem" /></Stage>
+    <Stage Id="3"><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Sorcerer_MathWizard" /><Enemy Id="Brute_StoneGolem" /></Stage>
+    <Stage Id="4"><Enemy Id="Sorcerer_MathWizard" /><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Brute_StoneGolem" /></Stage>
+  </Level>
+  <!-- Main 35 -->
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Sorcerer_MathWizard" /><Enemy Id="Berserker_GeometricGuardian" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Brute_StoneGolem" /></Stage>
+    <Stage Id="3"><Enemy Id="Sorcerer_MathWizard" /><Enemy Id="Brute_StoneGolem" /><Enemy Id="Sorcerer_MathWizard" /></Stage>
+    <Stage Id="4"><Enemy Id="Brute_StoneGolem" /><Enemy Id="Berserker_GeometricGuardian" /><Enemy Id="Sorcerer_MathWizard" /><Enemy Id="Berserker_GeometricGuardian" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_NumberLord" /></Stage>
+  </Level>
+</Zone>

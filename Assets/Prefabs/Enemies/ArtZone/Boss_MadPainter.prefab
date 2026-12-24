@@ -209,6 +209,10 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5866666021909216657, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 65b61843054f5bd4997df40f44af8a6d, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
       propertyPath: m_ApplyRootMotion
       value: 0
       objectReference: {fileID: 0}
@@ -218,12 +222,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1852576806548013000, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5192431783475997768}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3462636943055321810}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7619525510271435779}
   m_SourcePrefab: {fileID: 100100000, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
+--- !u!4 &2935345211655814933 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1852576806548013000, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
+  m_PrefabInstance: {fileID: 3533597415607664861}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &4452008279765532044 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 12fad5921d854d147b258dcffe15ea19, type: 3}
@@ -252,3 +267,99 @@ CapsuleCollider:
   m_Height: 1.16
   m_Direction: 1
   m_Center: {x: 0, y: 0.37, z: 0}
+--- !u!114 &7619525510271435779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4452008279765532044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9b3e4c14132947448aeb6350bf0aec4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossCombat
+  style: 4
+  knowledge: Art & Culture
+  health: 310
+  damage: 25
+  spellColor: {r: 1, g: 0.34509805, b: 0.6745098, a: 1}
+  description: 'Bolt, Slash, then Explosion hits all.'
+--- !u!1001 &8514606537224237982
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2935345211655814933}
+    m_Modifications:
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.3754425
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.3754425
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.3754425
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.032
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.062
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.013
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.7607518
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.5736576
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.05869101
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.29787442
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 65.201
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 37.006
+      objectReference: {fileID: 0}
+    - target: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 66.927
+      objectReference: {fileID: 0}
+    - target: {fileID: 7312947528035840146, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_Name
+      value: Boss_MadPainter
+      objectReference: {fileID: 0}
+    - target: {fileID: 7312947528035840146, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+--- !u!4 &5192431783475997768 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4478491981989863382, guid: bf7f40cd9c425ca4db89d7961f2d3e48, type: 3}
+  m_PrefabInstance: {fileID: 8514606537224237982}
+  m_PrefabAsset: {fileID: 0}

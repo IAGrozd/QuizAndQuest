@@ -1,15 +1,104 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Areas xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xsi:noNamespaceSchemaLocation="../../Areas/XSD/Areas.xsd.xml">
-  <!-- Only English currently has implemented battle, enemy and question data. Other zones remain in LevelPathCatalog. -->
   <Area Id="EnglishZone" Order="1" UnlockedByDefault="true">
     <Subject>English</Subject>
     <ZoneFile>Levels/XML/EnglishZone</ZoneFile>
-    <ZoneSchemaFile>Levels/XSD/EnglishZone.xsd</ZoneSchemaFile>
-    <QuestionsFile>Questions/XML/EnglishZone</QuestionsFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/English</QuestionsFile>
     <EnemiesFile>Enemies/XML/English_Zone_Enemies.xml</EnemiesFile>
     <VisualTheme MapId="1" SceneId="Map_1" ThemeId="EnglishFantasy" />
     <LevelRange StartLevel="1" EndLevel="5" BossLevel="5"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="SportZone" Order="2" UnlockedByDefault="false">
+    <Subject>Sport</Subject>
+    <ZoneFile>Levels/XML/SportZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Sports</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Sport_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="2" SceneId="Map_2" ThemeId="SportArena" />
+    <LevelRange StartLevel="6" EndLevel="10" BossLevel="10"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="GeographyZone" Order="3" UnlockedByDefault="false">
+    <Subject>Geography</Subject>
+    <ZoneFile>Levels/XML/GeographyZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Geography</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Geography_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="3" SceneId="Map_3" ThemeId="GeographyFantasy" />
+    <LevelRange StartLevel="11" EndLevel="15" BossLevel="15"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="HistoryZone" Order="4" UnlockedByDefault="false">
+    <Subject>History</Subject>
+    <ZoneFile>Levels/XML/HistoryZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/History</QuestionsFile>
+    <EnemiesFile>Enemies/XML/History_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="4" SceneId="Map_4" ThemeId="HistoryFantasy" />
+    <LevelRange StartLevel="16" EndLevel="20" BossLevel="20"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="ArtZone" Order="5" UnlockedByDefault="false">
+    <Subject>Art &amp; Culture</Subject>
+    <ZoneFile>Levels/XML/ArtZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Art</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Art_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="5" SceneId="Map_5" ThemeId="ArtFantasy" />
+    <LevelRange StartLevel="21" EndLevel="25" BossLevel="25"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="BiologyZone" Order="6" UnlockedByDefault="false">
+    <Subject>Biology</Subject>
+    <ZoneFile>Levels/XML/BiologyZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Biology</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Biology_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="6" SceneId="Map_6" ThemeId="BiologyFantasy" />
+    <LevelRange StartLevel="26" EndLevel="30" BossLevel="30"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="MathematicsZone" Order="7" UnlockedByDefault="false">
+    <Subject>Mathematics</Subject>
+    <ZoneFile>Levels/XML/MathematicsZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Mathematics</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Mathematics_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="7" SceneId="Map_7" ThemeId="MathematicsFantasy" />
+    <LevelRange StartLevel="31" EndLevel="35" BossLevel="35"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="LogicZone" Order="8" UnlockedByDefault="false">
+    <Subject>Logic</Subject>
+    <ZoneFile>Levels/XML/LogicZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Logic</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Logic_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="8" SceneId="Map_8" ThemeId="LogicFantasy" />
+    <LevelRange StartLevel="36" EndLevel="40" BossLevel="40"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="ChemistryZone" Order="9" UnlockedByDefault="false">
+    <Subject>Chemistry</Subject>
+    <ZoneFile>Levels/XML/ChemistryZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Chemistry</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Chemistry_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="9" SceneId="Map_9" ThemeId="ChemistryFantasy" />
+    <LevelRange StartLevel="41" EndLevel="45" BossLevel="45"
+                BaseDifficulty="1" BranchDifficultyStep="1" />
+  </Area>
+  <Area Id="PhysicsZone" Order="10" UnlockedByDefault="false">
+    <Subject>Physics</Subject>
+    <ZoneFile>Levels/XML/PhysicsZone</ZoneFile>
+    <ZoneSchemaFile>Levels/XSD/Zone.xsd</ZoneSchemaFile>
+    <QuestionsFile>Questions/XML/Physics</QuestionsFile>
+    <EnemiesFile>Enemies/XML/Physics_Zone_Enemies.xml</EnemiesFile>
+    <VisualTheme MapId="10" SceneId="Map_10" ThemeId="PhysicsFantasy" />
+    <LevelRange StartLevel="46" EndLevel="50" BossLevel="50"
                 BaseDifficulty="1" BranchDifficultyStep="1" />
   </Area>
 </Areas>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="SportZone" MapId="2">
+  <!-- Main 6 -->
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Bandit_Gladiator" /></Stage>
+  </Level>
+  <!-- Main 7 -->
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Bandit_Gladiator" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Berserker_Barberian" /></Stage>
+  </Level>
+  <!-- Main 8 -->
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Bandit_Gladiator" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Brute_HeavyChamp" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Berserker_Barberian" /><Enemy Id="Bandit_Gladiator" /></Stage>
+  </Level>
+  <!-- Main 9 -->
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Berserker_Barberian" /></Stage>
+    <Stage Id="2"><Enemy Id="Brute_HeavyChamp" /><Enemy Id="Bandit_Gladiator" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Berserker_Barberian" /><Enemy Id="Berserker_Barberian" /></Stage>
+    <Stage Id="4"><Enemy Id="Brute_HeavyChamp" /><Enemy Id="Bandit_Gladiator" /><Enemy Id="Berserker_Barberian" /></Stage>
+  </Level>
+  <!-- Main 10 -->
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Bandit_Gladiator" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_Barberian" /><Enemy Id="Bandit_Gladiator" /></Stage>
+    <Stage Id="3"><Enemy Id="Brute_HeavyChamp" /><Enemy Id="Bandit_Gladiator" /><Enemy Id="Brute_HeavyChamp" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Berserker_Barberian" /><Enemy Id="Berserker_Barberian" /><Enemy Id="Brute_HeavyChamp" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_ArenaKing" /></Stage>
+  </Level>
+  <!-- Bonus 1 -->
+  <Level Id="6">
+    <Stage Id="1"><Enemy Id="Berserker_Barberian" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_Barberian" /><Enemy Id="Berserker_Barberian" /></Stage>
+  </Level>
+  <!-- Bonus 2 -->
+  <Level Id="7">
+    <Stage Id="1"><Enemy Id="Brute_HeavyChamp" /></Stage>
+    <Stage Id="2"><Enemy Id="Brute_HeavyChamp" /><Enemy Id="Bandit_Gladiator" /></Stage>
+    <Stage Id="3"><Enemy Id="Brute_HeavyChamp" /><Enemy Id="Brute_HeavyChamp" /></Stage>
+  </Level>
+  <!-- Bonus 3 -->
+  <Level Id="8">
+    <Stage Id="1"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Berserker_Barberian" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_Barberian" /><Enemy Id="Brute_HeavyChamp" /></Stage>
+    <Stage Id="3"><Enemy Id="Brute_HeavyChamp" /><Enemy Id="Berserker_Barberian" /><Enemy Id="Bandit_Gladiator" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_Gladiator" /><Enemy Id="Brute_HeavyChamp" /><Enemy Id="Berserker_Barberian" /><Enemy Id="Bandit_Gladiator" /></Stage>
+  </Level>
+</Zone>

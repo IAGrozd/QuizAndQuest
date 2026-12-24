@@ -13,25 +13,15 @@ public sealed class GameManager : MonoBehaviour
     [HideInInspector]
     [SerializeField] private int selectedLevel = 1;
 
-    public int SelectedLevel => selectedLevel;
+    public LevelProgressSystem.LevelInfo SelectedNode { get; private set; }
+    public int SelectedLevel => SelectedNode?.Battle ?? selectedLevel;
 
-    public int SelectedMapId => 1;
+    public int SelectedMapId => SelectedNode?.MapId ?? 1;
 
-    public void SelectLevel(int level)
+    public void SelectLevel(LevelProgressSystem.LevelInfo node)
     {
-        if (level < 1 || level > 5)
-        {
-            Debug.LogWarning(
-                $"GameManager: Level {level} is not available yet."
-            );
-            return;
-        }
-
-        selectedLevel = level;
-
-        Debug.Log(
-            $"Selected Level: {selectedLevel}, Map: {SelectedMapId}"
-        );
+        SelectedNode = node;
+        selectedLevel = node.Battle;
     }
 
     [Header("Selected Heroes - In Order")]
@@ -46,6 +36,31 @@ public sealed class GameManager : MonoBehaviour
 
     [Header("Level Progress - XML Save")]
     [SerializeField] private LevelProgressSystem levelProgress;
+
+    public LevelProgressSystem Progress => levelProgress;
+#if UNITY_EDITOR
+    public void UnlockAllForTesting()
+    {
+        if (!Application.isPlaying || this != Instance || !IsReady || !levelProgress || !levelProgress.IsReady)
+            return;
+
+        levelProgress.EnableTestAccess();
+        QuizItemBootstrap.Ensure().RefillForTesting();
+        foreach (var button in FindObjectsByType<LevelButtonUI>(FindObjectsSortMode.None))
+            button.RefreshButton();
+    }
+#endif
+    public bool CanUseHero(string id) => !string.IsNullOrEmpty(id) && Data != null &&
+        Data.Heroes.TryGetValue(id, out var hero) && levelProgress != null && levelProgress.CanPlay(hero);
+
+    private void Start() => ValidateParty();
+
+    private void ValidateParty()
+    {
+        for (int i = selectedHeroes.Length - 1; i >= 0; i--)
+            if (selectedHeroes[i].Prefab != null && !CanUseHero(selectedHeroes[i].HeroId))
+                ClearSelectedHero(i);
+    }
 
     public int LastCompletedLevel => levelProgress != null
         ? levelProgress.HighestCompletedMainLevel : 0;
@@ -84,11 +99,13 @@ public sealed class GameManager : MonoBehaviour
             levelProgress = GetComponent<LevelProgressSystem>();
 
         Initialize();
+        QuizItemBootstrap.Ensure();
     }
 
     private void Update()
     {
         // Detect changes made directly in Inspector during Play Mode.
+        if (HasSelectionChanged()) ValidateParty();
         if (HasSelectionChanged())
         {
             NotifySelectionChanged();
@@ -136,6 +153,7 @@ public sealed class GameManager : MonoBehaviour
         if (!IsValidSlot(slotIndex))
             return;
 
+        if (!CanUseHero(heroId)) return;
         selectedHeroes[slotIndex].HeroId = heroId;
         selectedHeroes[slotIndex].Prefab = prefab;
 
@@ -222,6 +240,17 @@ public sealed class GameManager : MonoBehaviour
         return false;
     }
 
+    // The preview spawners use a compact party. Menu portraits keep their own
+    // positions until removed, even when the party shifts or the menu reopens.
+    private readonly string[] portraitIds = new string[3];
+
+    public int PartyIndexForPortrait(int position)
+    {
+        if (position < 0 || position >= portraitIds.Length || string.IsNullOrEmpty(portraitIds[position]))
+            return -1;
+        return Array.IndexOf(cachedHeroIds, portraitIds[position]);
+    }
+
     private void CacheSelection()
     {
         for (int i = 0; i < 3; i++)
@@ -233,6 +262,16 @@ public sealed class GameManager : MonoBehaviour
 
             cachedPrefabs[i] =
                 slot != null ? slot.Prefab : null;
+        }
+
+        for (int i = 0; i < portraitIds.Length; i++)
+            if (PartyIndexForPortrait(i) < 0) portraitIds[i] = null;
+
+        foreach (var id in cachedHeroIds)
+        {
+            if (string.IsNullOrEmpty(id) || Array.IndexOf(portraitIds, id) >= 0) continue;
+            int free = Array.IndexOf(portraitIds, null);
+            if (free >= 0) portraitIds[free] = id;
         }
     }
 

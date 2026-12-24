@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Enemies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="../../Enemies/XSD/Enemies.xsd.xml">
+
+  <Enemy Id="Bandit_MaskedArtist">
+    <Role>Standard</Role>
+    <Knowledge>Art &amp; Culture</Knowledge>
+    <PrefabId>Bandit_MaskedArtist</PrefabId>
+    <Stats MaxHp="70"
+           AttackDamage="16"
+           DodgeChancePercent="10"
+           CounterChancePercent="5"
+           CounterDamagePercent="50" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Sorcerer_Illusionist">
+    <Role>Standard</Role>
+    <Knowledge>Art &amp; Culture</Knowledge>
+    <PrefabId>Sorcerer_Illusionist</PrefabId>
+    <Stats MaxHp="75"
+           AttackDamage="22"
+           DodgeChancePercent="5"
+           CounterChancePercent="0"
+           CounterDamagePercent="0" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Brute_LivingStatue">
+    <Role>Standard</Role>
+    <Knowledge>Art &amp; Culture</Knowledge>
+    <PrefabId>Brute_LivingStatue</PrefabId>
+    <Stats MaxHp="122"
+           AttackDamage="19"
+           DodgeChancePercent="0"
+           CounterChancePercent="15"
+           CounterDamagePercent="75" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Boss_MadPainter">
+    <Role>Boss</Role>
+    <Knowledge>Art &amp; Culture</Knowledge>
+    <PrefabId>Boss_MadPainter</PrefabId>
+    <Stats MaxHp="310"
+           AttackDamage="25"
+           DodgeChancePercent="15"
+           CounterChancePercent="5"
+           CounterDamagePercent="50" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="25" />
+  </Enemy>
+
+</Enemies>

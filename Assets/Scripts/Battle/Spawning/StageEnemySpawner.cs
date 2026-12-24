@@ -36,6 +36,7 @@ public class StageEnemySpawner : MonoBehaviour
     }
 
     private int activeStageId = -1;
+    public SampledBossSpells LastDefeatedBoss { get; private set; }
     private bool stageCleared;
 
     public event Action<int> OnStageEnemiesDefeated;
@@ -147,6 +148,11 @@ public class StageEnemySpawner : MonoBehaviour
             var identity = enemy.GetComponent<BattleSpawnIdentity>();
             if (identity == null) identity = enemy.AddComponent<BattleSpawnIdentity>();
             identity.SetPrefabName(setup.EnemyPrefabs[i].name);
+            if (enemy.TryGetComponent<BossCombat>(out var boss))
+            {
+                enemy.transform.localScale *= 1.28f;
+                SynergyBeams.CreateBossAura(boss);
+            }
 
             aliveEnemies.Add(enemy);
             enemySpawnPoints[enemy] = point;
@@ -166,6 +172,7 @@ public class StageEnemySpawner : MonoBehaviour
 
         if (aliveEnemies.Count == 0 && !stageCleared)
         {
+            LastDefeatedBoss = enemy.GetComponent<SampledBossSpells>();
             stageCleared = true;
             OnStageEnemiesDefeated?.Invoke(activeStageId);
         }
@@ -182,6 +189,7 @@ public class StageEnemySpawner : MonoBehaviour
         aliveEnemies.Clear();
         enemySpawnPoints.Clear();
         activeStageId = -1;
+        LastDefeatedBoss = null;
         stageCleared = false;
     }
 

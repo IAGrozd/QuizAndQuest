@@ -39,7 +39,7 @@ public class HeroRosterUI : MonoBehaviour
         if (hero == null || GameManager.Instance == null)
             return;
 
-        // Поставя героя в първия свободен слот (0..2) в GameManager
+        // Place the hero in the first free GameManager slot (0–2).
         for (int i = 0; i < 3; i++)
         {
             HeroSelectionSlot slot = GameManager.Instance.GetSelectedHero(i);
@@ -50,7 +50,7 @@ public class HeroRosterUI : MonoBehaviour
             }
         }
 
-        // Ако всички слотове са заети, заменя първия слот
+        // Replace the first hero if all slots are full.
         HeroSelectionSlot firstSlot = GameManager.Instance.GetSelectedHero(0);
         GameManager.Instance.SetSelectedHero(0, hero.Id, firstSlot != null ? firstSlot.Prefab : null);
     }

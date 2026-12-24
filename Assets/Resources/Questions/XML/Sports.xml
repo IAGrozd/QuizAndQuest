@@ -1,753 +1,1128 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Sports">
-  <Question Id="SPORT_SC4_D1_01" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Колко играчи от един отбор са на терена по време на стандартен футболен мач?</Prompt>
+  <Question Id="SPORT_SC4_D1_001" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>In which sport is the term 'love' used to mean zero?</Prompt>
+    <Explanation>Tennis uses love for a score of zero.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">9</Option>
-      <Option Id="O2" IsCorrect="true">11</Option>
-      <Option Id="O3" IsCorrect="false">7</Option>
-      <Option Id="O4" IsCorrect="false">15</Option>
+      <Option Id="O1" IsCorrect="false">Chess</Option>
+      <Option Id="O2" IsCorrect="false">Golf</Option>
+      <Option Id="O3" IsCorrect="false">Bowling</Option>
+      <Option Id="O4" IsCorrect="true">Tennis</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D1_02" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>В кой спорт се използва ракета и перце (волан)?</Prompt>
+  <Question Id="SPORT_SC4_D1_002" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>In which sport is a 'birdie' a score one under par?</Prompt>
+    <Explanation>A birdie takes one stroke less than par.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Тенис</Option>
-      <Option Id="O2" IsCorrect="true">Бадминтон</Option>
-      <Option Id="O3" IsCorrect="false">Скуош</Option>
-      <Option Id="O4" IsCorrect="false">Голф</Option>
+      <Option Id="O1" IsCorrect="false">Rugby</Option>
+      <Option Id="O2" IsCorrect="false">Tennis</Option>
+      <Option Id="O3" IsCorrect="false">Chess</Option>
+      <Option Id="O4" IsCorrect="true">Golf</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D1_03" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>На колко години се провеждат Олимпийските игри?</Prompt>
+  <Question Id="SPORT_SC4_D1_003" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>In which sport can a team score a 'try'?</Prompt>
+    <Explanation>Grounding the ball in the opposing in-goal area scores a try.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">На 2 години</Option>
-      <Option Id="O2" IsCorrect="true">На 4 години</Option>
-      <Option Id="O3" IsCorrect="false">На 5 години</Option>
-      <Option Id="O4" IsCorrect="false">Всяка година</Option>
+      <Option Id="O1" IsCorrect="false">Bowling</Option>
+      <Option Id="O2" IsCorrect="true">Rugby</Option>
+      <Option Id="O3" IsCorrect="false">Tennis</Option>
+      <Option Id="O4" IsCorrect="false">Chess</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D1_04" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>В кой спорт топката се вкарва в кош?</Prompt>
+  <Question Id="SPORT_SC4_D1_004" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>In which sport is a 'strike' awarded to a bowler for knocking down all pins?</Prompt>
+    <Explanation>A strike clears all pins on the first roll.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Волейбол</Option>
-      <Option Id="O2" IsCorrect="true">Баскетбол</Option>
-      <Option Id="O3" IsCorrect="false">Хандбал</Option>
-      <Option Id="O4" IsCorrect="false">Ръгби</Option>
+      <Option Id="O1" IsCorrect="false">Tennis</Option>
+      <Option Id="O2" IsCorrect="true">Bowling</Option>
+      <Option Id="O3" IsCorrect="false">Rugby</Option>
+      <Option Id="O4" IsCorrect="false">Golf</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D1_05" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Каква е дължината на стандартен олимпийски плувен басейн?</Prompt>
+  <Question Id="SPORT_SC4_D1_005" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>In which sport is a 'checkmate' a winning condition?</Prompt>
+    <Explanation>Checkmate leaves the king with no legal escape.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">25 метра</Option>
-      <Option Id="O2" IsCorrect="true">50 метра</Option>
-      <Option Id="O3" IsCorrect="false">100 метра</Option>
-      <Option Id="O4" IsCorrect="false">75 метра</Option>
+      <Option Id="O1" IsCorrect="false">Rugby</Option>
+      <Option Id="O2" IsCorrect="true">Chess</Option>
+      <Option Id="O3" IsCorrect="false">Bowling</Option>
+      <Option Id="O4" IsCorrect="false">Tennis</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D2_06" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Колко точки носи точната стрелба извън дъгата в баскетбола?</Prompt>
+  <Question Id="SPORT_SC4_D1_006" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which sport uses a shuttlecock?</Prompt>
+    <Explanation>The shuttlecock flies cork first over the net.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">2 точки</Option>
-      <Option Id="O2" IsCorrect="true">3 точки</Option>
-      <Option Id="O3" IsCorrect="false">1 точка</Option>
-      <Option Id="O4" IsCorrect="false">4 точки</Option>
+      <Option Id="O1" IsCorrect="false">Fencing</Option>
+      <Option Id="O2" IsCorrect="false">Ice hockey</Option>
+      <Option Id="O3" IsCorrect="false">Cricket</Option>
+      <Option Id="O4" IsCorrect="true">Badminton</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D2_07" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Колко играчи от един отбор играят едновременно на полето във волейбола?</Prompt>
+  <Question Id="SPORT_SC4_D1_007" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which sport uses a puck on ice?</Prompt>
+    <Explanation>Players use sticks to move a flat rubber puck.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">5</Option>
-      <Option Id="O2" IsCorrect="true">6</Option>
-      <Option Id="O3" IsCorrect="false">7</Option>
-      <Option Id="O4" IsCorrect="false">8</Option>
+      <Option Id="O1" IsCorrect="true">Ice hockey</Option>
+      <Option Id="O2" IsCorrect="false">Badminton</Option>
+      <Option Id="O3" IsCorrect="false">Gymnastics</Option>
+      <Option Id="O4" IsCorrect="false">Cricket</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D2_08" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Какво е точното разстояние на олимпийския маратон?</Prompt>
+  <Question Id="SPORT_SC4_D1_008" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which sport uses a foil, épée or sabre?</Prompt>
+    <Explanation>The three weapons have different target rules.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">40,000 км</Option>
-      <Option Id="O2" IsCorrect="true">42,195 км</Option>
-      <Option Id="O3" IsCorrect="false">45,500 км</Option>
-      <Option Id="O4" IsCorrect="false">38,200 км</Option>
+      <Option Id="O1" IsCorrect="false">Badminton</Option>
+      <Option Id="O2" IsCorrect="false">Cricket</Option>
+      <Option Id="O3" IsCorrect="true">Fencing</Option>
+      <Option Id="O4" IsCorrect="false">Ice hockey</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D2_09" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>В кой спорт се присъжда трофеят 'Уимбълдън'?</Prompt>
+  <Question Id="SPORT_SC4_D1_009" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which sport uses a pommel horse?</Prompt>
+    <Explanation>Pommel horse routines use continuous circular swings.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Голф</Option>
-      <Option Id="O2" IsCorrect="true">Тенис на корт</Option>
-      <Option Id="O3" IsCorrect="false">Крикет</Option>
-      <Option Id="O4" IsCorrect="false">Поло</Option>
+      <Option Id="O1" IsCorrect="true">Gymnastics</Option>
+      <Option Id="O2" IsCorrect="false">Fencing</Option>
+      <Option Id="O3" IsCorrect="false">Cricket</Option>
+      <Option Id="O4" IsCorrect="false">Badminton</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D2_10" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой български футболист печели 'Златната топка' през 1994 г.?</Prompt>
+  <Question Id="SPORT_SC4_D1_010" Knowledge="Sports" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which sport uses a bat and wickets?</Prompt>
+    <Explanation>The batter guards a wicket made of stumps.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Димитър Бербатов</Option>
-      <Option Id="O2" IsCorrect="true">Христо Стоичков</Option>
-      <Option Id="O3" IsCorrect="false">Георги Аспарухов</Option>
-      <Option Id="O4" IsCorrect="false">Красимир Балъков</Option>
+      <Option Id="O1" IsCorrect="true">Cricket</Option>
+      <Option Id="O2" IsCorrect="false">Badminton</Option>
+      <Option Id="O3" IsCorrect="false">Fencing</Option>
+      <Option Id="O4" IsCorrect="false">Gymnastics</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D3_11" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Колко рунда има един стандартен професионален боксов мач за световна титла?</Prompt>
+  <Question Id="SPORT_SC4_D2_011" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which sport is associated with Wimbledon?</Prompt>
+    <Explanation>Wimbledon is played on grass courts.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">10</Option>
-      <Option Id="O2" IsCorrect="true">12</Option>
-      <Option Id="O3" IsCorrect="false">15</Option>
-      <Option Id="O4" IsCorrect="false">8</Option>
+      <Option Id="O1" IsCorrect="false">Cycling</Option>
+      <Option Id="O2" IsCorrect="true">Tennis</Option>
+      <Option Id="O3" IsCorrect="false">Cricket</Option>
+      <Option Id="O4" IsCorrect="false">American football</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D3_12" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>В кой град се провеждат първите съвременни Олимпийски игри през 1896 г.?</Prompt>
+  <Question Id="SPORT_SC4_D2_012" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which sport is associated with the Tour de France?</Prompt>
+    <Explanation>Riders compete over multiple stages in France.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Париж</Option>
-      <Option Id="O2" IsCorrect="true">Атина</Option>
-      <Option Id="O3" IsCorrect="false">Лондон</Option>
-      <Option Id="O4" IsCorrect="false">Рим</Option>
+      <Option Id="O1" IsCorrect="false">Cricket</Option>
+      <Option Id="O2" IsCorrect="true">Cycling</Option>
+      <Option Id="O3" IsCorrect="false">American football</Option>
+      <Option Id="O4" IsCorrect="false">Tennis</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D3_13" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Колко са преплетените кръгове на олимпийското знаме?</Prompt>
+  <Question Id="SPORT_SC4_D2_013" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which sport is associated with the Super Bowl?</Prompt>
+    <Explanation>The Super Bowl decides the NFL championship.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">4</Option>
-      <Option Id="O2" IsCorrect="true">5</Option>
-      <Option Id="O3" IsCorrect="false">6</Option>
-      <Option Id="O4" IsCorrect="false">7</Option>
+      <Option Id="O1" IsCorrect="true">American football</Option>
+      <Option Id="O2" IsCorrect="false">Tennis</Option>
+      <Option Id="O3" IsCorrect="false">Ice hockey</Option>
+      <Option Id="O4" IsCorrect="false">Cricket</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D3_14" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Как се нарича ударът в тениса, с който започва разиграването на всяка точка?</Prompt>
+  <Question Id="SPORT_SC4_D2_014" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which sport is associated with the Stanley Cup?</Prompt>
+    <Explanation>The Stanley Cup goes to the NHL playoff winner.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Воле</Option>
-      <Option Id="O2" IsCorrect="true">Сервис (начален удар)</Option>
-      <Option Id="O3" IsCorrect="false">Смаш</Option>
-      <Option Id="O4" IsCorrect="false">Лоб</Option>
+      <Option Id="O1" IsCorrect="false">Tennis</Option>
+      <Option Id="O2" IsCorrect="false">Cricket</Option>
+      <Option Id="O3" IsCorrect="false">American football</Option>
+      <Option Id="O4" IsCorrect="true">Ice hockey</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D3_15" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Колко периода (третини) има един мач по хокей на лед?</Prompt>
+  <Question Id="SPORT_SC4_D2_015" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which sport is associated with the Ashes?</Prompt>
+    <Explanation>England and Australia contest the Ashes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">2</Option>
-      <Option Id="O2" IsCorrect="true">3</Option>
-      <Option Id="O3" IsCorrect="false">4</Option>
-      <Option Id="O4" IsCorrect="false">5</Option>
+      <Option Id="O1" IsCorrect="false">Ice hockey</Option>
+      <Option Id="O2" IsCorrect="true">Cricket</Option>
+      <Option Id="O3" IsCorrect="false">Tennis</Option>
+      <Option Id="O4" IsCorrect="false">American football</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D4_16" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Коя българска лекоатлетка държи дългогодишния световен рекорд в скока на височина (209 см от 1987 г.)?</Prompt>
+  <Question Id="SPORT_SC4_D2_016" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the playing area called in boxing?</Prompt>
+    <Explanation>Ropes enclose the boxing ring.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Йорданка Донкова</Option>
-      <Option Id="O2" IsCorrect="true">Стефка Костадинова</Option>
-      <Option Id="O3" IsCorrect="false">Ивет Лалова</Option>
-      <Option Id="O4" IsCorrect="false">Тереза Маринова</Option>
+      <Option Id="O1" IsCorrect="false">Course</Option>
+      <Option Id="O2" IsCorrect="true">Ring</Option>
+      <Option Id="O3" IsCorrect="false">Court</Option>
+      <Option Id="O4" IsCorrect="false">Diamond</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D4_17" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Колко точки са нужни за спечелване на стандартен гейм в тениса (при липса на равенство 40:40)?</Prompt>
+  <Question Id="SPORT_SC4_D2_017" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the playing area called in tennis?</Prompt>
+    <Explanation>A net divides the tennis court.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">3</Option>
-      <Option Id="O2" IsCorrect="true">4</Option>
-      <Option Id="O3" IsCorrect="false">5</Option>
-      <Option Id="O4" IsCorrect="false">6</Option>
+      <Option Id="O1" IsCorrect="true">Court</Option>
+      <Option Id="O2" IsCorrect="false">Diamond</Option>
+      <Option Id="O3" IsCorrect="false">Course</Option>
+      <Option Id="O4" IsCorrect="false">Rink</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D4_18" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>В кой спорт се състезават в дисциплините 'рапира', 'шпага' и 'сабя'?</Prompt>
+  <Question Id="SPORT_SC4_D2_018" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the playing area called in ice hockey?</Prompt>
+    <Explanation>Boards surround the ice rink.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Стрелба с лък</Option>
-      <Option Id="O2" IsCorrect="true">Фехтовка</Option>
-      <Option Id="O3" IsCorrect="false">Модерен петобой</Option>
-      <Option Id="O4" IsCorrect="false">Джудо</Option>
+      <Option Id="O1" IsCorrect="false">Diamond</Option>
+      <Option Id="O2" IsCorrect="false">Ring</Option>
+      <Option Id="O3" IsCorrect="false">Court</Option>
+      <Option Id="O4" IsCorrect="true">Rink</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D4_19" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Колко души е екипажът в академичното гребане в дисциплината 'осморка с рулеви'?</Prompt>
+  <Question Id="SPORT_SC4_D2_019" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the playing area called in baseball?</Prompt>
+    <Explanation>Four bases form the corners of a diamond.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">8</Option>
-      <Option Id="O2" IsCorrect="true">9</Option>
-      <Option Id="O3" IsCorrect="false">10</Option>
-      <Option Id="O4" IsCorrect="false">7</Option>
+      <Option Id="O1" IsCorrect="false">Course</Option>
+      <Option Id="O2" IsCorrect="false">Court</Option>
+      <Option Id="O3" IsCorrect="false">Rink</Option>
+      <Option Id="O4" IsCorrect="true">Diamond</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D4_20" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой отбор е печелил най-много световни титли по футбол (5 титли)?</Prompt>
+  <Question Id="SPORT_SC4_D2_020" Knowledge="Sports" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the playing area called in golf?</Prompt>
+    <Explanation>A golf course consists of a sequence of holes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Германия</Option>
-      <Option Id="O2" IsCorrect="true">Бразилия</Option>
-      <Option Id="O3" IsCorrect="false">Италия</Option>
-      <Option Id="O4" IsCorrect="false">Аржентина</Option>
+      <Option Id="O1" IsCorrect="false">Diamond</Option>
+      <Option Id="O2" IsCorrect="false">Court</Option>
+      <Option Id="O3" IsCorrect="false">Rink</Option>
+      <Option Id="O4" IsCorrect="true">Course</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D5_21" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко дисциплини включва мъжкият олимпийски десетобой в леката атлетика?</Prompt>
+  <Question Id="SPORT_SC4_D3_021" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which swimming stroke is performed on the back?</Prompt>
+    <Explanation>Swimmers face upwards in backstroke.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">8</Option>
-      <Option Id="O2" IsCorrect="true">10</Option>
-      <Option Id="O3" IsCorrect="false">12</Option>
-      <Option Id="O4" IsCorrect="false">7</Option>
+      <Option Id="O1" IsCorrect="false">Front crawl</Option>
+      <Option Id="O2" IsCorrect="true">Backstroke</Option>
+      <Option Id="O3" IsCorrect="false">Individual medley</Option>
+      <Option Id="O4" IsCorrect="false">Breaststroke</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D5_22" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой е единственият спортист в историята с 23 златни олимпийски медала?</Prompt>
+  <Question Id="SPORT_SC4_D3_022" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which swimming stroke uses a dolphin kick and both arms together?</Prompt>
+    <Explanation>Butterfly combines simultaneous arm recovery with a dolphin kick.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Юсейн Болт</Option>
-      <Option Id="O2" IsCorrect="true">Майкъл Фелпс</Option>
-      <Option Id="O3" IsCorrect="false">Карл Люис</Option>
-      <Option Id="O4" IsCorrect="false">Лариса Латинина</Option>
+      <Option Id="O1" IsCorrect="false">Backstroke</Option>
+      <Option Id="O2" IsCorrect="false">Breaststroke</Option>
+      <Option Id="O3" IsCorrect="false">Front crawl</Option>
+      <Option Id="O4" IsCorrect="true">Butterfly</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D5_23" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Каква е височината на волейболната мрежа при мъжете?</Prompt>
+  <Question Id="SPORT_SC4_D3_023" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which swimming stroke uses a frog-like kick?</Prompt>
+    <Explanation>Breaststroke uses a symmetrical outward kick.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">2,24 м</Option>
-      <Option Id="O2" IsCorrect="true">2,43 м</Option>
-      <Option Id="O3" IsCorrect="false">2,50 м</Option>
-      <Option Id="O4" IsCorrect="false">2,35 м</Option>
+      <Option Id="O1" IsCorrect="false">Individual medley</Option>
+      <Option Id="O2" IsCorrect="false">Backstroke</Option>
+      <Option Id="O3" IsCorrect="false">Front crawl</Option>
+      <Option Id="O4" IsCorrect="true">Breaststroke</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D5_24" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>В коя година България печели историческото 4-то място на Световното първенство по футбол в САЩ?</Prompt>
+  <Question Id="SPORT_SC4_D3_024" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which swimming stroke is commonly used in freestyle racing?</Prompt>
+    <Explanation>Front crawl alternates arm strokes and uses a flutter kick.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">1990</Option>
-      <Option Id="O2" IsCorrect="true">1994</Option>
-      <Option Id="O3" IsCorrect="false">1998</Option>
-      <Option Id="O4" IsCorrect="false">1986</Option>
+      <Option Id="O1" IsCorrect="false">Individual medley</Option>
+      <Option Id="O2" IsCorrect="false">Breaststroke</Option>
+      <Option Id="O3" IsCorrect="true">Front crawl</Option>
+      <Option Id="O4" IsCorrect="false">Butterfly</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_SC4_D5_25" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко точки носи 'ипон' в джудото?</Prompt>
+  <Question Id="SPORT_SC4_D3_025" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which swimming event combines all four competitive strokes?</Prompt>
+    <Explanation>Medley combines butterfly, backstroke, breaststroke and freestyle.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Пълна победа (прекратява схватката)</Option>
-      <Option Id="O2" IsCorrect="false">1 точка</Option>
-      <Option Id="O3" IsCorrect="false">2 точки</Option>
-      <Option Id="O4" IsCorrect="false">5 точки</Option>
+      <Option Id="O1" IsCorrect="true">Individual medley</Option>
+      <Option Id="O2" IsCorrect="false">Breaststroke</Option>
+      <Option Id="O3" IsCorrect="false">Backstroke</Option>
+      <Option Id="O4" IsCorrect="false">Front crawl</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D1_01" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички спортове, които се играят с топка.</Prompt>
+  <Question Id="SPORT_SC4_D3_026" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is the official who enforces rules during a football match called?</Prompt>
+    <Explanation>The referee enforces the laws of the match.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Футбол</Option>
-      <Option Id="O2" IsCorrect="true">Баскетбол</Option>
-      <Option Id="O3" IsCorrect="true">Волейбол</Option>
-      <Option Id="O4" IsCorrect="false">Плуване</Option>
+      <Option Id="O1" IsCorrect="false">Assist</Option>
+      <Option Id="O2" IsCorrect="false">Airball</Option>
+      <Option Id="O3" IsCorrect="false">Love</Option>
+      <Option Id="O4" IsCorrect="true">Referee</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D1_02" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички зимни спортове.</Prompt>
+  <Question Id="SPORT_SC4_D3_027" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a pass that leads directly to a score called in basketball?</Prompt>
+    <Explanation>An assist helps a teammate score directly.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Ски алпийски дисциплини</Option>
-      <Option Id="O2" IsCorrect="true">Фигурно пързаляне</Option>
-      <Option Id="O3" IsCorrect="true">Хокей на лед</Option>
-      <Option Id="O4" IsCorrect="false">Плажен волейбол</Option>
+      <Option Id="O1" IsCorrect="true">Assist</Option>
+      <Option Id="O2" IsCorrect="false">Spike</Option>
+      <Option Id="O3" IsCorrect="false">Love</Option>
+      <Option Id="O4" IsCorrect="false">Airball</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D1_03" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички водни спортове.</Prompt>
+  <Question Id="SPORT_SC4_D3_028" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a shot that misses the basket entirely called?</Prompt>
+    <Explanation>An airball misses the rim and backboard.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Плуване</Option>
-      <Option Id="O2" IsCorrect="true">Водна топка</Option>
-      <Option Id="O3" IsCorrect="true">Гребане</Option>
-      <Option Id="O4" IsCorrect="false">Колоездене</Option>
+      <Option Id="O1" IsCorrect="false">Spike</Option>
+      <Option Id="O2" IsCorrect="false">Love</Option>
+      <Option Id="O3" IsCorrect="true">Airball</Option>
+      <Option Id="O4" IsCorrect="false">Assist</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D1_04" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички цветове на олимпийските кръгове.</Prompt>
+  <Question Id="SPORT_SC4_D3_029" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a legal hit of a volleyball over the net called after a set?</Prompt>
+    <Explanation>A spike drives the ball down across the net.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Син</Option>
-      <Option Id="O2" IsCorrect="true">Жълт</Option>
-      <Option Id="O3" IsCorrect="true">Черен</Option>
-      <Option Id="O4" IsCorrect="false">Розов</Option>
+      <Option Id="O1" IsCorrect="false">Referee</Option>
+      <Option Id="O2" IsCorrect="false">Assist</Option>
+      <Option Id="O3" IsCorrect="false">Love</Option>
+      <Option Id="O4" IsCorrect="true">Spike</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D1_05" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички спортове, в които се използва ракета.</Prompt>
+  <Question Id="SPORT_SC4_D3_030" Knowledge="Sports" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a score of zero points in tennis called?</Prompt>
+    <Explanation>A player yet to score is at love.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Тенис</Option>
-      <Option Id="O2" IsCorrect="true">Бадминтон</Option>
-      <Option Id="O3" IsCorrect="true">Тенис на маса</Option>
-      <Option Id="O4" IsCorrect="false">Хандбал</Option>
+      <Option Id="O1" IsCorrect="false">Assist</Option>
+      <Option Id="O2" IsCorrect="false">Referee</Option>
+      <Option Id="O3" IsCorrect="true">Love</Option>
+      <Option Id="O4" IsCorrect="false">Airball</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D2_06" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички стилове в спортното плуване.</Prompt>
+  <Question Id="SPORT_SC4_D4_031" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which athletics event uses a long flexible pole to clear a bar?</Prompt>
+    <Explanation>A flexible pole helps the athlete rise over a bar.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Кроул (свободен стил)</Option>
-      <Option Id="O2" IsCorrect="true">Бруст</Option>
-      <Option Id="O3" IsCorrect="true">Бътерфлай</Option>
-      <Option Id="O4" IsCorrect="false">Спринт с препятствия</Option>
+      <Option Id="O1" IsCorrect="false">Shot put</Option>
+      <Option Id="O2" IsCorrect="true">Pole vault</Option>
+      <Option Id="O3" IsCorrect="false">Heptathlon</Option>
+      <Option Id="O4" IsCorrect="false">Decathlon</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D2_07" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички турнири от Големия шлем в тениса.</Prompt>
+  <Question Id="SPORT_SC4_D4_032" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which athletics event involves throwing a heavy metal sphere?</Prompt>
+    <Explanation>The shot is pushed from the shoulder.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Уимбълдън</Option>
-      <Option Id="O2" IsCorrect="true">Ролан Гарос</Option>
+      <Option Id="O1" IsCorrect="false">Heptathlon</Option>
+      <Option Id="O2" IsCorrect="false">Pole vault</Option>
+      <Option Id="O3" IsCorrect="true">Shot put</Option>
+      <Option Id="O4" IsCorrect="false">Javelin throw</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_033" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which athletics event uses a spear-shaped implement?</Prompt>
+    <Explanation>A javelin is a long spear-like implement.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Shot put</Option>
+      <Option Id="O2" IsCorrect="true">Javelin throw</Option>
+      <Option Id="O3" IsCorrect="false">Heptathlon</Option>
+      <Option Id="O4" IsCorrect="false">Pole vault</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_034" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which athletics event includes ten track-and-field disciplines?</Prompt>
+    <Explanation>Deca means ten.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Decathlon</Option>
+      <Option Id="O2" IsCorrect="false">Javelin throw</Option>
+      <Option Id="O3" IsCorrect="false">Shot put</Option>
+      <Option Id="O4" IsCorrect="false">Pole vault</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_035" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which athletics event includes seven track-and-field disciplines?</Prompt>
+    <Explanation>Hepta means seven.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Heptathlon</Option>
+      <Option Id="O2" IsCorrect="false">Shot put</Option>
+      <Option Id="O3" IsCorrect="false">Decathlon</Option>
+      <Option Id="O4" IsCorrect="false">Pole vault</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_036" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which martial art originated in Japan and features throws and holds?</Prompt>
+    <Explanation>Judo awards scores for throws and control on the mat.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Taekwondo</Option>
+      <Option Id="O2" IsCorrect="false">Aikido</Option>
+      <Option Id="O3" IsCorrect="false">Wrestling</Option>
+      <Option Id="O4" IsCorrect="true">Judo</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_037" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which martial art originated in Korea and emphasizes kicks?</Prompt>
+    <Explanation>Taekwondo emphasises high and spinning kicks.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Wrestling</Option>
+      <Option Id="O2" IsCorrect="false">Aikido</Option>
+      <Option Id="O3" IsCorrect="false">Boxing</Option>
+      <Option Id="O4" IsCorrect="true">Taekwondo</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_038" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which combat sport uses fists wearing padded gloves?</Prompt>
+    <Explanation>Boxers score with legal punches.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Aikido</Option>
+      <Option Id="O2" IsCorrect="false">Wrestling</Option>
+      <Option Id="O3" IsCorrect="true">Boxing</Option>
+      <Option Id="O4" IsCorrect="false">Judo</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_039" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which martial art uses an opponent's momentum in grappling and throws?</Prompt>
+    <Explanation>Aikido redirects an opponent's movement.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Boxing</Option>
+      <Option Id="O2" IsCorrect="false">Taekwondo</Option>
+      <Option Id="O3" IsCorrect="false">Judo</Option>
+      <Option Id="O4" IsCorrect="true">Aikido</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D4_040" Knowledge="Sports" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which grappling sport aims to pin the opponent's shoulders?</Prompt>
+    <Explanation>A pin holds both shoulders against the mat.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Taekwondo</Option>
+      <Option Id="O2" IsCorrect="true">Wrestling</Option>
+      <Option Id="O3" IsCorrect="false">Boxing</Option>
+      <Option Id="O4" IsCorrect="false">Judo</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_041" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which winter sport involves descending a slope through gates on skis?</Prompt>
+    <Explanation>Alpine racers descend a course marked by gates.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Alpine skiing</Option>
+      <Option Id="O2" IsCorrect="false">Skeleton</Option>
+      <Option Id="O3" IsCorrect="false">Luge</Option>
+      <Option Id="O4" IsCorrect="false">Biathlon</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_042" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which winter sport combines cross-country skiing and rifle shooting?</Prompt>
+    <Explanation>Biathlon combines cross-country skiing with shooting.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Curling</Option>
+      <Option Id="O2" IsCorrect="true">Biathlon</Option>
+      <Option Id="O3" IsCorrect="false">Alpine skiing</Option>
+      <Option Id="O4" IsCorrect="false">Luge</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_043" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which winter sport involves sliding stones toward a target on ice?</Prompt>
+    <Explanation>Sweepers guide a stone towards the house.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Luge</Option>
+      <Option Id="O2" IsCorrect="true">Curling</Option>
+      <Option Id="O3" IsCorrect="false">Skeleton</Option>
+      <Option Id="O4" IsCorrect="false">Biathlon</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_044" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which winter sport uses a sled with the athlete lying face down?</Prompt>
+    <Explanation>Skeleton riders descend head first on their stomachs.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Alpine skiing</Option>
+      <Option Id="O2" IsCorrect="false">Luge</Option>
+      <Option Id="O3" IsCorrect="true">Skeleton</Option>
+      <Option Id="O4" IsCorrect="false">Biathlon</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_045" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which winter sport uses a small sled with the athlete lying feet first?</Prompt>
+    <Explanation>Luge riders lie on their backs with feet forward.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Curling</Option>
+      <Option Id="O2" IsCorrect="true">Luge</Option>
+      <Option Id="O3" IsCorrect="false">Alpine skiing</Option>
+      <Option Id="O4" IsCorrect="false">Biathlon</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_046" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which country is traditionally associated with sumo?</Prompt>
+    <Explanation>Sumo has deep roots in Japanese tradition.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Japan</Option>
+      <Option Id="O2" IsCorrect="false">Thailand</Option>
+      <Option Id="O3" IsCorrect="false">Ireland</Option>
+      <Option Id="O4" IsCorrect="false">India</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_047" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which country is traditionally associated with capoeira?</Prompt>
+    <Explanation>Capoeira developed in Brazil among African communities.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ireland</Option>
+      <Option Id="O2" IsCorrect="false">Japan</Option>
+      <Option Id="O3" IsCorrect="true">Brazil</Option>
+      <Option Id="O4" IsCorrect="false">India</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_048" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which country is traditionally associated with hurling?</Prompt>
+    <Explanation>Hurling is a Gaelic stick-and-ball game.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Japan</Option>
+      <Option Id="O2" IsCorrect="true">Ireland</Option>
+      <Option Id="O3" IsCorrect="false">Brazil</Option>
+      <Option Id="O4" IsCorrect="false">Thailand</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_049" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which country is traditionally associated with sepak takraw?</Prompt>
+    <Explanation>Sepak takraw is popular in Thailand and neighbouring countries.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Brazil</Option>
+      <Option Id="O2" IsCorrect="false">Ireland</Option>
+      <Option Id="O3" IsCorrect="true">Thailand</Option>
+      <Option Id="O4" IsCorrect="false">Japan</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_SC4_D5_050" Knowledge="Sports" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which country is traditionally associated with kabaddi?</Prompt>
+    <Explanation>Kabaddi is a traditional South Asian team sport.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ireland</Option>
+      <Option Id="O2" IsCorrect="false">Brazil</Option>
+      <Option Id="O3" IsCorrect="true">India</Option>
+      <Option Id="O4" IsCorrect="false">Japan</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D1_001" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all sports played with rackets.</Prompt>
+    <Explanation>A racket strikes the ball or shuttlecock.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Boxing</Option>
+      <Option Id="O2" IsCorrect="true">Squash</Option>
+      <Option Id="O3" IsCorrect="false">Rowing</Option>
+      <Option Id="O4" IsCorrect="true">Badminton</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D1_002" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all Olympic athletics throwing events.</Prompt>
+    <Explanation>Throwing events measure the distance an implement travels.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Shot put</Option>
+      <Option Id="O2" IsCorrect="true">Javelin throw</Option>
+      <Option Id="O3" IsCorrect="false">Marathon</Option>
+      <Option Id="O4" IsCorrect="false">Long jump</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D2_003" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all swimming strokes recognized in competitive swimming.</Prompt>
+    <Explanation>Competitive medleys combine four recognised strokes.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Dog paddle</Option>
+      <Option Id="O2" IsCorrect="true">Breaststroke</Option>
+      <Option Id="O3" IsCorrect="true">Backstroke</Option>
+      <Option Id="O4" IsCorrect="false">Side stroke only</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D2_004" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all winter Olympic sports.</Prompt>
+    <Explanation>Winter events use ice or snow.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Rowing</Option>
+      <Option Id="O2" IsCorrect="false">Surfing</Option>
+      <Option Id="O3" IsCorrect="true">Ski jumping</Option>
+      <Option Id="O4" IsCorrect="true">Biathlon</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D3_005" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all events included in a decathlon.</Prompt>
+    <Explanation>Decathlon combines running, jumping and throwing.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">400-metre swimming</Option>
+      <Option Id="O2" IsCorrect="true">1500-metre run</Option>
+      <Option Id="O3" IsCorrect="false">100-metre butterfly</Option>
+      <Option Id="O4" IsCorrect="true">Long jump</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D3_006" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all sports using a ball.</Prompt>
+    <Explanation>The ball is the central object of play.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Football</Option>
+      <Option Id="O2" IsCorrect="true">Cricket</Option>
+      <Option Id="O3" IsCorrect="false">Gymnastics</Option>
+      <Option Id="O4" IsCorrect="false">Boxing</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D4_007" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all martial arts or combat sports.</Prompt>
+    <Explanation>Opponents compete through striking, grappling or both.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Cycling</Option>
+      <Option Id="O2" IsCorrect="true">Boxing</Option>
+      <Option Id="O3" IsCorrect="true">Taekwondo</Option>
+      <Option Id="O4" IsCorrect="false">Golf</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D4_008" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all Olympic cycling disciplines.</Prompt>
+    <Explanation>Cycling disciplines differ by terrain and bicycle design.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Mountain biking</Option>
+      <Option Id="O2" IsCorrect="false">Ski jumping</Option>
+      <Option Id="O3" IsCorrect="true">BMX racing</Option>
+      <Option Id="O4" IsCorrect="false">Sailing</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D5_009" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all major tennis Grand Slam tournaments.</Prompt>
+    <Explanation>The four majors take place in Australia, France, Britain and the US.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Wimbledon</Option>
+      <Option Id="O2" IsCorrect="false">Stanley Cup</Option>
+      <Option Id="O3" IsCorrect="true">Australian Open</Option>
+      <Option Id="O4" IsCorrect="false">World Series</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D5_010" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all sports that use a net during standard play.</Prompt>
+    <Explanation>A net can divide the court or catch a scoring ball.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Table tennis</Option>
+      <Option Id="O2" IsCorrect="false">Golf</Option>
+      <Option Id="O3" IsCorrect="false">Sprinting</Option>
+      <Option Id="O4" IsCorrect="true">Badminton</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D1_011" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are sports played with rackets?</Prompt>
+    <Explanation>A racket strikes the ball or shuttlecock.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Swimming</Option>
+      <Option Id="O2" IsCorrect="true">Squash</Option>
+      <Option Id="O3" IsCorrect="true">Tennis</Option>
+      <Option Id="O4" IsCorrect="false">Weightlifting</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D1_012" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are Olympic athletics throwing events?</Prompt>
+    <Explanation>Throwing events measure the distance an implement travels.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Discus throw</Option>
+      <Option Id="O2" IsCorrect="false">Long jump</Option>
+      <Option Id="O3" IsCorrect="false">Marathon</Option>
+      <Option Id="O4" IsCorrect="true">Hammer throw</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D2_013" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are swimming strokes recognized in competitive swimming?</Prompt>
+    <Explanation>Competitive medleys combine four recognised strokes.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Polo stroke</Option>
+      <Option Id="O2" IsCorrect="true">Freestyle</Option>
+      <Option Id="O3" IsCorrect="false">Handstand</Option>
+      <Option Id="O4" IsCorrect="true">Butterfly</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D2_014" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are winter Olympic sports?</Prompt>
+    <Explanation>Winter events use ice or snow.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Ski jumping</Option>
+      <Option Id="O2" IsCorrect="false">Rowing</Option>
+      <Option Id="O3" IsCorrect="true">Ice hockey</Option>
+      <Option Id="O4" IsCorrect="false">Beach volleyball</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D3_015" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are events included in a decathlon?</Prompt>
+    <Explanation>Decathlon combines running, jumping and throwing.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">100-metre sprint</Option>
+      <Option Id="O2" IsCorrect="false">Archery</Option>
+      <Option Id="O3" IsCorrect="true">Long jump</Option>
+      <Option Id="O4" IsCorrect="false">100-metre butterfly</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D3_016" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are sports using a ball?</Prompt>
+    <Explanation>The ball is the central object of play.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Cricket</Option>
+      <Option Id="O2" IsCorrect="true">Volleyball</Option>
+      <Option Id="O3" IsCorrect="false">Swimming</Option>
+      <Option Id="O4" IsCorrect="false">Fencing</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D4_017" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are martial arts or combat sports?</Prompt>
+    <Explanation>Opponents compete through striking, grappling or both.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Judo</Option>
+      <Option Id="O2" IsCorrect="true">Taekwondo</Option>
+      <Option Id="O3" IsCorrect="false">Golf</Option>
+      <Option Id="O4" IsCorrect="false">Cricket</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D4_018" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are Olympic cycling disciplines?</Prompt>
+    <Explanation>Cycling disciplines differ by terrain and bicycle design.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Road cycling</Option>
+      <Option Id="O2" IsCorrect="false">Curling</Option>
+      <Option Id="O3" IsCorrect="false">Sailing</Option>
+      <Option Id="O4" IsCorrect="true">Track cycling</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D5_019" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are major tennis Grand Slam tournaments?</Prompt>
+    <Explanation>The four majors take place in Australia, France, Britain and the US.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">US Open</Option>
+      <Option Id="O2" IsCorrect="false">World Series</Option>
+      <Option Id="O3" IsCorrect="true">Australian Open</Option>
+      <Option Id="O4" IsCorrect="false">Super Bowl</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D5_020" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are sports that use a net during standard play?</Prompt>
+    <Explanation>A net can divide the court or catch a scoring ball.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Table tennis</Option>
+      <Option Id="O2" IsCorrect="true">Tennis</Option>
+      <Option Id="O3" IsCorrect="false">Sprinting</Option>
+      <Option Id="O4" IsCorrect="false">Boxing</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D1_021" Knowledge="Sports" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Choose the sports played with rackets.</Prompt>
+    <Explanation>A racket strikes the ball or shuttlecock.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Badminton</Option>
+      <Option Id="O2" IsCorrect="false">Boxing</Option>
+      <Option Id="O3" IsCorrect="false">Swimming</Option>
+      <Option Id="O4" IsCorrect="true">Squash</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D2_022" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Choose the swimming strokes recognized in competitive swimming.</Prompt>
+    <Explanation>Competitive medleys combine four recognised strokes.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Freestyle</Option>
+      <Option Id="O2" IsCorrect="false">Dog paddle</Option>
+      <Option Id="O3" IsCorrect="false">Handstand</Option>
+      <Option Id="O4" IsCorrect="true">Breaststroke</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D3_023" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Choose the events included in a decathlon.</Prompt>
+    <Explanation>Decathlon combines running, jumping and throwing.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">100-metre butterfly</Option>
+      <Option Id="O2" IsCorrect="true">1500-metre run</Option>
+      <Option Id="O3" IsCorrect="false">Archery</Option>
+      <Option Id="O4" IsCorrect="true">100-metre sprint</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D4_024" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Choose the martial arts or combat sports.</Prompt>
+    <Explanation>Opponents compete through striking, grappling or both.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Boxing</Option>
+      <Option Id="O2" IsCorrect="false">Golf</Option>
+      <Option Id="O3" IsCorrect="false">Cricket</Option>
+      <Option Id="O4" IsCorrect="true">Taekwondo</Option>
+    </Options>
+  </Question>
+  <Question Id="SPORT_MC_D5_025" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Choose the major tennis Grand Slam tournaments.</Prompt>
+    <Explanation>The four majors take place in Australia, France, Britain and the US.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Ryder Cup</Option>
+      <Option Id="O2" IsCorrect="false">Stanley Cup</Option>
       <Option Id="O3" IsCorrect="true">US Open</Option>
-      <Option Id="O4" IsCorrect="false">Шампионска лига</Option>
+      <Option Id="O4" IsCorrect="true">Australian Open</Option>
     </Options>
   </Question>
-  <Question Id="SPORT_MC_D2_08" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички дисциплини в леката атлетика.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Спринт на 100 м</Option>
-      <Option Id="O2" IsCorrect="true">Скок на дължина</Option>
-      <Option Id="O3" IsCorrect="true">Тласкане на гюле</Option>
-      <Option Id="O4" IsCorrect="false">Синхронно плуване</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D2_09" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички бойни спортове, включени в Олимпийските игри.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Бокс</Option>
-      <Option Id="O2" IsCorrect="true">Джудо</Option>
-      <Option Id="O3" IsCorrect="true">Борба</Option>
-      <Option Id="O4" IsCorrect="false">Шахмат</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D2_10" Knowledge="Sports" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички български олимпийски шампиони.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Стефка Костадинова</Option>
-      <Option Id="O2" IsCorrect="true">Тереза Маринова</Option>
-      <Option Id="O3" IsCorrect="true">Ивет Горанова</Option>
-      <Option Id="O4" IsCorrect="false">Лионел Меси</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D3_11" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички оръжия в спортната фехтовка.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Рапира</Option>
-      <Option Id="O2" IsCorrect="true">Шпага</Option>
-      <Option Id="O3" IsCorrect="true">Сабя</Option>
-      <Option Id="O4" IsCorrect="false">Копие</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D3_12" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички уреди в мъжката спортна гимнастика.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Халки</Option>
-      <Option Id="O2" IsCorrect="true">Кон с гривни</Option>
-      <Option Id="O3" IsCorrect="true">Успоредка</Option>
-      <Option Id="O4" IsCorrect="false">Греда</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D3_13" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички уреди в художествената гимнастика.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Обръч</Option>
-      <Option Id="O2" IsCorrect="true">Топка</Option>
-      <Option Id="O3" IsCorrect="true">Бухалки</Option>
-      <Option Id="O4" IsCorrect="false">Диск</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D3_14" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички наказателни картони във футбола.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Жълт картон</Option>
-      <Option Id="O2" IsCorrect="true">Червен картон</Option>
-      <Option Id="O3" IsCorrect="false">Син картон (в стандартните правила на ФИФА)</Option>
-      <Option Id="O4" IsCorrect="true">Няма друг стандартен картон освен жълт и червен</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D3_15" Knowledge="Sports" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички държави, домакинствали Летни олимпийски игри.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Гърция</Option>
-      <Option Id="O2" IsCorrect="true">Франция</Option>
-      <Option Id="O3" IsCorrect="true">Япония</Option>
-      <Option Id="O4" IsCorrect="false">Антарктида</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D4_16" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички дисциплини в модерния петобой.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Фехтовка</Option>
-      <Option Id="O2" IsCorrect="true">Плуване</Option>
-      <Option Id="O3" IsCorrect="true">Бягане и стрелба (Laser Run)</Option>
-      <Option Id="O4" IsCorrect="false">Вдигане на тежести</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D4_17" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички хвърляния в леката атлетика.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Хвърляне на копие</Option>
-      <Option Id="O2" IsCorrect="true">Хвърляне на диск</Option>
-      <Option Id="O3" IsCorrect="true">Хвърляне на чук</Option>
-      <Option Id="O4" IsCorrect="false">Овчарски скок</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D4_18" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички световни рекордьори от България в леката атлетика.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Стефка Костадинова</Option>
-      <Option Id="O2" IsCorrect="true">Йорданка Донкова</Option>
-      <Option Id="O3" IsCorrect="true">Христо Марков (олимпийски и световен шампион)</Option>
-      <Option Id="O4" IsCorrect="false">Юсейн Болт</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D4_19" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички гранд турове в шосейното колоездене.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Тур дьо Франс</Option>
-      <Option Id="O2" IsCorrect="true">Джиро д'Италия</Option>
-      <Option Id="O3" IsCorrect="true">Вуелта а Испания</Option>
-      <Option Id="O4" IsCorrect="false">Рали Дакар</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D4_20" Knowledge="Sports" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички позиции на играчите във волейбола.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Разпределител</Option>
-      <Option Id="O2" IsCorrect="true">Либеро</Option>
-      <Option Id="O3" IsCorrect="true">Централен блокировач</Option>
-      <Option Id="O4" IsCorrect="false">Вратар</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D5_21" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички дисциплини от първия ден на мъжкия десетобой.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">100 м гладко бягане</Option>
-      <Option Id="O2" IsCorrect="true">Скок на дължина</Option>
-      <Option Id="O3" IsCorrect="true">Тласкане на гюле</Option>
-      <Option Id="O4" IsCorrect="false">Хвърляне на копие</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D5_22" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички видове хватки в класическата и свободната борба / джудото като позволени действия.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Хвърляне през рамо</Option>
-      <Option Id="O2" IsCorrect="true">Подсечка</Option>
-      <Option Id="O3" IsCorrect="true">Задържане на тепиха</Option>
-      <Option Id="O4" IsCorrect="false">Удар с юмрук</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D5_23" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички постижения на Стефка Костадинова.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Олимпийска шампионка (Атланта 1996)</Option>
-      <Option Id="O2" IsCorrect="true">Световна шампионка на открито</Option>
-      <Option Id="O3" IsCorrect="true">Световна рекордьорка в скока на височина (209 см)</Option>
-      <Option Id="O4" IsCorrect="false">Олимпийска шампионка в маратона</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D5_24" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички фаулове в баскетбола.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Личен фаул</Option>
-      <Option Id="O2" IsCorrect="true">Технически фаул</Option>
-      <Option Id="O3" IsCorrect="true">Неспортсменски фаул</Option>
-      <Option Id="O4" IsCorrect="false">Засада</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_MC_D5_25" Knowledge="Sports" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички параметри на стандартно футболно игрище за международни мачове.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">Дължина 100–110 м</Option>
-      <Option Id="O2" IsCorrect="true">Ширина 64–75 м</Option>
-      <Option Id="O3" IsCorrect="true">Височина на вратата 2,44 м</Option>
-      <Option Id="O4" IsCorrect="false">Ширина на вратата 10 м</Option>
-    </Options>
-  </Question>
-  <Question Id="SPORT_NR_D1_01" Knowledge="Sports" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко минути трае редовното време на един футболен мач?</Prompt>
-    <RangeAnswer MinValue="90" MaxValue="90" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D1_02" Knowledge="Sports" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко полувремена има в един футболен мач?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D1_03" Knowledge="Sports" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко играчи от един отбор са на полето в баскетбола?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D1_04" Knowledge="Sports" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко олимпийски кръга има на олимпийския символ?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D1_05" Knowledge="Sports" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко точки носи вкарването на дузпа във футбола?</Prompt>
-    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D2_06" Knowledge="Sports" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко точки са необходими за спечелване на стандартен гейм във волейбола (до 4-ти гейм)?</Prompt>
-    <RangeAnswer MinValue="25" MaxValue="25" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D2_07" Knowledge="Sports" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко точки са необходими за спечелване на решаващия 5-и гейм (тайбрек) във волейбола?</Prompt>
-    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D2_08" Knowledge="Sports" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко минути продължава една четвърт в баскетбола по правилата на ФИБА?</Prompt>
-    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D2_09" Knowledge="Sports" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко коридора има стандартната лекоатлетична писта на открито?</Prompt>
-    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D2_10" Knowledge="Sports" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко сантиметра е световният рекорд на Стефка Костадинова в скока на височина?</Prompt>
-    <RangeAnswer MinValue="209" MaxValue="209" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D3_11" Knowledge="Sports" Kind="NumericRange" Difficulty="3">
-    <Prompt>На колко метра от голлинията се изпълнява дузпата във футбола?</Prompt>
-    <RangeAnswer MinValue="11" MaxValue="11" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D3_12" Knowledge="Sports" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко минути продължава един рунд в професионалния бокс при мъжете?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D3_13" Knowledge="Sports" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко точки носи един тъчдаун (touchdown) в американския футбол?</Prompt>
-    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D3_14" Knowledge="Sports" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко дупки има едно пълно стандартно голф игрище?</Prompt>
-    <RangeAnswer MinValue="18" MaxValue="18" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D3_15" Knowledge="Sports" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко секунди има отборът в баскетбола (ФИБА/НБА) за провеждане на атака?</Prompt>
-    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D4_16" Knowledge="Sports" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко златни олимпийски медала е спечелил Майкъл Фелпс в кариерата си?</Prompt>
-    <RangeAnswer MinValue="23" MaxValue="23" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D4_17" Knowledge="Sports" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко секунди е световният рекорд на Юсейн Болт на 100 м, умножен по 100 (958)?</Prompt>
-    <RangeAnswer MinValue="958" MaxValue="958" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D4_18" Knowledge="Sports" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко точки са нужни за спечелване на гейм в тениса на маса?</Prompt>
-    <RangeAnswer MinValue="11" MaxValue="11" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D4_19" Knowledge="Sports" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко смени има право да направи един отбор в редовното време на официален футболен мач по съвременните правила на ФИФА?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D4_20" Knowledge="Sports" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година се провеждат първите съвременни Олимпийски игри в Атина?</Prompt>
-    <RangeAnswer MinValue="1896" MaxValue="1896" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D5_21" Knowledge="Sports" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко сантиметра е височината на футболната врата (244 см)?</Prompt>
-    <RangeAnswer MinValue="244" MaxValue="244" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D5_22" Knowledge="Sports" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко сантиметра е диаметърът на баскетболния ринг (45 см)?</Prompt>
-    <RangeAnswer MinValue="45" MaxValue="45" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D5_23" Knowledge="Sports" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко метра е разстоянието на бягането с препятствия при мъжете на олимпийския спринт (110 м)?</Prompt>
-    <RangeAnswer MinValue="110" MaxValue="110" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D5_24" Knowledge="Sports" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко общо медала печели България на Олимпийските игри в Москва през 1980 г. (41 медала)?</Prompt>
-    <RangeAnswer MinValue="41" MaxValue="41" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_NR_D5_25" Knowledge="Sports" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко точки максимум може да се отбележат с един хвърлен дартс (тройно 20)?</Prompt>
-    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
-  </Question>
-  <Question Id="SPORT_SA_D1_01" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича играчът във футбола, който има право да играе с ръце в наказателното поле? (една дума)</Prompt>
-    <ShortAnswer Expected="вратар" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D1_02" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича победата в маратона или бягането на писта — състезание по...? (една дума)</Prompt>
-    <ShortAnswer Expected="бягане" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D1_03" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Какъв цвят картон означава директно изгонване на играч във футбола? (една дума)</Prompt>
-    <ShortAnswer Expected="червен" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D1_04" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича спортът на лед с кънки и шайба? (една дума)</Prompt>
-    <ShortAnswer Expected="хокей" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D1_05" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича състезанието по вдигане на щанга над глава? (една дума)</Prompt>
-    <ShortAnswer Expected="щанги" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D2_06" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича нарушението във футбола, при което нападател е зад защитата при подаване? (една дума)</Prompt>
-    <ShortAnswer Expected="засада" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D2_07" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича специализираният защитен играч във волейбола с различен екип? (една дума)</Prompt>
-    <ShortAnswer Expected="либеро" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D2_08" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича ударът от ъгъла на игрището във футбола? (една дума)</Prompt>
-    <ShortAnswer Expected="корнер" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D2_09" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича спортът със стрелба с пушка и ски бягане? (една дума)</Prompt>
-    <ShortAnswer Expected="биатлон" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D2_10" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича олимпийският девиз на латински 'Citius, Altius, Fortius' — първата дума означава 'По-...'? (една дума)</Prompt>
-    <ShortAnswer Expected="бързо" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D3_11" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича равенството 40:40 в тениса? (една дума)</Prompt>
-    <ShortAnswer Expected="дюс" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D3_12" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича стилът в плуването, известен и като свободен стил? (една дума)</Prompt>
-    <ShortAnswer Expected="кроул" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D3_13" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича най-високата оценка за победа в джудото? (една дума)</Prompt>
-    <ShortAnswer Expected="ипон" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D3_14" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича трибоят, включващ плуване, колоездене и бягане? (една дума)</Prompt>
-    <ShortAnswer Expected="триатлон" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D3_15" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича престижната колоездачна обиколка на Франция — 'Тур дьо ...'? (една дума)</Prompt>
-    <ShortAnswer Expected="Франс" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D4_16" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича уредът в спортната гимнастика, състоящ се от два висящи дървени пръстена? (една дума)</Prompt>
-    <ShortAnswer Expected="халки" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D4_17" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича ударът в голфа, при който топката влиза в дупката с един удар? (една дума)</Prompt>
-    <ShortAnswer Expected="ас" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D4_18" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича най-тежката категоря в бокса? (една дума)</Prompt>
-    <ShortAnswer Expected="тежка" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D4_19" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича техниката на скачане на височина с гръб към летвата? (една дума)</Prompt>
-    <ShortAnswer Expected="фосбъри" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D4_20" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича забраненото използване на стимуланти в спорта? (една дума)</Prompt>
-    <ShortAnswer Expected="допинг" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D5_21" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича многобоят от десет лекоатлетически дисциплини? (една дума)</Prompt>
-    <ShortAnswer Expected="десетобой" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D5_22" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича фехтовалното оръжие, при което тушове се зачитат само с върха в торса? (една дума)</Prompt>
-    <ShortAnswer Expected="рапира" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D5_23" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича най-големият футболен стадион в България — 'Васил ...'? (една дума)</Prompt>
-    <ShortAnswer Expected="Левски" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D5_24" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича дисциплината в сноуборда и ските с U-образен улей? (една дума)</Prompt>
-    <ShortAnswer Expected="халфпайп" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_SA_D5_25" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича състезанието с ветроходни лодки? (една дума)</Prompt>
-    <ShortAnswer Expected="регата" CaseSensitive="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D1_01" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Олимпийските игри се провеждат на всеки четири години.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D1_02" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Във футбола вратарят може да хваща топката с ръце по цялото игрище.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D1_03" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Плуването е олимпийски спорт.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D1_04" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Баскетболът се играе с крака като футбола.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D1_05" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Жълтият картон във футбола е официално предупреждение.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D2_06" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Два жълти картона в един мач водят до червен картон.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D2_07" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Във волейбола един играч има право да удари топката два пъти поред.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D2_08" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Маратонът е с дължина над 42 километра.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D2_09" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Тенисът на маса се нарича още пинг-понг.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D2_10" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
-    <Prompt>В хокея на лед се играе с кръгла гумена топка.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D3_11" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Либерото във волейбола няма право да изпълнява начален удар (сервис) в стандартните правила на FIVB.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D3_12" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Първите съвременни Олимпийски игри са проведени в Париж.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D3_13" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Христо Стоичков е единственият българин, печелил 'Златната топка'.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D3_14" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
-    <Prompt>В биатлона се комбинират плуване и стрелба.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D3_15" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
-    <Prompt>В баскетбола забиването (slam dunk) носи 2 точки.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D4_16" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Във фехтовката със сабя се зачитат както мушкащи, така и сечащи удари.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D4_17" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Световният рекорд на Стефка Костадинова е поставен в София.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D4_18" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
-    <Prompt>В тениса тайбрекът се играе при резултат 6:6 гейма в сета.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D4_19" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
-    <Prompt>В триатлона дисциплините се изпълняват в ред: бягане, плуване, колоездене.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D4_20" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
-    <Prompt>В шахмата царят може да се премества само с по едно поле във всяка посока (освен при рокада).</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D5_21" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Във футбола гол директно от хвърляне на тъч без докосване от друг играч не се зачита.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D5_22" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Лариса Латинина е състезателка по плуване.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D5_23" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
-    <Prompt>При овчарския скок атлетът има право да бутне летвата три пъти на една височина преди да отпадне.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="SPORT_TF_D5_24" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
-    <Prompt>В джудото две оценки 'ваза-ари' се равняват на 'ипон'.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="SPORT_TF_D5_25" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
-    <Prompt>В академичното гребане състезателите седят с гръб към посоката на движение на лодката.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="SPORT_TF_D1_001" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A standard football team has 11 players on the field at the start of play.</Prompt>
+    <Explanation>Ten outfield players plus a goalkeeper make eleven.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D1_002" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A standard football team starts with 15 players on the field.</Prompt>
+    <Explanation>Ten outfield players plus a goalkeeper make eleven.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D1_003" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A basketball free throw scores one point.</Prompt>
+    <Explanation>Each successful free throw adds one point.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D1_004" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A basketball free throw scores three points.</Prompt>
+    <Explanation>Each successful free throw adds one point.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D1_005" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>In tennis, a player must normally win a game by at least two points.</Prompt>
+    <Explanation>At deuce a player normally needs two successive points to win.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D1_006" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>In tennis, every game ends when one player reaches exactly two points.</Prompt>
+    <Explanation>At deuce a player normally needs two successive points to win.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D1_007" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A marathon is 42.195 kilometres.</Prompt>
+    <Explanation>A marathon covers 42 kilometres plus 195 metres.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D1_008" Knowledge="Sports" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A marathon is exactly 100 kilometres.</Prompt>
+    <Explanation>A marathon covers 42 kilometres plus 195 metres.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D2_009" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Summer Olympics are normally held every four years.</Prompt>
+    <Explanation>Summer Games normally follow a four-year cycle.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D2_010" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Summer Olympics are normally held every six months.</Prompt>
+    <Explanation>Summer Games normally follow a four-year cycle.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D2_011" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Volleyball teams normally field six players each indoors.</Prompt>
+    <Explanation>Indoor volleyball uses three front and three back positions.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D2_012" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Indoor volleyball teams normally field twelve players each.</Prompt>
+    <Explanation>Indoor volleyball uses three front and three back positions.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D2_013" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A football match normally has two halves.</Prompt>
+    <Explanation>A regulation football match has two halves of 45 minutes.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D2_014" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A standard football match normally has four quarters.</Prompt>
+    <Explanation>A regulation football match has two halves of 45 minutes.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D2_015" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>In baseball, a team makes three outs in its half-inning.</Prompt>
+    <Explanation>Three outs end a baseball half-inning.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D2_016" Knowledge="Sports" Kind="TrueFalse" Difficulty="2">
+    <Prompt>In baseball, a team makes ten outs in each half-inning.</Prompt>
+    <Explanation>Three outs end a baseball half-inning.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D3_017" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>In chess, a king can move one square in any direction.</Prompt>
+    <Explanation>A king normally moves one square in any direction.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D3_018" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>In chess, a king can move five squares in one move.</Prompt>
+    <Explanation>A king normally moves one square in any direction.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D3_019" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>In fencing, points are scored by valid touches.</Prompt>
+    <Explanation>Fencers score valid touches with their weapons.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D3_020" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>In fencing, points are scored by kicking a ball into a goal.</Prompt>
+    <Explanation>Fencers score valid touches with their weapons.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D3_021" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A tennis tie-break is used in many sets to settle a tied score.</Prompt>
+    <Explanation>A tie-break decides a tied set in tennis.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D3_022" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A tennis tie-break is a type of swimming stroke.</Prompt>
+    <Explanation>A tie-break decides a tied set in tennis.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D3_023" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>In golf, a birdie is one stroke under par.</Prompt>
+    <Explanation>A birdie takes one stroke fewer than par.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D3_024" Knowledge="Sports" Kind="TrueFalse" Difficulty="3">
+    <Prompt>In golf, a birdie is three strokes over par.</Prompt>
+    <Explanation>A birdie takes one stroke fewer than par.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D4_025" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Tour de France is a cycling race.</Prompt>
+    <Explanation>The Tour de France is a multi-stage cycling race.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D4_026" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Tour de France is an annual rowing competition.</Prompt>
+    <Explanation>The Tour de France is a multi-stage cycling race.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D4_027" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Badminton uses a shuttlecock.</Prompt>
+    <Explanation>Badminton players hit a shuttlecock across a net.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D4_028" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Badminton uses a baseball as standard equipment.</Prompt>
+    <Explanation>Badminton players hit a shuttlecock across a net.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D4_029" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>A relay race involves teammates taking turns.</Prompt>
+    <Explanation>Relay teammates complete successive legs.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D4_030" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>A relay race is always competed alone.</Prompt>
+    <Explanation>Relay teammates complete successive legs.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D4_031" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The high jump requires clearing a horizontal bar.</Prompt>
+    <Explanation>High jumpers clear a horizontal bar.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D4_032" Knowledge="Sports" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The high jump measures the distance of a thrown spear.</Prompt>
+    <Explanation>High jumpers clear a horizontal bar.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D5_033" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Boxing bouts are divided into rounds.</Prompt>
+    <Explanation>Rounds divide boxing action into timed periods.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D5_034" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Boxing bouts always take place without rounds.</Prompt>
+    <Explanation>Rounds divide boxing action into timed periods.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D5_035" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Curling is played on ice.</Prompt>
+    <Explanation>Curling stones slide on a sheet of ice.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D5_036" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Curling is played on a tennis court.</Prompt>
+    <Explanation>Curling stones slide on a sheet of ice.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D5_037" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A handball team has seven players on court including the goalkeeper.</Prompt>
+    <Explanation>Six field players and a goalkeeper form a standard handball side.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D5_038" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A handball team has eleven players on court including the goalkeeper.</Prompt>
+    <Explanation>Six field players and a goalkeeper form a standard handball side.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_TF_D5_039" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>An association football goalkeeper may handle the ball in their own penalty area under the rules.</Prompt>
+    <Explanation>Only the goalkeeper normally handles the ball during open play within their own penalty area.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="SPORT_TF_D5_040" Knowledge="Sports" Kind="TrueFalse" Difficulty="5">
+    <Prompt>All football players may handle the ball anywhere on the pitch.</Prompt>
+    <Explanation>Only the goalkeeper normally handles the ball during open play within their own penalty area.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="SPORT_NR_D1_001" Knowledge="Sports" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many players does each team normally have on the field in association football?</Prompt>
+    <Explanation>Ten outfield players plus a goalkeeper.</Explanation>
+    <RangeAnswer MinValue="11" MaxValue="11" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D1_002" Knowledge="Sports" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many players per team are on court in basketball?</Prompt>
+    <Explanation>Two guards, two forwards and a centre form a traditional lineup.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D2_003" Knowledge="Sports" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many players per team play on court in indoor volleyball?</Prompt>
+    <Explanation>Three front and three back positions.</Explanation>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D2_004" Knowledge="Sports" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many periods are played in a standard NBA basketball game?</Prompt>
+    <Explanation>The NBA plays four quarters of twelve minutes.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D3_005" Knowledge="Sports" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many holes are typically played in a full round of golf?</Prompt>
+    <Explanation>The front nine and back nine make eighteen.</Explanation>
+    <RangeAnswer MinValue="18" MaxValue="18" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D3_006" Knowledge="Sports" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many metres are in a standard outdoor athletics track lap in lane one?</Prompt>
+    <Explanation>One lap of lane one covers four hundred metres.</Explanation>
+    <RangeAnswer MinValue="400" MaxValue="400" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D4_007" Knowledge="Sports" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many points is a basketball free throw worth?</Prompt>
+    <Explanation>A free throw adds one point even after a three-point attempt.</Explanation>
+    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D4_008" Knowledge="Sports" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many minutes are in a regulation association football match, excluding stoppage and extra time?</Prompt>
+    <Explanation>Two halves of 45 minutes give 90.</Explanation>
+    <RangeAnswer MinValue="90" MaxValue="90" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D5_009" Knowledge="Sports" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many bases are there on a baseball diamond?</Prompt>
+    <Explanation>Count first, second, third and home.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_NR_D5_010" Knowledge="Sports" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many sets must a player usually win in a best-of-five tennis match?</Prompt>
+    <Explanation>Three wins leave at most two sets for the opponent.</Explanation>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true" />
+  </Question>
+  <Question Id="SPORT_SA_D1_001" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is a three-point scoring shot beyond the arc called in basketball?</Prompt>
+    <Explanation>A shot from beyond the arc scores three.</Explanation>
+    <ShortAnswer Expected="Three-pointer" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D1_002" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is a score of one under par in golf?</Prompt>
+    <Explanation>A birdie is one stroke under par.</Explanation>
+    <ShortAnswer Expected="Birdie" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D1_003" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is a score of two under par in golf?</Prompt>
+    <Explanation>An eagle is two strokes under par.</Explanation>
+    <ShortAnswer Expected="Eagle" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D1_004" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is a score of one over par in golf?</Prompt>
+    <Explanation>A bogey is one stroke over par.</Explanation>
+    <ShortAnswer Expected="Bogey" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D1_005" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the start of a tennis rally called?</Prompt>
+    <Explanation>The serve starts a rally.</Explanation>
+    <ShortAnswer Expected="Serve" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D2_006" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the tennis score following deuce when a player wins one point?</Prompt>
+    <Explanation>Winning the point after deuce gives advantage.</Explanation>
+    <ShortAnswer Expected="Advantage" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D2_007" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is hitting the ball out of a baseball stadium in fair territory called?</Prompt>
+    <Explanation>A home run lets the batter circle the bases.</Explanation>
+    <ShortAnswer Expected="Home run" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D2_008" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the name for a football player's protective shin equipment?</Prompt>
+    <Explanation>Shinguards protect the front of the lower leg.</Explanation>
+    <ShortAnswer Expected="Shinguards" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D2_009" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Which sport involves riding breaking waves on a board?</Prompt>
+    <Explanation>Surfers ride breaking waves on boards.</Explanation>
+    <ShortAnswer Expected="Surfing" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D2_010" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Which sport involves jumping from a platform into water?</Prompt>
+    <Explanation>Divers perform controlled entries into water.</Explanation>
+    <ShortAnswer Expected="Diving" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D3_011" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which winter sport involves sweeping the ice in front of sliding stones?</Prompt>
+    <Explanation>Players sweep ice ahead of a sliding stone.</Explanation>
+    <ShortAnswer Expected="Curling" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D3_012" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which sport uses an oval track with banked turns and bicycles?</Prompt>
+    <Explanation>Cyclists race bicycles on roads or tracks.</Explanation>
+    <ShortAnswer Expected="Cycling" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D3_013" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which sport involves running and jumping over obstacles called hurdles?</Prompt>
+    <Explanation>Hurdlers clear barriers while running.</Explanation>
+    <ShortAnswer Expected="Hurdling" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D3_014" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the abbreviation for the international football governing body?</Prompt>
+    <Explanation>FIFA governs international association football.</Explanation>
+    <ShortAnswer Expected="FIFA" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D3_015" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the abbreviation for the National Basketball Association?</Prompt>
+    <Explanation>NBA stands for National Basketball Association.</Explanation>
+    <ShortAnswer Expected="NBA" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D4_016" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Which country hosted the 2016 Summer Olympics?</Prompt>
+    <Explanation>Rio de Janeiro hosted the 2016 Summer Games.</Explanation>
+    <ShortAnswer Expected="Brazil" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D4_017" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Which city hosted the 2012 Summer Olympics?</Prompt>
+    <Explanation>London hosted the 2012 Summer Games.</Explanation>
+    <ShortAnswer Expected="London" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D4_018" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Which city hosted the 2020 Summer Olympics held in 2021?</Prompt>
+    <Explanation>Tokyo hosted the 2020 Games in 2021.</Explanation>
+    <ShortAnswer Expected="Tokyo" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D4_019" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Which city hosted the 2008 Summer Olympics?</Prompt>
+    <Explanation>Beijing hosted the 2008 Summer Games.</Explanation>
+    <ShortAnswer Expected="Beijing" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D4_020" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Which city hosted the 1992 Summer Olympics?</Prompt>
+    <Explanation>Barcelona hosted the 1992 Summer Games.</Explanation>
+    <ShortAnswer Expected="Barcelona" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D5_021" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which sport uses a wooden bat and bases?</Prompt>
+    <Explanation>Batters run around a diamond of bases.</Explanation>
+    <ShortAnswer Expected="Baseball" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D5_022" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which sport features a net and a small celluloid or plastic ball on a table?</Prompt>
+    <Explanation>Players hit a light ball across a net on a table.</Explanation>
+    <ShortAnswer Expected="Table tennis" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D5_023" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which sport involves a horse and mallet?</Prompt>
+    <Explanation>Mounted players strike a ball with mallets.</Explanation>
+    <ShortAnswer Expected="Polo" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D5_024" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which sport uses a small ball and a long curved stick on grass or turf?</Prompt>
+    <Explanation>Players use curved sticks to move a ball on a pitch.</Explanation>
+    <ShortAnswer Expected="Field hockey" CaseSensitive="false" />
+  </Question>
+  <Question Id="SPORT_SA_D5_025" Knowledge="Sports" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which combat sport uses a scoring system based on touches with a sword?</Prompt>
+    <Explanation>Foil, épée and sabre are fencing weapons.</Explanation>
+    <ShortAnswer Expected="Fencing" CaseSensitive="false" />
   </Question>
 </Questions>

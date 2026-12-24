@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Enemies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="../../Enemies/XSD/Enemies.xsd.xml">
+
+  <Enemy Id="Bandit_Pirate">
+    <Role>Standard</Role>
+    <Knowledge>Geography</Knowledge>
+    <PrefabId>Bandit_Pirate</PrefabId>
+    <Stats MaxHp="65"
+           AttackDamage="15"
+           DodgeChancePercent="10"
+           CounterChancePercent="5"
+           CounterDamagePercent="50" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Trickster_DesertBandit">
+    <Role>Standard</Role>
+    <Knowledge>Geography</Knowledge>
+    <PrefabId>Trickster_DesertBandit</PrefabId>
+    <Stats MaxHp="76"
+           AttackDamage="17"
+           DodgeChancePercent="20"
+           CounterChancePercent="5"
+           CounterDamagePercent="50" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Sorcerer_ForestWizard">
+    <Role>Standard</Role>
+    <Knowledge>Geography</Knowledge>
+    <PrefabId>Sorcerer_ForestWizard</PrefabId>
+    <Stats MaxHp="70"
+           AttackDamage="21"
+           DodgeChancePercent="5"
+           CounterChancePercent="0"
+           CounterDamagePercent="0" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Boss_CursedCaptain">
+    <Role>Boss</Role>
+    <Knowledge>Geography</Knowledge>
+    <PrefabId>Boss_CursedCaptain</PrefabId>
+    <Stats MaxHp="260"
+           AttackDamage="23"
+           DodgeChancePercent="10"
+           CounterChancePercent="10"
+           CounterDamagePercent="50" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="25" />
+  </Enemy>
+
+</Enemies>

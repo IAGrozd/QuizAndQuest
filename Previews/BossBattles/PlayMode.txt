@@ -1,0 +1,99 @@
+Unity Play Mode · Knight + Tank · цел Knight
+Тестът зарежда етап 5 на картата и задава поредността на ходовете. Не се записва победа.
+Атаките се изпълняват при 30 кадъра/сек. Числото след името на атаката е кадърът на попадение.
+contact ... miss е разстояние в световни единици от точката на оръжието до центъра на гръдната кост, а не отчет за пропуснат удар. Височината на героя е приблизително 5 единици.
+chest е позицията на гръдната кост в локални координати. nearest е най-близкият активен обект измежду оръжието и ефектите. Проблясъкът е изнесен от вътрешността на бронята по лъча на камерата.
+stage 4 е вътрешният индекс на етап 5.
+SampleScene dirty=False
+MAP 3 main_015
+CursedCaptain vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 3.180001
+contact 4 miss 0.152
+4 Thrust 32 walk 33 chest (-0.005, 0.430, 0.801) nearest Wave0 0.000
+contact 5 miss 0.146
+5 Broadside 26 walk 36 chest (-0.005, 0.420, 0.718) nearest Wave1 0.000
+contact 6 miss 0.167
+6 Anchor 51 walk 36 chest (-0.005, 0.419, 0.726) nearest Anchor 0.000
+contact 7 miss 0.164
+7 Breaker 41 walk 36 chest (-0.004, 0.439, 0.721) nearest Wave0 0.000
+contact 9 miss 0.041
+9 Counter 22 walk 34 chest (-0.003, 0.447, 0.796) nearest Wave4 0.000
+contact 12 miss 0.229
+12 Finisher 53 walk 34 chest (-0.005, 0.419, 0.809) nearest Wave3 0.000
+end CursedCaptain clip 13 frame 81 / 81
+MAP 2 main_010
+ArenaKing vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 2.514286
+contact 4 miss 0.108
+4 Jab 32 walk 48 chest (-0.004, 0.441, 0.574) nearest Arc0 0.000
+contact 5 miss 0.232
+5 Slam 26 walk 48 chest (-0.005, 0.432, 0.609) nearest Arc0 0.000
+contact 6 miss 0.117
+6 Uppercut 51 walk 49 chest (-0.005, 0.419, 0.579) nearest Arc0 0.000
+contact 7 miss 0.288
+7 Quake 41 walk 49 chest (-0.004, 0.436, 0.579) nearest Arc0 0.000
+contact 9 miss 0.099
+9 Counter 22 walk 49 chest (-0.003, 0.446, 0.573) nearest Arc0 0.000
+contact 12 miss 0.228
+12 CrownFall 53 walk 48 chest (-0.005, 0.425, 0.609) nearest Arc0 0.000
+end ArenaKing clip 13 frame 81 / 81
+MAP 6 main_030
+MutationKing vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 3.105883
+contact 4 miss 0.239
+4 Rend 25 walk 40 chest (-0.005, 0.426, 0.492) nearest Cut1 0.000
+5 Spit 32 walk 29 chest (-0.005, 0.422, 1.112) nearest Venom 0.000
+6 BoneArmor 43 walk 33 chest (-0.003, 0.447, 0.891) nearest Dart0 0.000
+contact 7 miss 0.305
+7 Reap 28 walk 41 chest (-0.003, 0.442, 0.494) nearest Slash 0.000
+contact 9 miss 0.227
+9 Counter 18 walk 41 chest (-0.004, 0.431, 0.499) nearest Slash 0.000
+contact 12 miss 0.239
+12 Frenzy 37 walk 41 chest (-0.003, 0.438, 0.495) nearest Slash 0.000
+end MutationKing clip 13 frame 86 / 86
+MAP 5 main_025
+MadPainter vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 2.710589
+4 Bolt 32 walk 32 chest (-0.005, 0.423, 1.139) nearest Dab5 0.000
+contact 5 miss 0.071
+5 Slash 26 walk 42 chest (-0.004, 0.439, 0.696) nearest Blade0 0.000
+6 WolfSketch 51 walk 32 chest (-0.004, 0.436, 1.133) nearest Mask-1 0.000
+contact 7 miss 0.315
+7 PaintWall 41 walk 42 chest (-0.005, 0.424, 0.715) nearest Blade0 0.000
+contact 9 miss 0.150
+9 Counter 22 walk 42 chest (-0.005, 0.419, 0.718) nearest Blade0 0.000
+12 Spectrum 53 walk 32 chest (-0.005, 0.419, 1.143) nearest Dab0 0.000
+end MadPainter clip 13 frame 81 / 81
+MAP 9 main_045
+MadAlchemist vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 2.547693
+4 Acid 35 walk 33 chest (-0.003, 0.446, 1.130) nearest Spray0_7 0.249
+5 Explosive 43 walk 34 chest (-0.003, 0.443, 1.133) nearest Spray1_1 0.208
+6 Frost 39 walk 34 chest (-0.003, 0.440, 1.135) nearest Foam2_0 0.365
+7 Unstable 54 walk 34 chest (-0.005, 0.422, 1.140) nearest Spray3_7 0.235
+9 Counter 23 walk 1 chest (-0.003, 0.438, 2.442) nearest Foam0_0 0.693
+12 TwinMix 56 walk 34 chest (-0.004, 0.435, 1.137) nearest Foam2_0 0.234
+end MadAlchemist clip 13 frame 84 / 84
+MAP 7 main_035
+NumberLord vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 2.172632
+4 Barrage 25 walk 40 chest (-0.005, 0.422, 1.140) nearest Bolt0 0.000
+5 Multiply 37 walk 40 chest (-0.005, 0.418, 1.142) nearest Bolt1 0.000
+6 Divide 34 walk 40 chest (-0.005, 0.421, 1.143) nearest Bolt0 0.000
+7 Overload 57 walk 40 chest (-0.004, 0.441, 1.132) nearest Sign4 0.000
+9 Counter 26 walk 0 chest (-0.003, 0.446, 2.475) nearest Bolt0 0.000
+12 Compound 53 walk 40 chest (-0.003, 0.447, 1.130) nearest Bolt3 0.000
+end NumberLord clip 13 frame 81 / 81
+MAP 10 main_050
+GravityLord vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 3.120001
+4 Pulse 32 walk 28 chest (-0.005, 0.424, 1.142) nearest Core 0.000
+5 Wave 26 walk 28 chest (-0.003, 0.440, 1.135) nearest Core 0.000
+6 Binary 51 walk 28 chest (-0.004, 0.436, 1.133) nearest Core 0.000
+7 Inversion 41 walk 28 chest (-0.003, 0.447, 1.130) nearest Core 0.000
+9 Counter 22 walk 0 chest (-0.003, 0.447, 2.476) nearest Core 0.000
+12 Singularity 53 walk 28 chest (-0.005, 0.419, 1.143) nearest Core 0.000
+end GravityLord clip 13 frame 81 / 81
+MAP 8 main_040
+RiddleMaster vs BattleHero_1_Hero_Knight stage 4 scale (6.40, 6.40, 6.40) hero (5.00, 5.00, 5.00) camera Main Camera speed 1.920001
+4 Enigma 32 walk 45 chest (-0.005, 0.422, 1.140) nearest Core 0.000
+5 Labyrinth 26 walk 45 chest (-0.003, 0.447, 1.130) nearest Maze 0.000
+6 Mirrors 51 walk 45 chest (-0.003, 0.440, 1.135) nearest Core 0.000
+7 KeyTurn 41 walk 45 chest (-0.003, 0.445, 1.130) nearest Key 0.000
+9 Counter 22 walk 0 chest (-0.004, 0.435, 2.482) nearest Reversal 0.000
+12 Paradox 53 walk 45 chest (-0.003, 0.445, 1.130) nearest Core 0.000
+end RiddleMaster clip 13 frame 81 / 81
+save unchanged True

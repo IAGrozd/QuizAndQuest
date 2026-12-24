@@ -248,6 +248,14 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 2544483624133551955, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.013996749
+      objectReference: {fileID: 0}
+    - target: {fileID: 2544483624133551955, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.029593907
+      objectReference: {fileID: 0}
     - target: {fileID: 2550471778959469217, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -291,7 +299,7 @@ PrefabInstance:
     - target: {fileID: 5866666021909216657, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 9100000, guid: f31a9f1b94813c140841bbf9757569c9, type: 2}
     - target: {fileID: 5866666021909216657, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
       propertyPath: m_ApplyRootMotion
       value: 0
@@ -354,11 +362,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 2412161367050800168, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4896259172090395512}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
       insertIndex: -1
       addedObject: {fileID: -856520600219159290}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2073244918391469858}
   m_SourcePrefab: {fileID: 100100000, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
 --- !u!1 &1061301474443469128 stripped
 GameObject:
@@ -388,3 +402,104 @@ CapsuleCollider:
   m_Height: 1.16
   m_Direction: 1
   m_Center: {x: 0, y: 0.37, z: 0}
+--- !u!114 &2073244918391469858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061301474443469128}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9b3e4c14132947448aeb6350bf0aec4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossCombat
+  style: 0
+  knowledge: English
+  health: 200
+  damage: 20
+  spellColor: {r: 0.6039216, g: 0.34117648, b: 1, a: 1}
+  description: 'Life Drain heals half the damage dealt.'
+--- !u!4 &2522682349519097905 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2412161367050800168, guid: 8e8f40aff462c7243ae40d2861de261b, type: 3}
+  m_PrefabInstance: {fileID: 178993623264664601}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &661393426370482629
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2522682349519097905}
+    m_Modifications:
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.44211686
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.44211686
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.44211686
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.003313309
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.035795987
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.009743994
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.011502768
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.29997718
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.046727125
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.9527318
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9023143384427990509, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_Name
+      value: Boss_CursedLibrarian
+      objectReference: {fileID: 0}
+    - target: {fileID: 9023143384427990509, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+--- !u!4 &4896259172090395512 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5394956213343840957, guid: 996d7208b74d48349ad539d50bc64cce, type: 3}
+  m_PrefabInstance: {fileID: 661393426370482629}
+  m_PrefabAsset: {fileID: 0}

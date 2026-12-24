@@ -14,6 +14,7 @@ public class SelectedHeroesSpawner : MonoBehaviour
     private readonly GameObject[] spawnedHeroes = new GameObject[3];
 
     private GameManager gameManager;
+    private int displayedCount;
 
     private void Start()
     {
@@ -68,6 +69,7 @@ public class SelectedHeroesSpawner : MonoBehaviour
 
         // Determine the first visual spawn position.
 
+        int visible = 0;
         for (int i = 0; i < heroCount; i++)
         {
             int spawnIndex = (i + 1) % 3;
@@ -92,9 +94,29 @@ public class SelectedHeroesSpawner : MonoBehaviour
                 spawnedHeroesParent
             );
 
+            HeroSkin.Apply(spawnedHeroes[i], selectedHeroes[i].HeroId);
+            visible++;
+            // Leave room above the Tank's hair during the lobby idle animation.
+            if (gameManager.Data.Heroes.TryGetValue(selectedHeroes[i].HeroId, out var hero) &&
+                hero.Class == "Tank")
+                spawnedHeroes[i].transform.localScale *= 0.9f;
+
+            // Only hide equipment on the lobby copy. The battle uses its own instance.
+            foreach (var equipment in spawnedHeroes[i].GetComponentsInChildren<MeshFilter>(true))
+            {
+                var parent = equipment.transform.parent;
+                if (parent && (parent.name.EndsWith(":RightHand") || parent.name.EndsWith(":LeftHand")))
+                    equipment.gameObject.SetActive(false);
+            }
+
             spawnedHeroes[i].name =
                 $"Hero_Slot_{i + 1}_{selectedHeroes[i].Prefab.name}";
         }
+
+        // A refresh rebuilds the entire party, even when only one slot changed.
+        if (visible != displayedCount && gameObject.scene.name == "SampleScene")
+            GameSounds.Play(visible > displayedCount ? GameSounds.Bank?.HeroSpawn : GameSounds.Bank?.HeroDespawn);
+        displayedCount = visible;
     }
 
     public void ClearSpawnedHeroes()

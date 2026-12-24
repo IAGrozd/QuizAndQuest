@@ -286,7 +286,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1852576806548013000, guid: 00e5c8c46b09a1a428f1517ce9fa7f2b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1569141459168178357}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 00e5c8c46b09a1a428f1517ce9fa7f2b, type: 3}
       insertIndex: -1
@@ -320,3 +323,90 @@ CapsuleCollider:
   m_Height: 1.16
   m_Direction: 1
   m_Center: {x: 0, y: 0.37, z: 0}
+--- !u!4 &2221854681144239480 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1852576806548013000, guid: 00e5c8c46b09a1a428f1517ce9fa7f2b, type: 3}
+  m_PrefabInstance: {fileID: 531479481652599472}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5606075436511697370
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2221854681144239480}
+    m_Modifications:
+    - target: {fileID: 668363066227977254, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_Name
+      value: Trickster_Dagger
+      objectReference: {fileID: 0}
+    - target: {fileID: 668363066227977254, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0021
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0567
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0071
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.15726495
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.72212887
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.67001146
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.069873326
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+--- !u!4 &1569141459168178357 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6344008642921769327, guid: 472b9c0cc2af53c46b02e6fcd114af49, type: 3}
+  m_PrefabInstance: {fileID: 5606075436511697370}
+  m_PrefabAsset: {fileID: 0}

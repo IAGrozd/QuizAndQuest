@@ -7,20 +7,20 @@ public class BattleCameraController : MonoBehaviour
     [Header("Walking Camera")]
     [SerializeField]
     private Vector3 walkingPosition =
-        new Vector3(0f, 3.64f, -13.4f);
+        new Vector3(-4.5f, 4.65f, -15.35f);
 
     [SerializeField]
     private Vector3 walkingRotation =
-        new Vector3(2.311f, 0f, 0f);
+        new Vector3(8f, 3.5f, 0f);
 
     [Header("Battle Camera")]
     [SerializeField]
     private Vector3 battlePosition =
-        new Vector3(-7.54f, 3.62f, -12.88f);
+        new Vector3(-5.3f, 5.2f, -14.5f);
 
     [SerializeField]
     private Vector3 battleRotation =
-        new Vector3(2.122f, 23.369f, 0.917f);
+        new Vector3(10f, 9.5f, 0f);
 
     [Header("Transition Settings")]
     [Min(0f)]
@@ -80,8 +80,8 @@ public class BattleCameraController : MonoBehaviour
                 elapsedTime / transitionDuration
             );
 
-            // Smooth acceleration and deceleration.
-            t = Mathf.SmoothStep(0f, 1f, t);
+            // Start and finish with zero velocity and acceleration.
+            t = t * t * t * (t * (6f * t - 15f) + 10f);
 
             transform.localPosition = Vector3.Lerp(
                 startPosition,

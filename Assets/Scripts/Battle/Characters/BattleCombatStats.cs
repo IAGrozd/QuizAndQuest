@@ -3,6 +3,9 @@ using UnityEngine;
 // Runtime combat data. Hero HP is preserved between stages by BattleTurnManager.
 public class BattleCombatStats : MonoBehaviour
 {
+    public const float TankArmor = .12f;
+    public const int ShapeshiftBonus = 35;
+    public const int WildStrikePercent = 150;
     public string DefinitionId { get; private set; }
     public string Knowledge { get; private set; }
     public string ClassName { get; private set; }
@@ -16,6 +19,33 @@ public class BattleCombatStats : MonoBehaviour
 
     // Heroes: XML Defense.DamageTakenPercent; relevant only after successful QTE + question.
     public int DefenseDamageTakenPercent { get; private set; } = 100;
+    public int ManaRegenOnCounter { get; private set; }
+    public string ActiveClass { get; private set; }
+    public bool Taunting { get; set; }
+    public EnemyTactics Tactics { get; private set; }
+    private (int damage, int counter, string reaction, int taken, int mana) original;
+
+    // Copy values, never the source's HP, identity, knowledge or temporary effects.
+    public void CopyForm(BattleCombatStats source)
+    {
+        if (ClassName != "Druid" || ActiveClass != ClassName || !source || source.ClassName == "Druid") return;
+        original = (Damage, CounterDamagePercent, DefenseReaction, DefenseDamageTakenPercent, ManaRegenOnCounter);
+        ActiveClass = source.ClassName;
+        Damage = source.Damage;
+        CounterDamagePercent = source.CounterDamagePercent;
+        DefenseReaction = source.DefenseReaction;
+        SetHeroDefense(source.DefenseDamageTakenPercent, source.ManaRegenOnCounter);
+    }
+
+    public void RestoreForm()
+    {
+        if (ActiveClass == ClassName) return;
+        ActiveClass = ClassName;
+        (Damage, CounterDamagePercent, DefenseReaction, DefenseDamageTakenPercent, ManaRegenOnCounter) = original;
+        Taunting = false;
+    }
+
+    public int DodgeDamagePercent(int standard) => ClassName == "Trickster" ? 25 : standard;
 
     // Enemies: XML TargetingAI and EnragedPhase.
     public int LowHpThresholdPercent { get; private set; } = 30;
@@ -39,7 +69,10 @@ public class BattleCombatStats : MonoBehaviour
     public void Configure(string id, string knowledge, string className, int hp, int damage,
         int dodge, int counter, int counterDamage, string defenseReaction)
     {
-        DefinitionId = id; Knowledge = knowledge; ClassName = className;
+        DefinitionId = id; Knowledge = knowledge; ActiveClass = ClassName = className;
+        Tactics = className is "Bandit" or "Brute" or "Berserker" or "Sorcerer" or "Shaman" or "Trickster"
+            ? new EnemyTactics(this) : null;
+        Taunting = false;
         MaxHp = Mathf.Max(1, hp); Hp = MaxHp; Damage = Mathf.Max(0, damage);
         DodgePercent = Mathf.Clamp(dodge, 0, 100);
         CounterPercent = Mathf.Clamp(counter, 0, 100);
@@ -50,9 +83,10 @@ public class BattleCombatStats : MonoBehaviour
             gameObject.AddComponent<BattleCombatFeedback>();
     }
 
-    public void SetHeroDefense(int damageTakenPercent)
+    public void SetHeroDefense(int damageTakenPercent, int manaRegenOnCounter = 0)
     {
         DefenseDamageTakenPercent = Mathf.Clamp(damageTakenPercent, 0, 100);
+        ManaRegenOnCounter = Mathf.Max(0, manaRegenOnCounter);
     }
 
     public void SetEnemyBehavior(int threshold, int lowChance, string preferredClasses,
@@ -69,18 +103,51 @@ public class BattleCombatStats : MonoBehaviour
     }
 
     // reduced=true only when a game mechanic mitigated an attack (e.g. Dodge defense).
-    public void TakeDamage(int amount, bool reduced = false)
+    public void TakeDamage(int amount, bool reduced = false, bool halfArmor = false,
+        bool poison = false, BattleUnit source = null)
     {
         var unit = GetComponent<BattleUnit>();
         if (unit == null || !unit.IsAlive || amount <= 0) return;
+        if (ActiveClass == "Tank")
+        {
+            float armor = Taunting ? .30f : TankArmor;
+            amount = Mathf.RoundToInt(amount * (1f - armor * (halfArmor ? .5f : 1f)));
+            reduced = true;
+        }
+        if (ClassName == "Brute" && !poison)
+        {
+            amount = Mathf.RoundToInt(amount * .85f);
+            reduced = true;
+        }
+        var boss = GetComponent<BossCombat>();
+        if (boss)
+        {
+            int original = amount;
+            amount = boss.Pattern.Mitigate(amount, source && !poison);
+            reduced |= amount < original;
+        }
         bool wasEnraged = IsEnraged;
         int previousHp = Hp;
         Hp = Mathf.Max(0, Hp - amount);
+        if (Tactics != null)
+        {
+            if (source) Tactics.LastAttacker = source;
+            Tactics.OnDamaged();
+        }
         int actualDamage = previousHp - Hp;
         var feedback = GetComponent<BattleCombatFeedback>();
         if (feedback == null) feedback = gameObject.AddComponent<BattleCombatFeedback>();
         feedback.ShowDamage(actualDamage, reduced);
         Debug.Log($"{name} took {amount} damage (HP {Hp}/{MaxHp})", this);
+        // Resolve mutation before death callbacks can remove this unit from the stage.
+        int recovery = boss ? boss.Damaged(Hp, MaxHp, source, actualDamage) : 0;
+        if (recovery > 0)
+        {
+            Hp += recovery;
+            feedback.ShowHeal(recovery);
+            if (TryGetComponent<MutationKingSpells>(out var king)) king.BeginMutation();
+            return;
+        }
         if (Hp == 0) unit.SetAlive(false);
         else if (!wasEnraged && IsEnraged)
             Debug.Log($"{name} entered ENRAGED PHASE (+{EnrageDamageBonusPercent}% damage, -{EnrageDefenseReductionPercent}% defense).", this);

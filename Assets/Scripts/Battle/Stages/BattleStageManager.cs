@@ -12,13 +12,14 @@ public class BattleStageManager : MonoBehaviour
     [SerializeField] private BattleStagePoint[] stagePoints;
 
     [Header("Level XML Configuration")]
-    [SerializeField] private EnglishZoneLevelLoader levelLoader;
+    [SerializeField] private ZoneLevelLoader levelLoader;
 
     [Header("Enemy Spawning")]
     [SerializeField] private StageEnemySpawner enemySpawner;
 
     [Header("Camera")]
     [SerializeField] private BattleCameraController battleCamera;
+    [Min(0), SerializeField] private float finalVictoryDelay;
 
     [Header("Current Progress")]
     [SerializeField] private int currentStage = 0;
@@ -54,11 +55,11 @@ public class BattleStageManager : MonoBehaviour
         isTransitioningStage = false;
         enemiesDefeated = false;
 
-        // EnglishZoneLevelLoader loads XML in Awake, before this Start.
+        // ZoneLevelLoader loads XML in Awake, before this Start.
         if (levelLoader == null || !levelLoader.IsLoaded)
         {
             Debug.LogError(
-                "BattleStageManager: EnglishZoneLevelLoader is missing or the XML level failed to load.",
+                "BattleStageManager: ZoneLevelLoader is missing or the XML level failed to load.",
                 this
             );
             return;
@@ -98,13 +99,22 @@ public class BattleStageManager : MonoBehaviour
         if (nextStageId > stageCount)
         {
             IsLevelComplete = true;
+            GameSounds.Play(GameSounds.Bank?.Victory);
             OnLevelCompleted?.Invoke(levelLoader.LoadedLevelId);
 
             if (GameManager.Instance != null)
             {
-                GameManager.Instance.CompleteLevel(
-                    levelLoader.LoadedLevelId
-                );
+                var manager = GameManager.Instance;
+                var progress = manager.Progress;
+                string key = manager.SelectedNode?.Id ?? $"main_{levelLoader.LoadedLevelId:000}";
+                if (progress != null && manager.Data != null &&
+                    progress.Win(key, manager.Data.Heroes.Values, out var hero))
+                {
+                    if (hero != null) VictoryChest.ShowHero(hero);
+                    else VictoryChest.Show(progress);
+                }
+                else if (progress != null && progress.HasChest) VictoryChest.Show(progress);
+                else Debug.LogError($"Could not save victory for {key}.", this);
             }
 
             Debug.Log(
@@ -198,11 +208,25 @@ public class BattleStageManager : MonoBehaviour
         OnBattleEnded?.Invoke(currentStage + 1);
         isTransitioningStage = true;
 
+        // Hold the battle camera through the final pose. Count that time
+        // toward the map's minimum victory delay instead of adding it twice.
+        float holdStart = Time.realtimeSinceStartup;
+        var boss = enemySpawner ? enemySpawner.LastDefeatedBoss : null;
+        if (boss && boss.isActiveAndEnabled && boss.DefeatDuration > 0f)
+        {
+            yield return new WaitForSeconds(boss.DefeatDuration);
+            yield return null;
+        }
+        float held = Time.realtimeSinceStartup - holdStart;
+
         if (battleCamera != null)
             yield return battleCamera.TransitionToWalking();
 
         if (enemySpawner != null)
             enemySpawner.ClearCurrentEnemies();
+
+        if (currentStage + 1 == stageCount && stageCount == stagePoints.Length && finalVictoryDelay > held)
+            yield return new WaitForSecondsRealtime(finalVictoryDelay - held);
 
         currentStage++;
         Debug.Log($"Stage {currentStage} completed!", this);

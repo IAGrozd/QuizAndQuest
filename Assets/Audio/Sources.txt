@@ -1,0 +1,35 @@
+Pro Sound Effects - Game Audio Sound Pack
+https://www.prosoundeffects.com/game-audio
+Licensed game audio. Keep source clips private. No standalone redistribution.
+Edited excerpts in seconds, peak normalized with fades.
+
+Click  0-0.17  MECHSwtch_LoFi Button Press 2 Part_PSE_ANI2_MFLf3.wav
+Question  0.16-0.42  SWSH_Swoosh Pack High End Multiple Variations_PSE_OX_Y6O2V.wav
+Correct  0.06-0.86  UIMisc_Buttons Interface Game Interface Pleasant Navigation_PSE_GEN_yp2sa.wav
+Wrong  0-0.34  UIBeep_Synth Beep 14 User Interface_PSE_UI_zD3Iw.wav
+Hit  0-0.71  FGHTImpt_Stylized Anime Punch Reverb_PSE_ANI_UbcJH.wav
+Glance  0.315-1.42  WEAPSwrd_Sword Hits Sharp Metal Clanks Ringing_PSE_OW_LE8sv.wav
+Dodge  0.008-0.37  SWSH_Lo Fight Whoosh 03_PSE_ANI_l9Vib.wav
+Heal  0.22-2.1  MAGShim_Gold Sand Shimmer_PSE_KCV3_qP6sF.wav
+Item  0.235-0.49  UIBeep_Video Zipps Percussive Tones Plunky Beeps_PSE_OX_8KxVe.wav
+Chest  0.596-0.795  DOORMetl_Cast Iron Doors Wood Range Stove_PSE_GEN_cA81U.wav
+Reward  6.56-7.77  MAGShim_Gold Sand Shimmer_PSE_KCV3_qP6sF.wav
+Victory  0-0.837  UIMisc_Buttons Interface Game Level Up Win_PSE_GEN_yR3GU.wav
+Defeat  0.01-2.05  DSGNBass_Impact Hit Dark Bass Hit Double Hit 017_PSE_DRKM_Z7Jsy.wav
+Equip  0.155-0.52  GUNMech_HK94 Machine Gun Grab Gun Rattle Handle_PSE_OW_xA4WK.wav
+Equip  0.062-0.27  FOLYProp_Knife Picked Up From Leaves_PSE_OF_Ehro1.wav
+Unequip  1.043-1.26  FOLYProp_Knife Picked Up From Leaves_PSE_OF_Ehro1.wav
+Unequip  0.26-0.39  MECHSwtch_LoFi Button Press 2 Part_PSE_ANI2_MFLf3.wav
+Play  0.88-1.18  SWSH_Swoosh Pack High End Multiple Variations_PSE_OX_Y6O2V.wav
+Play  0.714-0.91  UIBeep_Squelch Beep Futuristic Synth Beep 01_PSE_OD_JvGSi.wav
+Play  2.14-2.49  UIBeep_Squelch Beep Futuristic Synth Beep 01_PSE_OD_JvGSi.wav
+Level  2.54-2.81  SWSH_Swoosh Pack High End Multiple Variations_PSE_OX_Y6O2V.wav
+Level  1.67-1.9  UIBeep_Video Zipps Percussive Tones Plunky Beeps_PSE_OX_8KxVe.wav
+Level  0.183-0.36  UIBeep_Squelch Beep Futuristic Synth Beep 01_PSE_OD_JvGSi.wav
+Target  3.278-3.465  UIBeep_Video Zipps Percussive Tones Plunky Beeps_PSE_OX_8KxVe.wav
+Target  0.263-0.39  MECHSwtch_LoFi Button Press 2 Part_PSE_ANI2_MFLf3.wav
+Attack  0.398-0.71  WEAPSwrd_Sword Swishes Through Air Fast Whooshes_PSE_OW_ETiv9.wav
+Counter  4.32-4.66  WEAPSwrd_Sword Swishes Through Air Fast Whooshes_PSE_OW_ETiv9.wav
+Counter  3.551-3.98  WEAPSwrd_Sword Hits Sharp Metal Clanks Ringing_PSE_OW_LE8sv.wav
+HeroSpawn  3.514-3.89  SWSH_Swoosh Pack High End Multiple Variations_PSE_OX_Y6O2V.wav
+HeroDespawn  1.91-2.13  SWSH_Swoosh Pack High End Multiple Variations_PSE_OX_Y6O2V.wav

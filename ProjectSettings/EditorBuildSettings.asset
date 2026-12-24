@@ -14,5 +14,32 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/LevelPath.unity
     guid: 303185c82f8c5c14c94a982b39c252a8
+  - enabled: 1
+    path: Assets/Scenes/Map_2.unity
+    guid: a0f9f8b48c25a954f9f7864994dc7e38
+  - enabled: 1
+    path: Assets/Scenes/Map_3.unity
+    guid: 3345872f533fb394f961fa5177a5f969
+  - enabled: 1
+    path: Assets/Scenes/Map_4.unity
+    guid: a8dec2ceae665854e98e195cb370aa48
+  - enabled: 1
+    path: Assets/Scenes/Map_5.unity
+    guid: b9ad151c1bfc1fd40b65f2c19a01b33e
+  - enabled: 1
+    path: Assets/Scenes/Map_6.unity
+    guid: 364b366e1f343ed489b51ab9677e6480
+  - enabled: 1
+    path: Assets/Scenes/Map_7.unity
+    guid: d3c14bf4ea70a0746aaf4a48976c41b2
+  - enabled: 1
+    path: Assets/Scenes/Map_8.unity
+    guid: bffa63ad1b1ed294190c13ab7ee0e9be
+  - enabled: 1
+    path: Assets/Scenes/Map_9.unity
+    guid: 1335664151f44ad46adab22d182a2178
+  - enabled: 1
+    path: Assets/Scenes/Map_10.unity
+    guid: 3d48b1233ec2dea48a41a82f8b8ad8fa
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

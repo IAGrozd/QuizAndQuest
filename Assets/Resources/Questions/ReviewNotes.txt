@@ -1,0 +1,1500 @@
+ART_MC_D1_001	Both use pigments.
+ART_MC_D1_002	Both shaped modern painting.
+ART_MC_D1_011	Both bind pigment.
+ART_MC_D1_012	They explore dreams and light respectively.
+ART_MC_D1_021	Both use pigments.
+ART_MC_D2_003	Their strings vibrate.
+ART_MC_D2_004	Players buzz into mouthpieces.
+ART_MC_D2_013	Vibrating strings create sound.
+ART_MC_D2_014	Players buzz their lips.
+ART_MC_D2_022	Their strings vibrate.
+ART_MC_D3_005	Air vibrates inside a tube.
+ART_MC_D3_006	They are in Florence and Amsterdam.
+ART_MC_D3_015	Both use reeds.
+ART_MC_D3_016	They are in Paris and Amsterdam.
+ART_MC_D3_023	Both use vibrating air columns.
+ART_MC_D4_007	They use comparison and repeated sounds.
+ART_MC_D4_008	Both worked in Renaissance Italy.
+ART_MC_D4_017	Both make comparisons.
+ART_MC_D4_018	Both worked in Renaissance Italy.
+ART_MC_D4_024	They use comparison and repeated sounds.
+ART_MC_D5_009	Both composed concert music.
+ART_MC_D5_010	Both create visible forms.
+ART_MC_D5_019	Both wrote concertos.
+ART_MC_D5_020	Both create images.
+ART_MC_D5_025	Both wrote concertos.
+ART_NR_D1_001	G, D, A and E.
+ART_NR_D1_002	52 white plus 36 black keys.
+ART_NR_D2_003	Four spaces separate the lines.
+ART_NR_D2_004	The upper number counts beats.
+ART_NR_D3_005	Six whole tones equal twelve semitones.
+ART_NR_D3_006	The play runs from Act I to Act V.
+ART_NR_D4_007	Three quatrains plus a couplet.
+ART_NR_D4_008	Red, yellow and blue.
+ART_NR_D5_009	1452 falls between 1401 and 1500.
+ART_NR_D5_010	Standard tuning is E A D G B E.
+ART_SA_D1_001	Paper is folded into shapes.
+ART_SA_D1_002	It turns handwriting into art.
+ART_SA_D1_003	Small pieces form a larger image.
+ART_SA_D1_004	It is painted on a wall.
+ART_SA_D1_005	Found objects form a new composition.
+ART_SA_D2_006	The music grows louder.
+ART_SA_D2_007	The music grows softer.
+ART_SA_D2_008	It sets the beat speed.
+ART_SA_D2_009	It denotes a higher register.
+ART_SA_D2_010	It denotes a lower register.
+ART_SA_D3_011	Its mouthpiece uses a single reed.
+ART_SA_D3_012	A solo voice sings it.
+ART_SA_D3_013	Songs advance the stage story.
+ART_SA_D3_014	The music moves briskly.
+ART_SA_D3_015	The subjects are inanimate objects.
+ART_SA_D4_016	A person is the subject.
+ART_SA_D4_017	Scenery is the subject.
+ART_SA_D4_018	Pigments create the image.
+ART_SA_D4_019	Materials form a three-dimensional work.
+ART_SA_D4_020	Quick lines capture basic shapes.
+ART_SA_D5_021	It studies visual symbols.
+ART_SA_D5_022	It arranges dance movements.
+ART_SA_D5_023	Actors perform the dramatic text.
+ART_SA_D5_024	Successive images suggest movement.
+ART_SA_D5_025	It involves designing buildings.
+ART_SC4_D1_001	His portrait uses soft sfumato shading.
+ART_SC4_D1_002	He painted the swirling sky at Saint-Remy.
+ART_SC4_D1_003	His mural responds to the bombing of Guernica.
+ART_SC4_D1_004	His surreal scene features melting clocks.
+ART_SC4_D1_005	His Venus stands on a shell.
+ART_SC4_D1_006	His Great Wave frames Mount Fuji.
+ART_SC4_D1_007	His sitter wears a blue head covering.
+ART_SC4_D1_008	The Dutch master painted The Night Watch.
+ART_SC4_D1_009	His anguished figure stands beneath a red sky.
+ART_SC4_D1_010	Centuries of translation and distribution spread it worldwide.
+ART_SC4_D2_011	His four violin concertos depict seasons.
+ART_SC4_D2_012	His Ninth ends with a choral finale.
+ART_SC4_D2_013	His opera features Papageno.
+ART_SC4_D2_014	His ballet includes the Sugar Plum Fairy.
+ART_SC4_D2_015	His suite opens with Mars.
+ART_SC4_D2_016	His tragedy follows a Danish prince.
+ART_SC4_D2_017	His knight mistakes windmills for giants.
+ART_SC4_D2_018	Her novel follows Elizabeth Bennet.
+ART_SC4_D2_019	His novel follows Okonkwo.
+ART_SC4_D2_020	His novel chronicles the Buendia family.
+ART_SC4_D3_021	It draws on dreams.
+ART_SC4_D3_022	It breaks forms into geometric planes.
+ART_SC4_D3_023	It captures fleeting light.
+ART_SC4_D3_024	It borrows advertising imagery.
+ART_SC4_D3_025	It distorts forms to express feelings.
+ART_SC4_D3_026	Firing hardens it into ceramic.
+ART_SC4_D3_027	Pigment bonds as plaster dries.
+ART_SC4_D3_028	Carvers chip away solid rock.
+ART_SC4_D3_029	It transmits light.
+ART_SC4_D3_030	Fibres form fabric.
+ART_SC4_D4_031	Pointed arches mark this style.
+ART_SC4_D4_032	Its arches recall ancient Rome.
+ART_SC4_D4_033	It revives Greek and Roman forms.
+ART_SC4_D4_034	Dramatic curves create movement.
+ART_SC4_D4_035	It favours function and simple forms.
+ART_SC4_D4_036	The Louvre overlooks the Seine.
+ART_SC4_D4_037	The Prado stands in Spain's capital.
+ART_SC4_D4_038	The Uffizi overlooks the Arno.
+ART_SC4_D4_039	The Rijksmuseum stands in Museum Square.
+ART_SC4_D4_040	The Met borders Central Park.
+ART_SC4_D5_041	Vibrating strings produce sound.
+ART_SC4_D5_042	A reed or air edge starts vibration.
+ART_SC4_D5_043	Players buzz their lips.
+ART_SC4_D5_044	Striking produces sound.
+ART_SC4_D5_045	Players press keys.
+ART_SC4_D5_046	It compares using like or as.
+ART_SC4_D5_047	It calls one thing another.
+ART_SC4_D5_048	It exaggerates for effect.
+ART_SC4_D5_049	Initial sounds repeat.
+ART_SC4_D5_050	The phrase has a figurative meaning.
+ART_TF_D1_001	1 Corinthians 15 links Christ's death to sin and Ephesians 1 to forgiveness.
+ART_TF_D1_002	Leonardo painted it.
+ART_TF_D1_003	He painted it in 1889.
+ART_TF_D1_004	Van Gogh painted it.
+ART_TF_D1_005	It stands beside the Seine.
+ART_TF_D1_006	It is in France.
+ART_TF_D1_007	He wrote operas and symphonies.
+ART_TF_D1_008	He lived before cinema.
+ART_TF_D2_009	It often has several movements.
+ART_TF_D2_010	Symphonies usually involve orchestras.
+ART_TF_D2_011	Count C through the next C inclusively.
+ART_TF_D2_012	A scale spans intermediate notes.
+ART_TF_D2_013	The strings are G, D, A and E.
+ART_TF_D2_014	It normally has four.
+ART_TF_D2_015	It uses choreographed movement.
+ART_TF_D2_016	Ballet is dance.
+ART_TF_D3_017	Hokusai made it in Japan.
+ART_TF_D3_018	It is a Japanese print.
+ART_TF_D3_019	It occupies space.
+ART_TF_D3_020	Sculptors shape physical materials.
+ART_TF_D3_021	His painting Impression helped name it.
+ART_TF_D3_022	It developed among nineteenth-century artists.
+ART_TF_D3_023	Wet plaster absorbs pigment.
+ART_TF_D3_024	It involves painting on plaster.
+ART_TF_D4_025	A common division is eight plus six.
+ART_TF_D4_026	The traditional count is fourteen.
+ART_TF_D4_027	It is his tragedy of young lovers.
+ART_TF_D4_028	Van Gogh painted it.
+ART_TF_D4_029	It stands in Agra.
+ART_TF_D4_030	Agra is in India.
+ART_TF_D4_031	Keys activate hammers.
+ART_TF_D4_032	Hammers strike strings.
+ART_TF_D5_033	Colour and form can carry meaning.
+ART_TF_D5_034	Abstraction can omit recognizable objects.
+ART_TF_D5_035	Rapidly changing frames suggest motion.
+ART_TF_D5_036	Drawings can form animated sequences.
+ART_TF_D5_037	Pointed arches support Gothic vaults.
+ART_TF_D5_038	Pointed arches and ribbed vaults characterize it.
+ART_TF_D5_039	Time is money makes a direct comparison.
+ART_TF_D5_040	A metaphor can equate two things directly.
+BIO_MC_D1_001	The liver supplies bile and the stomach digests food.
+BIO_MC_D1_002	Blood contains liquid and cells.
+BIO_MC_D1_011	Both process food.
+BIO_MC_D1_012	They support clotting and oxygen transport.
+BIO_MC_D1_021	Both aid digestion.
+BIO_MC_D2_003	Both have backbones.
+BIO_MC_D2_004	Neither has a backbone.
+BIO_MC_D2_013	Both have backbones.
+BIO_MC_D2_014	Neither has a backbone.
+BIO_MC_D2_022	Both have backbones.
+BIO_MC_D3_005	Green plant cells contain both.
+BIO_MC_D3_006	One joins gametes and the other copies DNA.
+BIO_MC_D3_015	One captures light and one supports cells.
+BIO_MC_D3_016	One copies DNA and one joins gametes.
+BIO_MC_D3_023	Green plant cells have both.
+BIO_MC_D4_007	Producers use resources from their surroundings.
+BIO_MC_D4_008	These support metabolism and energy supply.
+BIO_MC_D4_017	Decomposers return nutrients to the environment.
+BIO_MC_D4_018	Vitamins regulate processes and carbohydrates supply energy.
+BIO_MC_D4_024	Food passes from producers to consumers.
+BIO_MC_D5_009	Both nurse their young.
+BIO_MC_D5_010	They study genes and plants.
+BIO_MC_D5_019	Both nurse their young.
+BIO_MC_D5_020	They study plants and environmental interactions.
+BIO_MC_D5_025	Both produce milk.
+BIO_NR_D1_001	Two atria and two ventricles.
+BIO_NR_D1_002	22 autosomal pairs plus one sex chromosome pair.
+BIO_NR_D2_003	23 pairs give 46.
+BIO_NR_D2_004	The genetic code uses triplets.
+BIO_NR_D3_005	Three pairs attach to the thorax.
+BIO_NR_D3_006	Spiders have four pairs.
+BIO_NR_D4_007	Usually one on each side.
+BIO_NR_D4_008	The usual count includes 80 axial and 126 appendicular bones.
+BIO_NR_D5_009	Four sets of eight.
+BIO_NR_D5_010	A, T, C and G.
+BIO_SA_D1_001	It captures light energy.
+BIO_SA_D1_002	Cells use oxygen in aerobic respiration.
+BIO_SA_D1_003	It comes from splitting water.
+BIO_SA_D1_004	Proteins supply amino acids.
+BIO_SA_D1_005	UVB starts its synthesis.
+BIO_SA_D2_006	It covers the body.
+BIO_SA_D2_007	It protects the crown.
+BIO_SA_D2_008	The thigh bone spans hip to knee.
+BIO_SA_D2_009	It transmits muscle force.
+BIO_SA_D2_010	It stabilizes joints.
+BIO_SA_D3_011	It uses host machinery.
+BIO_SA_D3_012	Bacteria are prokaryotes.
+BIO_SA_D3_013	Offspring continue the species.
+BIO_SA_D3_014	It includes the physical environment.
+BIO_SA_D3_015	Several tissues work together.
+BIO_SA_D4_016	Pollen develops in its sacs.
+BIO_SA_D4_017	Its surface catches pollen.
+BIO_SA_D4_018	Root hairs increase absorption.
+BIO_SA_D4_019	Water escapes through stomata.
+BIO_SA_D4_020	Botanists study plant life.
+BIO_SA_D5_021	Members can produce fertile offspring.
+BIO_SA_D5_022	It groups and names organisms.
+BIO_SA_D5_023	Different tissues cooperate.
+BIO_SA_D5_024	Each strand serves as a template.
+BIO_SA_D5_025	Beta cells release insulin.
+BIO_SC4_D1_001	Heart contractions pump blood.
+BIO_SC4_D1_002	Air sacs exchange gases.
+BIO_SC4_D1_003	Kidneys filter blood into urine.
+BIO_SC4_D1_004	The liver processes toxins and produces bile.
+BIO_SC4_D1_005	Neurons coordinate body functions.
+BIO_SC4_D1_006	Their hemoglobin binds oxygen.
+BIO_SC4_D1_007	They form plugs at injuries.
+BIO_SC4_D1_008	They recognize and fight pathogens.
+BIO_SC4_D1_009	Plasma carries dissolved substances.
+BIO_SC4_D1_010	Its iron binds oxygen.
+BIO_SC4_D2_011	It houses most cellular DNA.
+BIO_SC4_D2_012	Respiration here produces ATP.
+BIO_SC4_D2_013	Chlorophyll captures light here.
+BIO_SC4_D2_014	It selectively controls transport.
+BIO_SC4_D2_015	It assembles amino acids.
+BIO_SC4_D2_016	Light powers sugar production.
+BIO_SC4_D2_017	Glucose breakdown produces ATP.
+BIO_SC4_D2_018	It produces two daughter nuclei.
+BIO_SC4_D2_019	It halves chromosome number.
+BIO_SC4_D2_020	Water evaporates through leaf pores.
+BIO_SC4_D3_021	Biology studies living systems.
+BIO_SC4_D3_022	Genetics studies inheritance.
+BIO_SC4_D3_023	Ecology studies environmental interactions.
+BIO_SC4_D3_024	Mycology studies fungi.
+BIO_SC4_D3_025	Zoology studies animals.
+BIO_SC4_D3_026	Producers make organic food.
+BIO_SC4_D3_027	Decomposers recycle dead matter.
+BIO_SC4_D3_028	Herbivores eat plants.
+BIO_SC4_D3_029	Carnivores eat animals.
+BIO_SC4_D3_030	Omnivores eat both.
+BIO_SC4_D4_031	DNA stores genetic instructions.
+BIO_SC4_D4_032	Messenger RNA carries the code.
+BIO_SC4_D4_033	Peptide bonds join amino acids.
+BIO_SC4_D4_034	Cells break down this simple sugar.
+BIO_SC4_D4_035	ATP transfers chemical energy.
+BIO_SC4_D4_036	The heart drives blood through vessels.
+BIO_SC4_D4_037	Nerves carry signals.
+BIO_SC4_D4_038	Enzymes break food into absorbable molecules.
+BIO_SC4_D4_039	Bones form a supporting framework.
+BIO_SC4_D4_040	Glands release chemical messengers.
+BIO_SC4_D5_041	Feathers distinguish birds.
+BIO_SC4_D5_042	Most use gills and fins.
+BIO_SC4_D5_043	Mammals nurse their young.
+BIO_SC4_D5_044	Many develop from aquatic larvae.
+BIO_SC4_D5_045	Reptiles have dry scales.
+BIO_SC4_D5_046	A DNA sequence changes.
+BIO_SC4_D5_047	These are observable traits.
+BIO_SC4_D5_048	This is genetic makeup.
+BIO_SC4_D5_049	An allele is a gene variant.
+BIO_SC4_D5_050	Traits pass between generations.
+BIO_TF_D1_001	Most cells store DNA there.
+BIO_TF_D1_002	They lose their nuclei during development.
+BIO_TF_D1_003	Splitting water releases oxygen.
+BIO_TF_D1_004	Plants make sugars from carbon dioxide and water.
+BIO_TF_D1_005	Two atria plus two ventricles.
+BIO_TF_D1_006	There are four chambers.
+BIO_TF_D1_007	They produce ATP.
+BIO_TF_D1_008	They release energy from nutrients.
+BIO_TF_D2_009	Nucleotides form DNA strands.
+BIO_TF_D2_010	Amino acids build proteins.
+BIO_TF_D2_011	Each bacterium is one cell.
+BIO_TF_D2_012	Bacteria are single-celled prokaryotes.
+BIO_TF_D2_013	Fungi absorb organic nutrients.
+BIO_TF_D2_014	Mushrooms are fungal structures.
+BIO_TF_D2_015	They lack backbones.
+BIO_TF_D2_016	Fluid pressure supports their bodies.
+BIO_TF_D3_017	Vaccination builds immune memory.
+BIO_TF_D3_018	Some vaccines use only fragments.
+BIO_TF_D3_019	They target bacterial processes.
+BIO_TF_D3_020	Viruses lack bacterial targets.
+BIO_TF_D3_021	Organisms interact with water and soil.
+BIO_TF_D3_022	Plants and microbes also participate.
+BIO_TF_D3_023	Feeding transfers stored energy.
+BIO_TF_D3_024	Producers usually start food chains.
+BIO_TF_D4_025	The DNA sequence changes.
+BIO_TF_D4_026	Some are neutral or beneficial.
+BIO_TF_D4_027	Mammary glands produce milk.
+BIO_TF_D4_028	Most give birth to live young.
+BIO_TF_D4_029	Whales nurse their young.
+BIO_TF_D4_030	Whales breathe air and produce milk.
+BIO_TF_D4_031	Light supplies energy.
+BIO_TF_D4_032	Green plants use chloroplasts.
+BIO_TF_D5_033	Villi increase absorption area.
+BIO_TF_D5_034	The heart pumps blood.
+BIO_TF_D5_035	Plants supply most of its food.
+BIO_TF_D5_036	Animal eaters are carnivores.
+BIO_TF_D5_037	It releases insulin and glucagon.
+BIO_TF_D5_038	Kidneys produce urine.
+BIO_TF_D5_039	Inherited traits can become more common.
+BIO_TF_D5_040	Selection acts across generations.
+CHEM_MC_D1_001	Both belong to group 18.
+CHEM_MC_D1_002	Both belong to group 1.
+CHEM_MC_D1_011	Both belong to group 18.
+CHEM_MC_D1_012	Both belong to group 1.
+CHEM_MC_D1_021	Both belong to group 18.
+CHEM_MC_D2_003	Both belong to group 17.
+CHEM_MC_D2_004	Each has one atomic number.
+CHEM_MC_D2_013	Both belong to group 17.
+CHEM_MC_D2_014	Each contains one type of atom.
+CHEM_MC_D2_022	Both belong to group 17.
+CHEM_MC_D3_005	Each combines different elements.
+CHEM_MC_D3_006	Only the state changes.
+CHEM_MC_D3_015	Each combines different elements.
+CHEM_MC_D3_016	The molecules remain water.
+CHEM_MC_D3_023	Each combines different elements.
+CHEM_MC_D4_007	New substances form.
+CHEM_MC_D4_008	They carry opposite charges.
+CHEM_MC_D4_017	New substances form.
+CHEM_MC_D4_018	They carry opposite charges.
+CHEM_MC_D4_024	New substances form.
+CHEM_MC_D5_009	Acids supply hydrogen ions.
+CHEM_MC_D5_010	They exploit boiling point or particle size.
+CHEM_MC_D5_019	Acids can transfer hydrogen ions.
+CHEM_MC_D5_020	They exploit particle size or boiling point.
+CHEM_MC_D5_025	Acids supply hydrogen ions.
+CHEM_NR_D1_001	Hydrogen has one proton.
+CHEM_NR_D1_002	Helium has two protons.
+CHEM_NR_D2_003	Carbon has six protons.
+CHEM_NR_D2_004	Oxygen has eight protons.
+CHEM_NR_D3_005	Nitrogen has seven protons.
+CHEM_NR_D3_006	Sodium has eleven protons.
+CHEM_NR_D4_007	Chlorine has seventeen protons.
+CHEM_NR_D4_008	Iron has 26 protons.
+CHEM_NR_D5_009	The subscript on H is two.
+CHEM_NR_D5_010	Methane has four hydrogen atoms.
+CHEM_SA_D1_001	Helium uses its first two letters.
+CHEM_SA_D1_002	Neon uses its first two letters.
+CHEM_SA_D1_003	Argon uses its first two letters.
+CHEM_SA_D1_004	Calcium uses its first two letters.
+CHEM_SA_D1_005	Magnesium uses M and g.
+CHEM_SA_D2_006	Aluminium uses its first two letters.
+CHEM_SA_D2_007	Zinc uses Z and n.
+CHEM_SA_D2_008	Chlorine uses C and l.
+CHEM_SA_D2_009	Fluorine uses its initial.
+CHEM_SA_D2_010	Phosphorus uses its initial.
+CHEM_SA_D3_011	Ozone has three oxygen atoms.
+CHEM_SA_D3_012	Oxygen gas is diatomic.
+CHEM_SA_D3_013	Hydrogen gas is diatomic.
+CHEM_SA_D3_014	Its formula is H2O.
+CHEM_SA_D3_015	Neutralization can form a salt.
+CHEM_SA_D4_016	All atoms share a proton count.
+CHEM_SA_D4_017	Different elements bond chemically.
+CHEM_SA_D4_018	Atoms share electrons.
+CHEM_SA_D4_019	Opposite ions attract.
+CHEM_SA_D4_020	A solute mixes uniformly throughout.
+CHEM_SA_D5_021	Surface molecules escape as gas.
+CHEM_SA_D5_022	Vapour forms liquid droplets.
+CHEM_SA_D5_023	Vapour is collected and condensed.
+CHEM_SA_D5_024	Electrons are lost.
+CHEM_SA_D5_025	Electrons are gained.
+CHEM_SC4_D1_001	O stands for oxygen.
+CHEM_SC4_D1_002	H stands for hydrogen.
+CHEM_SC4_D1_003	C stands for carbon.
+CHEM_SC4_D1_004	N stands for nitrogen.
+CHEM_SC4_D1_005	S stands for sulfur.
+CHEM_SC4_D1_006	Na comes from natrium.
+CHEM_SC4_D1_007	K comes from kalium.
+CHEM_SC4_D1_008	Fe comes from ferrum.
+CHEM_SC4_D1_009	Cu comes from cuprum.
+CHEM_SC4_D1_010	Ag comes from argentum.
+CHEM_SC4_D2_011	Au comes from aurum.
+CHEM_SC4_D2_012	Hg comes from hydrargyrum.
+CHEM_SC4_D2_013	Pb comes from plumbum.
+CHEM_SC4_D2_014	Sn comes from stannum.
+CHEM_SC4_D2_015	W comes from wolfram.
+CHEM_SC4_D2_016	Two hydrogen atoms bond to one oxygen.
+CHEM_SC4_D2_017	One carbon bonds to two oxygen atoms.
+CHEM_SC4_D2_018	Sodium and chloride ions balance equally.
+CHEM_SC4_D2_019	Carbon bonds to four hydrogen atoms.
+CHEM_SC4_D2_020	Nitrogen bonds to three hydrogens.
+CHEM_SC4_D3_021	An atom retains elemental identity.
+CHEM_SC4_D3_022	Losing electrons leaves positive charge.
+CHEM_SC4_D3_023	Gaining electrons adds negative charge.
+CHEM_SC4_D3_024	It holds protons and usually neutrons.
+CHEM_SC4_D3_025	Atoms bond into a unit.
+CHEM_SC4_D3_026	It carries negative charge.
+CHEM_SC4_D3_027	It carries positive charge.
+CHEM_SC4_D3_028	It has no net charge.
+CHEM_SC4_D3_029	Proton count defines an element.
+CHEM_SC4_D3_030	It counts nuclear particles.
+CHEM_SC4_D4_031	It flows but keeps its volume.
+CHEM_SC4_D4_032	Particles retain relative positions.
+CHEM_SC4_D4_033	It expands to fill space.
+CHEM_SC4_D4_034	It contains mobile charged particles.
+CHEM_SC4_D4_035	Solid changes directly to gas.
+CHEM_SC4_D4_036	More hydrogen ions lower pH.
+CHEM_SC4_D4_037	Hydrogen and hydroxide concentrations match.
+CHEM_SC4_D4_038	Hydroxide ions predominate.
+CHEM_SC4_D4_039	Oxidation loses electrons and reduction gains them.
+CHEM_SC4_D4_040	Heat flows outward.
+CHEM_SC4_D5_041	Periods run horizontally.
+CHEM_SC4_D5_042	Groups run vertically.
+CHEM_SC4_D5_043	It lowers activation energy.
+CHEM_SC4_D5_044	Components mix uniformly.
+CHEM_SC4_D5_045	The solvent dissolves it.
+CHEM_SC4_D5_046	It makes up about 78% of dry air.
+CHEM_SC4_D5_047	It supports aerobic respiration.
+CHEM_SC4_D5_048	It glows orange-red in discharge tubes.
+CHEM_SC4_D5_049	Dissolved gas escapes as pressure drops.
+CHEM_SC4_D5_050	Its atoms have just one proton.
+CHEM_TF_D1_001	Opposite charges cancel.
+CHEM_TF_D1_002	Extra electrons give negative charge.
+CHEM_TF_D1_003	Its formula is H2O.
+CHEM_TF_D1_004	H2O contains no nitrogen.
+CHEM_TF_D1_005	It has charge minus one.
+CHEM_TF_D1_006	Protons are positive.
+CHEM_TF_D1_007	Its charge balances one electron.
+CHEM_TF_D1_008	Neutrons are neutral.
+CHEM_TF_D2_009	Carbon has six protons.
+CHEM_TF_D2_010	12 is a carbon isotope's mass number.
+CHEM_TF_D2_011	Proton number stays fixed.
+CHEM_TF_D2_012	Changing proton count changes the element.
+CHEM_TF_D2_013	Hydrogen and sodium hydroxide form.
+CHEM_TF_D2_014	Gold is largely unreactive.
+CHEM_TF_D2_015	It is neutral at this temperature.
+CHEM_TF_D2_016	Neutral pH here is 7.
+CHEM_TF_D3_017	Iron loses electrons.
+CHEM_TF_D3_018	Iron forms oxides.
+CHEM_TF_D3_019	It lowers activation energy.
+CHEM_TF_D3_020	It is regenerated.
+CHEM_TF_D3_021	Proton count increases across the table.
+CHEM_TF_D3_022	The order follows proton count.
+CHEM_TF_D3_023	The 2 follows O.
+CHEM_TF_D3_024	Only O has subscript 2.
+CHEM_TF_D4_025	Its formula is NaCl.
+CHEM_TF_D4_026	Salt consists mainly of NaCl.
+CHEM_TF_D4_027	Its first shell is full.
+CHEM_TF_D4_028	Helium belongs to group 18.
+CHEM_TF_D4_029	Protons transfer to the base.
+CHEM_TF_D4_030	Chemical reactions preserve nuclei.
+CHEM_TF_D4_031	Surface molecules can escape.
+CHEM_TF_D4_032	Wet clothes dry at room temperature.
+CHEM_TF_D5_033	Melting preserves molecular identity.
+CHEM_TF_D5_034	No nuclei change.
+CHEM_TF_D5_035	Fe comes from ferrum.
+CHEM_TF_D5_036	Ir is iridium.
+CHEM_TF_D5_037	Their carbon atoms have different arrangements.
+CHEM_TF_D5_038	Both consist of carbon.
+CHEM_TF_D5_039	Together they form a solution.
+CHEM_TF_D5_040	Water is a common solvent.
+ENG_MC_D1_01	Each names a hue.
+ENG_MC_D1_02	All are living animals.
+ENG_MC_D1_03	Each names a weekday or weekend day.
+ENG_MC_D1_04	All develop from flowers and contain or derive from seed-bearing structures.
+ENG_MC_D1_05	Each names a quantity.
+ENG_MC_D1_26	Both are joints.
+ENG_MC_D2_06	Their past forms are went, saw and took.
+ENG_MC_D2_07	They replace subjects.
+ENG_MC_D2_08	These divide the year by climate.
+ENG_MC_D2_09	Each carries people between places.
+ENG_MC_D2_10	Each describes a spatial relation.
+ENG_MC_D2_27	Both describe actions.
+ENG_MC_D3_11	All express happiness.
+ENG_MC_D3_12	Each takes a bare infinitive.
+ENG_MC_D3_13	You can count individual examples.
+ENG_MC_D3_14	They tell how often something happens.
+ENG_MC_D3_15	Compare have written, spoken and taken.
+ENG_MC_D3_28	Mouse and tooth change their vowels.
+ENG_MC_D4_16	All describe speed.
+ENG_MC_D4_17	They describe registering, departing or starting a journey.
+ENG_MC_D4_18	The subjects receive the actions.
+ENG_MC_D4_19	Compare unhappy, disagree and impossible.
+ENG_MC_D4_20	You can run a race, book a seat or watch a show.
+ENG_MC_D4_29	Remember the a in separate and one c in necessary.
+ENG_MC_D5_21	Each describes something that soon passes.
+ENG_MC_D5_22	They use comparison, repeated sounds or exaggeration.
+ENG_MC_D5_23	The k, p and b are silent respectively.
+ENG_MC_D5_24	Each pair links parallel elements.
+ENG_MC_D5_25	They suggest showing off, arrogance or stinginess.
+ENG_MC_D5_30	Were expresses a wish. Neither takes singular was.
+ENG_NR_D1_01	Count the letters from A through Z.
+ENG_NR_D1_02	Count Monday through Sunday.
+ENG_NR_D1_03	Count January through December.
+ENG_NR_D1_04	The vowels are e, u, a, i, o.
+ENG_NR_D1_05	E-n-g-l-i-s-h.
+ENG_NR_D1_26	S-c-h-o-o-l.
+ENG_NR_D2_06	A leap year adds one day to February.
+ENG_NR_D2_07	Two times 24 hours.
+ENG_NR_D2_08	W-e-d-n-e-s-d-a-y.
+ENG_NR_D2_09	Count each space-separated word once.
+ENG_NR_D2_10	Split it as in-for-ma-tion.
+ENG_NR_D2_27	Split it as ba-na-na.
+ENG_NR_D3_11	Shakespeare died in 1616.
+ENG_NR_D3_12	Three quatrains and a couplet give 12 + 2.
+ENG_NR_D3_13	Three times combine with four aspects.
+ENG_NR_D3_14	Quick, brown and jumps each have five letters.
+ENG_NR_D3_15	The total varies with disputed collaborations.
+ENG_NR_D3_28	Count to, in and the separately.
+ENG_NR_D4_16	The first edition appeared in 1949.
+ENG_NR_D4_17	Five iambs have two syllables each.
+ENG_NR_D4_18	Split it as u-ni-ver-si-ty.
+ENG_NR_D4_19	Count both articles as words.
+ENG_NR_D4_20	Johnson's first edition appeared in 1755.
+ENG_NR_D4_29	The vowel letters are e, a, u, i, u.
+ENG_NR_D5_21	Work began around 1387, in the 14th century (1301 to 1400).
+ENG_NR_D5_22	The 1674 edition expanded the original ten books.
+ENG_NR_D5_23	The First Folio appeared in 1623.
+ENG_NR_D5_24	Split it as com-mu-ni-ca-tion.
+ENG_NR_D5_25	Webster published it in 1828.
+ENG_NR_D5_30	Split it as re-spon-si-bil-i-ty.
+ENG_SA_D1_01	Night is the dark part of the day.
+ENG_SA_D1_02	Mice is an irregular plural.
+ENG_SA_D1_03	Eat changes its vowel in the past.
+ENG_SA_D1_04	The meal breaks the overnight fast.
+ENG_SA_D1_05	Big describes a large size.
+ENG_SA_D1_26	Down points in the opposite direction.
+ENG_SA_D2_06	Good has an irregular comparative.
+ENG_SA_D2_07	Compare write, wrote, written.
+ENG_SA_D2_08	Adding -er names the person who teaches.
+ENG_SA_D2_09	The noun ends in -sion.
+ENG_SA_D2_10	Cheap means low in price.
+ENG_SA_D2_27	The internal vowel changes in the plural.
+ENG_SA_D3_11	Add -ly to careful.
+ENG_SA_D3_12	Seek changes to sought in the past.
+ENG_SA_D3_13	Ancient means very old.
+ENG_SA_D3_14	The noun changes the vowel and adds -th.
+ENG_SA_D3_15	Compare forbid, forbade, forbidden.
+ENG_SA_D3_28	Compare take, took, taken.
+ENG_SA_D4_16	Abundant means plentiful.
+ENG_SA_D4_17	The noun takes the ending -ance.
+ENG_SA_D4_18	Both describe attention to detail.
+ENG_SA_D4_19	The adjective ends in -tic.
+ENG_SA_D4_20	The usual past form stays unchanged.
+ENG_SA_D4_29	The sequence is bad, worse, worst.
+ENG_SA_D5_21	Level reads the same in both directions.
+ENG_SA_D5_22	Not bad affirms a positive by denying its opposite.
+ENG_SA_D5_23	Both describe someone who talks a lot.
+ENG_SA_D5_24	Sagacity is the quality of being wise.
+ENG_SA_D5_25	Neo- means new and logos means word.
+ENG_SA_D5_30	For resting, the forms are lie, lay, lain.
+ENG_SC4_D1_01	Child has an irregular plural.
+ENG_SC4_D1_02	Cold describes low temperature.
+ENG_SC4_D1_03	She takes singular is.
+ENG_SC4_D1_04	The peel loses green chlorophyll.
+ENG_SC4_D1_05	Elephant begins with a vowel sound.
+ENG_SC4_D1_26	Mine replaces my book.
+ENG_SC4_D2_06	Go has an irregular past tense.
+ENG_SC4_D2_07	They takes the base form.
+ENG_SC4_D2_08	Use in with months.
+ENG_SC4_D2_09	Double the final g before -er.
+ENG_SC4_D2_10	Libraries lend books.
+ENG_SC4_D2_27	The reply gives a location.
+ENG_SC4_D3_11	Since marks a starting point.
+ENG_SC4_D3_12	Past passive uses was plus a participle.
+ENG_SC4_D3_13	Must expresses a requirement.
+ENG_SC4_D3_14	Both mean very large.
+ENG_SC4_D3_15	First conditional uses will plus a verb.
+ENG_SC4_D3_28	Interested pairs with in.
+ENG_SC4_D4_16	Past perfect marks the earlier action.
+ENG_SC4_D4_17	A cancelled event is called off.
+ENG_SC4_D4_18	Reported speech shifts am back to was.
+ENG_SC4_D4_19	An icebreaker eases initial awkwardness.
+ENG_SC4_D4_20	Suggest takes an -ing form.
+ENG_SC4_D4_29	Does carries the agreement, so like stays unchanged.
+ENG_SC4_D5_21	Initial never triggers auxiliary inversion.
+ENG_SC4_D5_22	Both mean present everywhere.
+ENG_SC4_D5_23	The third conditional uses past perfect.
+ENG_SC4_D5_24	Demand takes the base subjunctive.
+ENG_SC4_D5_25	To ameliorate is to improve a situation.
+ENG_SC4_D5_30	Use double c and double m.
+ENG_TF_D1_01	Apple starts with a.
+ENG_TF_D1_02	Say she is happy.
+ENG_TF_D1_03	English is used in UK government and public life.
+ENG_TF_D1_04	Add the regular ending -s.
+ENG_TF_D1_05	Tuesday follows Monday.
+ENG_TF_D1_26	Both describe great size.
+ENG_TF_D2_06	It describes how an action happens.
+ENG_TF_D2_07	Say a piece of information.
+ENG_TF_D2_08	Buy changes its vowel in the past.
+ENG_TF_D2_09	Use a book before the consonant sound.
+ENG_TF_D2_10	London is England's seat of government.
+ENG_TF_D2_27	Can takes a bare verb, as in can swim.
+ENG_TF_D3_11	They sound alike despite different meanings.
+ENG_TF_D3_12	Yesterday normally requires the simple past.
+ENG_TF_D3_13	For example, quick and fast are synonyms.
+ENG_TF_D3_14	One sheep and two sheep have the same form.
+ENG_TF_D3_15	It is one of his tragedies.
+ENG_TF_D3_28	Run changes its vowel in the past.
+ENG_TF_D4_16	Were expresses an imagined situation.
+ENG_TF_D4_17	Affect is usually a verb and effect a noun.
+ENG_TF_D4_18	In unhappy, un- comes first.
+ENG_TF_D4_19	Use less water and fewer bottles.
+ENG_TF_D4_20	Pip narrates this Dickens novel.
+ENG_TF_D4_29	Its shows possession. It's means it is or it has.
+ENG_TF_D5_21	For example, red, blue, and green.
+ENG_TF_D5_22	Major Norman influence followed the conquest of 1066.
+ENG_TF_D5_23	For example, she lost her keys and her patience.
+ENG_TF_D5_24	The subjunctive uses the base form, as in he be.
+ENG_TF_D5_25	Chaucer wrote before Modern English.
+ENG_TF_D5_30	Say the news is good.
+GEO_MC_D1_001	Both border the Pacific in South America.
+GEO_MC_D1_002	They lie in eastern and northern Africa.
+GEO_MC_D1_011	Both include Amazon territory.
+GEO_MC_D1_012	They lie in eastern and western Africa.
+GEO_MC_D1_021	Both lie south of Panama.
+GEO_MC_D2_003	They lie in East and Southeast Asia.
+GEO_MC_D2_004	They occupy southern and northern Europe.
+GEO_MC_D2_013	They lie in South and Southeast Asia.
+GEO_MC_D2_014	Both lie in Central Europe.
+GEO_MC_D2_022	They lie in East and Southeast Asia.
+GEO_MC_D3_005	Both are major ocean basins.
+GEO_MC_D3_006	They span western parts of the Americas.
+GEO_MC_D3_015	Both are recognized ocean basins.
+GEO_MC_D3_016	They span western parts of the Americas.
+GEO_MC_D3_023	Both border the Americas.
+GEO_MC_D4_007	They drain into the Black and North Seas.
+GEO_MC_D4_008	They govern Australia and Kenya.
+GEO_MC_D4_017	They drain into the Black Sea and Atlantic.
+GEO_MC_D4_018	They govern Kenya and Australia.
+GEO_MC_D4_024	Both carry water toward seas.
+GEO_MC_D5_009	Water surrounds both land masses.
+GEO_MC_D5_010	Both have very low rainfall.
+GEO_MC_D5_019	Water surrounds both land masses.
+GEO_MC_D5_020	Both are dry regions.
+GEO_MC_D5_025	Water surrounds both.
+GEO_NR_D1_001	This model counts the Americas separately.
+GEO_NR_D1_002	It is a quarter turn.
+GEO_NR_D2_003	Longitude spans 180 degrees each way.
+GEO_NR_D2_004	Include the Southern Ocean.
+GEO_NR_D3_005	It is the latitude baseline.
+GEO_NR_D3_006	Half of 360 is 180.
+GEO_NR_D4_007	It separates north and south.
+GEO_NR_D4_008	North, east, south and west.
+GEO_NR_D5_009	Opposite points are half a turn apart.
+GEO_NR_D5_010	It is 90 degrees above the Equator.
+GEO_SA_D1_001	France's government sits on the Seine.
+GEO_SA_D1_002	Germany's capital lies on the Spree.
+GEO_SA_D1_003	Italy's capital lies on the Tiber.
+GEO_SA_D1_004	Greece's capital surrounds the Acropolis.
+GEO_SA_D1_005	Portugal's capital overlooks the Tagus.
+GEO_SA_D2_006	Poland's capital lies on the Vistula.
+GEO_SA_D2_007	Ireland's capital lies on the Liffey.
+GEO_SA_D2_008	Iceland's capital lies on its southwest coast.
+GEO_SA_D2_009	Austria's capital lies on the Danube.
+GEO_SA_D2_010	It replaced Istanbul as capital in 1923.
+GEO_SA_D3_011	China's central government sits here.
+GEO_SA_D3_012	Pakistan built it near Rawalpindi.
+GEO_SA_D3_013	Vietnam's capital lies on the Red River.
+GEO_SA_D3_014	Bangladesh's capital lies on the Buriganga.
+GEO_SA_D3_015	Colombia's capital lies high in the Andes.
+GEO_SA_D4_016	Chile's capital lies in its central valley.
+GEO_SA_D4_017	Cuba's capital is a northern port.
+GEO_SA_D4_018	It also hosts the African Union.
+GEO_SA_D4_019	Ghana's capital borders the Gulf of Guinea.
+GEO_SA_D4_020	It replaced Lagos in 1991.
+GEO_SA_D5_021	Latitude is measured from this line.
+GEO_SA_D5_022	Longitude is measured from this line.
+GEO_SA_D5_023	Compacted snow forms moving ice.
+GEO_SA_D5_024	Magma reaches the surface.
+GEO_SA_D5_025	Winds reverse seasonally.
+GEO_SC4_D1_001	Canada's Parliament sits in Ontario.
+GEO_SC4_D1_002	Australia built a federal capital between Sydney and Melbourne.
+GEO_SC4_D1_003	Brazil moved its capital inland in 1960.
+GEO_SC4_D1_004	Japan's government sits on Honshu.
+GEO_SC4_D1_005	Egypt's historic capital lies on the Nile.
+GEO_SC4_D1_006	Kenya's capital grew around a railway depot.
+GEO_SC4_D1_007	It sits on the Rio de la Plata.
+GEO_SC4_D1_008	Thailand's capital lies on the Chao Phraya.
+GEO_SC4_D1_009	South Korea's capital lies on the Han.
+GEO_SC4_D1_010	Matthew and Luke name Bethlehem.
+GEO_SC4_D2_011	Luke describes his upbringing in Galilee.
+GEO_SC4_D2_012	Kyoto lies on Honshu.
+GEO_SC4_D2_013	Mumbai lies in Maharashtra.
+GEO_SC4_D2_014	Cusco lies in the Peruvian Andes.
+GEO_SC4_D2_015	Barcelona is in Catalonia.
+GEO_SC4_D2_016	It extends east from Africa toward Australia.
+GEO_SC4_D2_017	It separates the Americas from Europe and Africa.
+GEO_SC4_D2_018	It covers roughly a third of Earth.
+GEO_SC4_D2_019	It surrounds the northern polar region.
+GEO_SC4_D2_020	It encircles the Antarctic continent.
+GEO_SC4_D3_021	The Sahara spans northern Africa.
+GEO_SC4_D3_022	They follow the western coast.
+GEO_SC4_D3_023	They cross Switzerland and Austria.
+GEO_SC4_D3_024	They include Nepal's highest peaks.
+GEO_SC4_D3_025	It follows eastern Australia.
+GEO_SC4_D3_026	It flows past Westminster.
+GEO_SC4_D3_027	It passes Notre-Dame.
+GEO_SC4_D3_028	It flows north through Egypt.
+GEO_SC4_D3_029	It separates Buda and Pest.
+GEO_SC4_D3_030	It crosses the Iraqi capital.
+GEO_SC4_D4_031	Fuji rises on Honshu.
+GEO_SC4_D4_032	It lies south of Kenya's border.
+GEO_SC4_D4_033	Etna rises on Sicily.
+GEO_SC4_D4_034	It overlooks Cape Town.
+GEO_SC4_D4_035	It rises on the South Island.
+GEO_SC4_D4_036	Petra lies south of Amman.
+GEO_SC4_D4_037	It stands near Siem Reap.
+GEO_SC4_D4_038	It lies near Cusco.
+GEO_SC4_D4_039	It stands in Agra.
+GEO_SC4_D4_040	It lies on the Yucatan Peninsula.
+GEO_SC4_D5_041	It covers much of North Africa.
+GEO_SC4_D5_042	It spans Mongolia and China.
+GEO_SC4_D5_043	It lies in northern Chile.
+GEO_SC4_D5_044	It covers much of Saudi Arabia.
+GEO_SC4_D5_045	It spans parts of southern Africa.
+GEO_SC4_D5_046	A narrow land bridge joins larger regions.
+GEO_SC4_D5_047	Water surrounds it.
+GEO_SC4_D5_048	A narrow channel joins waters.
+GEO_SC4_D5_049	Water surrounds most sides.
+GEO_SC4_D5_050	River sediment builds new land.
+GEO_TF_D1_001	It marks zero latitude.
+GEO_TF_D1_002	The poles lie 90 degrees away.
+GEO_TF_D1_003	Greenwich anchors the historic reference.
+GEO_TF_D1_004	It marks zero longitude.
+GEO_TF_D1_005	This model separates Europe and Asia.
+GEO_TF_D1_006	The usual school model counts seven.
+GEO_TF_D1_007	The Pacific covers more surface area.
+GEO_TF_D1_008	The Pacific is larger.
+GEO_TF_D2_009	Everest lies between Nepal and Tibet.
+GEO_TF_D2_010	Everest is in Asia.
+GEO_TF_D2_011	Most lies in Brazil.
+GEO_TF_D2_012	It occupies the Amazon basin.
+GEO_TF_D2_013	All three have Mediterranean coasts.
+GEO_TF_D2_014	Europe and Asia also border it.
+GEO_TF_D2_015	Its enclosed basin accumulates salt.
+GEO_TF_D2_016	It is an inland lake.
+GEO_TF_D3_017	They follow the Pacific coast.
+GEO_TF_D3_018	They are in South America.
+GEO_TF_D3_019	Both main islands are south of the Equator.
+GEO_TF_D3_020	It lies south of the Equator.
+GEO_TF_D3_021	It lies between Greenland and Europe.
+GEO_TF_D3_022	It lies in the North Atlantic.
+GEO_TF_D3_023	Its delta reaches the Mediterranean.
+GEO_TF_D3_024	It flows through northeast Africa.
+GEO_TF_D4_025	It spans the continent east to west.
+GEO_TF_D4_026	It lies in Africa.
+GEO_TF_D4_027	It borders India and Myanmar.
+GEO_TF_D4_028	It lies in South Asia.
+GEO_TF_D4_029	They cross Switzerland, Italy and Austria.
+GEO_TF_D4_030	They extend through Central Europe.
+GEO_TF_D4_031	It comprises thousands of islands.
+GEO_TF_D4_032	It has extensive coasts.
+GEO_TF_D5_033	It cuts through Central America.
+GEO_TF_D5_034	It links the Atlantic and Pacific.
+GEO_TF_D5_035	It lies off Queensland.
+GEO_TF_D5_036	It lies near Australia.
+GEO_TF_D5_037	Its west coast borders the Pacific.
+GEO_TF_D5_038	It has a long Pacific coastline.
+GEO_TF_D5_039	Slowing water drops sediment.
+GEO_TF_D5_040	Rivers build deltas from sediment.
+HIST_MC_D1_01	All flourished in antiquity.
+HIST_MC_D1_02	Both require modern technology.
+HIST_MC_D1_03	Burial customs linked both to the afterlife.
+HIST_MC_D1_04	Both led ocean expeditions.
+HIST_MC_D1_05	One defended and one attacked.
+HIST_MC_D1_06	One is a script and one a writing surface.
+HIST_MC_D2_07	Romans built arenas and water channels.
+HIST_MC_D2_08	Both travelled into space.
+HIST_MC_D2_09	Both emerged during the 1900s.
+HIST_MC_D2_10	They ruled Egypt and Britain.
+HIST_MC_D2_11	Both governed themselves as Greek cities.
+HIST_MC_D2_12	Ancient lists include both monuments.
+HIST_MC_D3_13	They date to 1914 and 1969.
+HIST_MC_D3_14	Both originated in China.
+HIST_MC_D3_15	They studied mechanics and radioactivity.
+HIST_MC_D3_16	They fought the Axis together.
+HIST_MC_D3_17	They developed in Mesoamerica or the Andes.
+HIST_MC_D3_18	They challenged racial injustice.
+HIST_MC_D4_19	Both worked in Renaissance Italy.
+HIST_MC_D4_20	They signed the Tripartite Pact.
+HIST_MC_D4_21	Steam powered factory machinery.
+HIST_MC_D4_22	Both commanded armies.
+HIST_MC_D4_23	They date to 476 and 1215.
+HIST_MC_D4_24	Both belong to the Olympian pantheon.
+HIST_MC_D5_25	Norse voyagers reached Newfoundland around 1000.
+HIST_MC_D5_26	Both ruled imperial Rome.
+HIST_MC_D5_27	Each governed multiple territories.
+HIST_MC_D5_28	They began in 1945 and 1949.
+HIST_MC_D5_29	Caravans carried goods between regions.
+HIST_MC_D5_30	Galileo observed moons and Darwin developed natural selection.
+HIST_NR_D1_01	Ten decades make a century.
+HIST_NR_D1_02	A decade spans ten annual cycles.
+HIST_NR_D1_03	Ten centuries make a millennium.
+HIST_NR_D1_04	They began in 1914 and 1939.
+HIST_NR_D1_05	The traditional list includes the Great Pyramid.
+HIST_NR_D1_06	Orville and Wilbur were brothers.
+HIST_NR_D2_07	His first Atlantic voyage reached the Caribbean that October.
+HIST_NR_D2_08	Germany and Japan surrendered that year.
+HIST_NR_D2_09	Apollo 11 landed that July.
+HIST_NR_D2_10	War followed the Sarajevo assassination.
+HIST_NR_D2_11	Germany invaded Poland that September.
+HIST_NR_D2_12	The armistice took effect on 11 November.
+HIST_NR_D3_13	The ship struck an iceberg that April.
+HIST_NR_D3_14	East Germany opened crossings on 9 November.
+HIST_NR_D3_15	The fifteenth century spans 1401 to 1500.
+HIST_NR_D3_16	The Bastille fell on 14 July.
+HIST_NR_D3_17	Congress adopted it on 4 July.
+HIST_NR_D3_18	Vostok 1 launched on 12 April.
+HIST_NR_D4_19	King John sealed it at Runnymede.
+HIST_NR_D4_20	Mehmed II captured the city that May.
+HIST_NR_D4_21	The UN Charter took effect on 24 October.
+HIST_NR_D4_22	The October Revolution brought Lenin to power.
+HIST_NR_D4_23	The USSR dissolved that December.
+HIST_NR_D4_24	William defeated Harold that October.
+HIST_NR_D5_25	The plague spread in the late 1340s.
+HIST_NR_D5_26	The defeat ended his Hundred Days.
+HIST_NR_D5_27	Odoacer deposed Romulus Augustulus.
+HIST_NR_D5_28	The theses challenged the sale of indulgences.
+HIST_NR_D5_29	The Flyer took off in December.
+HIST_NR_D5_30	Lee surrendered at Appomattox that April.
+HIST_SA_D1_01	This title denoted Egyptian royalty.
+HIST_SA_D1_02	Fortified walls protected residents.
+HIST_SA_D1_03	Giza lies near Cairo.
+HIST_SA_D1_04	Preservation slowed decomposition.
+HIST_SA_D1_05	A king is a male monarch.
+HIST_SA_D1_06	Museums conserve and display artefacts.
+HIST_SA_D2_07	Roman law used Latin.
+HIST_SA_D2_08	Egypt lies in northeast Africa.
+HIST_SA_D2_09	It struck an iceberg.
+HIST_SA_D2_10	The amphitheatre stands in Italy's capital.
+HIST_SA_D2_11	These Norse sailors used longships.
+HIST_SA_D2_12	Neil left the lunar module first.
+HIST_SA_D3_13	Egyptian scribes used pictorial signs.
+HIST_SA_D3_14	He commanded the French at Waterloo.
+HIST_SA_D3_15	Artefacts reveal past societies.
+HIST_SA_D3_16	Volcanic ash buried this Roman town.
+HIST_SA_D3_17	He became president in 1789.
+HIST_SA_D3_18	This valuable fabric named the trade routes.
+HIST_SA_D4_19	Citizens participate in government.
+HIST_SA_D4_20	The Games began at Olympia.
+HIST_SA_D4_21	Ten decades form this period.
+HIST_SA_D4_22	She ruled Ptolemaic Egypt.
+HIST_SA_D4_23	Genghis Khan united these tribes.
+HIST_SA_D4_24	The name means rebirth.
+HIST_SA_D5_25	He conquered Persia from Macedon.
+HIST_SA_D5_26	He explained evolution by natural selection.
+HIST_SA_D5_27	Early mechanized factories developed there.
+HIST_SA_D5_28	Landholding involved obligations of service.
+HIST_SA_D5_29	The ship carried Pilgrims in 1620.
+HIST_SA_D5_30	Scribes pressed wedge shapes into clay.
+HIST_SC4_D1_01	They built royal tombs at Giza.
+HIST_SC4_D1_02	Floods deposited fertile soil.
+HIST_SC4_D1_03	The Games began at Olympia.
+HIST_SC4_D1_04	Metal plates or mail protected the body.
+HIST_SC4_D1_05	Matthew 26:15 records the payment.
+HIST_SC4_D1_06	Longships enabled raids and exploration.
+HIST_SC4_D2_07	He stepped out of Apollo 11 first.
+HIST_SC4_D2_08	Germany surrendered in May 1945.
+HIST_SC4_D2_09	Fortifications guarded China's northern frontier.
+HIST_SC4_D2_10	His fleet crossed the Atlantic.
+HIST_SC4_D2_11	The empire grew from this Italian city.
+HIST_SC4_D2_12	It sank on its maiden voyage.
+HIST_SC4_D3_13	The killing in Sarajevo triggered a diplomatic crisis.
+HIST_SC4_D3_14	He took office in 1789.
+HIST_SC4_D3_15	Its eruption buried Pompeii.
+HIST_SC4_D3_16	Vostok 1 carried him into orbit.
+HIST_SC4_D3_17	Rome controlled a Mediterranean empire.
+HIST_SC4_D3_18	Border crossings opened in November.
+HIST_SC4_D4_19	Florence was an early Renaissance centre.
+HIST_SC4_D4_20	He united Mongol tribes in 1206.
+HIST_SC4_D4_21	The Bastille fell that July.
+HIST_SC4_D4_22	His press used reusable metal type.
+HIST_SC4_D4_23	He organized peaceful civil resistance.
+HIST_SC4_D4_24	They built the site in the Andes.
+HIST_SC4_D5_25	It became the Ottoman capital.
+HIST_SC4_D5_26	King John accepted limits on royal authority.
+HIST_SC4_D5_27	He united rival kingdoms in 221 BC.
+HIST_SC4_D5_28	It was signed in 1919.
+HIST_SC4_D5_29	Mesopotamia means land between rivers.
+HIST_SC4_D5_30	The superpowers competed through alliances and proxy wars.
+HIST_TF_D1_01	Giza lies near Cairo.
+HIST_TF_D1_02	Non-avian dinosaurs vanished millions of years earlier.
+HIST_TF_D1_03	Motorcars preceded powered aeroplanes.
+HIST_TF_D1_04	Castles combined defence and residence.
+HIST_TF_D1_05	Apollo astronauts walked there.
+HIST_TF_D1_06	The telephone dates to the nineteenth century.
+HIST_TF_D2_07	Latin was central to Roman public life.
+HIST_TF_D2_08	It struck an iceberg and sank.
+HIST_TF_D2_09	Norse seafarers came from northern Europe.
+HIST_TF_D2_10	The Louvre holds his portrait.
+HIST_TF_D2_11	The wars began in 1914 and 1939.
+HIST_TF_D2_12	It spans northern China.
+HIST_TF_D3_13	She belonged to the Ptolemaic dynasty.
+HIST_TF_D3_14	He crossed by ship.
+HIST_TF_D3_15	Athens practised direct democracy.
+HIST_TF_D3_16	He became Emperor of the French.
+HIST_TF_D3_17	The crossings opened in 1989.
+HIST_TF_D3_18	Their Flyer flew in 1903.
+HIST_TF_D4_19	He died on 15 March 44 BC.
+HIST_TF_D4_20	The Stone Age came millennia earlier.
+HIST_TF_D4_21	It devastated Europe in the 1340s and 1350s.
+HIST_TF_D4_22	The Charter took effect that October.
+HIST_TF_D4_23	He was born at Pella.
+HIST_TF_D4_24	The modern city grew over its ruins.
+HIST_TF_D5_25	It lasted from 1861 to 1865.
+HIST_TF_D5_26	He took office in 1994.
+HIST_TF_D5_27	Eastern emperors continued Roman rule.
+HIST_TF_D5_28	1337 to 1453 spans 116 years.
+HIST_TF_D5_29	He died before Elcano completed the voyage.
+HIST_TF_D5_30	It began in 1868.
+LOG_MC_D1_001	Both are errors in reasoning.
+LOG_MC_D1_002	Both combine propositions.
+LOG_MC_D1_011	Both undermine the argument.
+LOG_MC_D1_012	Both combine truth values.
+LOG_MC_D1_021	Both misuse evidence or arguments.
+LOG_MC_D2_003	Squares inherit rectangle properties.
+LOG_MC_D2_004	Both apply universal rules.
+LOG_MC_D2_013	Four right angles make a rectangle.
+LOG_MC_D2_014	General rules entail particular cases.
+LOG_MC_D2_022	Squares inherit rectangle properties.
+LOG_MC_D3_005	These birds cannot fly.
+LOG_MC_D3_006	Both examine the argument's foundations.
+LOG_MC_D3_015	Both are flightless birds.
+LOG_MC_D3_016	Both check support for the claim.
+LOG_MC_D3_023	Neither bird can fly.
+LOG_MC_D4_007	Each has a truth value.
+LOG_MC_D4_008	Both exceed five.
+LOG_MC_D4_017	Each is true or false.
+LOG_MC_D4_018	Both exceed five.
+LOG_MC_D4_024	Each has a truth value.
+LOG_MC_D5_009	Both are multiples of six.
+LOG_MC_D5_010	They are seven and six squared.
+LOG_MC_D5_019	Both are multiples of six.
+LOG_MC_D5_020	They are seven and nine squared.
+LOG_MC_D5_025	Both are multiples of six.
+LOG_NR_D1_001	Add four.
+LOG_NR_D1_002	Add five after adding four.
+LOG_NR_D2_003	Double sixteen.
+LOG_NR_D2_004	Add five next.
+LOG_NR_D3_005	Divide three by three.
+LOG_NR_D3_006	3 x 4 = 12.
+LOG_NR_D4_007	Two choices cubed.
+LOG_NR_D4_008	Each element can be included or excluded.
+LOG_NR_D5_009	Both divide 12 with no remainder.
+LOG_NR_D5_010	AB and BA.
+LOG_SA_D1_001	It has a truth value.
+LOG_SA_D1_002	It reverses a claim.
+LOG_SA_D1_003	Both must hold.
+LOG_SA_D1_004	At least one must hold.
+LOG_SA_D1_005	True premises guarantee the conclusion.
+LOG_SA_D2_006	It supports an argument.
+LOG_SA_D2_007	One exception disproves a general claim.
+LOG_SA_D2_008	It assumes what it must prove.
+LOG_SA_D2_009	Reasoning draws a new claim.
+LOG_SA_D2_010	It follows from premises.
+LOG_SA_D3_011	The statements can hold together.
+LOG_SA_D3_012	A conclusion follows necessarily.
+LOG_SA_D3_013	Specific observations suggest a pattern.
+LOG_SA_D3_014	It expresses if-then.
+LOG_SA_D3_015	Both directions must hold.
+LOG_SA_D4_016	It contains every possible outcome.
+LOG_SA_D4_017	It awaits proof.
+LOG_SA_D4_018	It is a starting assumption.
+LOG_SA_D4_019	It cannot be true.
+LOG_SA_D4_020	A claim and its negation cannot coexist.
+LOG_SA_D5_021	It is a reasoning error.
+LOG_SA_D5_022	It assigns truth values.
+LOG_SA_D5_023	Exactly one input holds.
+LOG_SA_D5_024	Overlapping circles represent sets.
+LOG_SA_D5_025	Its form guarantees truth.
+LOG_SC4_D1_001	The example belongs to the bird category.
+LOG_SC4_D1_002	Squares have four right angles.
+LOG_SC4_D1_003	The example belongs to the tree category.
+LOG_SC4_D1_004	The example belongs to the fish category.
+LOG_SC4_D1_005	These objects produce music.
+LOG_SC4_D1_006	A rule implies a specific conclusion.
+LOG_SC4_D1_007	Examples suggest a general rule.
+LOG_SC4_D1_008	The conclusion is already assumed.
+LOG_SC4_D1_009	A shared cause could explain both.
+LOG_SC4_D1_010	It attacks the speaker personally.
+LOG_SC4_D2_011	Other choices are omitted.
+LOG_SC4_D2_012	It attacks a distorted claim.
+LOG_SC4_D2_013	The chain of consequences lacks support.
+LOG_SC4_D2_014	Popularity alone proves nothing.
+LOG_SC4_D2_015	The sample is too small.
+LOG_SC4_D2_016	One exception refutes all.
+LOG_SC4_D2_017	One example refutes none.
+LOG_SC4_D2_018	A single exception suffices.
+LOG_SC4_D2_019	One occurrence refutes never.
+LOG_SC4_D2_020	Both fails if either fails.
+LOG_SC4_D3_021	P and its negation cannot both hold.
+LOG_SC4_D3_022	It proposes a testable explanation.
+LOG_SC4_D3_023	One exception defeats a universal rule.
+LOG_SC4_D3_024	It is accepted as a starting point.
+LOG_SC4_D3_025	Premises support it.
+LOG_SC4_D3_026	Overlaps represent shared members.
+LOG_SC4_D3_027	Arrows link successive steps.
+LOG_SC4_D3_028	Each branch represents an alternative.
+LOG_SC4_D3_029	Crossing out cells eliminates options.
+LOG_SC4_D3_030	Each row tests one assignment.
+LOG_SC4_D4_031	Both inputs must hold.
+LOG_SC4_D4_032	One true input suffices.
+LOG_SC4_D4_033	It reverses truth value.
+LOG_SC4_D4_034	Exactly one input must hold.
+LOG_SC4_D4_035	It links a condition to a consequence.
+LOG_SC4_D4_036	The next square is 5 x 5.
+LOG_SC4_D4_037	Multiply consecutive integers, next 5 x 6.
+LOG_SC4_D4_038	Double 24.
+LOG_SC4_D4_039	Add 3 and 5.
+LOG_SC4_D4_040	Add seven.
+LOG_SC4_D5_041	It has no straight edges.
+LOG_SC4_D5_042	It is a root vegetable.
+LOG_SC4_D5_043	The others are metals.
+LOG_SC4_D5_044	The others use strings.
+LOG_SC4_D5_045	June has 30 days.
+LOG_SC4_D5_046	Advance two letters.
+LOG_SC4_D5_047	Move back two letters.
+LOG_SC4_D5_048	Add 2, 3, 4, then 5 positions.
+LOG_SC4_D5_049	Positions 5 and 8 sum to 13.
+LOG_SC4_D5_050	Move forward three letters.
+LOG_TF_D1_001	Validity preserves truth from premises to conclusion.
+LOG_TF_D1_002	That combination disproves validity.
+LOG_TF_D1_003	A bad argument can reach truth by chance.
+LOG_TF_D1_004	Validity concerns the inference itself.
+LOG_TF_D1_005	AND requires both inputs.
+LOG_TF_D1_006	Q is false.
+LOG_TF_D1_007	Q alone makes OR true.
+LOG_TF_D1_008	One true input suffices.
+LOG_TF_D2_009	Negating twice restores the value.
+LOG_TF_D2_010	The two negations cancel.
+LOG_TF_D2_011	One exception refutes all.
+LOG_TF_D2_012	Other cases may fail.
+LOG_TF_D2_013	A third factor can explain both.
+LOG_TF_D2_014	They could share a cause.
+LOG_TF_D2_015	Premises lead to a conclusion.
+LOG_TF_D2_016	It is a logical argument.
+LOG_TF_D3_017	P and its opposite cannot both hold.
+LOG_TF_D3_018	It is always false.
+LOG_TF_D3_019	Its form guarantees truth.
+LOG_TF_D3_020	A tautology is always true.
+LOG_TF_D3_021	Overlaps show common members.
+LOG_TF_D3_022	Sets can contain categories.
+LOG_TF_D3_023	One nonblack cat disproves the claim.
+LOG_TF_D3_024	The negation requires a nonblack cat.
+LOG_TF_D4_025	Either P or its opposite holds.
+LOG_TF_D4_026	Both cannot hold together.
+LOG_TF_D4_027	Squares are rectangles but some rectangles are not squares.
+LOG_TF_D4_028	B may include extra members.
+LOG_TF_D4_029	It offers a reason for a conclusion.
+LOG_TF_D4_030	It supports the conclusion.
+LOG_TF_D4_031	Similarities can suggest a hypothesis.
+LOG_TF_D4_032	The compared cases may differ.
+LOG_TF_D5_033	It criticizes the speaker.
+LOG_TF_D5_034	A personal attack establishes no theorem.
+LOG_TF_D5_035	It restricts the choices artificially.
+LOG_TF_D5_036	It omits alternatives.
+LOG_TF_D5_037	Soundness requires truth and validity.
+LOG_TF_D5_038	Every premise must be true.
+LOG_TF_D5_039	Two true inputs cancel.
+LOG_TF_D5_040	Both true makes XOR false.
+MATH_MC_D1_01	Both divide evenly by two.
+MATH_MC_D1_02	Both lie above twenty.
+MATH_MC_D1_03	Both are quadrilaterals.
+MATH_MC_D1_04	Each pair adds to ten.
+MATH_MC_D1_05	Each leaves remainder one when halved.
+MATH_MC_D1_06	Both occupy volume.
+MATH_MC_D2_07	Divide each by three without remainder.
+MATH_MC_D2_08	3 x 4 = 12.
+MATH_MC_D2_09	Four sixes equal half of 48.
+MATH_MC_D2_10	Each denominator doubles the numerator.
+MATH_MC_D2_11	Both measure distance.
+MATH_MC_D2_12	Their final digits are 5 or 0.
+MATH_MC_D3_13	Only one and themselves divide them.
+MATH_MC_D3_14	50/100 simplifies to one half.
+MATH_MC_D3_15	Both are below 90 degrees.
+MATH_MC_D3_16	They equal 7 and 4 squared.
+MATH_MC_D3_17	Both lie below zero.
+MATH_MC_D3_18	Both have four sides.
+MATH_MC_D4_19	Six sevens and eight eights give these products.
+MATH_MC_D4_20	Either sign squares to 25.
+MATH_MC_D4_21	Twice each numerator exceeds its denominator.
+MATH_MC_D4_22	A square is an equal-sided rectangle.
+MATH_MC_D4_23	They are cubes of 4, 2 and 3.
+MATH_MC_D4_24	Neither has a fractional part.
+MATH_MC_D5_25	Use C = pi x d and d = 2r.
+MATH_MC_D5_26	Neither is a ratio of integers.
+MATH_MC_D5_27	Both satisfy the Pythagorean theorem.
+MATH_MC_D5_28	Even numbers have form 2n.
+MATH_MC_D5_29	A nonzero number divided by itself equals its zeroth power.
+MATH_MC_D5_30	Both pairs multiply to 36.
+MATH_NR_D1_01	Double four and add one.
+MATH_NR_D1_02	7 + 3 = 10.
+MATH_NR_D1_03	Two pairs of equal opposite sides.
+MATH_NR_D1_04	Three groups of five.
+MATH_NR_D1_05	Two hands times five digits.
+MATH_NR_D1_06	9 + 9 = 18.
+MATH_NR_D2_07	Five eights plus eight.
+MATH_NR_D2_08	7 x 8 = 56.
+MATH_NR_D2_09	Four quarters of 15 minutes.
+MATH_NR_D2_10	45 + 40 - 2 = 83.
+MATH_NR_D2_11	Penta means five.
+MATH_NR_D2_12	100 / 4 = 25.
+MATH_NR_D3_13	Four right angles.
+MATH_NR_D3_14	120 + 24 = 144.
+MATH_NR_D3_15	5 x 60 = 300.
+MATH_NR_D3_16	Multiply length by width.
+MATH_NR_D3_17	125 x 8 = 1000.
+MATH_NR_D3_18	10% gives 20 and 5% gives 10.
+MATH_NR_D4_19	Add 17 to both sides.
+MATH_NR_D4_20	36 / 3 = 12.
+MATH_NR_D4_21	3 x 3 x 3 = 27.
+MATH_NR_D4_22	Double sixteen.
+MATH_NR_D4_23	180 - 50 - 60 = 70.
+MATH_NR_D4_24	5 x 4 x 3 x 2 x 1.
+MATH_NR_D5_25	Ten pairs each sum to 21.
+MATH_NR_D5_26	36 + 64 = 100.
+MATH_NR_D5_27	60 x 2.5 = 150.
+MATH_NR_D5_28	Each costs four coins.
+MATH_NR_D5_29	48 - 36 = 12 divides both.
+MATH_NR_D5_30	Four top, four bottom and four vertical.
+MATH_SA_D1_01	A pair contains two.
+MATH_SA_D1_02	Tri means three.
+MATH_SA_D1_03	Its boundary stays equally far from the centre.
+MATH_SA_D1_04	Adding terms gives their sum.
+MATH_SA_D1_05	Ten units make one ten.
+MATH_SA_D1_06	It is a regular quadrilateral.
+MATH_SA_D2_07	Multiplying factors gives their product.
+MATH_SA_D2_08	Subtracting measures the difference.
+MATH_SA_D2_09	Two groups of six.
+MATH_SA_D2_10	Add all outer side lengths.
+MATH_SA_D2_11	Four quarters make one.
+MATH_SA_D2_12	It tells how many groups fit.
+MATH_SA_D3_13	It counts the selected parts.
+MATH_SA_D3_14	It counts equal parts per whole.
+MATH_SA_D3_15	Penta means five.
+MATH_SA_D3_16	It is half a diameter.
+MATH_SA_D3_17	It spans two radii.
+MATH_SA_D3_18	Its divisors are one and itself.
+MATH_SA_D4_19	It uses square units.
+MATH_SA_D4_20	Equilateral means equal-sided.
+MATH_SA_D4_21	It lies opposite the right angle.
+MATH_SA_D4_22	It divides ordered data into halves.
+MATH_SA_D4_23	It exceeds a right angle.
+MATH_SA_D4_24	Equal sides face equal angles.
+MATH_SA_D5_25	Multiply diameter by pi.
+MATH_SA_D5_26	Variables stand for numbers.
+MATH_SA_D5_27	It indicates the power.
+MATH_SA_D5_28	Deca means ten.
+MATH_SA_D5_29	It meets the radius at a right angle.
+MATH_SA_D5_30	It recovers the exponent for a given base.
+MATH_SC4_D1_01	7 + 3 + 5 = 15.
+MATH_SC4_D1_02	20 - 5 - 1 = 14.
+MATH_SC4_D1_03	Tri means three.
+MATH_SC4_D1_04	30 / 2 = 15.
+MATH_SC4_D1_05	99 + 1 = 100.
+MATH_SC4_D1_06	4 + 4 + 4 = 12.
+MATH_SC4_D2_07	70 - 7 = 63.
+MATH_SC4_D2_08	7 x 12 = 84.
+MATH_SC4_D2_09	Hexa means six.
+MATH_SC4_D2_10	25/100 simplifies to 1/4.
+MATH_SC4_D2_11	1000 - 400 + 25 = 625.
+MATH_SC4_D2_12	37 leaves remainder one when halved.
+MATH_SC4_D3_13	Divide by ten.
+MATH_SC4_D3_14	Multiply first, then add two.
+MATH_SC4_D3_15	It is a quarter turn.
+MATH_SC4_D3_16	9 x 9 = 81.
+MATH_SC4_D3_17	Compare tenths first.
+MATH_SC4_D3_18	Four sides times 5 cm.
+MATH_SC4_D4_19	Subtract six and halve twelve.
+MATH_SC4_D4_20	120 / 4 x 3 = 90.
+MATH_SC4_D4_21	Half of 8 x 5.
+MATH_SC4_D4_22	Sorted order is 3, 4, 5, 7, 9.
+MATH_SC4_D4_23	Two negative factors give a positive product.
+MATH_SC4_D4_24	Subtract one quarter of 80.
+MATH_SC4_D5_25	The third decimal in 3.14159 is 1.
+MATH_SC4_D5_26	Double one six times.
+MATH_SC4_D5_27	One of two equally likely outcomes.
+MATH_SC4_D5_28	9 + 16 = 25 = 5 squared.
+MATH_SC4_D5_29	4 x 6 = 3 x 8.
+MATH_SC4_D5_30	L is half of C.
+MATH_TF_D1_01	5 lies right of 3.
+MATH_TF_D1_02	Triangles have three corners.
+MATH_TF_D1_03	Two tens make twenty.
+MATH_TF_D1_04	Zero groups contain nothing.
+MATH_TF_D1_05	7 leaves remainder one.
+MATH_TF_D1_06	Its boundary curves continuously.
+MATH_TF_D2_07	Centi means one hundredth.
+MATH_TF_D2_08	A 2 by 3 rectangle is a counterexample.
+MATH_TF_D2_09	4 x 3 leaves three.
+MATH_TF_D2_10	100 / 2 = 50.
+MATH_TF_D2_11	Kilo means one thousand.
+MATH_TF_D2_12	Octa means eight.
+MATH_TF_D3_13	Larger even numbers have factor two.
+MATH_TF_D3_14	One has only one positive divisor.
+MATH_TF_D3_15	They form a straight angle in plane geometry.
+MATH_TF_D3_16	Five tenths simplify to one half.
+MATH_TF_D3_17	The signs cancel.
+MATH_TF_D3_18	Their separation stays constant.
+MATH_TF_D4_19	14 / 2 = 7.
+MATH_TF_D4_20	Every square has four right angles.
+MATH_TF_D4_21	It exceeds 90 degrees.
+MATH_TF_D4_22	10 x 10 = 100.
+MATH_TF_D4_23	One fifth of 50 is ten.
+MATH_TF_D4_24	The diameter is twice the radius.
+MATH_TF_D5_25	9 exceeds 8.
+MATH_TF_D5_26	Two odd remainders make a pair.
+MATH_TF_D5_27	Pi is irrational.
+MATH_TF_D5_28	Count occurrences of each value.
+MATH_TF_D5_29	Powers of ten leave remainder one modulo nine.
+MATH_TF_D5_30	100 becomes 150 and then 75.
+PHYS_MC_D1_001	They measure length and current.
+PHYS_MC_D1_002	Both measure energy.
+PHYS_MC_D1_011	They measure length and mass.
+PHYS_MC_D1_012	Both measure energy.
+PHYS_MC_D1_021	They measure mass and length.
+PHYS_MC_D2_003	Both travel through vacuum.
+PHYS_MC_D2_004	Heat and deformation involve energy.
+PHYS_MC_D2_013	Both travel through vacuum.
+PHYS_MC_D2_014	Motion and deformation store energy.
+PHYS_MC_D2_022	Both travel through vacuum.
+PHYS_MC_D3_005	They change mechanical advantage.
+PHYS_MC_D3_006	They measure voltage and current.
+PHYS_MC_D3_015	They change force or direction.
+PHYS_MC_D3_016	They measure current and voltage.
+PHYS_MC_D3_023	They change force or direction.
+PHYS_MC_D4_007	Both require physical contact.
+PHYS_MC_D4_008	Both have direction and magnitude.
+PHYS_MC_D4_017	Both require contact.
+PHYS_MC_D4_018	Both have magnitude and direction.
+PHYS_MC_D4_024	Both require contact.
+PHYS_MC_D5_009	They advanced mechanics and electromagnetism.
+PHYS_MC_D5_010	Waves spread and bend.
+PHYS_MC_D5_019	They advanced relativity and electromagnetism.
+PHYS_MC_D5_020	Waves spread and bounce.
+PHYS_MC_D5_025	They advanced electromagnetism and mechanics.
+PHYS_NR_D1_001	100 / 5 = 20.
+PHYS_NR_D1_002	3 x 4 = 12.
+PHYS_NR_D2_003	5 x 6 = 30.
+PHYS_NR_D2_004	100 / 5 = 20.
+PHYS_NR_D3_005	5 x 4 = 20.
+PHYS_NR_D3_006	12 / 3 = 4.
+PHYS_NR_D4_007	Half of 2 x 3 squared is 9.
+PHYS_NR_D4_008	10 / 2 = 5.
+PHYS_NR_D5_009	40 / 2 = 20.
+PHYS_NR_D5_010	12 / 3 = 4.
+PHYS_SA_D1_001	The absolute scale starts at zero kelvin.
+PHYS_SA_D1_002	One ampere for one second transfers one coulomb.
+PHYS_SA_D1_003	One volt divided by one ampere.
+PHYS_SA_D1_004	One joule per coulomb.
+PHYS_SA_D1_005	One tesla through one perpendicular square metre.
+PHYS_SA_D2_006	Mass measures this resistance.
+PHYS_SA_D2_007	It can change motion.
+PHYS_SA_D2_008	Distance divided by time gives average speed.
+PHYS_SA_D2_009	Multiply mass by gravitational acceleration.
+PHYS_SA_D2_010	Energy flows from hotter to colder.
+PHYS_SA_D3_011	Light changes speed between media.
+PHYS_SA_D3_012	Reflected rays return to the original medium.
+PHYS_SA_D3_013	Red borders infrared.
+PHYS_SA_D3_014	Violet borders ultraviolet.
+PHYS_SA_D3_015	It lies below equilibrium.
+PHYS_SA_D4_016	It lies above equilibrium.
+PHYS_SA_D4_017	A small current deflects its pointer.
+PHYS_SA_D4_018	It measures light by wavelength.
+PHYS_SA_D4_019	Current has one route.
+PHYS_SA_D4_020	Current divides between branches.
+PHYS_SA_D5_021	Its surfaces bulge outward.
+PHYS_SA_D5_022	Its surfaces curve inward.
+PHYS_SA_D5_023	A pascal is a newton per square metre.
+PHYS_SA_D5_024	Work transfers energy.
+PHYS_SA_D5_025	It studies energy transfer and conversion.
+PHYS_SC4_D1_001	One newton accelerates 1 kg by 1 m/s squared.
+PHYS_SC4_D1_002	A joule equals a newton metre.
+PHYS_SC4_D1_003	A watt equals a joule per second.
+PHYS_SC4_D1_004	An ampere equals a coulomb per second.
+PHYS_SC4_D1_005	Hertz counts cycles per second.
+PHYS_SC4_D1_006	Mass measures inertia.
+PHYS_SC4_D1_007	Velocity changes over time.
+PHYS_SC4_D1_008	Divide distance by time.
+PHYS_SC4_D1_009	Divide force by area.
+PHYS_SC4_D1_010	Divide mass by volume.
+PHYS_SC4_D2_011	Masses attract each other.
+PHYS_SC4_D2_012	It opposes relative sliding.
+PHYS_SC4_D2_013	The spring pulls toward equilibrium.
+PHYS_SC4_D2_014	It acts perpendicular to the surface.
+PHYS_SC4_D2_015	Pressure increases with depth.
+PHYS_SC4_D2_016	It measures amperes.
+PHYS_SC4_D2_017	It measures potential difference.
+PHYS_SC4_D2_018	It measures temperature.
+PHYS_SC4_D2_019	It measures atmospheric pressure.
+PHYS_SC4_D2_020	It compares masses.
+PHYS_SC4_D3_021	Light changes speed across materials.
+PHYS_SC4_D3_022	Light bounces back.
+PHYS_SC4_D3_023	Colours refract differently.
+PHYS_SC4_D3_024	Waves spread around edges.
+PHYS_SC4_D3_025	Overlapping waves combine.
+PHYS_SC4_D3_026	Motion gives kinetic energy.
+PHYS_SC4_D3_027	Lifting stores energy.
+PHYS_SC4_D3_028	Deformation stores energy.
+PHYS_SC4_D3_029	Particle motion relates to temperature.
+PHYS_SC4_D3_030	Chemical reactions release stored energy.
+PHYS_SC4_D4_031	Its charge is negative.
+PHYS_SC4_D4_032	Its charge is positive.
+PHYS_SC4_D4_033	Its net charge is zero.
+PHYS_SC4_D4_034	Light comes in these quanta.
+PHYS_SC4_D4_035	It is the electron's antiparticle.
+PHYS_SC4_D4_036	A rope passes over a wheel.
+PHYS_SC4_D4_037	A bar pivots around a fulcrum.
+PHYS_SC4_D4_038	A longer ramp reduces effort.
+PHYS_SC4_D4_039	Its thread is a wrapped ramp.
+PHYS_SC4_D4_040	Sloping faces push material apart.
+PHYS_SC4_D5_041	Particles carry the disturbance.
+PHYS_SC4_D5_042	Electric and magnetic fields propagate.
+PHYS_SC4_D5_043	The vibration crosses the travel direction.
+PHYS_SC4_D5_044	The vibration follows the travel direction.
+PHYS_SC4_D5_045	Measure between consecutive crests.
+PHYS_SC4_D5_046	His Principia presents these laws.
+PHYS_SC4_D5_047	His 1905 paper developed this theory.
+PHYS_SC4_D5_048	Changing magnetic flux induces voltage.
+PHYS_SC4_D5_049	Uranium salts exposed photographic plates.
+PHYS_SC4_D5_050	It limits joint precision for position and momentum.
+PHYS_TF_D1_001	Sound needs vibrating matter.
+PHYS_TF_D1_002	No particles can transmit sound there.
+PHYS_TF_D1_003	Electromagnetic waves need no medium.
+PHYS_TF_D1_004	Sunlight crosses space.
+PHYS_TF_D1_005	Force causes acceleration.
+PHYS_TF_D1_006	Net force determines acceleration.
+PHYS_TF_D1_007	A falling body gains kinetic energy.
+PHYS_TF_D1_008	Friction produces thermal energy.
+PHYS_TF_D2_009	Gravity pulls toward Earth.
+PHYS_TF_D2_010	Earth has a gravitational field.
+PHYS_TF_D2_011	Weight depends on local gravity.
+PHYS_TF_D2_012	Mass is measured in kilograms and weight in newtons.
+PHYS_TF_D2_013	Divide charge by time.
+PHYS_TF_D2_014	Resistance uses ohms.
+PHYS_TF_D2_015	Refraction bends rays inward.
+PHYS_TF_D2_016	In air it usually spreads rays.
+PHYS_TF_D3_017	Force equals mass times acceleration.
+PHYS_TF_D3_018	Kelvin measures temperature.
+PHYS_TF_D3_019	A watt is one joule per second.
+PHYS_TF_D3_020	Metres measure length.
+PHYS_TF_D3_021	Divide force by area.
+PHYS_TF_D3_022	Reducing the divisor increases pressure.
+PHYS_TF_D3_023	Particles can oscillate locally.
+PHYS_TF_D3_024	The disturbance travels through the medium.
+PHYS_TF_D4_025	The forces act on different bodies.
+PHYS_TF_D4_026	It describes interaction pairs.
+PHYS_TF_D4_027	Ordinary magnets have paired poles.
+PHYS_TF_D4_028	Cutting a magnet creates smaller dipoles.
+PHYS_TF_D4_029	Electrons move freely through copper.
+PHYS_TF_D4_030	Rubber is usually insulating.
+PHYS_TF_D4_031	The speed is about 300 million m/s.
+PHYS_TF_D4_032	The correct scale is 300 million m/s.
+PHYS_TF_D5_033	Rubbing warms surfaces.
+PHYS_TF_D5_034	Friction warms moving surfaces.
+PHYS_TF_D5_035	Height stores energy.
+PHYS_TF_D5_036	A raised object stores energy.
+PHYS_TF_D5_037	There is one path.
+PHYS_TF_D5_038	Charge flows along a single path.
+PHYS_TF_D5_039	Wavelengths refract differently.
+PHYS_TF_D5_040	It separates colours by dispersion.
+SPORT_MC_D1_001	Rackets strike a ball or shuttle.
+SPORT_MC_D1_002	Both measure throwing distance.
+SPORT_MC_D1_011	Players strike a ball with rackets.
+SPORT_MC_D1_012	Both measure throwing distance.
+SPORT_MC_D1_021	Rackets strike a shuttle or ball.
+SPORT_MC_D2_003	Both have regulated stroke techniques.
+SPORT_MC_D2_004	Both involve skiing.
+SPORT_MC_D2_013	Both have Olympic swimming events.
+SPORT_MC_D2_014	Both require snow or ice.
+SPORT_MC_D2_022	Both have competitive swimming events.
+SPORT_MC_D3_005	Both count toward the ten events.
+SPORT_MC_D3_006	Each uses a ball.
+SPORT_MC_D3_015	Both open the first day.
+SPORT_MC_D3_016	Each uses a ball.
+SPORT_MC_D3_023	These races open and close the decathlon.
+SPORT_MC_D4_007	Both involve regulated combat.
+SPORT_MC_D4_008	Both feature Olympic bicycle racing.
+SPORT_MC_D4_017	Both involve regulated combat.
+SPORT_MC_D4_018	Both feature Olympic bicycle racing.
+SPORT_MC_D4_024	Both involve regulated combat.
+SPORT_MC_D5_009	Both belong to the four majors.
+SPORT_MC_D5_010	The net divides opposing sides.
+SPORT_MC_D5_019	Both belong to the four majors.
+SPORT_MC_D5_020	The ball crosses a net.
+SPORT_MC_D5_025	Both belong to the four majors.
+SPORT_NR_D1_001	Ten outfield players plus a goalkeeper.
+SPORT_NR_D1_002	Two teams put ten players on court.
+SPORT_NR_D2_003	There are two rows of three.
+SPORT_NR_D2_004	The NBA uses four quarters.
+SPORT_NR_D3_005	Two nines make a full round.
+SPORT_NR_D3_006	Two straights and two bends form a lap.
+SPORT_NR_D4_007	One made free throw adds one.
+SPORT_NR_D4_008	Two halves of 45 minutes.
+SPORT_NR_D5_009	Three numbered bases plus home.
+SPORT_NR_D5_010	Three wins secure a majority.
+SPORT_SA_D1_001	A shot beyond the arc earns three.
+SPORT_SA_D1_002	One stroke below par.
+SPORT_SA_D1_003	Two strokes below par.
+SPORT_SA_D1_004	One stroke above par.
+SPORT_SA_D1_005	It starts the rally.
+SPORT_SA_D2_006	It is the point after deuce.
+SPORT_SA_D2_007	The batter may round all bases.
+SPORT_SA_D2_008	They protect the lower legs.
+SPORT_SA_D2_009	A board rides breaking waves.
+SPORT_SA_D2_010	Athletes enter water from height.
+SPORT_SA_D3_011	Teams aim stones at the house.
+SPORT_SA_D3_012	Riders propel bicycles.
+SPORT_SA_D3_013	Runners clear barriers.
+SPORT_SA_D3_014	It governs international football.
+SPORT_SA_D3_015	It is the major North American professional basketball league.
+SPORT_SA_D4_016	Rio hosted the Games.
+SPORT_SA_D4_017	The UK hosted in its capital.
+SPORT_SA_D4_018	Japan hosted the postponed Games.
+SPORT_SA_D4_019	China hosted in its capital.
+SPORT_SA_D4_020	Spain hosted in Catalonia.
+SPORT_SA_D5_021	Batters run around a diamond.
+SPORT_SA_D5_022	Players hit a light ball across a table.
+SPORT_SA_D5_023	Mounted players use mallets.
+SPORT_SA_D5_024	Sticks move a ball across turf.
+SPORT_SA_D5_025	Competitors score touches with blades.
+SPORT_SC4_D1_001	Players hit a ball over a net.
+SPORT_SC4_D1_002	Clubs drive balls toward holes.
+SPORT_SC4_D1_003	Players carry an oval ball.
+SPORT_SC4_D1_004	Players roll balls at pins.
+SPORT_SC4_D1_005	Players aim for checkmate.
+SPORT_SC4_D1_006	Rackets strike a shuttlecock.
+SPORT_SC4_D1_007	Sticks propel a rubber disc.
+SPORT_SC4_D1_008	Competitors score touches with blades.
+SPORT_SC4_D1_009	Routines combine strength and balance.
+SPORT_SC4_D1_010	Batters defend wickets.
+SPORT_SC4_D2_011	Wimbledon is played on grass courts.
+SPORT_SC4_D2_012	Riders race bicycles in stages.
+SPORT_SC4_D2_013	It decides the NFL championship.
+SPORT_SC4_D2_014	It rewards the NHL champions.
+SPORT_SC4_D2_015	Batters score runs.
+SPORT_SC4_D2_016	Ropes enclose the fighting area.
+SPORT_SC4_D2_017	Lines mark the playing surface.
+SPORT_SC4_D2_018	Skaters compete on enclosed ice.
+SPORT_SC4_D2_019	Four bases form this shape.
+SPORT_SC4_D2_020	Golf holes follow a planned route.
+SPORT_SC4_D3_021	Swimmers face upward.
+SPORT_SC4_D3_022	Both arms recover together above water.
+SPORT_SC4_D3_023	The legs perform a frog-like kick.
+SPORT_SC4_D3_024	Alternating strokes allow high speed.
+SPORT_SC4_D3_025	One swimmer performs four strokes.
+SPORT_SC4_D3_026	This official enforces rules.
+SPORT_SC4_D3_027	A pass sets up a score.
+SPORT_SC4_D3_028	The shot misses rim and board.
+SPORT_SC4_D3_029	A downward hit attacks the opposite court.
+SPORT_SC4_D3_030	Love means zero in tennis.
+SPORT_SC4_D4_031	The pole bends to store energy.
+SPORT_SC4_D4_032	Athletes push the shot from the shoulder.
+SPORT_SC4_D4_033	The implement resembles a spear.
+SPORT_SC4_D4_034	Deca means ten.
+SPORT_SC4_D4_035	Hepta means seven.
+SPORT_SC4_D4_036	Throws and holds score points.
+SPORT_SC4_D4_037	Kicking techniques are central.
+SPORT_SC4_D4_038	Gloved punches score points.
+SPORT_SC4_D4_039	Techniques redirect momentum.
+SPORT_SC4_D4_040	Grappling aims to control an opponent.
+SPORT_SC4_D5_041	Gates mark the downhill route.
+SPORT_SC4_D5_042	Skiing alternates with shooting.
+SPORT_SC4_D5_043	Teams slide stones across ice.
+SPORT_SC4_D5_044	Riders descend headfirst.
+SPORT_SC4_D5_045	Riders descend feet first.
+SPORT_SC4_D5_046	Sumo has deep Japanese roots.
+SPORT_SC4_D5_047	Capoeira developed in Afro-Brazilian communities.
+SPORT_SC4_D5_048	Hurling is a Gaelic game.
+SPORT_SC4_D5_049	Thailand has a strong kick-volleyball tradition.
+SPORT_SC4_D5_050	Kabaddi has roots in South Asia.
+SPORT_TF_D1_001	Ten outfield players plus a goalkeeper.
+SPORT_TF_D1_002	Football normally starts with eleven.
+SPORT_TF_D1_003	Each successful free throw adds one.
+SPORT_TF_D1_004	Three points require a long field goal.
+SPORT_TF_D1_005	At deuce two consecutive points win.
+SPORT_TF_D1_006	A standard game needs at least four points.
+SPORT_TF_D1_007	The race covers 42 km plus 195 m.
+SPORT_TF_D1_008	The distance is 42.195 km.
+SPORT_TF_D2_009	One Olympiad spans four years.
+SPORT_TF_D2_010	The normal interval is four years.
+SPORT_TF_D2_011	Two rows of three play.
+SPORT_TF_D2_012	Six players per side make twelve total.
+SPORT_TF_D2_013	Each half lasts 45 minutes.
+SPORT_TF_D2_014	The match has two halves.
+SPORT_TF_D2_015	Three outs end the batting turn.
+SPORT_TF_D2_016	Three outs end the half-inning.
+SPORT_TF_D3_017	It can step onto any safe adjacent square.
+SPORT_TF_D3_018	Its normal move is one square.
+SPORT_TF_D3_019	A valid weapon hit scores.
+SPORT_TF_D3_020	Fencers use blades.
+SPORT_TF_D3_021	A tie-break often starts at 6-6.
+SPORT_TF_D3_022	It settles a tied score.
+SPORT_TF_D3_023	A three on a par four qualifies.
+SPORT_TF_D3_024	A birdie beats par by one.
+SPORT_TF_D4_025	Riders race bicycles in stages.
+SPORT_TF_D4_026	It is a bicycle race.
+SPORT_TF_D4_027	Players hit a shuttle across the net.
+SPORT_TF_D4_028	The projectile is a shuttlecock.
+SPORT_TF_D4_029	Each teammate covers a leg.
+SPORT_TF_D4_030	It requires a team.
+SPORT_TF_D4_031	The bar sets the height.
+SPORT_TF_D4_032	The javelin measures spear distance.
+SPORT_TF_D5_033	Rest periods separate rounds.
+SPORT_TF_D5_034	Rounds divide the fight.
+SPORT_TF_D5_035	Stones glide over frozen water.
+SPORT_TF_D5_036	It requires an ice sheet.
+SPORT_TF_D5_037	Six court players plus a goalkeeper.
+SPORT_TF_D5_038	The standard total is seven.
+SPORT_TF_D5_039	The goalkeeper has special handling rights there.
+SPORT_TF_D5_040	Outfield players face handball restrictions.

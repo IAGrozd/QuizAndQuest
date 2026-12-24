@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Enemies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="../../Enemies/XSD/Enemies.xsd.xml">
+
+  <Enemy Id="Bandit_Gladiator">
+    <Role>Standard</Role>
+    <Knowledge>Sport</Knowledge>
+    <PrefabId>Champ</PrefabId>
+    <Stats MaxHp="62"
+           AttackDamage="14"
+           DodgeChancePercent="10"
+           CounterChancePercent="5"
+           CounterDamagePercent="50" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Berserker_Barberian">
+    <Role>Standard</Role>
+    <Knowledge>Sport</Knowledge>
+    <PrefabId>Gladiator</PrefabId>
+    <Stats MaxHp="88"
+           AttackDamage="20"
+           DodgeChancePercent="5"
+           CounterChancePercent="10"
+           CounterDamagePercent="60" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Brute_HeavyChamp">
+    <Role>Standard</Role>
+    <Knowledge>Sport</Knowledge>
+    <PrefabId>Royal_Warrior</PrefabId>
+    <Stats MaxHp="109"
+           AttackDamage="18"
+           DodgeChancePercent="0"
+           CounterChancePercent="15"
+           CounterDamagePercent="75" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Boss_ArenaKing">
+    <Role>Boss</Role>
+    <Knowledge>Sport</Knowledge>
+    <PrefabId>KingWorrier</PrefabId>
+    <Stats MaxHp="230"
+           AttackDamage="22"
+           DodgeChancePercent="0"
+           CounterChancePercent="15"
+           CounterDamagePercent="60" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="25" />
+  </Enemy>
+
+</Enemies>

@@ -2,6 +2,7 @@
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="English">
   <Question Id="ENG_SC4_D1_01" Knowledge="English" Kind="SingleChoice4" Difficulty="1">
     <Prompt>Choose the correct plural form of 'child'.</Prompt>
+    <Explanation>Child has an irregular plural, children, instead of the usual -s form.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">childs</Option>
       <Option Id="O2" IsCorrect="true">children</Option>
@@ -11,6 +12,7 @@
   </Question>
   <Question Id="ENG_SC4_D1_02" Knowledge="English" Kind="SingleChoice4" Difficulty="1">
     <Prompt>Which word is an opposite of 'hot'?</Prompt>
+    <Explanation>Cold and hot describe opposite temperatures.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">warm</Option>
       <Option Id="O2" IsCorrect="true">cold</Option>
@@ -20,6 +22,7 @@
   </Question>
   <Question Id="ENG_SC4_D1_03" Knowledge="English" Kind="SingleChoice4" Difficulty="1">
     <Prompt>Complete the sentence: 'She ___ a student.'</Prompt>
+    <Explanation>She takes the singular form of be.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">am</Option>
       <Option Id="O2" IsCorrect="true">is</Option>
@@ -29,6 +32,7 @@
   </Question>
   <Question Id="ENG_SC4_D1_04" Knowledge="English" Kind="SingleChoice4" Difficulty="1">
     <Prompt>What color is a ripe banana?</Prompt>
+    <Explanation>Bananas typically turn from green to yellow as they ripen.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">blue</Option>
       <Option Id="O2" IsCorrect="true">yellow</Option>
@@ -38,6 +42,7 @@
   </Question>
   <Question Id="ENG_SC4_D1_05" Knowledge="English" Kind="SingleChoice4" Difficulty="1">
     <Prompt>Choose the correct article: 'I saw ___ elephant at the zoo.'</Prompt>
+    <Explanation>Elephant begins with a vowel sound.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">a</Option>
       <Option Id="O2" IsCorrect="true">an</Option>
@@ -47,6 +52,7 @@
   </Question>
   <Question Id="ENG_SC4_D2_06" Knowledge="English" Kind="SingleChoice4" Difficulty="2">
     <Prompt>Choose the correct past simple form of 'go'.</Prompt>
+    <Explanation>Go has an irregular past tense.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">goed</Option>
       <Option Id="O2" IsCorrect="true">went</Option>
@@ -56,6 +62,7 @@
   </Question>
   <Question Id="ENG_SC4_D2_07" Knowledge="English" Kind="SingleChoice4" Difficulty="2">
     <Prompt>Complete the sentence: 'They ___ football every Sunday.'</Prompt>
+    <Explanation>They takes the base form in the present simple.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">plays</Option>
       <Option Id="O2" IsCorrect="true">play</Option>
@@ -65,6 +72,7 @@
   </Question>
   <Question Id="ENG_SC4_D2_08" Knowledge="English" Kind="SingleChoice4" Difficulty="2">
     <Prompt>Which preposition fits best: 'My birthday is ___ May.'</Prompt>
+    <Explanation>Use in with months.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">on</Option>
       <Option Id="O2" IsCorrect="true">in</Option>
@@ -74,6 +82,7 @@
   </Question>
   <Question Id="ENG_SC4_D2_09" Knowledge="English" Kind="SingleChoice4" Difficulty="2">
     <Prompt>Choose the comparative form of 'big'.</Prompt>
+    <Explanation>Double the final g before adding -er.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">more big</Option>
       <Option Id="O2" IsCorrect="true">bigger</Option>
@@ -83,6 +92,7 @@
   </Question>
   <Question Id="ENG_SC4_D2_10" Knowledge="English" Kind="SingleChoice4" Difficulty="2">
     <Prompt>Which word means 'a place where you borrow books'?</Prompt>
+    <Explanation>A library lends books to readers.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">bookstore</Option>
       <Option Id="O2" IsCorrect="true">library</Option>
@@ -92,6 +102,7 @@
   </Question>
   <Question Id="ENG_SC4_D3_11" Knowledge="English" Kind="SingleChoice4" Difficulty="3">
     <Prompt>Complete the sentence: 'I have lived here ___ 2019.'</Prompt>
+    <Explanation>Since introduces the starting point of a period.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">for</Option>
       <Option Id="O2" IsCorrect="true">since</Option>
@@ -101,6 +112,7 @@
   </Question>
   <Question Id="ENG_SC4_D3_12" Knowledge="English" Kind="SingleChoice4" Difficulty="3">
     <Prompt>Choose the correct passive form: 'The letter ___ yesterday.'</Prompt>
+    <Explanation>The past passive uses was or were plus a past participle.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">was sent</Option>
       <Option Id="O2" IsCorrect="false">is sent</Option>
@@ -110,6 +122,7 @@
   </Question>
   <Question Id="ENG_SC4_D3_13" Knowledge="English" Kind="SingleChoice4" Difficulty="3">
     <Prompt>Which modal verb expresses strong obligation?</Prompt>
+    <Explanation>Must expresses a requirement.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">might</Option>
       <Option Id="O2" IsCorrect="true">must</Option>
@@ -119,6 +132,7 @@
   </Question>
   <Question Id="ENG_SC4_D3_14" Knowledge="English" Kind="SingleChoice4" Difficulty="3">
     <Prompt>What is the synonym of 'enormous'?</Prompt>
+    <Explanation>Both words mean very large.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">tiny</Option>
       <Option Id="O2" IsCorrect="true">huge</Option>
@@ -128,6 +142,7 @@
   </Question>
   <Question Id="ENG_SC4_D3_15" Knowledge="English" Kind="SingleChoice4" Difficulty="3">
     <Prompt>Choose the correct conditional: 'If it rains tomorrow, we ___ at home.'</Prompt>
+    <Explanation>A first conditional pairs present simple with will.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">stay</Option>
       <Option Id="O2" IsCorrect="true">will stay</Option>
@@ -137,6 +152,7 @@
   </Question>
   <Question Id="ENG_SC4_D4_16" Knowledge="English" Kind="SingleChoice4" Difficulty="4">
     <Prompt>Complete the sentence: 'By the time we arrived, the movie ___.'</Prompt>
+    <Explanation>Past perfect marks an earlier past event.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">already started</Option>
       <Option Id="O2" IsCorrect="true">had already started</Option>
@@ -146,6 +162,7 @@
   </Question>
   <Question Id="ENG_SC4_D4_17" Knowledge="English" Kind="SingleChoice4" Difficulty="4">
     <Prompt>Which phrasal verb means 'to cancel'?</Prompt>
+    <Explanation>To call off a plan means to cancel it.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">put off</Option>
       <Option Id="O2" IsCorrect="true">call off</Option>
@@ -155,6 +172,7 @@
   </Question>
   <Question Id="ENG_SC4_D4_18" Knowledge="English" Kind="SingleChoice4" Difficulty="4">
     <Prompt>Choose the correct reported speech: He said, 'I am tired.' -&gt; He said that he ___ tired.</Prompt>
+    <Explanation>Reported speech often shifts is back to was.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">is</Option>
       <Option Id="O2" IsCorrect="true">was</Option>
@@ -164,6 +182,7 @@
   </Question>
   <Question Id="ENG_SC4_D4_19" Knowledge="English" Kind="SingleChoice4" Difficulty="4">
     <Prompt>What does the idiom 'break the ice' mean?</Prompt>
+    <Explanation>Breaking the ice makes conversation easier.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">To ruin a friendship</Option>
       <Option Id="O2" IsCorrect="true">To initiate social interaction comfortably</Option>
@@ -173,6 +192,7 @@
   </Question>
   <Question Id="ENG_SC4_D4_20" Knowledge="English" Kind="SingleChoice4" Difficulty="4">
     <Prompt>Complete the sentence: 'She suggested ___ to the museum.'</Prompt>
+    <Explanation>Suggest can take a verb ending in -ing.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">to go</Option>
       <Option Id="O2" IsCorrect="true">going</Option>
@@ -182,6 +202,7 @@
   </Question>
   <Question Id="ENG_SC4_D5_21" Knowledge="English" Kind="SingleChoice4" Difficulty="5">
     <Prompt>Choose the correct inversion: 'Never ___ such a breathtaking performance.'</Prompt>
+    <Explanation>Fronting never puts the auxiliary before the subject.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">I have seen</Option>
       <Option Id="O2" IsCorrect="true">have I seen</Option>
@@ -191,6 +212,7 @@
   </Question>
   <Question Id="ENG_SC4_D5_22" Knowledge="English" Kind="SingleChoice4" Difficulty="5">
     <Prompt>Which word is closest in meaning to 'ubiquitous'?</Prompt>
+    <Explanation>Both words describe something present everywhere.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">rare</Option>
       <Option Id="O2" IsCorrect="true">omnipresent</Option>
@@ -200,6 +222,7 @@
   </Question>
   <Question Id="ENG_SC4_D5_23" Knowledge="English" Kind="SingleChoice4" Difficulty="5">
     <Prompt>Complete the third conditional: 'If she ___ harder, she would have passed the exam.'</Prompt>
+    <Explanation>The if clause needs the past perfect.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">studied</Option>
       <Option Id="O2" IsCorrect="true">had studied</Option>
@@ -209,6 +232,7 @@
   </Question>
   <Question Id="ENG_SC4_D5_24" Knowledge="English" Kind="SingleChoice4" Difficulty="5">
     <Prompt>Identify the correct subjunctive form: 'The committee demanded that he ___ present.'</Prompt>
+    <Explanation>The mandative subjunctive uses the base form.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">is</Option>
       <Option Id="O2" IsCorrect="true">be</Option>
@@ -218,6 +242,7 @@
   </Question>
   <Question Id="ENG_SC4_D5_25" Knowledge="English" Kind="SingleChoice4" Difficulty="5">
     <Prompt>What is the meaning of 'ameliorate'?</Prompt>
+    <Explanation>To ameliorate a problem is to make it less severe.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">To make worse</Option>
       <Option Id="O2" IsCorrect="true">To make better or improve</Option>
@@ -225,8 +250,59 @@
       <Option Id="O4" IsCorrect="false">To divide equally</Option>
     </Options>
   </Question>
+  <Question Id="ENG_SC4_D1_26" Knowledge="English" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Choose the correct word: 'This book is ___.'</Prompt>
+    <Explanation>Mine stands alone without a following noun.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">I</Option>
+      <Option Id="O2" IsCorrect="false">my</Option>
+      <Option Id="O3" IsCorrect="true">mine</Option>
+      <Option Id="O4" IsCorrect="false">me</Option>
+    </Options>
+  </Question>
+  <Question Id="ENG_SC4_D2_27" Knowledge="English" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Choose the correct question word: '___ do you live?' - 'In a small flat.'</Prompt>
+    <Explanation>Where asks about place.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Who</Option>
+      <Option Id="O2" IsCorrect="false">When</Option>
+      <Option Id="O3" IsCorrect="false">Why</Option>
+      <Option Id="O4" IsCorrect="true">Where</Option>
+    </Options>
+  </Question>
+  <Question Id="ENG_SC4_D3_28" Knowledge="English" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Choose the correct form: 'He is interested ___ music.'</Prompt>
+    <Explanation>Interested normally takes the preposition in.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">on</Option>
+      <Option Id="O2" IsCorrect="true">in</Option>
+      <Option Id="O3" IsCorrect="false">for</Option>
+      <Option Id="O4" IsCorrect="false">at</Option>
+    </Options>
+  </Question>
+  <Question Id="ENG_SC4_D4_29" Knowledge="English" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which sentence is correct?</Prompt>
+    <Explanation>Does carries the agreement, so like stays in the base form.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">She doesn't likes coffee.</Option>
+      <Option Id="O2" IsCorrect="false">She not likes coffee.</Option>
+      <Option Id="O3" IsCorrect="true">She doesn't like coffee.</Option>
+      <Option Id="O4" IsCorrect="false">She don't like coffee.</Option>
+    </Options>
+  </Question>
+  <Question Id="ENG_SC4_D5_30" Knowledge="English" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which word is spelled correctly?</Prompt>
+    <Explanation>Accommodate contains both double c and double m.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">accomodate</Option>
+      <Option Id="O2" IsCorrect="true">accommodate</Option>
+      <Option Id="O3" IsCorrect="false">acommodate</Option>
+      <Option Id="O4" IsCorrect="false">acomodate</Option>
+    </Options>
+  </Question>
   <Question Id="ENG_MC_D1_01" Knowledge="English" Kind="MultipleChoice" Difficulty="1">
     <Prompt>Select all words that are colors.</Prompt>
+    <Explanation>Colour words describe hues.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Red</Option>
       <Option Id="O2" IsCorrect="false">Table</Option>
@@ -236,6 +312,7 @@
   </Question>
   <Question Id="ENG_MC_D1_02" Knowledge="English" Kind="MultipleChoice" Difficulty="1">
     <Prompt>Select all animals from the list.</Prompt>
+    <Explanation>Animals are living creatures such as birds and mammals.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Dog</Option>
       <Option Id="O2" IsCorrect="false">Chair</Option>
@@ -245,6 +322,7 @@
   </Question>
   <Question Id="ENG_MC_D1_03" Knowledge="English" Kind="MultipleChoice" Difficulty="1">
     <Prompt>Select all days of the week.</Prompt>
+    <Explanation>Weekdays and weekend days form a seven-day cycle.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Monday</Option>
       <Option Id="O2" IsCorrect="false">January</Option>
@@ -254,6 +332,7 @@
   </Question>
   <Question Id="ENG_MC_D1_04" Knowledge="English" Kind="MultipleChoice" Difficulty="1">
     <Prompt>Select all fruits.</Prompt>
+    <Explanation>Fruits develop from flowers and usually contain seeds.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Apple</Option>
       <Option Id="O2" IsCorrect="false">Carrot</Option>
@@ -263,6 +342,7 @@
   </Question>
   <Question Id="ENG_MC_D1_05" Knowledge="English" Kind="MultipleChoice" Difficulty="1">
     <Prompt>Select all numbers.</Prompt>
+    <Explanation>Number words express quantities.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Seven</Option>
       <Option Id="O2" IsCorrect="false">Happy</Option>
@@ -272,6 +352,7 @@
   </Question>
   <Question Id="ENG_MC_D2_06" Knowledge="English" Kind="MultipleChoice" Difficulty="2">
     <Prompt>Select all irregular verbs in English.</Prompt>
+    <Explanation>Irregular verbs depart from the usual -ed pattern.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Go</Option>
       <Option Id="O2" IsCorrect="false">Walk</Option>
@@ -281,6 +362,7 @@
   </Question>
   <Question Id="ENG_MC_D2_07" Knowledge="English" Kind="MultipleChoice" Difficulty="2">
     <Prompt>Select all words that are pronouns.</Prompt>
+    <Explanation>Pronouns stand in for noun phrases.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">He</Option>
       <Option Id="O2" IsCorrect="false">Quickly</Option>
@@ -290,6 +372,7 @@
   </Question>
   <Question Id="ENG_MC_D2_08" Knowledge="English" Kind="MultipleChoice" Difficulty="2">
     <Prompt>Select all seasons of the year.</Prompt>
+    <Explanation>Seasons divide a year into climatic periods.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Summer</Option>
       <Option Id="O2" IsCorrect="false">Morning</Option>
@@ -299,6 +382,7 @@
   </Question>
   <Question Id="ENG_MC_D2_09" Knowledge="English" Kind="MultipleChoice" Difficulty="2">
     <Prompt>Select all modes of transport.</Prompt>
+    <Explanation>Transport moves people or goods between places.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Train</Option>
       <Option Id="O2" IsCorrect="true">Bicycle</Option>
@@ -308,6 +392,7 @@
   </Question>
   <Question Id="ENG_MC_D2_10" Knowledge="English" Kind="MultipleChoice" Difficulty="2">
     <Prompt>Select all prepositions of place.</Prompt>
+    <Explanation>Place prepositions describe relative position.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Under</Option>
       <Option Id="O2" IsCorrect="true">Between</Option>
@@ -317,6 +402,7 @@
   </Question>
   <Question Id="ENG_MC_D3_11" Knowledge="English" Kind="MultipleChoice" Difficulty="3">
     <Prompt>Select all adjectives that describe positive emotions.</Prompt>
+    <Explanation>These adjectives describe pleasant feelings.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Joyful</Option>
       <Option Id="O2" IsCorrect="false">Anxious</Option>
@@ -326,6 +412,7 @@
   </Question>
   <Question Id="ENG_MC_D3_12" Knowledge="English" Kind="MultipleChoice" Difficulty="3">
     <Prompt>Select all modal verbs.</Prompt>
+    <Explanation>Modal auxiliaries express ability, possibility or obligation.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Should</Option>
       <Option Id="O2" IsCorrect="true">Could</Option>
@@ -335,6 +422,7 @@
   </Question>
   <Question Id="ENG_MC_D3_13" Knowledge="English" Kind="MultipleChoice" Difficulty="3">
     <Prompt>Select all countable nouns.</Prompt>
+    <Explanation>Countable nouns can follow a number directly.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Book</Option>
       <Option Id="O2" IsCorrect="false">Water</Option>
@@ -344,6 +432,7 @@
   </Question>
   <Question Id="ENG_MC_D3_14" Knowledge="English" Kind="MultipleChoice" Difficulty="3">
     <Prompt>Select all words that are adverbs of frequency.</Prompt>
+    <Explanation>Frequency adverbs tell how often something happens.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Always</Option>
       <Option Id="O2" IsCorrect="true">Seldom</Option>
@@ -353,6 +442,7 @@
   </Question>
   <Question Id="ENG_MC_D3_15" Knowledge="English" Kind="MultipleChoice" Difficulty="3">
     <Prompt>Select all correct past participles.</Prompt>
+    <Explanation>Past participles follow have in perfect tenses.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Written</Option>
       <Option Id="O2" IsCorrect="true">Spoken</Option>
@@ -362,6 +452,7 @@
   </Question>
   <Question Id="ENG_MC_D4_16" Knowledge="English" Kind="MultipleChoice" Difficulty="4">
     <Prompt>Select all words that are synonyms of 'fast'.</Prompt>
+    <Explanation>Each choice can describe high speed.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Rapid</Option>
       <Option Id="O2" IsCorrect="true">Swift</Option>
@@ -371,6 +462,7 @@
   </Question>
   <Question Id="ENG_MC_D4_17" Knowledge="English" Kind="MultipleChoice" Difficulty="4">
     <Prompt>Select all phrasal verbs related to travel.</Prompt>
+    <Explanation>A particle changes the verb into a travel expression.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Check in</Option>
       <Option Id="O2" IsCorrect="true">Take off</Option>
@@ -380,6 +472,7 @@
   </Question>
   <Question Id="ENG_MC_D4_18" Knowledge="English" Kind="MultipleChoice" Difficulty="4">
     <Prompt>Select all sentences in the Passive Voice.</Prompt>
+    <Explanation>The passive uses be plus a past participle.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">The cake was baked by Anna.</Option>
       <Option Id="O2" IsCorrect="false">Anna baked the cake.</Option>
@@ -389,6 +482,7 @@
   </Question>
   <Question Id="ENG_MC_D4_19" Knowledge="English" Kind="MultipleChoice" Difficulty="4">
     <Prompt>Select all prefixes that create a negative meaning.</Prompt>
+    <Explanation>These prefixes reverse or negate meaning.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">un-</Option>
       <Option Id="O2" IsCorrect="true">dis-</Option>
@@ -398,6 +492,7 @@
   </Question>
   <Question Id="ENG_MC_D4_20" Knowledge="English" Kind="MultipleChoice" Difficulty="4">
     <Prompt>Select all words that can function as both a noun and a verb.</Prompt>
+    <Explanation>Try each word after the and after to.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Run</Option>
       <Option Id="O2" IsCorrect="true">Book</Option>
@@ -407,6 +502,7 @@
   </Question>
   <Question Id="ENG_MC_D5_21" Knowledge="English" Kind="MultipleChoice" Difficulty="5">
     <Prompt>Select all words meaning 'brief' or 'short-lived'.</Prompt>
+    <Explanation>These words describe something lasting little time.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Ephemeral</Option>
       <Option Id="O2" IsCorrect="true">Transient</Option>
@@ -416,6 +512,7 @@
   </Question>
   <Question Id="ENG_MC_D5_22" Knowledge="English" Kind="MultipleChoice" Difficulty="5">
     <Prompt>Select all literary devices.</Prompt>
+    <Explanation>Literary devices create effects through language.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Metaphor</Option>
       <Option Id="O2" IsCorrect="true">Alliteration</Option>
@@ -425,6 +522,7 @@
   </Question>
   <Question Id="ENG_MC_D5_23" Knowledge="English" Kind="MultipleChoice" Difficulty="5">
     <Prompt>Select all words with silent letters in standard pronunciation.</Prompt>
+    <Explanation>The written form includes a letter you do not pronounce.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Knight</Option>
       <Option Id="O2" IsCorrect="true">Psychology</Option>
@@ -434,6 +532,7 @@
   </Question>
   <Question Id="ENG_MC_D5_24" Knowledge="English" Kind="MultipleChoice" Difficulty="5">
     <Prompt>Select all conjunctions used in correlative pairs.</Prompt>
+    <Explanation>Correlative conjunctions work in pairs such as either and or.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Neither...nor</Option>
       <Option Id="O2" IsCorrect="true">Not only...but also</Option>
@@ -443,6 +542,7 @@
   </Question>
   <Question Id="ENG_MC_D5_25" Knowledge="English" Kind="MultipleChoice" Difficulty="5">
     <Prompt>Select all adjectives with a negative connotation.</Prompt>
+    <Explanation>These adjectives suggest an unfavourable judgement.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="true">Ostentatious</Option>
       <Option Id="O2" IsCorrect="false">Benevolent</Option>
@@ -450,304 +550,504 @@
       <Option Id="O4" IsCorrect="true">Parsimonious</Option>
     </Options>
   </Question>
-  <Question Id="ENG_NR_D1_01" Knowledge="English" Kind="NumericRange" Difficulty="1">
-    <Prompt>How many letters are in the English alphabet?</Prompt>
-    <RangeAnswer MinValue="26" MaxValue="26" Inclusive="true"/>
+  <Question Id="ENG_MC_D1_26" Knowledge="English" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all the body parts.</Prompt>
+    <Explanation>Each word names a part of the body.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Spoon</Option>
+      <Option Id="O2" IsCorrect="false">Carpet</Option>
+      <Option Id="O3" IsCorrect="true">Elbow</Option>
+      <Option Id="O4" IsCorrect="true">Knee</Option>
+    </Options>
   </Question>
-  <Question Id="ENG_NR_D1_02" Knowledge="English" Kind="NumericRange" Difficulty="1">
-    <Prompt>How many days are there in a standard week?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  <Question Id="ENG_MC_D2_27" Knowledge="English" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all the words that are verbs.</Prompt>
+    <Explanation>A verb describes an action or state.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Arrive</Option>
+      <Option Id="O2" IsCorrect="false">Green</Option>
+      <Option Id="O3" IsCorrect="false">Table</Option>
+      <Option Id="O4" IsCorrect="true">Sing</Option>
+    </Options>
   </Question>
-  <Question Id="ENG_NR_D1_03" Knowledge="English" Kind="NumericRange" Difficulty="1">
-    <Prompt>How many months are in one year?</Prompt>
-    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
+  <Question Id="ENG_MC_D3_28" Knowledge="English" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all the correct plurals.</Prompt>
+    <Explanation>Some plurals change the root instead of adding -s.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">mans</Option>
+      <Option Id="O2" IsCorrect="true">mice</Option>
+      <Option Id="O3" IsCorrect="false">foots</Option>
+      <Option Id="O4" IsCorrect="true">teeth</Option>
+    </Options>
   </Question>
-  <Question Id="ENG_NR_D1_04" Knowledge="English" Kind="NumericRange" Difficulty="1">
-    <Prompt>How many vowels are in the word 'education'?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
+  <Question Id="ENG_MC_D4_29" Knowledge="English" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the correctly spelled words.</Prompt>
+    <Explanation>Check vowel order and doubled consonants.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">separate</Option>
+      <Option Id="O2" IsCorrect="false">definately</Option>
+      <Option Id="O3" IsCorrect="true">necessary</Option>
+      <Option Id="O4" IsCorrect="false">recieve</Option>
+    </Options>
   </Question>
-  <Question Id="ENG_NR_D1_05" Knowledge="English" Kind="NumericRange" Difficulty="1">
-    <Prompt>How many letters are in the word 'English'?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D2_06" Knowledge="English" Kind="NumericRange" Difficulty="2">
-    <Prompt>How many days are there in February during a leap year?</Prompt>
-    <RangeAnswer MinValue="29" MaxValue="29" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D2_07" Knowledge="English" Kind="NumericRange" Difficulty="2">
-    <Prompt>How many hours are in two full days?</Prompt>
-    <RangeAnswer MinValue="48" MaxValue="48" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D2_08" Knowledge="English" Kind="NumericRange" Difficulty="2">
-    <Prompt>How many continents are commonly taught in English geography?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D2_09" Knowledge="English" Kind="NumericRange" Difficulty="2">
-    <Prompt>How many words are in the sentence: 'She likes reading interesting books every evening'?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D2_10" Knowledge="English" Kind="NumericRange" Difficulty="2">
-    <Prompt>How many syllables are in the word 'information'?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D3_11" Knowledge="English" Kind="NumericRange" Difficulty="3">
-    <Prompt>In what year did William Shakespeare die? (Acceptable range: 1615–1617)</Prompt>
-    <RangeAnswer MinValue="1615" MaxValue="1617" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D3_12" Knowledge="English" Kind="NumericRange" Difficulty="3">
-    <Prompt>How many lines does a traditional English sonnet have?</Prompt>
-    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D3_13" Knowledge="English" Kind="NumericRange" Difficulty="3">
-    <Prompt>How many tenses are in the standard 12-tense English verb system?</Prompt>
-    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D3_14" Knowledge="English" Kind="NumericRange" Difficulty="3">
-    <Prompt>In what century was the Magna Carta signed?</Prompt>
-    <RangeAnswer MinValue="13" MaxValue="13" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D3_15" Knowledge="English" Kind="NumericRange" Difficulty="3">
-    <Prompt>How many plays are generally attributed to William Shakespeare? (37 to 39)</Prompt>
-    <RangeAnswer MinValue="37" MaxValue="39" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D4_16" Knowledge="English" Kind="NumericRange" Difficulty="4">
-    <Prompt>In what year was George Orwell's novel '1984' published? (1948–1950)</Prompt>
-    <RangeAnswer MinValue="1948" MaxValue="1950" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D4_17" Knowledge="English" Kind="NumericRange" Difficulty="4">
-    <Prompt>How many syllables are in a single line of strict iambic pentameter?</Prompt>
-    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D4_18" Knowledge="English" Kind="NumericRange" Difficulty="4">
-    <Prompt>In what year did the Battle of Hastings take place? (1065–1067)</Prompt>
-    <RangeAnswer MinValue="1065" MaxValue="1067" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D4_19" Knowledge="English" Kind="NumericRange" Difficulty="4">
-    <Prompt>How many words are in the idiom 'A picture is worth a thousand words'?</Prompt>
-    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D4_20" Knowledge="English" Kind="NumericRange" Difficulty="4">
-    <Prompt>In what year was Samuel Johnson's 'A Dictionary of the English Language' published? (1754–1756)</Prompt>
-    <RangeAnswer MinValue="1754" MaxValue="1756" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D5_21" Knowledge="English" Kind="NumericRange" Difficulty="5">
-    <Prompt>In what year was Geoffrey Chaucer's 'The Canterbury Tales' begun? (1386–1388)</Prompt>
-    <RangeAnswer MinValue="1386" MaxValue="1388" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D5_22" Knowledge="English" Kind="NumericRange" Difficulty="5">
-    <Prompt>How many books (volumes) comprise John Milton's epic poem 'Paradise Lost' in its final 1674 edition?</Prompt>
-    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D5_23" Knowledge="English" Kind="NumericRange" Difficulty="5">
-    <Prompt>In what year was the first folio of Shakespeare's plays published? (1622–1624)</Prompt>
-    <RangeAnswer MinValue="1622" MaxValue="1624" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D5_24" Knowledge="English" Kind="NumericRange" Difficulty="5">
-    <Prompt>Approximately how many lines are in the Old English epic poem 'Beowulf'? (3180–3185)</Prompt>
-    <RangeAnswer MinValue="3180" MaxValue="3185" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_NR_D5_25" Knowledge="English" Kind="NumericRange" Difficulty="5">
-    <Prompt>In what year was Noah Webster's first complete American dictionary published? (1827–1829)</Prompt>
-    <RangeAnswer MinValue="1827" MaxValue="1829" Inclusive="true"/>
-  </Question>
-  <Question Id="ENG_SA_D1_01" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Write the opposite of 'day' in one word.</Prompt>
-    <ShortAnswer Expected="night" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D1_02" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Write the singular form of 'mice' in one word.</Prompt>
-    <ShortAnswer Expected="mouse" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D1_03" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Write the past simple of 'eat' in one word.</Prompt>
-    <ShortAnswer Expected="ate" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D1_04" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>What is the English word for the first meal of the day?</Prompt>
-    <ShortAnswer Expected="breakfast" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D1_05" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Write the opposite of 'small' in one word.</Prompt>
-    <ShortAnswer Expected="big" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D2_06" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Write the comparative form of 'good' in one word.</Prompt>
-    <ShortAnswer Expected="better" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D2_07" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Write the past participle of 'write' in one word.</Prompt>
-    <ShortAnswer Expected="written" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D2_08" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>What do you call a person who teaches students at school?</Prompt>
-    <ShortAnswer Expected="teacher" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D2_09" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Write the noun form of the verb 'decide' in one word.</Prompt>
-    <ShortAnswer Expected="decision" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D2_10" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Write the opposite of 'expensive' in one word.</Prompt>
-    <ShortAnswer Expected="cheap" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D3_11" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Write the adverb form of the adjective 'careful' in one word.</Prompt>
-    <ShortAnswer Expected="carefully" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D3_12" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>What is the past simple of the irregular verb 'seek'?</Prompt>
-    <ShortAnswer Expected="sought" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D3_13" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Write a one-word synonym for 'ancient'.</Prompt>
-    <ShortAnswer Expected="old" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D3_14" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>What is the noun form of the adjective 'strong'?</Prompt>
-    <ShortAnswer Expected="strength" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D3_15" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Write the past participle of 'forbid' in one word.</Prompt>
-    <ShortAnswer Expected="forbidden" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D4_16" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Write a one-word antonym for 'scarce'.</Prompt>
-    <ShortAnswer Expected="abundant" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D4_17" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>What is the noun form of the verb 'persevere'?</Prompt>
-    <ShortAnswer Expected="perseverance" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D4_18" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Write a one-word synonym for 'meticulous'.</Prompt>
-    <ShortAnswer Expected="thorough" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D4_19" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>What is the adjective form of the noun 'chaos'?</Prompt>
-    <ShortAnswer Expected="chaotic" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D4_20" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Write the past simple of the verb 'broadcast' in one word.</Prompt>
-    <ShortAnswer Expected="broadcast" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D5_21" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Write a one-word term for a word that is spelled the same forwards and backwards.</Prompt>
-    <ShortAnswer Expected="palindrome" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D5_22" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Write a one-word term for an understatement achieved by negating the opposite (e.g., 'not bad').</Prompt>
-    <ShortAnswer Expected="litotes" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D5_23" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Write a one-word synonym for 'loquacious'.</Prompt>
-    <ShortAnswer Expected="talkative" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D5_24" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>What is the noun form of the adjective 'sagacious'?</Prompt>
-    <ShortAnswer Expected="sagacity" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ENG_SA_D5_25" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Write a one-word term for a newly coined word or expression.</Prompt>
-    <ShortAnswer Expected="neologism" CaseSensitive="false"/>
+  <Question Id="ENG_MC_D5_30" Knowledge="English" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the sentences that are grammatically correct.</Prompt>
+    <Explanation>Check subject agreement and the verb form.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">I wish I were taller.</Option>
+      <Option Id="O2" IsCorrect="false">She has went home.</Option>
+      <Option Id="O3" IsCorrect="false">He suggested me to leave.</Option>
+      <Option Id="O4" IsCorrect="true">Neither of them was late.</Option>
+    </Options>
   </Question>
   <Question Id="ENG_TF_D1_01" Knowledge="English" Kind="TrueFalse" Difficulty="1">
     <Prompt>The word 'apple' starts with a vowel.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>Apple begins with the vowel a.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D1_02" Knowledge="English" Kind="TrueFalse" Difficulty="1">
     <Prompt>'She are happy' is a grammatically correct English sentence.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>The subject she takes is, giving She is happy.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D1_03" Knowledge="English" Kind="TrueFalse" Difficulty="1">
     <Prompt>English is spoken as an official language in the United Kingdom.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>English is widely used in UK government and education.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D1_04" Knowledge="English" Kind="TrueFalse" Difficulty="1">
     <Prompt>The plural of 'cat' is 'cats'.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>Cat takes the regular plural ending -s.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D1_05" Knowledge="English" Kind="TrueFalse" Difficulty="1">
     <Prompt>'Sunday' comes after 'Monday'.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>Monday follows Sunday in the weekly cycle.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D2_06" Knowledge="English" Kind="TrueFalse" Difficulty="2">
     <Prompt>The word 'quickly' is an adverb.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>An adverb can describe how an action is done.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D2_07" Knowledge="English" Kind="TrueFalse" Difficulty="2">
     <Prompt>'Information' is a countable noun in standard English.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>Say a piece of information to count one fact.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D2_08" Knowledge="English" Kind="TrueFalse" Difficulty="2">
     <Prompt>The past simple of 'buy' is 'bought'.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>Irregular past forms must be learned separately.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D2_09" Knowledge="English" Kind="TrueFalse" Difficulty="2">
     <Prompt>We use 'an' before words starting with a consonant sound, like 'an book'.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>Choose a before a consonant sound and an before a vowel sound.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D2_10" Knowledge="English" Kind="TrueFalse" Difficulty="2">
     <Prompt>London is the capital city of England.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>London is the seat of the UK Parliament.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D3_11" Knowledge="English" Kind="TrueFalse" Difficulty="3">
     <Prompt>In English, 'their', 'there', and 'they're' are homophones.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>These words sound alike but differ in meaning and spelling.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D3_12" Knowledge="English" Kind="TrueFalse" Difficulty="3">
     <Prompt>The Present Perfect tense is used with specific finished time expressions like 'yesterday'.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>Use the past simple with a finished time such as yesterday.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D3_13" Knowledge="English" Kind="TrueFalse" Difficulty="3">
     <Prompt>A synonym is a word with the same or nearly the same meaning as another word.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>A synonym has a similar meaning.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D3_14" Knowledge="English" Kind="TrueFalse" Difficulty="3">
     <Prompt>The word 'sheep' changes to 'sheeps' in the plural.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>One sheep and two sheep have the same form.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D3_15" Knowledge="English" Kind="TrueFalse" Difficulty="3">
     <Prompt>William Shakespeare wrote 'Romeo and Juliet'.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>Shakespeare wrote plays and sonnets.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D4_16" Knowledge="English" Kind="TrueFalse" Difficulty="4">
     <Prompt>In the Second Conditional, 'If I were you' is considered grammatically standard.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>The second conditional uses a past form and would.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D4_17" Knowledge="English" Kind="TrueFalse" Difficulty="4">
     <Prompt>The word 'affect' is primarily used as a noun, while 'effect' is primarily a verb.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>Affect usually describes an action and effect a result.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D4_18" Knowledge="English" Kind="TrueFalse" Difficulty="4">
     <Prompt>A prefix is added to the beginning of a root word to modify its meaning.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>A prefix comes before the root.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D4_19" Knowledge="English" Kind="TrueFalse" Difficulty="4">
     <Prompt>'Fewer' is used with uncountable nouns such as 'fewer water'.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>Use less for water and fewer for countable objects.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D4_20" Knowledge="English" Kind="TrueFalse" Difficulty="4">
     <Prompt>Charles Dickens wrote 'Great Expectations'.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>Dickens wrote Victorian novels.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D5_21" Knowledge="English" Kind="TrueFalse" Difficulty="5">
     <Prompt>The Oxford comma is placed immediately before the coordinating conjunction in a list of three or more items.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>The Oxford comma comes before the last conjunction in a list.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D5_22" Knowledge="English" Kind="TrueFalse" Difficulty="5">
     <Prompt>Old English was heavily influenced by Norman French before the year 1066.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>Norman French influence increased after the conquest in 1066.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D5_23" Knowledge="English" Kind="TrueFalse" Difficulty="5">
     <Prompt>A zeugma is a figure of speech in which a word applies to two others in different senses.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>Zeugma lets one word govern two others in different senses.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="ENG_TF_D5_24" Knowledge="English" Kind="TrueFalse" Difficulty="5">
     <Prompt>The subjunctive mood in English always adds '-s' to third-person singular verbs.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Explanation>The mandative subjunctive uses the base verb.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="ENG_TF_D5_25" Knowledge="English" Kind="TrueFalse" Difficulty="5">
     <Prompt>Geoffrey Chaucer wrote 'The Canterbury Tales' in Middle English.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Explanation>Chaucer wrote The Canterbury Tales in Middle English.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ENG_TF_D1_26" Knowledge="English" Kind="TrueFalse" Difficulty="1">
+    <Prompt>'Big' and 'large' have similar meanings.</Prompt>
+    <Explanation>Big and large both describe size.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ENG_TF_D2_27" Knowledge="English" Kind="TrueFalse" Difficulty="2">
+    <Prompt>'I can to swim' is a correct English sentence.</Prompt>
+    <Explanation>A modal like can takes a bare infinitive, as in I can swim.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ENG_TF_D3_28" Knowledge="English" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The past tense of 'run' is 'ran'.</Prompt>
+    <Explanation>Some past forms change the vowel.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ENG_TF_D4_29" Knowledge="English" Kind="TrueFalse" Difficulty="4">
+    <Prompt>'Its' and 'it's' mean exactly the same thing.</Prompt>
+    <Explanation>Its shows possession and it's means it is or it has.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ENG_TF_D5_30" Knowledge="English" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The word 'news' is grammatically singular.</Prompt>
+    <Explanation>News takes a singular verb despite ending in s.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ENG_NR_D1_01" Knowledge="English" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many letters are in the English alphabet?</Prompt>
+    <Explanation>Five traditional vowels plus 21 consonants give 26 letters.</Explanation>
+    <RangeAnswer MinValue="26" MaxValue="26" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D1_02" Knowledge="English" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many days are there in a standard week?</Prompt>
+    <Explanation>Five weekdays plus two weekend days give seven.</Explanation>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D1_03" Knowledge="English" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many months are in one year?</Prompt>
+    <Explanation>Four quarters of three months make a year.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D1_04" Knowledge="English" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many vowels are in the word 'education'?</Prompt>
+    <Explanation>The vowels are e, u, a, i and o.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D1_05" Knowledge="English" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many letters are in the word 'English'?</Prompt>
+    <Explanation>Count E-n-g-l-i-s-h.</Explanation>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D2_06" Knowledge="English" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many days are there in February during a leap year?</Prompt>
+    <Explanation>Leap years add one day to February's usual 28.</Explanation>
+    <RangeAnswer MinValue="29" MaxValue="29" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D2_07" Knowledge="English" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many hours are in two full days?</Prompt>
+    <Explanation>Multiply 24 by two.</Explanation>
+    <RangeAnswer MinValue="48" MaxValue="48" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D2_08" Knowledge="English" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many letters are in the word 'Wednesday'?</Prompt>
+    <Explanation>Count W-e-d-n-e-s-d-a-y, including silent letters.</Explanation>
+    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D2_09" Knowledge="English" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many words are in the sentence: 'She likes reading interesting books every evening'?</Prompt>
+    <Explanation>Six spaces separate seven words.</Explanation>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D2_10" Knowledge="English" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many syllables are in the word 'information'?</Prompt>
+    <Explanation>Count in-for-ma-tion.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D3_11" Knowledge="English" Kind="NumericRange" Difficulty="3">
+    <Prompt>In what year did William Shakespeare die?</Prompt>
+    <Explanation>Shakespeare died in 1616.</Explanation>
+    <RangeAnswer MinValue="1616" MaxValue="1616" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D3_12" Knowledge="English" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many lines does a traditional English sonnet have?</Prompt>
+    <Explanation>Three quatrains and a couplet give 12 + 2.</Explanation>
+    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D3_13" Knowledge="English" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many tenses are in the standard 12-tense English verb system?</Prompt>
+    <Explanation>Three time frames combine with four aspects in this model.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D3_14" Knowledge="English" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many letters are in the longest word of the sentence 'The quick brown fox jumps'?</Prompt>
+    <Explanation>Quick, brown and jumps each have five letters.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D3_15" Knowledge="English" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many plays are generally attributed to William Shakespeare? (37 to 39)</Prompt>
+    <Explanation>The count varies with disputed authorship and collaborations.</Explanation>
+    <RangeAnswer MinValue="37" MaxValue="39" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D4_16" Knowledge="English" Kind="NumericRange" Difficulty="4">
+    <Prompt>In what year was George Orwell's novel '1984' published?</Prompt>
+    <Explanation>The novel appeared in 1949, decades before its setting.</Explanation>
+    <RangeAnswer MinValue="1949" MaxValue="1949" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D4_17" Knowledge="English" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many syllables are in a single line of strict iambic pentameter?</Prompt>
+    <Explanation>Five iambs have two syllables each.</Explanation>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D4_18" Knowledge="English" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many syllables are in the word 'university'?</Prompt>
+    <Explanation>Count u-ni-ver-si-ty.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D4_19" Knowledge="English" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many words are in the idiom 'A picture is worth a thousand words'?</Prompt>
+    <Explanation>Six spaces separate seven words.</Explanation>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D4_20" Knowledge="English" Kind="NumericRange" Difficulty="4">
+    <Prompt>In what year was Samuel Johnson's 'A Dictionary of the English Language' published?</Prompt>
+    <Explanation>Johnson published the dictionary in 1755.</Explanation>
+    <RangeAnswer MinValue="1755" MaxValue="1755" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D5_21" Knowledge="English" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which century did Geoffrey Chaucer begin writing 'The Canterbury Tales'? Enter the century as a number.</Prompt>
+    <Explanation>Work began around 1387, in the 14th century (1301 to 1400).</Explanation>
+    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D5_22" Knowledge="English" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many books (volumes) comprise John Milton's epic poem 'Paradise Lost' in its final 1674 edition?</Prompt>
+    <Explanation>Milton revised the earlier ten-book structure.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D5_23" Knowledge="English" Kind="NumericRange" Difficulty="5">
+    <Prompt>In what year was the first folio of Shakespeare's plays published?</Prompt>
+    <Explanation>The First Folio appeared in 1623.</Explanation>
+    <RangeAnswer MinValue="1623" MaxValue="1623" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D5_24" Knowledge="English" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many syllables are in the word 'communication'?</Prompt>
+    <Explanation>Count com-mu-ni-ca-tion.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D5_25" Knowledge="English" Kind="NumericRange" Difficulty="5">
+    <Prompt>In what year was Noah Webster's first complete American dictionary published?</Prompt>
+    <Explanation>Webster published the dictionary in 1828.</Explanation>
+    <RangeAnswer MinValue="1828" MaxValue="1828" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D1_26" Knowledge="English" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many letters are in the word 'school'?</Prompt>
+    <Explanation>Count s-c-h-o-o-l.</Explanation>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D2_27" Knowledge="English" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many syllables are in the word 'banana'?</Prompt>
+    <Explanation>Count ba-na-na.</Explanation>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D3_28" Knowledge="English" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many words are in the sentence 'My dog likes to play in the park'?</Prompt>
+    <Explanation>Seven spaces separate eight words.</Explanation>
+    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D4_29" Knowledge="English" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many vowel letters are in the word 'beautiful'?</Prompt>
+    <Explanation>The vowel letters are e, a, u, i and u.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_NR_D5_30" Knowledge="English" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many syllables are in the word 'responsibility'?</Prompt>
+    <Explanation>Count re-spon-si-bil-i-ty.</Explanation>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true" />
+  </Question>
+  <Question Id="ENG_SA_D1_01" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Write the opposite of 'day' in one word.</Prompt>
+    <Explanation>Night is the dark part of the daily cycle.</Explanation>
+    <ShortAnswer Expected="night" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D1_02" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Write the singular form of 'mice' in one word.</Prompt>
+    <Explanation>Mice is an irregular plural.</Explanation>
+    <ShortAnswer Expected="mouse" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D1_03" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Write the past simple of 'eat' in one word.</Prompt>
+    <Explanation>Eat changes to ate in the past simple.</Explanation>
+    <ShortAnswer Expected="ate" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D1_04" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the English word for the first meal of the day?</Prompt>
+    <Explanation>Breakfast breaks the overnight fast.</Explanation>
+    <ShortAnswer Expected="breakfast" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D1_05" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Write the opposite of 'small' (3 letters).</Prompt>
+    <Explanation>Big and large both refer to size.</Explanation>
+    <ShortAnswer Expected="big" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D2_06" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Write the comparative form of 'good' in one word.</Prompt>
+    <Explanation>Good has an irregular comparative.</Explanation>
+    <ShortAnswer Expected="better" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D2_07" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Write the past participle of 'write' in one word.</Prompt>
+    <Explanation>Write becomes wrote in the past and written after have.</Explanation>
+    <ShortAnswer Expected="written" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D2_08" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What do you call a person who teaches students at school?</Prompt>
+    <Explanation>The suffix -er names the person who teaches.</Explanation>
+    <ShortAnswer Expected="teacher" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D2_09" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Write the noun form of the verb 'decide' in one word.</Prompt>
+    <Explanation>Decide changes its ending to form the noun decision.</Explanation>
+    <ShortAnswer Expected="decision" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D2_10" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Write the opposite of 'expensive' in one word.</Prompt>
+    <Explanation>Cheap describes a low price.</Explanation>
+    <ShortAnswer Expected="cheap" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D3_11" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Write the adverb form of the adjective 'careful' in one word.</Prompt>
+    <Explanation>Add -ly to careful, keeping both l letters.</Explanation>
+    <ShortAnswer Expected="carefully" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D3_12" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the past simple of the irregular verb 'seek'?</Prompt>
+    <Explanation>Seek has the irregular past sought.</Explanation>
+    <ShortAnswer Expected="sought" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D3_13" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Write a synonym for 'ancient' (3 letters).</Prompt>
+    <Explanation>Old and young describe opposite ages.</Explanation>
+    <ShortAnswer Expected="old" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D3_14" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the noun form of the adjective 'strong'?</Prompt>
+    <Explanation>Strong changes its vowel in the noun strength.</Explanation>
+    <ShortAnswer Expected="strength" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D3_15" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Write the past participle of 'forbid' in one word.</Prompt>
+    <Explanation>Forbid becomes forbade and then forbidden.</Explanation>
+    <ShortAnswer Expected="forbidden" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D4_16" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Write an antonym for 'scarce' (8 letters, starts with 'a').</Prompt>
+    <Explanation>Abundant means available in large quantities.</Explanation>
+    <ShortAnswer Expected="abundant" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D4_17" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the noun form of the verb 'persevere'?</Prompt>
+    <Explanation>Perseverance means continuing despite difficulty.</Explanation>
+    <ShortAnswer Expected="perseverance" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D4_18" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Write a synonym for 'meticulous' (8 letters, starts with 't').</Prompt>
+    <Explanation>Thorough describes attention to every detail.</Explanation>
+    <ShortAnswer Expected="thorough" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D4_19" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the adjective form of the noun 'chaos'?</Prompt>
+    <Explanation>Chaos becomes chaotic with an adjective ending.</Explanation>
+    <ShortAnswer Expected="chaotic" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D4_20" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Write the past simple of the verb 'broadcast' in one word.</Prompt>
+    <Explanation>Broadcast can stay unchanged in the past.</Explanation>
+    <ShortAnswer Expected="broadcast" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D5_21" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Write a one-word term for a word that is spelled the same forwards and backwards.</Prompt>
+    <Explanation>A palindrome reads the same in both directions.</Explanation>
+    <ShortAnswer Expected="palindrome" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D5_22" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Write a one-word term for an understatement achieved by negating the opposite (e.g., 'not bad').</Prompt>
+    <Explanation>Litotes uses a negated opposite, as in not bad.</Explanation>
+    <ShortAnswer Expected="litotes" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D5_23" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Write a synonym for 'loquacious' (9 letters, starts with 't').</Prompt>
+    <Explanation>Talkative describes someone who talks a lot.</Explanation>
+    <ShortAnswer Expected="talkative" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D5_24" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the noun form of the adjective 'sagacious'?</Prompt>
+    <Explanation>Sagacity means sound judgement and wisdom.</Explanation>
+    <ShortAnswer Expected="sagacity" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D5_25" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Write a one-word term for a newly coined word or expression.</Prompt>
+    <Explanation>A neologism is a newly coined expression.</Explanation>
+    <ShortAnswer Expected="neologism" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D1_26" Knowledge="English" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Write the opposite of 'up'.</Prompt>
+    <Explanation>Down reverses the direction of up.</Explanation>
+    <ShortAnswer Expected="down" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D2_27" Knowledge="English" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Write the plural of 'woman'.</Prompt>
+    <Explanation>Woman changes its internal vowel in the plural.</Explanation>
+    <ShortAnswer Expected="women" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D3_28" Knowledge="English" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Write the past simple of 'take'.</Prompt>
+    <Explanation>Take has the irregular past took.</Explanation>
+    <ShortAnswer Expected="took" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D4_29" Knowledge="English" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Write the superlative form of 'bad'.</Prompt>
+    <Explanation>Bad, worse and worst form an irregular series.</Explanation>
+    <ShortAnswer Expected="worst" CaseSensitive="false" />
+  </Question>
+  <Question Id="ENG_SA_D5_30" Knowledge="English" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Write the past participle of 'lie' (to rest in a flat position).</Prompt>
+    <Explanation>Lie meaning recline becomes lay and then lain.</Explanation>
+    <ShortAnswer Expected="lain" CaseSensitive="false" />
   </Question>
 </Questions>

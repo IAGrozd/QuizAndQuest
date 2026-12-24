@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class HeroPanelAvatarsLoader : MonoBehaviour
 {
-    [SerializeField] private Transform contentRoot; // Завлечи тук Viewport/Content
+    [SerializeField] private Transform contentRoot; // Assign Viewport/Content here.
 
     private void Start()
     {
@@ -22,27 +22,31 @@ public class HeroPanelAvatarsLoader : MonoBehaviour
 
         if (contentRoot == null)
         {
-            Debug.LogWarning("[HeroPanelAvatarsLoader] Content Root не е зададен в Inspector.");
+            Debug.LogWarning("[HeroPanelAvatarsLoader] Content Root is not assigned in the Inspector.");
             return;
         }
 
-        // Обхожда всички секции (English Knowledge (1), (2) и т.н.)
+        // Iterate over the knowledge sections.
+        var zones = GameManager.Instance.Progress.IslandNames;
+        var heroes = GameManager.Instance.Data.Heroes;
+        int sectionIndex = 0;
         foreach (Transform section in contentRoot)
         {
-            // Обхожда всички бутони в секцията (HeroButton_Hero, HeroButton_Tank и т.н.)
-            foreach (Transform buttonTransform in section)
+            var buttons = section.GetComponentsInChildren<Button>(true);
+            if (!buttons.Any(b => HeroSelectionUI.ClassFromButton(b.name) != null)) continue;
+            if (sectionIndex >= zones.Count) break;
+            string zone = HeroSelectionUI.ToIdPart(zones[sectionIndex++].Trim());
+            foreach (Button button in buttons)
             {
-                if (!buttonTransform.name.StartsWith("HeroButton_"))
-                    continue;
+                Transform buttonTransform = button.transform;
+                string heroClass = HeroSelectionUI.ClassFromButton(button.name);
+                if (heroClass == null) continue;
 
-                // Взима името на класа след "HeroButton_" (напр. "Hero", "Tank", "Mage"...)
-                string heroClass = buttonTransform.name.Substring("HeroButton_".Length);
-
-                // Намира дъщерния обект "Hero_Avatar"
+                // Find the Hero_Avatar child.
                 Transform avatarTransform = buttonTransform.Find("Hero_Avatar");
                 if (avatarTransform == null)
                 {
-                    Debug.LogWarning($"[HeroPanelAvatarsLoader] Липсва Hero_Avatar в {buttonTransform.name}");
+                    Debug.LogWarning($"[HeroPanelAvatarsLoader] Missing Hero_Avatar in {buttonTransform.name}");
                     continue;
                 }
 
@@ -50,13 +54,12 @@ public class HeroPanelAvatarsLoader : MonoBehaviour
                 if (avatarImage == null)
                     continue;
 
-                // Намира съответния герой от XML по Class (а при повече предмети по-късно може да филтрираме и по Knowledge)
-                HeroDefinition hero = GameManager.Instance.Data.Heroes.Values
-                    .FirstOrDefault(h => h.Class == heroClass);
+                if (!heroes.TryGetValue($"Hero_{zone}_{heroClass}", out HeroDefinition hero))
+                    hero = heroes.Values.FirstOrDefault(h => h.Class == heroClass && h.Knowledge == "English");
 
                 if (hero == null)
                 {
-                    Debug.LogWarning($"[HeroPanelAvatarsLoader] Не е намерен герой с Class='{heroClass}' в Heroes.xml");
+                    Debug.LogWarning($"[HeroPanelAvatarsLoader] No hero found with Class='{heroClass}' in Heroes.xml");
                     continue;
                 }
 

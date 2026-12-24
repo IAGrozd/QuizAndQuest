@@ -1,0 +1,192 @@
+SampleScene dirty=False
+START M01S1 main_005
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_Bandit,Trickster_Dragon
+INTERRUPTED Stage_1_Enemy_1 0.5833359
+OK M01S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Bandit frames 70
+OK M01S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Bandit frames 82
+OK M01S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M01S1_3_RETURN_Bandit_Bandit  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M01S1
+START M01S4 main_005
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Bandit_Bandit,Trickster_Dragon,Sorcerer_BookWorm,Bandit_Bandit
+OK M01S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Bandit frames 66
+OK M01S4_1_MULTI_Bandit_Bandit  dmg 32/20 team 32 mana 0/0 cast 11 ctr 12 dodge 0 counters 3 actor Hero_Mage frames 108
+END M01S4
+START M01S5 main_005
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_CursedLibrarian
+OK M01S5_0_RAGE_Hero_Undead Dodge dmg 0/36 team 36 mana 0/0 cast 58 ctr 0 dodge 0 counters 0 actor Boss_CursedLibrarian frames 89
+END M01S5
+START M02S1 main_010
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_Gladiator,Bandit_Gladiator
+OK M02S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Gladiator frames 70
+OK M02S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Gladiator frames 82
+OK M02S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M02S1_3_RETURN_Bandit_Gladiator  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M02S1
+START M02S4 main_010
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Bandit_Gladiator,Berserker_Barberian,Berserker_Barberian,Brute_HeavyChamp
+OK M02S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Gladiator frames 66
+OK M02S4_1_MULTI_Bandit_Gladiator  dmg 34/20 team 34 mana 0/0 cast 13 ctr 12 dodge 0 counters 3 actor Hero_Mage frames 131
+OK M02S4_2_RAGE_Hero_Mage Dodge dmg 0/25 team 25 mana 0/0 cast 12 ctr 0 dodge 0 counters 0 actor Berserker_Barberian frames 55
+END M02S4
+START M02S5 main_010
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_ArenaKing
+INTERRUPTED Stage_5_Enemy_1 0.2095292
+OK M02S5_0_RAGE_Hero_Undead Dodge dmg 0/30 team 30 mana 0/0 cast 70 ctr 0 dodge 0 counters 0 actor Boss_ArenaKing frames 189
+END M02S5
+START M03S1 main_015
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_Pirate,Bandit_Pirate
+OK M03S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Pirate frames 70
+OK M03S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Pirate frames 82
+OK M03S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M03S1_3_RETURN_Bandit_Pirate  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M03S1
+START M03S4 main_015
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Bandit_Pirate,Trickster_DesertBandit,Sorcerer_ForestWizard,Bandit_Pirate
+INTERRUPTED Stage_4_Enemy_3 0.5833347
+OK M03S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Pirate frames 66
+OK M03S4_1_MULTI_Bandit_Pirate  dmg 32/20 team 32 mana 0/0 cast 11 ctr 12 dodge 0 counters 3 actor Hero_Mage frames 108
+OK M03S4_2_RAGE_Hero_Mage Dodge dmg 0/25 team 25 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Sorcerer_ForestWizard frames 50
+END M03S4
+START M03S5 main_015
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_CursedCaptain
+INTERRUPTED Stage_5_Enemy_1 0.2649994
+OK M03S5_0_RAGE_Hero_Undead Dodge dmg 0/35 team 35 mana 0/0 cast 56 ctr 0 dodge 0 counters 0 actor Boss_CursedCaptain frames 139
+END M03S5
+START M04S1 main_020
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_Skeleton,Shaman_AncientWitch
+INTERRUPTED Stage_1_Enemy_1 0.5833349
+OK M04S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Skeleton frames 70
+OK M04S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Skeleton frames 82
+OK M04S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M04S1_3_RETURN_Bandit_Skeleton  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M04S1
+START M04S4 main_020
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Bandit_Skeleton,Shaman_AncientWitch,Brute_Zombie,Shaman_AncientWitch
+INTERRUPTED Stage_4_Enemy_4 0.5833359
+OK M04S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Skeleton frames 66
+OK M04S4_1_MULTI_Bandit_Skeleton  dmg 34/20 team 34 mana 0/0 cast 11 ctr 12 dodge 0 counters 3 actor Hero_Mage frames 108
+OK M04S4_2_RAGE_Hero_Mage Dodge dmg 0/22 team 22 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Shaman_AncientWitch frames 50
+END M04S4
+START M04S5 main_020
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_ImmortalEmperor
+OK M04S5_0_RAGE_Hero_Undead Dodge dmg 0/44 team 44 mana 0/0 cast 64 ctr 0 dodge 0 counters 0 actor Boss_ImmortalEmperor frames 153
+END M04S5
+START M05S1 main_025
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_MaskedArtist,Bandit_MaskedArtist
+OK M05S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_MaskedArtist frames 70
+OK M05S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_MaskedArtist frames 82
+OK M05S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M05S1_3_RETURN_Bandit_MaskedArtist  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M05S1
+START M05S4 main_025
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Sorcerer_Illusionist,Bandit_MaskedArtist,Brute_LivingStatue,Bandit_MaskedArtist
+INTERRUPTED Stage_4_Enemy_1 0.5833359
+OK M05S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 12 ctr 12 dodge 0 counters 0 actor Sorcerer_Illusionist frames 72
+OK M05S4_1_MULTI_Sorcerer_Illusionist  dmg 34/20 team 34 mana 0/0 cast 11 ctr 15 dodge 0 counters 3 actor Hero_Mage frames 118
+OK M05S4_2_RAGE_Hero_Mage Dodge dmg 0/26 team 26 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Sorcerer_Illusionist frames 36
+END M05S4
+START M05S5 main_025
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_MadPainter
+INTERRUPTED Stage_5_Enemy_1 0.2258759
+OK M05S5_0_RAGE_Hero_Undead Dodge dmg 0/27 team 27 mana 0/0 cast 56 ctr 0 dodge 0 counters 0 actor Boss_MadPainter frames 133
+END M05S5
+START M06S1 main_030
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_Mutant,Shaman_MushroomHealer
+INTERRUPTED Stage_1_Enemy_2 0.5833315
+OK M06S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Mutant frames 70
+OK M06S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Mutant frames 82
+OK M06S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M06S1_3_RETURN_Bandit_Mutant  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M06S1
+START M06S4 main_030
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Bandit_Mutant,Berserker_Werewolf,Bandit_Mutant,Shaman_MushroomHealer
+INTERRUPTED Stage_4_Enemy_4 0.5833359
+OK M06S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_Mutant frames 66
+OK M06S4_1_MULTI_Bandit_Mutant  dmg 34/20 team 34 mana 0/0 cast 13 ctr 12 dodge 0 counters 3 actor Hero_Mage frames 112
+OK M06S4_2_RAGE_Hero_Mage Dodge dmg 0/26 team 26 mana 0/0 cast 12 ctr 0 dodge 0 counters 0 actor Berserker_Werewolf frames 55
+OK M06S4_3_RAGE_Hero_Mage Dodge dmg 0/23 team 23 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Shaman_MushroomHealer frames 58
+END M06S4
+START M06S5 main_030
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_MutationKing
+INTERRUPTED Stage_5_Enemy_1 0.2588302
+OK M06S5_0_RAGE_Hero_Undead Dodge dmg 0/43 team 43 mana 0/0 cast 26 ctr 0 dodge 0 counters 0 actor Boss_MutationKing frames 127
+END M06S5
+START M07S1 main_035
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Sorcerer_MathWizard,Berserker_GeometricGuardian
+INTERRUPTED Stage_1_Enemy_1 0.5833315
+OK M07S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 10 ctr 12 dodge 0 counters 0 actor Sorcerer_MathWizard frames 60
+OK M07S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 12 ctr 12 dodge 0 counters 0 actor Sorcerer_MathWizard frames 74
+OK M07S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M07S1_3_RETURN_Sorcerer_MathWizard  dmg 6/18 team 6 mana 0/0 cast 12 ctr 15 dodge 0 counters 1 actor Hero_Tank frames 75
+END M07S1
+START M07S4 main_035
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Brute_StoneGolem,Berserker_GeometricGuardian,Sorcerer_MathWizard,Berserker_GeometricGuardian
+INTERRUPTED Stage_4_Enemy_1 0.5833324
+OK M07S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Brute_StoneGolem frames 66
+OK M07S4_1_MULTI_Brute_StoneGolem  dmg 36/20 team 36 mana 0/0 cast 11 ctr 12 dodge 0 counters 3 actor Hero_Mage frames 108
+OK M07S4_2_RAGE_Hero_Mage Dodge dmg 0/26 team 26 mana 0/0 cast 12 ctr 0 dodge 0 counters 0 actor Berserker_GeometricGuardian frames 55
+OK M07S4_3_RAGE_Hero_Mage Dodge dmg 0/26 team 26 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Sorcerer_MathWizard frames 50
+END M07S4
+START M07S5 main_035
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_NumberLord
+INTERRUPTED Stage_5_Enemy_1 0.1810455
+OK M07S5_0_RAGE_Hero_Undead Dodge dmg 0/22 team 22 mana 0/0 cast 50 ctr 0 dodge 0 counters 0 actor Boss_NumberLord frames 147
+END M07S5
+START M08S1 main_040
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_ShadowGuardian,Trickster_Doppelganger
+INTERRUPTED Stage_1_Enemy_1 0.5833359
+OK M08S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_ShadowGuardian frames 70
+OK M08S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_ShadowGuardian frames 82
+OK M08S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M08S1_3_RETURN_Bandit_ShadowGuardian  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M08S1
+START M08S4 main_040
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Shaman_ShadowHumanoid,Bandit_ShadowGuardian,Trickster_Doppelganger,Shaman_ShadowHumanoid
+OK M08S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 12 ctr 12 dodge 0 counters 0 actor Shaman_ShadowHumanoid frames 72
+OK M08S4_1_MULTI_Shaman_ShadowHumanoid  dmg 32/20 team 32 mana 0/0 cast 11 ctr 15 dodge 0 counters 3 actor Hero_Mage frames 118
+OK M08S4_2_RAGE_Hero_Mage Dodge dmg 0/24 team 24 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Shaman_ShadowHumanoid frames 36
+END M08S4
+START M08S5 main_040
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_RiddleMaster
+OK M08S5_0_RAGE_Hero_Undead Dodge dmg 0/46 team 46 mana 0/0 cast 56 ctr 0 dodge 0 counters 0 actor Boss_RiddleMaster frames 165
+END M08S5
+START M09S1 main_045
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Bandit_ToxicMutant,Bandit_ToxicMutant
+INTERRUPTED Stage_1_Enemy_1 0.5833323
+OK M09S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_ToxicMutant frames 70
+OK M09S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_ToxicMutant frames 82
+OK M09S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M09S1_3_RETURN_Bandit_ToxicMutant  dmg 4/18 team 4 mana 0/0 cast 12 ctr 12 dodge 0 counters 1 actor Hero_Tank frames 80
+END M09S1
+START M09S4 main_045
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Sorcerer_Alchemist,Bandit_ToxicMutant,Berserker_ExperimentalBeast,Bandit_ToxicMutant
+OK M09S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 12 ctr 12 dodge 0 counters 0 actor Sorcerer_Alchemist frames 72
+OK M09S4_1_MULTI_Sorcerer_Alchemist  dmg 34/20 team 34 mana 0/0 cast 11 ctr 14 dodge 0 counters 3 actor Hero_Mage frames 117
+OK M09S4_2_RAGE_Hero_Mage Dodge dmg 0/28 team 28 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Sorcerer_Alchemist frames 36
+OK M09S4_3_RAGE_Hero_Mage Dodge dmg 0/28 team 28 mana 0/0 cast 12 ctr 0 dodge 0 counters 0 actor Berserker_ExperimentalBeast frames 55
+END M09S4
+START M09S5 main_045
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_MadAlchemist
+OK M09S5_0_RAGE_Hero_Undead Dodge dmg 0/37 team 37 mana 0/0 cast 58 ctr 0 dodge 0 counters 0 actor Boss_MadAlchemist frames 141
+END M09S5
+START M10S1 main_050
+TEAMS Hero_Hero,Hero_Tank,Hero_Assassin,Sorcerer_ElectricWizard,Bandit_FrankenEinstein
+INTERRUPTED Stage_1_Enemy_2 0.5833359
+OK M10S1_0_DEF_Hero_Hero CounterAttack dmg 25/0 team 0 mana -5/0 cast 10 ctr 12 dodge 0 counters 0 actor Sorcerer_ElectricWizard frames 60
+OK M10S1_1_DEF_Hero_Tank CounterAttack dmg 18/0 team 0 mana -5/0 cast 12 ctr 12 dodge 0 counters 0 actor Sorcerer_ElectricWizard frames 74
+OK M10S1_2_SKILL_Hero_Hero Shield dmg 0/0 team 0 mana 20/20 cast 6 ctr 0 dodge 0 counters 0 actor Hero_Hero frames 8
+OK M10S1_3_RETURN_Sorcerer_ElectricWizard  dmg 6/18 team 6 mana 0/0 cast 12 ctr 15 dodge 0 counters 1 actor Hero_Tank frames 75
+END M10S1
+START M10S4 main_050
+TEAMS Hero_Mage,Hero_Healer,Hero_Druid,Bandit_FrankenEinstein,Brute_HeavyRobot,Sorcerer_ElectricWizard,Bandit_FrankenEinstein
+INTERRUPTED Stage_4_Enemy_1 0.5833324
+OK M10S4_0_DEF_Hero_Healer CounterAttack dmg 8/0 team 0 mana -5/0 cast 6 ctr 12 dodge 0 counters 0 actor Bandit_FrankenEinstein frames 66
+OK M10S4_1_MULTI_Bandit_FrankenEinstein  dmg 34/20 team 34 mana 0/0 cast 11 ctr 12 dodge 0 counters 3 actor Hero_Mage frames 108
+OK M10S4_2_RAGE_Hero_Mage Dodge dmg 0/28 team 28 mana 0/0 cast 17 ctr 0 dodge 0 counters 0 actor Sorcerer_ElectricWizard frames 50
+END M10S4
+START M10S5 main_050
+TEAMS Hero_Undead,Hero_Hero,Hero_Tank,Boss_GravityLord
+OK M10S5_0_RAGE_Hero_Undead Dodge dmg 0/37 team 37 mana 0/0 cast 56 ctr 0 dodge 0 counters 0 actor Boss_GravityLord frames 123
+END M10S5
+save unchanged True

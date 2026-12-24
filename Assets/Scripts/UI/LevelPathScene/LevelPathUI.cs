@@ -43,15 +43,21 @@ public class LevelPathUI : MonoBehaviour
     {
         if (zonePanels == null || zonePanels.Length == 0) return;
         currentZoneIndex = Mathf.Clamp(index, 0, zonePanels.Length - 1);
+        SceneAudio.SelectIsland(currentZoneIndex);
         for (int i = 0; i < zonePanels.Length; i++)
             if (zonePanels[i] != null) zonePanels[i].SetActive(i == currentZoneIndex);
 
         if (leftArrowButton != null) leftArrowButton.interactable = currentZoneIndex > 0;
         if (rightArrowButton != null) rightArrowButton.interactable = currentZoneIndex < zonePanels.Length - 1;
-        if (zoneNameText != null && zonePanels[currentZoneIndex] != null)
-            zoneNameText.text = zonePanels[currentZoneIndex].name;
+        if (zoneNameText != null && currentZoneIndex < zoneIds.Length)
+        {
+            string id = zoneIds[currentZoneIndex];
+            zoneNameText.text = id == "artculture" ? "Art & Culture" :
+                char.ToUpperInvariant(id[0]) + id.Substring(1);
+        }
     }
 
     public void NextZone() => ShowZone(currentZoneIndex + 1);
     public void PreviousZone() => ShowZone(currentZoneIndex - 1);
 }
+

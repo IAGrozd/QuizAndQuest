@@ -8,6 +8,8 @@ public class BattleAbilityCatalog : MonoBehaviour
 {
     [SerializeField] private TextAsset abilitiesXml;
     [SerializeField] private TextAsset heroesXml;
+    public int PoisonTurns { get; private set; } = 3;
+    public int PoisonDamage { get; private set; } = 5;
 
     public sealed class Ability
     {
@@ -31,6 +33,11 @@ public class BattleAbilityCatalog : MonoBehaviour
             if (abilitiesXml != null)
                 foreach (XElement element in XDocument.Parse(abilitiesXml.text).Root.Elements("Ability"))
                 {
+                    if ((string)element.Attribute("Id") == "Normal_UndeadPoison")
+                    {
+                        PoisonTurns = (int)element.Element("Duration").Attribute("Value");
+                        PoisonDamage = (int)element.Element("Effect").Attribute("SecondaryValue");
+                    }
                     if ((string)element.Attribute("Kind") != "SpecialAbility") continue;
                     string id = (string)element.Attribute("Id");
                     if (string.IsNullOrWhiteSpace(id)) continue;

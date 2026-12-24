@@ -1,753 +1,1128 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Chemistry">
-  <Question Id="CHEM_SC4_D1_01" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой е химичният символ на кислорода?</Prompt>
+  <Question Id="CHEM_SC4_D1_001" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for oxygen?</Prompt>
+    <Explanation>O alone denotes an atom, while O2 denotes a molecule.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">H</Option>
-      <Option Id="O2" IsCorrect="true">O</Option>
+      <Option Id="O1" IsCorrect="true">O</Option>
+      <Option Id="O2" IsCorrect="false">N</Option>
       <Option Id="O3" IsCorrect="false">C</Option>
-      <Option Id="O4" IsCorrect="false">N</Option>
+      <Option Id="O4" IsCorrect="false">S</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D1_02" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Коя е химичната формула на водата?</Prompt>
+  <Question Id="CHEM_SC4_D1_002" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for hydrogen?</Prompt>
+    <Explanation>H is the first element in the periodic table.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">CO₂</Option>
-      <Option Id="O2" IsCorrect="true">H₂O</Option>
-      <Option Id="O3" IsCorrect="false">NaCl</Option>
-      <Option Id="O4" IsCorrect="false">O₂</Option>
+      <Option Id="O1" IsCorrect="true">H</Option>
+      <Option Id="O2" IsCorrect="false">N</Option>
+      <Option Id="O3" IsCorrect="false">O</Option>
+      <Option Id="O4" IsCorrect="false">S</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D1_03" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой газ е необходим на хората за дишане?</Prompt>
+  <Question Id="CHEM_SC4_D1_003" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for carbon?</Prompt>
+    <Explanation>C is the basis of organic chemistry.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Азот</Option>
-      <Option Id="O2" IsCorrect="true">Кислород</Option>
-      <Option Id="O3" IsCorrect="false">Хелий</Option>
-      <Option Id="O4" IsCorrect="false">Аргон</Option>
+      <Option Id="O1" IsCorrect="false">O</Option>
+      <Option Id="O2" IsCorrect="true">C</Option>
+      <Option Id="O3" IsCorrect="false">N</Option>
+      <Option Id="O4" IsCorrect="false">S</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D1_04" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой е химичният символ на златото?</Prompt>
+  <Question Id="CHEM_SC4_D1_004" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for nitrogen?</Prompt>
+    <Explanation>N occurs in air mainly as N2.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">N</Option>
+      <Option Id="O2" IsCorrect="false">C</Option>
+      <Option Id="O3" IsCorrect="false">O</Option>
+      <Option Id="O4" IsCorrect="false">S</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_005" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for sulfur?</Prompt>
+    <Explanation>S is the yellow element in many sulfide minerals.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">S</Option>
+      <Option Id="O2" IsCorrect="false">O</Option>
+      <Option Id="O3" IsCorrect="false">N</Option>
+      <Option Id="O4" IsCorrect="false">C</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_006" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for sodium?</Prompt>
+    <Explanation>Na comes from natrium.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">K</Option>
+      <Option Id="O2" IsCorrect="true">Na</Option>
+      <Option Id="O3" IsCorrect="false">Ag</Option>
+      <Option Id="O4" IsCorrect="false">Fe</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_007" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for potassium?</Prompt>
+    <Explanation>K comes from kalium.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">Ag</Option>
-      <Option Id="O2" IsCorrect="true">Au</Option>
-      <Option Id="O3" IsCorrect="false">Fe</Option>
+      <Option Id="O2" IsCorrect="false">Na</Option>
+      <Option Id="O3" IsCorrect="true">K</Option>
+      <Option Id="O4" IsCorrect="false">Fe</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_SC4_D1_008" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for iron?</Prompt>
+    <Explanation>Fe comes from ferrum.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Na</Option>
+      <Option Id="O2" IsCorrect="false">K</Option>
+      <Option Id="O3" IsCorrect="true">Fe</Option>
       <Option Id="O4" IsCorrect="false">Cu</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D1_05" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>В какво агрегатно състояние е ледът?</Prompt>
+  <Question Id="CHEM_SC4_D1_009" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for copper?</Prompt>
+    <Explanation>Cu comes from cuprum.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Течно</Option>
-      <Option Id="O2" IsCorrect="true">Твърдо</Option>
-      <Option Id="O3" IsCorrect="false">Газообразно</Option>
-      <Option Id="O4" IsCorrect="false">Плазма</Option>
+      <Option Id="O1" IsCorrect="false">Fe</Option>
+      <Option Id="O2" IsCorrect="false">Na</Option>
+      <Option Id="O3" IsCorrect="false">Ag</Option>
+      <Option Id="O4" IsCorrect="true">Cu</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D2_06" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой е химичният символ на натрия?</Prompt>
+  <Question Id="CHEM_SC4_D1_010" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the chemical symbol for silver?</Prompt>
+    <Explanation>Ag comes from argentum.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">N</Option>
-      <Option Id="O2" IsCorrect="true">Na</Option>
-      <Option Id="O3" IsCorrect="false">S</Option>
-      <Option Id="O4" IsCorrect="false">K</Option>
+      <Option Id="O1" IsCorrect="false">Cu</Option>
+      <Option Id="O2" IsCorrect="false">K</Option>
+      <Option Id="O3" IsCorrect="true">Ag</Option>
+      <Option Id="O4" IsCorrect="false">Na</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D2_07" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Какво е pH на чистата дестилирана вода при 25°C?</Prompt>
+  <Question Id="CHEM_SC4_D2_011" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which element has the chemical symbol Au?</Prompt>
+    <Explanation>Au comes from aurum.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">0</Option>
-      <Option Id="O2" IsCorrect="true">7</Option>
-      <Option Id="O3" IsCorrect="false">14</Option>
-      <Option Id="O4" IsCorrect="false">3</Option>
+      <Option Id="O1" IsCorrect="false">Tin</Option>
+      <Option Id="O2" IsCorrect="false">Lead</Option>
+      <Option Id="O3" IsCorrect="true">Gold</Option>
+      <Option Id="O4" IsCorrect="false">Mercury</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D2_08" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой газ преобладава в земната атмосфера (~78%)?</Prompt>
+  <Question Id="CHEM_SC4_D2_012" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which element has the chemical symbol Hg?</Prompt>
+    <Explanation>Hg comes from hydrargyrum.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Кислород</Option>
-      <Option Id="O2" IsCorrect="true">Азот</Option>
-      <Option Id="O3" IsCorrect="false">Въглероден диоксид</Option>
-      <Option Id="O4" IsCorrect="false">Водород</Option>
+      <Option Id="O1" IsCorrect="false">Tin</Option>
+      <Option Id="O2" IsCorrect="false">Lead</Option>
+      <Option Id="O3" IsCorrect="true">Mercury</Option>
+      <Option Id="O4" IsCorrect="false">Tungsten</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D2_09" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Каква е химичната формула на готварската сол?</Prompt>
+  <Question Id="CHEM_SC4_D2_013" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which element has the chemical symbol Pb?</Prompt>
+    <Explanation>Pb comes from plumbum.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">KCl</Option>
-      <Option Id="O2" IsCorrect="true">NaCl</Option>
-      <Option Id="O3" IsCorrect="false">CaCO₃</Option>
-      <Option Id="O4" IsCorrect="false">HCl</Option>
+      <Option Id="O1" IsCorrect="false">Mercury</Option>
+      <Option Id="O2" IsCorrect="false">Gold</Option>
+      <Option Id="O3" IsCorrect="false">Tungsten</Option>
+      <Option Id="O4" IsCorrect="true">Lead</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D2_10" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Коя частица в атома има положителен заряд?</Prompt>
+  <Question Id="CHEM_SC4_D2_014" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which element has the chemical symbol Sn?</Prompt>
+    <Explanation>Sn comes from stannum.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Електрон</Option>
-      <Option Id="O2" IsCorrect="true">Протон</Option>
-      <Option Id="O3" IsCorrect="false">Неутрон</Option>
-      <Option Id="O4" IsCorrect="false">Фотон</Option>
+      <Option Id="O1" IsCorrect="false">Tungsten</Option>
+      <Option Id="O2" IsCorrect="false">Lead</Option>
+      <Option Id="O3" IsCorrect="false">Gold</Option>
+      <Option Id="O4" IsCorrect="true">Tin</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D3_11" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Коя от следните формули съответства на сярна киселина?</Prompt>
+  <Question Id="CHEM_SC4_D2_015" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which element has the chemical symbol W?</Prompt>
+    <Explanation>W comes from wolfram.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">HNO₃</Option>
-      <Option Id="O2" IsCorrect="true">H₂SO₄</Option>
-      <Option Id="O3" IsCorrect="false">H₃PO₄</Option>
-      <Option Id="O4" IsCorrect="false">H₂CO₃</Option>
+      <Option Id="O1" IsCorrect="false">Mercury</Option>
+      <Option Id="O2" IsCorrect="false">Lead</Option>
+      <Option Id="O3" IsCorrect="true">Tungsten</Option>
+      <Option Id="O4" IsCorrect="false">Gold</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D3_12" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Какъв тип химична връзка се образува между натрий и хлор в NaCl?</Prompt>
+  <Question Id="CHEM_SC4_D2_016" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the chemical formula for water?</Prompt>
+    <Explanation>Water has two hydrogen atoms per oxygen.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Ковалентна неполярна</Option>
-      <Option Id="O2" IsCorrect="true">Йонна</Option>
-      <Option Id="O3" IsCorrect="false">Метална</Option>
-      <Option Id="O4" IsCorrect="false">Водородна</Option>
+      <Option Id="O1" IsCorrect="false">CO2</Option>
+      <Option Id="O2" IsCorrect="false">NaCl</Option>
+      <Option Id="O3" IsCorrect="true">H2O</Option>
+      <Option Id="O4" IsCorrect="false">CH4</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D3_13" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кой елемент се намира на 6-о място в Периодичната система?</Prompt>
+  <Question Id="CHEM_SC4_D2_017" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the chemical formula for carbon dioxide?</Prompt>
+    <Explanation>The subscript 2 applies only to oxygen.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Азот</Option>
-      <Option Id="O2" IsCorrect="true">Въглерод</Option>
-      <Option Id="O3" IsCorrect="false">Бор</Option>
-      <Option Id="O4" IsCorrect="false">Кислород</Option>
+      <Option Id="O1" IsCorrect="false">NaCl</Option>
+      <Option Id="O2" IsCorrect="false">NH3</Option>
+      <Option Id="O3" IsCorrect="true">CO2</Option>
+      <Option Id="O4" IsCorrect="false">CH4</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D3_14" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Как се нарича преминаването на вещество директно от твърдо в газообразно състояние?</Prompt>
+  <Question Id="CHEM_SC4_D2_018" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the chemical formula for table salt (sodium chloride)?</Prompt>
+    <Explanation>Sodium and chloride ions combine in a 1:1 ratio.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Кондензация</Option>
-      <Option Id="O2" IsCorrect="true">Сублимация</Option>
-      <Option Id="O3" IsCorrect="false">Дестилация</Option>
-      <Option Id="O4" IsCorrect="false">Кристализация</Option>
+      <Option Id="O1" IsCorrect="true">NaCl</Option>
+      <Option Id="O2" IsCorrect="false">CO2</Option>
+      <Option Id="O3" IsCorrect="false">CH4</Option>
+      <Option Id="O4" IsCorrect="false">H2O</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D3_15" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Коя е общата формула на алканите?</Prompt>
+  <Question Id="CHEM_SC4_D2_019" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the chemical formula for methane?</Prompt>
+    <Explanation>Methane has four hydrogen atoms around carbon.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">CₙH₂ₙ</Option>
-      <Option Id="O2" IsCorrect="true">CₙH₂ₙ₊₂</Option>
-      <Option Id="O3" IsCorrect="false">CₙH₂ₙ₋₂</Option>
-      <Option Id="O4" IsCorrect="false">CₙHₙ</Option>
+      <Option Id="O1" IsCorrect="false">NaCl</Option>
+      <Option Id="O2" IsCorrect="false">CO2</Option>
+      <Option Id="O3" IsCorrect="true">CH4</Option>
+      <Option Id="O4" IsCorrect="false">NH3</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D4_16" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Каква е степента на окисление на сярата в H₂SO₄?</Prompt>
+  <Question Id="CHEM_SC4_D2_020" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is the chemical formula for ammonia?</Prompt>
+    <Explanation>Ammonia has three hydrogen atoms per nitrogen.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">+4</Option>
-      <Option Id="O2" IsCorrect="true">+6</Option>
-      <Option Id="O3" IsCorrect="false">-2</Option>
-      <Option Id="O4" IsCorrect="false">+2</Option>
+      <Option Id="O1" IsCorrect="false">H2O</Option>
+      <Option Id="O2" IsCorrect="false">CO2</Option>
+      <Option Id="O3" IsCorrect="true">NH3</Option>
+      <Option Id="O4" IsCorrect="false">NaCl</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D4_17" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой учен формулира Периодичния закон на химичните елементи?</Prompt>
+  <Question Id="CHEM_SC4_D3_021" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is the basic unit of a chemical element?</Prompt>
+    <Explanation>An atom retains the identity of its element.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Антоан Лавоазие</Option>
-      <Option Id="O2" IsCorrect="true">Дмитрий Менделеев</Option>
-      <Option Id="O3" IsCorrect="false">Джон Далтон</Option>
-      <Option Id="O4" IsCorrect="false">Алфред Нобел</Option>
+      <Option Id="O1" IsCorrect="true">Atom</Option>
+      <Option Id="O2" IsCorrect="false">Nucleus</Option>
+      <Option Id="O3" IsCorrect="false">Anion</Option>
+      <Option Id="O4" IsCorrect="false">Cation</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D4_18" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Какво представлява катализаторът в химичната реакция?</Prompt>
+  <Question Id="CHEM_SC4_D3_022" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a positively charged ion called?</Prompt>
+    <Explanation>Losing electrons leaves a positive charge.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Вещество, което се изразходва напълно</Option>
-      <Option Id="O2" IsCorrect="true">Вещество, което ускорява реакцията без да се изразходва</Option>
-      <Option Id="O3" IsCorrect="false">Продукт на реакцията</Option>
-      <Option Id="O4" IsCorrect="false">Инхибитор на температурата</Option>
+      <Option Id="O1" IsCorrect="false">Molecule</Option>
+      <Option Id="O2" IsCorrect="false">Nucleus</Option>
+      <Option Id="O3" IsCorrect="false">Anion</Option>
+      <Option Id="O4" IsCorrect="true">Cation</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D4_19" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Коя функционална група е характерна за карбоксилните киселини?</Prompt>
+  <Question Id="CHEM_SC4_D3_023" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a negatively charged ion called?</Prompt>
+    <Explanation>Gaining electrons creates a negative charge.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">-OH</Option>
-      <Option Id="O2" IsCorrect="true">-COOH</Option>
-      <Option Id="O3" IsCorrect="false">-CHO</Option>
-      <Option Id="O4" IsCorrect="false">-NH₂</Option>
+      <Option Id="O1" IsCorrect="true">Anion</Option>
+      <Option Id="O2" IsCorrect="false">Cation</Option>
+      <Option Id="O3" IsCorrect="false">Molecule</Option>
+      <Option Id="O4" IsCorrect="false">Atom</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D4_20" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Каква е моларната маса на H₂O (при Ar(H)=1, Ar(O)=16)?</Prompt>
+  <Question Id="CHEM_SC4_D3_024" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is an atom's central region called?</Prompt>
+    <Explanation>Protons and neutrons occupy the nucleus.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">17 g/mol</Option>
-      <Option Id="O2" IsCorrect="true">18 g/mol</Option>
-      <Option Id="O3" IsCorrect="false">20 g/mol</Option>
-      <Option Id="O4" IsCorrect="false">34 g/mol</Option>
+      <Option Id="O1" IsCorrect="false">Atom</Option>
+      <Option Id="O2" IsCorrect="false">Molecule</Option>
+      <Option Id="O3" IsCorrect="false">Cation</Option>
+      <Option Id="O4" IsCorrect="true">Nucleus</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D5_21" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Каква е хибридизацията на въглеродните атоми в молекулата на бензена (C₆H₆)?</Prompt>
+  <Question Id="CHEM_SC4_D3_025" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is a substance made of chemically bonded atoms called?</Prompt>
+    <Explanation>A molecule consists of bonded atoms.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">sp³</Option>
-      <Option Id="O2" IsCorrect="true">sp²</Option>
-      <Option Id="O3" IsCorrect="false">sp</Option>
-      <Option Id="O4" IsCorrect="false">sp³d</Option>
+      <Option Id="O1" IsCorrect="false">Cation</Option>
+      <Option Id="O2" IsCorrect="true">Molecule</Option>
+      <Option Id="O3" IsCorrect="false">Nucleus</Option>
+      <Option Id="O4" IsCorrect="false">Atom</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D5_22" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Според принципа на Льо Шателие, какво става при повишаване на налягането в системата N₂(г) + 3H₂(г) ⇌ 2NH₃(г)?</Prompt>
+  <Question Id="CHEM_SC4_D3_026" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which subatomic particle has a negative charge?</Prompt>
+    <Explanation>Electrons carry negative charge.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Равновесието се измества към изходните вещества</Option>
-      <Option Id="O2" IsCorrect="true">Равновесието се измества към получаването на NH₃</Option>
-      <Option Id="O3" IsCorrect="false">Равновесието не се променя</Option>
-      <Option Id="O4" IsCorrect="false">Реакцията спира напълно</Option>
+      <Option Id="O1" IsCorrect="true">Electron</Option>
+      <Option Id="O2" IsCorrect="false">Proton</Option>
+      <Option Id="O3" IsCorrect="false">Neutron</Option>
+      <Option Id="O4" IsCorrect="false">Mass number</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D5_23" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кое квантово число определя формата на атомната орбитала?</Prompt>
+  <Question Id="CHEM_SC4_D3_027" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which subatomic particle has a positive charge?</Prompt>
+    <Explanation>Protons carry positive charge.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Главно (n)</Option>
-      <Option Id="O2" IsCorrect="true">Орбитално (l)</Option>
-      <Option Id="O3" IsCorrect="false">Магнитно (mₗ)</Option>
-      <Option Id="O4" IsCorrect="false">Спиново (mₛ)</Option>
+      <Option Id="O1" IsCorrect="false">Electron</Option>
+      <Option Id="O2" IsCorrect="true">Proton</Option>
+      <Option Id="O3" IsCorrect="false">Neutron</Option>
+      <Option Id="O4" IsCorrect="false">Mass number</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D5_24" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Каква е стойността на константата на Авогадро приблизително?</Prompt>
+  <Question Id="CHEM_SC4_D3_028" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which subatomic particle has no electric charge?</Prompt>
+    <Explanation>Neutrons carry no net charge.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">6,022 × 10²³ mol⁻¹</Option>
-      <Option Id="O2" IsCorrect="false">3,14 × 10²² mol⁻¹</Option>
-      <Option Id="O3" IsCorrect="false">1,602 × 10⁻¹⁹ mol⁻¹</Option>
-      <Option Id="O4" IsCorrect="false">8,314 × 10²³ mol⁻¹</Option>
+      <Option Id="O1" IsCorrect="false">Proton</Option>
+      <Option Id="O2" IsCorrect="true">Neutron</Option>
+      <Option Id="O3" IsCorrect="false">Electron</Option>
+      <Option Id="O4" IsCorrect="false">Atomic number</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_SC4_D5_25" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Какъв тип изомерия проявяват бутанът и 2-метилпропанът?</Prompt>
+  <Question Id="CHEM_SC4_D3_029" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which quantity counts protons in an atom?</Prompt>
+    <Explanation>Proton count defines an element.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Оптична</Option>
-      <Option Id="O2" IsCorrect="true">Верижна (структурна)</Option>
-      <Option Id="O3" IsCorrect="false">Геометрична цис-транс</Option>
-      <Option Id="O4" IsCorrect="false">Тавтомерия</Option>
+      <Option Id="O1" IsCorrect="false">Proton</Option>
+      <Option Id="O2" IsCorrect="false">Mass number</Option>
+      <Option Id="O3" IsCorrect="false">Neutron</Option>
+      <Option Id="O4" IsCorrect="true">Atomic number</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D1_01" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички химични елементи, които са метали.</Prompt>
+  <Question Id="CHEM_SC4_D3_030" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which quantity is approximately protons plus neutrons?</Prompt>
+    <Explanation>Add the protons and neutrons.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Желязо</Option>
-      <Option Id="O2" IsCorrect="false">Кислород</Option>
-      <Option Id="O3" IsCorrect="true">Мед</Option>
-      <Option Id="O4" IsCorrect="true">Злато</Option>
+      <Option Id="O1" IsCorrect="false">Neutron</Option>
+      <Option Id="O2" IsCorrect="true">Mass number</Option>
+      <Option Id="O3" IsCorrect="false">Electron</Option>
+      <Option Id="O4" IsCorrect="false">Proton</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D1_02" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички агрегатни състояния на водата в природата.</Prompt>
+  <Question Id="CHEM_SC4_D4_031" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which state of matter has a definite volume but no fixed shape?</Prompt>
+    <Explanation>Liquids flow while retaining their volume.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Твърдо</Option>
-      <Option Id="O2" IsCorrect="true">Течно</Option>
-      <Option Id="O3" IsCorrect="true">Газообразно</Option>
-      <Option Id="O4" IsCorrect="false">Кристална решетка от желязо</Option>
+      <Option Id="O1" IsCorrect="false">Solid</Option>
+      <Option Id="O2" IsCorrect="false">Gas</Option>
+      <Option Id="O3" IsCorrect="true">Liquid</Option>
+      <Option Id="O4" IsCorrect="false">Plasma</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D1_03" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички елементи, влизащи в състава на водата (H₂O).</Prompt>
+  <Question Id="CHEM_SC4_D4_032" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which state of matter has both fixed shape and volume?</Prompt>
+    <Explanation>Solids maintain shape and volume.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Водород</Option>
-      <Option Id="O2" IsCorrect="false">Въглерод</Option>
-      <Option Id="O3" IsCorrect="true">Кислород</Option>
-      <Option Id="O4" IsCorrect="false">Азот</Option>
+      <Option Id="O1" IsCorrect="true">Solid</Option>
+      <Option Id="O2" IsCorrect="false">Plasma</Option>
+      <Option Id="O3" IsCorrect="false">Liquid</Option>
+      <Option Id="O4" IsCorrect="false">Sublimation</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D1_04" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички вещества, които се разтварят добре във вода.</Prompt>
+  <Question Id="CHEM_SC4_D4_033" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which state of matter has neither fixed shape nor volume?</Prompt>
+    <Explanation>Gases expand to fill a container.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Готварска сол</Option>
-      <Option Id="O2" IsCorrect="true">Захар</Option>
-      <Option Id="O3" IsCorrect="false">Пясък</Option>
-      <Option Id="O4" IsCorrect="true">Меден сулфат</Option>
+      <Option Id="O1" IsCorrect="false">Plasma</Option>
+      <Option Id="O2" IsCorrect="true">Gas</Option>
+      <Option Id="O3" IsCorrect="false">Liquid</Option>
+      <Option Id="O4" IsCorrect="false">Sublimation</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D1_05" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички правилни химични символи.</Prompt>
+  <Question Id="CHEM_SC4_D4_034" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which state contains many electrically charged particles?</Prompt>
+    <Explanation>Plasma contains mobile charged particles.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Fe — желязо</Option>
-      <Option Id="O2" IsCorrect="true">Cu — мед</Option>
-      <Option Id="O3" IsCorrect="false">Go — злато</Option>
-      <Option Id="O4" IsCorrect="true">Ag — сребро</Option>
+      <Option Id="O1" IsCorrect="false">Liquid</Option>
+      <Option Id="O2" IsCorrect="false">Solid</Option>
+      <Option Id="O3" IsCorrect="false">Sublimation</Option>
+      <Option Id="O4" IsCorrect="true">Plasma</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D2_06" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички благородни (инертни) газове.</Prompt>
+  <Question Id="CHEM_SC4_D4_035" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which term describes matter changing directly from solid to gas?</Prompt>
+    <Explanation>Sublimation skips the liquid phase.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Хелий</Option>
-      <Option Id="O2" IsCorrect="true">Неон</Option>
-      <Option Id="O3" IsCorrect="false">Хлор</Option>
-      <Option Id="O4" IsCorrect="true">Аргон</Option>
+      <Option Id="O1" IsCorrect="false">Gas</Option>
+      <Option Id="O2" IsCorrect="false">Plasma</Option>
+      <Option Id="O3" IsCorrect="true">Sublimation</Option>
+      <Option Id="O4" IsCorrect="false">Liquid</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D2_07" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички халогенни елементи.</Prompt>
+  <Question Id="CHEM_SC4_D4_036" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which pH range describes an acidic aqueous solution at 25°C?</Prompt>
+    <Explanation>Acids increase hydrogen ion concentration.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Флуор</Option>
-      <Option Id="O2" IsCorrect="true">Хлор</Option>
-      <Option Id="O3" IsCorrect="false">Натрий</Option>
-      <Option Id="O4" IsCorrect="true">Бром</Option>
+      <Option Id="O1" IsCorrect="false">Redox reaction</Option>
+      <Option Id="O2" IsCorrect="false">Above 7</Option>
+      <Option Id="O3" IsCorrect="false">7</Option>
+      <Option Id="O4" IsCorrect="true">Below 7</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D2_08" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички киселини.</Prompt>
+  <Question Id="CHEM_SC4_D4_037" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which pH value is neutral for pure water at 25°C?</Prompt>
+    <Explanation>At 25°C pure water has equal hydrogen and hydroxide ion concentrations.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">HCl</Option>
-      <Option Id="O2" IsCorrect="false">NaOH</Option>
-      <Option Id="O3" IsCorrect="true">H₂SO₄</Option>
-      <Option Id="O4" IsCorrect="true">HNO₃</Option>
+      <Option Id="O1" IsCorrect="false">Below 7</Option>
+      <Option Id="O2" IsCorrect="false">Redox reaction</Option>
+      <Option Id="O3" IsCorrect="true">7</Option>
+      <Option Id="O4" IsCorrect="false">Above 7</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D2_09" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички градивни частици на атома.</Prompt>
+  <Question Id="CHEM_SC4_D4_038" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which pH range describes a basic aqueous solution at 25°C?</Prompt>
+    <Explanation>Bases lower hydrogen ion concentration.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Протон</Option>
-      <Option Id="O2" IsCorrect="true">Неутрон</Option>
-      <Option Id="O3" IsCorrect="true">Електрон</Option>
-      <Option Id="O4" IsCorrect="false">Молекула</Option>
+      <Option Id="O1" IsCorrect="false">7</Option>
+      <Option Id="O2" IsCorrect="false">Exothermic reaction</Option>
+      <Option Id="O3" IsCorrect="true">Above 7</Option>
+      <Option Id="O4" IsCorrect="false">Below 7</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D2_10" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички признаци за протичане на химична реакция.</Prompt>
+  <Question Id="CHEM_SC4_D4_039" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which type of reaction transfers electrons?</Prompt>
+    <Explanation>Oxidation and reduction occur together.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Отделяне на газ</Option>
-      <Option Id="O2" IsCorrect="true">Образуване на утайка</Option>
-      <Option Id="O3" IsCorrect="true">Промяна на цвета</Option>
-      <Option Id="O4" IsCorrect="false">Срязване на лист хартия</Option>
+      <Option Id="O1" IsCorrect="false">Exothermic reaction</Option>
+      <Option Id="O2" IsCorrect="false">7</Option>
+      <Option Id="O3" IsCorrect="true">Redox reaction</Option>
+      <Option Id="O4" IsCorrect="false">Below 7</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D3_11" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички основи (хидроксиди).</Prompt>
+  <Question Id="CHEM_SC4_D4_040" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which reaction releases heat to the surroundings?</Prompt>
+    <Explanation>Heat flows out into the surroundings.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">NaOH</Option>
-      <Option Id="O2" IsCorrect="true">KOH</Option>
-      <Option Id="O3" IsCorrect="false">H₂CO₃</Option>
-      <Option Id="O4" IsCorrect="true">Ca(OH)₂</Option>
+      <Option Id="O1" IsCorrect="false">Redox reaction</Option>
+      <Option Id="O2" IsCorrect="false">Above 7</Option>
+      <Option Id="O3" IsCorrect="false">7</Option>
+      <Option Id="O4" IsCorrect="true">Exothermic reaction</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D3_12" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички алотропни форми на въглерода.</Prompt>
+  <Question Id="CHEM_SC4_D5_041" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the horizontal row of the periodic table called?</Prompt>
+    <Explanation>Periods run horizontally.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Диамант</Option>
-      <Option Id="O2" IsCorrect="true">Графит</Option>
-      <Option Id="O3" IsCorrect="true">Фулерен</Option>
-      <Option Id="O4" IsCorrect="false">Кварц</Option>
+      <Option Id="O1" IsCorrect="false">Catalyst</Option>
+      <Option Id="O2" IsCorrect="true">Period</Option>
+      <Option Id="O3" IsCorrect="false">Solute</Option>
+      <Option Id="O4" IsCorrect="false">Solution</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D3_13" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички алкални метали.</Prompt>
+  <Question Id="CHEM_SC4_D5_042" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is a vertical column of the periodic table called?</Prompt>
+    <Explanation>Groups run vertically.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Литий</Option>
-      <Option Id="O2" IsCorrect="true">Натрий</Option>
-      <Option Id="O3" IsCorrect="false">Калций</Option>
-      <Option Id="O4" IsCorrect="true">Калий</Option>
+      <Option Id="O1" IsCorrect="true">Group</Option>
+      <Option Id="O2" IsCorrect="false">Solute</Option>
+      <Option Id="O3" IsCorrect="false">Catalyst</Option>
+      <Option Id="O4" IsCorrect="false">Solution</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D3_14" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички въглеводороди.</Prompt>
+  <Question Id="CHEM_SC4_D5_043" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is a substance that speeds up a reaction without being consumed called?</Prompt>
+    <Explanation>A catalyst lowers the activation barrier.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Метан (CH₄)</Option>
-      <Option Id="O2" IsCorrect="true">Етен (C₂H₄)</Option>
-      <Option Id="O3" IsCorrect="false">Етанол (C₂H₅OH)</Option>
-      <Option Id="O4" IsCorrect="true">Бензен (C₆H₆)</Option>
+      <Option Id="O1" IsCorrect="false">Solute</Option>
+      <Option Id="O2" IsCorrect="false">Period</Option>
+      <Option Id="O3" IsCorrect="false">Solution</Option>
+      <Option Id="O4" IsCorrect="true">Catalyst</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D3_15" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички фактори, които влияят върху скоростта на химичната реакция.</Prompt>
+  <Question Id="CHEM_SC4_D5_044" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is a mixture with a uniformly distributed solute called?</Prompt>
+    <Explanation>A solution is a uniform mixture.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Температура</Option>
-      <Option Id="O2" IsCorrect="true">Концентрация на реагентите</Option>
-      <Option Id="O3" IsCorrect="true">Наличие на катализатор</Option>
-      <Option Id="O4" IsCorrect="false">Цвят на епруветката</Option>
+      <Option Id="O1" IsCorrect="false">Solute</Option>
+      <Option Id="O2" IsCorrect="true">Solution</Option>
+      <Option Id="O3" IsCorrect="false">Group</Option>
+      <Option Id="O4" IsCorrect="false">Period</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D4_16" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички силни електролити във воден разтвор.</Prompt>
+  <Question Id="CHEM_SC4_D5_045" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the substance dissolved in a solution called?</Prompt>
+    <Explanation>The solute dissolves in the solvent.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">HCl</Option>
-      <Option Id="O2" IsCorrect="true">NaOH</Option>
-      <Option Id="O3" IsCorrect="false">CH₃COOH</Option>
-      <Option Id="O4" IsCorrect="true">NaCl</Option>
+      <Option Id="O1" IsCorrect="false">Group</Option>
+      <Option Id="O2" IsCorrect="false">Catalyst</Option>
+      <Option Id="O3" IsCorrect="true">Solute</Option>
+      <Option Id="O4" IsCorrect="false">Period</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D4_17" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички амфотерни хидроксиди.</Prompt>
+  <Question Id="CHEM_SC4_D5_046" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which gas is the main component of Earth's dry atmosphere?</Prompt>
+    <Explanation>Nitrogen makes up about 78% of dry air.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Zn(OH)₂</Option>
-      <Option Id="O2" IsCorrect="true">Al(OH)₃</Option>
-      <Option Id="O3" IsCorrect="false">NaOH</Option>
-      <Option Id="O4" IsCorrect="true">Be(OH)₂</Option>
+      <Option Id="O1" IsCorrect="false">Neon</Option>
+      <Option Id="O2" IsCorrect="false">Oxygen</Option>
+      <Option Id="O3" IsCorrect="true">Nitrogen</Option>
+      <Option Id="O4" IsCorrect="false">Carbon dioxide</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D4_18" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички реакции, при които се променя степента на окисление (ОВП).</Prompt>
+  <Question Id="CHEM_SC4_D5_047" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which gas is required for ordinary combustion in air?</Prompt>
+    <Explanation>Oxygen supports ordinary combustion.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">2Mg + O₂ → 2MgO</Option>
-      <Option Id="O2" IsCorrect="true">Zn + 2HCl → ZnCl₂ + H₂</Option>
-      <Option Id="O3" IsCorrect="false">NaOH + HCl → NaCl + H₂O</Option>
-      <Option Id="O4" IsCorrect="true">2H₂ + O₂ → 2H₂O</Option>
+      <Option Id="O1" IsCorrect="false">Nitrogen</Option>
+      <Option Id="O2" IsCorrect="true">Oxygen</Option>
+      <Option Id="O3" IsCorrect="false">Hydrogen</Option>
+      <Option Id="O4" IsCorrect="false">Neon</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D4_19" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички функционални групи, съдържащи кислород.</Prompt>
+  <Question Id="CHEM_SC4_D5_048" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which noble gas is commonly used in bright advertising signs?</Prompt>
+    <Explanation>Neon glows reddish orange in a discharge tube.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Хидроксилна (-OH)</Option>
-      <Option Id="O2" IsCorrect="true">Карбонилна (&gt;C=O)</Option>
-      <Option Id="O3" IsCorrect="false">Аминогрупа (-NH₂)</Option>
-      <Option Id="O4" IsCorrect="true">Карбоксилна (-COOH)</Option>
+      <Option Id="O1" IsCorrect="false">Carbon dioxide</Option>
+      <Option Id="O2" IsCorrect="false">Hydrogen</Option>
+      <Option Id="O3" IsCorrect="false">Nitrogen</Option>
+      <Option Id="O4" IsCorrect="true">Neon</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D4_20" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички изомери с молекулна формула C₄H₁₀.</Prompt>
+  <Question Id="CHEM_SC4_D5_049" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which gas makes fizzy drinks bubble?</Prompt>
+    <Explanation>Plants take in carbon dioxide to make sugars.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">н-Бутан</Option>
-      <Option Id="O2" IsCorrect="true">2-Метилпропан</Option>
-      <Option Id="O3" IsCorrect="false">Циклобутан</Option>
-      <Option Id="O4" IsCorrect="true">Изобутан</Option>
+      <Option Id="O1" IsCorrect="false">Nitrogen</Option>
+      <Option Id="O2" IsCorrect="false">Neon</Option>
+      <Option Id="O3" IsCorrect="false">Oxygen</Option>
+      <Option Id="O4" IsCorrect="true">Carbon dioxide</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D5_21" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички молекули с линейна геометрия.</Prompt>
+  <Question Id="CHEM_SC4_D5_050" Knowledge="Chemistry" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which gas is the lightest element in the periodic table?</Prompt>
+    <Explanation>Hydrogen has just one proton.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">CO₂</Option>
-      <Option Id="O2" IsCorrect="true">C₂H₂ (етин)</Option>
-      <Option Id="O3" IsCorrect="false">H₂O</Option>
-      <Option Id="O4" IsCorrect="true">BeCl₂</Option>
+      <Option Id="O1" IsCorrect="false">Neon</Option>
+      <Option Id="O2" IsCorrect="false">Oxygen</Option>
+      <Option Id="O3" IsCorrect="false">Carbon dioxide</Option>
+      <Option Id="O4" IsCorrect="true">Hydrogen</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D5_22" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички условия за ароматност според правилото на Хюкел.</Prompt>
+  <Question Id="CHEM_MC_D1_001" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all noble gases.</Prompt>
+    <Explanation>Noble gases occupy group 18.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Циклична структура</Option>
-      <Option Id="O2" IsCorrect="true">Планарност (sp² хибридизация)</Option>
-      <Option Id="O3" IsCorrect="true">4n + 2 π-електрона</Option>
-      <Option Id="O4" IsCorrect="false">Наличие на тройна връзка</Option>
+      <Option Id="O1" IsCorrect="false">Hydrogen</Option>
+      <Option Id="O2" IsCorrect="false">Chlorine</Option>
+      <Option Id="O3" IsCorrect="true">Helium</Option>
+      <Option Id="O4" IsCorrect="true">Xenon</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D5_23" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички силни киселини по Брьонстед–Лоури.</Prompt>
+  <Question Id="CHEM_MC_D1_002" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all alkali metals.</Prompt>
+    <Explanation>Alkali metals occupy group 1 below hydrogen.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">HClO₄</Option>
-      <Option Id="O2" IsCorrect="true">HI</Option>
-      <Option Id="O3" IsCorrect="false">HF</Option>
-      <Option Id="O4" IsCorrect="true">HNO₃</Option>
+      <Option Id="O1" IsCorrect="false">Aluminium</Option>
+      <Option Id="O2" IsCorrect="true">Rubidium</Option>
+      <Option Id="O3" IsCorrect="true">Sodium</Option>
+      <Option Id="O4" IsCorrect="false">Magnesium</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D5_24" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички величини, които са функции на състоянието в термодинамиката.</Prompt>
+  <Question Id="CHEM_MC_D2_003" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all halogens.</Prompt>
+    <Explanation>Halogens occupy group 17.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Енталпия (H)</Option>
-      <Option Id="O2" IsCorrect="true">Ентропия (S)</Option>
-      <Option Id="O3" IsCorrect="true">Вътрешна енергия (U)</Option>
-      <Option Id="O4" IsCorrect="false">Топлина (Q)</Option>
+      <Option Id="O1" IsCorrect="false">Argon</Option>
+      <Option Id="O2" IsCorrect="true">Iodine</Option>
+      <Option Id="O3" IsCorrect="false">Silver</Option>
+      <Option Id="O4" IsCorrect="true">Chlorine</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_MC_D5_25" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички видове междумолекулни взаимодействия.</Prompt>
+  <Question Id="CHEM_MC_D2_004" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all examples of chemical elements.</Prompt>
+    <Explanation>An element contains one kind of atom.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Водородна връзка</Option>
-      <Option Id="O2" IsCorrect="true">Дипол-диполно взаимодействие</Option>
-      <Option Id="O3" IsCorrect="true">Лондонови дисперсионни сили</Option>
-      <Option Id="O4" IsCorrect="false">Ковалентна σ-връзка</Option>
+      <Option Id="O1" IsCorrect="false">Air</Option>
+      <Option Id="O2" IsCorrect="true">Gold</Option>
+      <Option Id="O3" IsCorrect="true">Copper</Option>
+      <Option Id="O4" IsCorrect="false">Water</Option>
     </Options>
   </Question>
-  <Question Id="CHEM_NR_D1_01" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко водородни атома има в една молекула вода (H₂O)?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D1_02" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко кислородни атома има в молекулата на озона (O₃)?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D1_03" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
-    <Prompt>Кой е атомният номер на водорода в Периодичната система?</Prompt>
-    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D1_04" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко различни химични елемента изграждат молекулата на CO₂?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D1_05" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
-    <Prompt>При колко градуса по Целзий кипи чистата вода при нормално атмосферно налягане?</Prompt>
-    <RangeAnswer MinValue="100" MaxValue="100" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D2_06" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
-    <Prompt>Кой е атомният номер на въглерода?</Prompt>
-    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D2_07" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
-    <Prompt>Кой е атомният номер на кислорода?</Prompt>
-    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D2_08" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко периода има в Периодичната система на химичните елементи?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D2_09" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко водородни атома съдържа молекулата на метана (CH₄)?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D2_10" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
-    <Prompt>Каква е максималната стойност на скалата на pH при 25°C?</Prompt>
-    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D3_11" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко електрона може да побере най-много първият електронен слой (K)?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D3_12" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко електрона може да побере най-много вторият електронен слой (L)?</Prompt>
-    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D3_13" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко въглеродни атома има в молекулата на бензена (C₆H₆)?</Prompt>
-    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D3_14" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко общи електронни двойки има в тройната връзка на молекулата N₂?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D3_15" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко грама е моларната маса на NaOH (Ar(Na)=23, Ar(O)=16, Ar(H)=1)?</Prompt>
-    <RangeAnswer MinValue="40" MaxValue="40" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D4_16" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко π-електрона има в ароматния пръстен на бензена?</Prompt>
-    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D4_17" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко атома общо изграждат една молекула сярна киселина (H₂SO₄)?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D4_18" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
-    <Prompt>Какво е pH на разтвор с концентрация на водородни йони [H⁺] = 10⁻³ mol/L?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D4_19" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко валентни електрона има атомът на азота?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D4_20" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко мола H₂O се получават при пълното изгаряне на 1 мол CH₄?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D5_21" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко орбитали има в d-подслоя?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D5_22" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко максимално електрона могат да заемат f-подслоя?</Prompt>
-    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D5_23" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко хирални (асиметрични) въглеродни атома има в молекулата на 2-хлоробутана?</Prompt>
-    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D5_24" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
-    <Prompt>Каква е степента на окисление на мангана в калиевия перманганат (KMnO₄)?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_NR_D5_25" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко σ-връзки има общо в молекулата на етена (C₂H₄)?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="CHEM_SA_D1_01" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича най-малката градивна частица на химичния елемент, запазваща свойствата му? (една дума)</Prompt>
-    <ShortAnswer Expected="атом" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D1_02" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича газът с формула O₂? (една дума)</Prompt>
-    <ShortAnswer Expected="кислород" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D1_03" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича най-лекият химичен елемент? (една дума)</Prompt>
-    <ShortAnswer Expected="водород" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D1_04" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича твърдото състояние на водата? (една дума)</Prompt>
-    <ShortAnswer Expected="лед" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D1_05" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Какъв цвят придобива лакмусът в кисела среда? (една дума)</Prompt>
-    <ShortAnswer Expected="червен" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D2_06" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича отрицателно заредената частица в атома? (една дума)</Prompt>
-    <ShortAnswer Expected="електрон" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D2_07" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича положително зареденият йон? (една дума)</Prompt>
-    <ShortAnswer Expected="катион" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D2_08" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича отрицателно зареденият йон? (една дума)</Prompt>
-    <ShortAnswer Expected="анион" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D2_09" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича реакцията на взаимодействие между киселина и основа? (една дума)</Prompt>
-    <ShortAnswer Expected="неутрализация" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D2_10" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Какъв е най-простият алкан с формула CH₄? (една дума)</Prompt>
-    <ShortAnswer Expected="метан" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D3_11" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се наричат атомите на един и същ елемент с различен брой неутрони? (една дума)</Prompt>
-    <ShortAnswer Expected="изотопи" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D3_12" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича процесът на отдаване на електрони? (една дума)</Prompt>
-    <ShortAnswer Expected="окисление" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D3_13" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича процесът на приемане на електрони? (една дума)</Prompt>
-    <ShortAnswer Expected="редукция" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D3_14" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се наричат съединенията с еднакъв качествен и количествен състав, но различен строеж? (една дума)</Prompt>
-    <ShortAnswer Expected="изомери" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D3_15" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича алкохолът с формула C₂H₅OH? (една дума)</Prompt>
-    <ShortAnswer Expected="етанол" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D4_16" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича веществото, което ускорява химична реакция без да се изразходва? (една дума)</Prompt>
-    <ShortAnswer Expected="катализатор" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D4_17" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича разлагането на електролит под действие на постоянен електричен ток? (една дума)</Prompt>
-    <ShortAnswer Expected="електролиза" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D4_18" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича най-простият ароматен въглеводород C₆H₆? (една дума)</Prompt>
-    <ShortAnswer Expected="бензен" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D4_19" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича реакцията на получаване на естер от киселина и алкохол? (една дума)</Prompt>
-    <ShortAnswer Expected="естерификация" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D4_20" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се наричат високомолекулните съединения, изградени от многократно повтарящи се звена? (една дума)</Prompt>
-    <ShortAnswer Expected="полимери" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D5_21" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича смес от равни количества два енантиомера без оптична активност? (една дума)</Prompt>
-    <ShortAnswer Expected="рацемат" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D5_22" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича величината, мярка за безпорядъка в термодинамичната система? (една дума)</Prompt>
-    <ShortAnswer Expected="ентропия" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D5_23" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича способността на атом да привлича общите електронни двойки в химична връзка? (една дума)</Prompt>
-    <ShortAnswer Expected="електроотрицателност" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D5_24" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича разтвор, който поддържа относително постоянно pH при добавяне на киселина или основа? (една дума)</Prompt>
-    <ShortAnswer Expected="буфер" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_SA_D5_25" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се наричат стереоизомерите, които се отнасят помежду си като предмет и огледален образ? (една дума)</Prompt>
-    <ShortAnswer Expected="енантиомери" CaseSensitive="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D1_01" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Водата е химично съединение.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D1_02" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Златото е газ при стайна температура.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D1_03" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Въздухът е смес от газове.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D1_04" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Химичният символ на въглерода е Ca.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D1_05" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Желязото ръждясва при взаимодействие с кислород и влага.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D2_06" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
-    <Prompt>В неутралния атом броят на протоните е равен на броя на електроните.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D2_07" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Разтворите с pH = 2 са силно алкални (основни).</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D2_08" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Неутроните нямат електричен заряд.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D2_09" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Натриевият хлорид (NaCl) е киселина.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D2_10" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Благородните газове имат запълнен външен електронен слой.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D3_11" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Алкените съдържат поне една двойна въглерод-въглеродна връзка.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D3_12" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
-    <Prompt>При екзотермичните реакции системата поглъща топлина от околната среда.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D3_13" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Водородната връзка е причина за необичайно високата температура на кипене на водата.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D3_14" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Всички метали са в течно състояние при стайна температура.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D3_15" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Изотопите на един елемент имат еднакъв брой протони.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D4_16" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Катализаторът променя стойността на химичното равновесие.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D4_17" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Карбоксилната група има формула -COOH.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D4_18" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
-    <Prompt>При редукция степента на окисление на елемента се понижава.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D4_19" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Алдехидите и кетоните не съдържат карбонилна група.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D4_20" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Електроотрицателността по периоди в Периодичната система расте отляво надясно.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D5_21" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Според принципа на Паули в една атомна орбитала могат да се намират най-много два електрона с противоположни спинове.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D5_22" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Всички циклични въглеводороди са ароматни.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D5_23" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Спонтанните процеси при постоянни температура и налягане протичат с намаляване на свободната енергия на Гибс (ΔG &lt; 0).</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="CHEM_TF_D5_24" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
-    <Prompt>sp-хибридизацията води до тетраедрична геометрия на молекулата.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="CHEM_TF_D5_25" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Аминокиселините проявяват амфотерни свойства.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="CHEM_MC_D3_005" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all examples of compounds.</Prompt>
+    <Explanation>Compounds combine different elements chemically.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Methane</Option>
+      <Option Id="O2" IsCorrect="false">Helium</Option>
+      <Option Id="O3" IsCorrect="false">Oxygen gas</Option>
+      <Option Id="O4" IsCorrect="true">Water</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_006" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all examples of physical changes.</Prompt>
+    <Explanation>A physical change preserves chemical identity.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Freezing water</Option>
+      <Option Id="O2" IsCorrect="false">Rusting iron</Option>
+      <Option Id="O3" IsCorrect="true">Melting ice</Option>
+      <Option Id="O4" IsCorrect="false">Cooking an egg</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_007" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all examples of chemical changes.</Prompt>
+    <Explanation>A chemical change produces new substances.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Burning wood</Option>
+      <Option Id="O2" IsCorrect="false">Freezing juice</Option>
+      <Option Id="O3" IsCorrect="false">Boiling water</Option>
+      <Option Id="O4" IsCorrect="true">Baking bread</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_008" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all basic subatomic particles found in atoms.</Prompt>
+    <Explanation>Atoms contain electrons around a nucleus of protons and usually neutrons.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Electrons</Option>
+      <Option Id="O2" IsCorrect="true">Protons</Option>
+      <Option Id="O3" IsCorrect="false">Viruses</Option>
+      <Option Id="O4" IsCorrect="false">Crystals</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_009" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all typical properties of acids in aqueous solution.</Prompt>
+    <Explanation>Acids increase hydrogen ion concentration in water.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Often have pH below 7</Option>
+      <Option Id="O2" IsCorrect="true">Can neutralize bases</Option>
+      <Option Id="O3" IsCorrect="false">Always contain sodium</Option>
+      <Option Id="O4" IsCorrect="false">Are all solids</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_010" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all common laboratory separation methods.</Prompt>
+    <Explanation>Separation uses differences such as particle size or boiling point.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Distillation</Option>
+      <Option Id="O2" IsCorrect="false">Electroplating</Option>
+      <Option Id="O3" IsCorrect="true">Filtration</Option>
+      <Option Id="O4" IsCorrect="false">Combustion</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_011" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are noble gases?</Prompt>
+    <Explanation>Noble gases occupy group 18.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Nitrogen</Option>
+      <Option Id="O2" IsCorrect="true">Neon</Option>
+      <Option Id="O3" IsCorrect="true">Argon</Option>
+      <Option Id="O4" IsCorrect="false">Oxygen</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_012" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are alkali metals?</Prompt>
+    <Explanation>Alkali metals occupy group 1 below hydrogen.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Sodium</Option>
+      <Option Id="O2" IsCorrect="false">Iron</Option>
+      <Option Id="O3" IsCorrect="true">Rubidium</Option>
+      <Option Id="O4" IsCorrect="false">Calcium</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_013" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are halogens?</Prompt>
+    <Explanation>Halogens occupy group 17.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Fluorine</Option>
+      <Option Id="O2" IsCorrect="false">Silver</Option>
+      <Option Id="O3" IsCorrect="false">Gold</Option>
+      <Option Id="O4" IsCorrect="true">Chlorine</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_014" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are examples of chemical elements?</Prompt>
+    <Explanation>An element contains one kind of atom.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Table salt</Option>
+      <Option Id="O2" IsCorrect="true">Copper</Option>
+      <Option Id="O3" IsCorrect="false">Water</Option>
+      <Option Id="O4" IsCorrect="true">Oxygen</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_015" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are examples of compounds?</Prompt>
+    <Explanation>Compounds combine different elements chemically.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Iron</Option>
+      <Option Id="O2" IsCorrect="true">Carbon dioxide</Option>
+      <Option Id="O3" IsCorrect="false">Oxygen gas</Option>
+      <Option Id="O4" IsCorrect="true">Water</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_016" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are examples of physical changes?</Prompt>
+    <Explanation>A physical change preserves chemical identity.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Boiling water</Option>
+      <Option Id="O2" IsCorrect="true">Melting ice</Option>
+      <Option Id="O3" IsCorrect="false">Burning wood</Option>
+      <Option Id="O4" IsCorrect="false">Cooking an egg</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_017" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are examples of chemical changes?</Prompt>
+    <Explanation>A chemical change produces new substances.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Baking bread</Option>
+      <Option Id="O2" IsCorrect="false">Freezing juice</Option>
+      <Option Id="O3" IsCorrect="true">Rusting iron</Option>
+      <Option Id="O4" IsCorrect="false">Dissolving sugar</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_018" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are basic subatomic particles found in atoms?</Prompt>
+    <Explanation>Atoms contain electrons around a nucleus of protons and usually neutrons.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Crystals</Option>
+      <Option Id="O2" IsCorrect="true">Protons</Option>
+      <Option Id="O3" IsCorrect="false">Molecules</Option>
+      <Option Id="O4" IsCorrect="true">Electrons</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_019" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are typical properties of acids in aqueous solution?</Prompt>
+    <Explanation>Acids increase hydrogen ion concentration in water.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Can donate protons</Option>
+      <Option Id="O2" IsCorrect="true">May react with some metals</Option>
+      <Option Id="O3" IsCorrect="false">Are all solids</Option>
+      <Option Id="O4" IsCorrect="false">Are always harmless</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_020" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are common laboratory separation methods?</Prompt>
+    <Explanation>Separation uses differences such as particle size or boiling point.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Filtration</Option>
+      <Option Id="O2" IsCorrect="false">Electroplating</Option>
+      <Option Id="O3" IsCorrect="false">Combustion</Option>
+      <Option Id="O4" IsCorrect="true">Distillation</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D1_021" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Choose the noble gases.</Prompt>
+    <Explanation>Noble gases occupy group 18.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Nitrogen</Option>
+      <Option Id="O2" IsCorrect="true">Xenon</Option>
+      <Option Id="O3" IsCorrect="false">Hydrogen</Option>
+      <Option Id="O4" IsCorrect="true">Neon</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D2_022" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Choose the halogens.</Prompt>
+    <Explanation>Halogens occupy group 17.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Argon</Option>
+      <Option Id="O2" IsCorrect="true">Bromine</Option>
+      <Option Id="O3" IsCorrect="false">Neon</Option>
+      <Option Id="O4" IsCorrect="true">Fluorine</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D3_023" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Choose the examples of compounds.</Prompt>
+    <Explanation>Compounds combine different elements chemically.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Gold</Option>
+      <Option Id="O2" IsCorrect="true">Carbon dioxide</Option>
+      <Option Id="O3" IsCorrect="false">Iron</Option>
+      <Option Id="O4" IsCorrect="true">Water</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D4_024" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Choose the examples of chemical changes.</Prompt>
+    <Explanation>A chemical change produces new substances.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Digestion</Option>
+      <Option Id="O2" IsCorrect="true">Baking bread</Option>
+      <Option Id="O3" IsCorrect="false">Boiling water</Option>
+      <Option Id="O4" IsCorrect="false">Dissolving sugar</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_MC_D5_025" Knowledge="Chemistry" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Choose the typical properties of acids in aqueous solution.</Prompt>
+    <Explanation>Acids increase hydrogen ion concentration in water.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Always contain sodium</Option>
+      <Option Id="O2" IsCorrect="false">Always have pH above 7</Option>
+      <Option Id="O3" IsCorrect="true">May react with some metals</Option>
+      <Option Id="O4" IsCorrect="true">Often have pH below 7</Option>
+    </Options>
+  </Question>
+  <Question Id="CHEM_TF_D1_001" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A neutral atom has equal numbers of protons and electrons.</Prompt>
+    <Explanation>Equal numbers of positive protons and negative electrons cancel.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D1_002" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A neutral atom must have more electrons than protons.</Prompt>
+    <Explanation>Equal numbers of positive protons and negative electrons cancel.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D1_003" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Water is composed of hydrogen and oxygen.</Prompt>
+    <Explanation>H2O contains two hydrogen atoms and one oxygen atom.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D1_004" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Water is composed of oxygen and nitrogen only.</Prompt>
+    <Explanation>H2O contains two hydrogen atoms and one oxygen atom.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D1_005" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>An electron has a negative electric charge.</Prompt>
+    <Explanation>Electrons are negative and protons positive.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D1_006" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A proton has a negative electric charge.</Prompt>
+    <Explanation>Electrons are negative and protons positive.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D1_007" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A proton has a positive electric charge.</Prompt>
+    <Explanation>Protons are positive and neutrons neutral.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D1_008" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A neutron has a positive electric charge.</Prompt>
+    <Explanation>Protons are positive and neutrons neutral.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D2_009" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Carbon has atomic number 6.</Prompt>
+    <Explanation>Carbon has six protons, even in carbon-12.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D2_010" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Carbon has atomic number 12.</Prompt>
+    <Explanation>Carbon has six protons, even in carbon-12.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D2_011" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>An isotope of an element has a different number of neutrons.</Prompt>
+    <Explanation>Isotopes share a proton count but differ in neutrons.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D2_012" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Isotopes of an element have different numbers of protons.</Prompt>
+    <Explanation>Isotopes share a proton count but differ in neutrons.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D2_013" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Sodium reacts readily with water.</Prompt>
+    <Explanation>Sodium reacts readily with water while gold is relatively inert.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D2_014" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Gold reacts violently with cold water under ordinary conditions.</Prompt>
+    <Explanation>Sodium reacts readily with water while gold is relatively inert.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D2_015" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The pH of pure water is about 7 at 25°C.</Prompt>
+    <Explanation>Pure water is neutral at pH 7 at 25°C.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D2_016" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The pH of pure water is always 0 at 25°C.</Prompt>
+    <Explanation>Pure water is neutral at pH 7 at 25°C.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D3_017" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Rusting is a chemical process involving oxidation.</Prompt>
+    <Explanation>Iron reacts with oxygen and moisture to form rust.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D3_018" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Rusting is the process of turning iron into pure gold.</Prompt>
+    <Explanation>Iron reacts with oxygen and moisture to form rust.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D3_019" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A catalyst can increase reaction speed.</Prompt>
+    <Explanation>A catalyst speeds a reaction and is regenerated.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D3_020" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A catalyst is always used up completely in a reaction.</Prompt>
+    <Explanation>A catalyst speeds a reaction and is regenerated.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D3_021" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The periodic table organizes elements by atomic number.</Prompt>
+    <Explanation>Atomic number increases across each period.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D3_022" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The periodic table is arranged alphabetically by element name.</Prompt>
+    <Explanation>Atomic number increases across each period.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D3_023" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>CO2 contains one carbon atom and two oxygen atoms.</Prompt>
+    <Explanation>In CO2 only O has a subscript, giving two oxygens.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D3_024" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="3">
+    <Prompt>CO2 contains two carbon atoms and one oxygen atom.</Prompt>
+    <Explanation>In CO2 only O has a subscript, giving two oxygens.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D4_025" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Table salt is sodium chloride.</Prompt>
+    <Explanation>Table salt is sodium chloride, NaCl.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D4_026" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Table salt is pure carbon dioxide.</Prompt>
+    <Explanation>Table salt is sodium chloride, NaCl.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D4_027" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Helium is a noble gas.</Prompt>
+    <Explanation>Helium belongs to group 18, the noble gases.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D4_028" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Helium is an alkali metal.</Prompt>
+    <Explanation>Helium belongs to group 18, the noble gases.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D4_029" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>An acid can react with a base in neutralization.</Prompt>
+    <Explanation>Neutralisation is an acid-base reaction.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D4_030" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Neutralization always creates a radioactive element.</Prompt>
+    <Explanation>Neutralisation is an acid-base reaction.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D4_031" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Evaporation can occur below a liquid's boiling point.</Prompt>
+    <Explanation>Surface molecules can escape below the boiling point.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D4_032" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Evaporation only occurs above 100°C for every liquid.</Prompt>
+    <Explanation>Surface molecules can escape below the boiling point.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D5_033" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A physical change need not form a new substance.</Prompt>
+    <Explanation>Physical changes preserve chemical identity.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D5_034" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>All physical changes create new chemical elements.</Prompt>
+    <Explanation>Physical changes preserve chemical identity.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D5_035" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The chemical symbol for iron is Fe.</Prompt>
+    <Explanation>Fe comes from ferrum while Ir means iridium.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D5_036" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The chemical symbol for iron is Ir.</Prompt>
+    <Explanation>Fe comes from ferrum while Ir means iridium.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D5_037" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Diamond and graphite are forms of carbon.</Prompt>
+    <Explanation>Both are carbon with different atomic arrangements.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D5_038" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Diamond and graphite are forms of sodium.</Prompt>
+    <Explanation>Both are carbon with different atomic arrangements.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_TF_D5_039" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A solute is dissolved in a solvent.</Prompt>
+    <Explanation>A solvent dissolves a solute, as water dissolves salt.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="CHEM_TF_D5_040" Knowledge="Chemistry" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A solvent is always a solid metal.</Prompt>
+    <Explanation>A solvent dissolves a solute, as water dissolves salt.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="CHEM_NR_D1_001" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
+    <Prompt>What is the atomic number of hydrogen?</Prompt>
+    <Explanation>Hydrogen has one proton.</Explanation>
+    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D1_002" Knowledge="Chemistry" Kind="NumericRange" Difficulty="1">
+    <Prompt>What is the atomic number of helium?</Prompt>
+    <Explanation>Helium has two protons.</Explanation>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D2_003" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
+    <Prompt>What is the atomic number of carbon?</Prompt>
+    <Explanation>Carbon has six protons.</Explanation>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D2_004" Knowledge="Chemistry" Kind="NumericRange" Difficulty="2">
+    <Prompt>What is the atomic number of oxygen?</Prompt>
+    <Explanation>Oxygen has eight protons.</Explanation>
+    <RangeAnswer MinValue="8" MaxValue="8" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D3_005" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
+    <Prompt>What is the atomic number of nitrogen?</Prompt>
+    <Explanation>Nitrogen has seven protons.</Explanation>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D3_006" Knowledge="Chemistry" Kind="NumericRange" Difficulty="3">
+    <Prompt>What is the atomic number of sodium?</Prompt>
+    <Explanation>Sodium has eleven protons.</Explanation>
+    <RangeAnswer MinValue="11" MaxValue="11" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D4_007" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
+    <Prompt>What is the atomic number of chlorine?</Prompt>
+    <Explanation>Chlorine has seventeen protons.</Explanation>
+    <RangeAnswer MinValue="17" MaxValue="17" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D4_008" Knowledge="Chemistry" Kind="NumericRange" Difficulty="4">
+    <Prompt>What is the atomic number of iron?</Prompt>
+    <Explanation>Iron has twenty-six protons.</Explanation>
+    <RangeAnswer MinValue="26" MaxValue="26" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D5_009" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many oxygen atoms are present in one CO2 molecule?</Prompt>
+    <Explanation>The 2 after O counts oxygen atoms.</Explanation>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_NR_D5_010" Knowledge="Chemistry" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many hydrogen atoms are in one methane (CH4) molecule?</Prompt>
+    <Explanation>The 4 after H counts hydrogen atoms.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true" />
+  </Question>
+  <Question Id="CHEM_SA_D1_001" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the symbol of helium?</Prompt>
+    <Explanation>He distinguishes helium from hydrogen, H.</Explanation>
+    <ShortAnswer Expected="He" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D1_002" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the symbol of neon?</Prompt>
+    <Explanation>Ne is the noble gas with ten protons.</Explanation>
+    <ShortAnswer Expected="Ne" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D1_003" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the symbol of argon?</Prompt>
+    <Explanation>Ar is the noble gas in period three.</Explanation>
+    <ShortAnswer Expected="Ar" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D1_004" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the symbol of calcium?</Prompt>
+    <Explanation>Ca distinguishes calcium from carbon, C.</Explanation>
+    <ShortAnswer Expected="Ca" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D1_005" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the symbol of magnesium?</Prompt>
+    <Explanation>Mg is in the same group as calcium.</Explanation>
+    <ShortAnswer Expected="Mg" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D2_006" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the symbol of aluminium?</Prompt>
+    <Explanation>Al is the metal with thirteen protons.</Explanation>
+    <ShortAnswer Expected="Al" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D2_007" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the symbol of zinc?</Prompt>
+    <Explanation>Zn is the metal with thirty protons.</Explanation>
+    <ShortAnswer Expected="Zn" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D2_008" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the symbol of chlorine?</Prompt>
+    <Explanation>Cl is a halogen and C alone is carbon.</Explanation>
+    <ShortAnswer Expected="Cl" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D2_009" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the symbol of fluorine?</Prompt>
+    <Explanation>F is the lightest halogen.</Explanation>
+    <ShortAnswer Expected="F" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D2_010" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the symbol of phosphorus?</Prompt>
+    <Explanation>P has fifteen protons.</Explanation>
+    <ShortAnswer Expected="P" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D3_011" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the chemical formula for ozone?</Prompt>
+    <Explanation>Ozone contains three oxygen atoms.</Explanation>
+    <ShortAnswer Expected="O3" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D3_012" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the formula of oxygen gas?</Prompt>
+    <Explanation>Oxygen gas usually consists of pairs of atoms.</Explanation>
+    <ShortAnswer Expected="O2" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D3_013" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the chemical formula for hydrogen gas?</Prompt>
+    <Explanation>Hydrogen gas usually consists of pairs of atoms.</Explanation>
+    <ShortAnswer Expected="H2" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D3_014" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the common name for H2O?</Prompt>
+    <Explanation>H2O has twice as many hydrogen atoms as oxygen atoms.</Explanation>
+    <ShortAnswer Expected="Water" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D3_015" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the common name for NaCl?</Prompt>
+    <Explanation>Ionic salts contain positive and negative ions.</Explanation>
+    <ShortAnswer Expected="Salt" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D4_016" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What term means a pure substance consisting of one kind of atom?</Prompt>
+    <Explanation>One element has a single proton count.</Explanation>
+    <ShortAnswer Expected="Element" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D4_017" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is a substance composed of two or more elements chemically joined called?</Prompt>
+    <Explanation>A compound contains chemically bonded elements.</Explanation>
+    <ShortAnswer Expected="Compound" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D4_018" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What type of bond involves sharing electron pairs?</Prompt>
+    <Explanation>Covalent bonds involve shared electron pairs.</Explanation>
+    <ShortAnswer Expected="Covalent" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D4_019" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What type of bond forms through attraction between oppositely charged ions?</Prompt>
+    <Explanation>Opposite charges attract in an ionic bond.</Explanation>
+    <ShortAnswer Expected="Ionic" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D4_020" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is a homogeneous mixture of a solute and solvent called?</Prompt>
+    <Explanation>A solution has uniform composition.</Explanation>
+    <ShortAnswer Expected="Solution" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D5_021" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the process of liquid changing into gas at its surface?</Prompt>
+    <Explanation>Surface molecules escape into the gas phase.</Explanation>
+    <ShortAnswer Expected="Evaporation" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D5_022" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the process of gas turning into liquid called?</Prompt>
+    <Explanation>Cooling vapour can produce liquid droplets.</Explanation>
+    <ShortAnswer Expected="Condensation" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D5_023" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the separation technique based on boiling points called?</Prompt>
+    <Explanation>Distillation uses evaporation followed by condensation.</Explanation>
+    <ShortAnswer Expected="Distillation" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D5_024" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the loss of electrons called?</Prompt>
+    <Explanation>Oxidation involves loss of electrons.</Explanation>
+    <ShortAnswer Expected="Oxidation" CaseSensitive="false" />
+  </Question>
+  <Question Id="CHEM_SA_D5_025" Knowledge="Chemistry" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the gain of electrons called?</Prompt>
+    <Explanation>Reduction involves gain of electrons.</Explanation>
+    <ShortAnswer Expected="Reduction" CaseSensitive="false" />
   </Question>
 </Questions>

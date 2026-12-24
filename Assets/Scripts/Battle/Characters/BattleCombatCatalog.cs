@@ -25,12 +25,25 @@ public class BattleCombatCatalog : MonoBehaviour
     private void Awake()
     {
         Load(heroesXml, "Hero", heroes);
-        Load(englishEnemiesXml, "Enemy", enemies);
+        LoadEnemies(GameManager.Instance?.SelectedNode);
         if (heroes.Count != 70)
             Debug.LogError($"BattleCombatCatalog: Loaded {heroes.Count} heroes; expected 70. " +
                 "Check BattleCombatCatalog > Heroes Xml (must be the updated Resources/Heroes/XML/Heroes.xml).", this);
         else
             Debug.Log("BattleCombatCatalog: Loaded 70 hero definitions.", this);
+    }
+
+    public void LoadEnemies(LevelProgressSystem.LevelInfo node)
+    {
+        enemies.Clear();
+        var source = node == null ? englishEnemiesXml :
+            Resources.Load<TextAsset>(node.EnemiesFile);
+        if (!source)
+        {
+            Debug.LogError($"Missing enemy definitions for {node?.AreaId}.", this);
+            return;
+        }
+        Load(source, "Enemy", enemies);
     }
 
     private void Load(TextAsset asset, string tag, Dictionary<string, XElement> result)
@@ -72,6 +85,12 @@ public class BattleCombatCatalog : MonoBehaviour
             definition = dict.Values.FirstOrDefault(e =>
                 string.Equals((string)e.Element("PrefabId"), prefabName, StringComparison.OrdinalIgnoreCase)
                 || string.Equals((string)e.Attribute("Id"), prefabName, StringComparison.OrdinalIgnoreCase));
+        if (!hero && definition == null && unit.TryGetComponent<BossCombat>(out var boss))
+        {
+            var fallback = unit.GetComponent<BattleCombatStats>() ?? unit.gameObject.AddComponent<BattleCombatStats>();
+            boss.ConfigureFallback(fallback);
+            return true;
+        }
         if (definition == null)
         {
             Debug.LogError($"No XML {(hero ? "Hero" : "Enemy")} matching '{id}' / '{prefabName}'. Configure Hero ID aliases if needed.", unit);
@@ -82,8 +101,13 @@ public class BattleCombatCatalog : MonoBehaviour
         BattleCombatStats stats = unit.GetComponent<BattleCombatStats>();
         if (stats == null) stats = unit.gameObject.AddComponent<BattleCombatStats>();
         XElement defense = definition.Element("Defense");
-        stats.Configure((string)definition.Attribute("Id"), (string)definition.Element("Knowledge"),
-            (string)(definition.Element("Class") ?? definition.Element("Role")), (int?)statsElement.Attribute("MaxHp") ?? 1,
+        string definitionId = (string)definition.Attribute("Id");
+        string className = ((string)definition.Element("Class"))?.Trim();
+        // Role describes AI behaviour. Enemy IDs use Class_Variant.
+        if (!hero && string.IsNullOrWhiteSpace(className))
+            className = definitionId.Split('_')[0].Trim();
+        stats.Configure(definitionId, (string)definition.Element("Knowledge"),
+            className, (int?)statsElement.Attribute("MaxHp") ?? 1,
             (int?)statsElement.Attribute("AttackDamage") ?? 0,
             (int?)statsElement.Attribute("DodgeChancePercent") ?? 0,
             (int?)statsElement.Attribute("CounterChancePercent") ?? 0,
@@ -91,7 +115,8 @@ public class BattleCombatCatalog : MonoBehaviour
             (string)defense?.Attribute("Reaction") ?? "");
         if (hero)
         {
-            stats.SetHeroDefense((int?)defense?.Attribute("DamageTakenPercent") ?? 100);
+            stats.SetHeroDefense((int?)defense?.Attribute("DamageTakenPercent") ?? 100,
+                (int?)defense?.Attribute("ManaRegenOnCounter") ?? 0);
             Debug.Log($"Hero XML mapped: selected '{id}' -> '{stats.DefinitionId}', " +
                 $"Class='{stats.ClassName}', Knowledge='{stats.Knowledge}'.", unit);
         }

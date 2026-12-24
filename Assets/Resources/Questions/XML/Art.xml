@@ -1,753 +1,1128 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Art">
-  <Question Id="ART_SC4_D1_01" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кои са трите основни (първични) цвята в живописта?</Prompt>
+  <Question Id="ART_SC4_D1_001" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted the Mona Lisa?</Prompt>
+    <Explanation>Leonardo also painted The Last Supper.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Червен, жълт, син</Option>
-      <Option Id="O2" IsCorrect="false">Зелен, оранжев, лилав</Option>
-      <Option Id="O3" IsCorrect="false">Черен, бял, сив</Option>
-      <Option Id="O4" IsCorrect="false">Кафяв, розов, златен</Option>
+      <Option Id="O1" IsCorrect="false">Pablo Picasso</Option>
+      <Option Id="O2" IsCorrect="true">Leonardo da Vinci</Option>
+      <Option Id="O3" IsCorrect="false">Salvador Dalí</Option>
+      <Option Id="O4" IsCorrect="false">Vincent van Gogh</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D1_02" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой художник е нарисувал прочутата картина 'Мона Лиза'?</Prompt>
+  <Question Id="ART_SC4_D1_002" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted The Starry Night?</Prompt>
+    <Explanation>Look for Van Gogh's swirling sky and thick strokes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Винсент ван Гог</Option>
-      <Option Id="O2" IsCorrect="true">Леонардо да Винчи</Option>
-      <Option Id="O3" IsCorrect="false">Пабло Пикасо</Option>
-      <Option Id="O4" IsCorrect="false">Клод Моне</Option>
+      <Option Id="O1" IsCorrect="false">Salvador Dalí</Option>
+      <Option Id="O2" IsCorrect="false">Sandro Botticelli</Option>
+      <Option Id="O3" IsCorrect="false">Leonardo da Vinci</Option>
+      <Option Id="O4" IsCorrect="true">Vincent van Gogh</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D1_03" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой цвят се получава при смесване на жълто и синьо?</Prompt>
+  <Question Id="ART_SC4_D1_003" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted Guernica?</Prompt>
+    <Explanation>Picasso used fractured forms to show the horror of war.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Оранжево</Option>
-      <Option Id="O2" IsCorrect="true">Зелено</Option>
-      <Option Id="O3" IsCorrect="false">Лилаво</Option>
-      <Option Id="O4" IsCorrect="false">Кафяво</Option>
+      <Option Id="O1" IsCorrect="true">Pablo Picasso</Option>
+      <Option Id="O2" IsCorrect="false">Salvador Dalí</Option>
+      <Option Id="O3" IsCorrect="false">Vincent van Gogh</Option>
+      <Option Id="O4" IsCorrect="false">Leonardo da Vinci</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D1_04" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Какъв вид изкуство е създаването на триизмерни фигури от камък, глина или бронз?</Prompt>
+  <Question Id="ART_SC4_D1_004" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted The Persistence of Memory?</Prompt>
+    <Explanation>Melting clocks are a hallmark of Dalí's dream imagery.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Графика</Option>
-      <Option Id="O2" IsCorrect="true">Скулптура</Option>
-      <Option Id="O3" IsCorrect="false">Калиграфия</Option>
-      <Option Id="O4" IsCorrect="false">Фотография</Option>
+      <Option Id="O1" IsCorrect="false">Pablo Picasso</Option>
+      <Option Id="O2" IsCorrect="false">Leonardo da Vinci</Option>
+      <Option Id="O3" IsCorrect="false">Vincent van Gogh</Option>
+      <Option Id="O4" IsCorrect="true">Salvador Dalí</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D1_05" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой инструмент се използва за нанасяне на акварелни и маслени бои?</Prompt>
+  <Question Id="ART_SC4_D1_005" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted The Birth of Venus?</Prompt>
+    <Explanation>Botticelli shows Venus arriving on a shell.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Длето</Option>
-      <Option Id="O2" IsCorrect="true">Четка</Option>
-      <Option Id="O3" IsCorrect="false">Струг</Option>
-      <Option Id="O4" IsCorrect="false">Шпатула за мазилка</Option>
+      <Option Id="O1" IsCorrect="false">Pablo Picasso</Option>
+      <Option Id="O2" IsCorrect="true">Sandro Botticelli</Option>
+      <Option Id="O3" IsCorrect="false">Vincent van Gogh</Option>
+      <Option Id="O4" IsCorrect="false">Leonardo da Vinci</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D2_06" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой нидерландски художник е автор на 'Звездна нощ' и 'Слънчогледи'?</Prompt>
+  <Question Id="ART_SC4_D1_006" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted The Great Wave off Kanagawa?</Prompt>
+    <Explanation>Hokusai made this image as a Japanese woodblock print.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Рембранд</Option>
-      <Option Id="O2" IsCorrect="true">Винсент ван Гог</Option>
-      <Option Id="O3" IsCorrect="false">Йоханес Вермеер</Option>
-      <Option Id="O4" IsCorrect="false">Пийт Мондриан</Option>
+      <Option Id="O1" IsCorrect="false">Johannes Vermeer</Option>
+      <Option Id="O2" IsCorrect="true">Hokusai</Option>
+      <Option Id="O3" IsCorrect="false">Edvard Munch</Option>
+      <Option Id="O4" IsCorrect="false">Rembrandt</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D2_07" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>В коя държава се намира музеят 'Лувър'?</Prompt>
+  <Question Id="ART_SC4_D1_007" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted Girl with a Pearl Earring?</Prompt>
+    <Explanation>Vermeer is known for soft light and intimate scenes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Италия</Option>
-      <Option Id="O2" IsCorrect="true">Франция</Option>
-      <Option Id="O3" IsCorrect="false">Испания</Option>
-      <Option Id="O4" IsCorrect="false">Великобритания</Option>
+      <Option Id="O1" IsCorrect="false">Rembrandt</Option>
+      <Option Id="O2" IsCorrect="false">Hokusai</Option>
+      <Option Id="O3" IsCorrect="false">Edvard Munch</Option>
+      <Option Id="O4" IsCorrect="true">Johannes Vermeer</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D2_08" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой е изваял прочутата мраморна статуя на 'Давид' във Флоренция?</Prompt>
+  <Question Id="ART_SC4_D1_008" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted The Night Watch?</Prompt>
+    <Explanation>Rembrandt used dramatic light in his group portraits.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Донатело</Option>
-      <Option Id="O2" IsCorrect="true">Микеланджело</Option>
-      <Option Id="O3" IsCorrect="false">Бернини</Option>
-      <Option Id="O4" IsCorrect="false">Роден</Option>
+      <Option Id="O1" IsCorrect="false">Edvard Munch</Option>
+      <Option Id="O2" IsCorrect="true">Rembrandt</Option>
+      <Option Id="O3" IsCorrect="false">Johannes Vermeer</Option>
+      <Option Id="O4" IsCorrect="false">Hokusai</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D2_09" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Как се нарича техниката на рисуване върху мокра варова мазилка?</Prompt>
+  <Question Id="ART_SC4_D1_009" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Who painted The Scream?</Prompt>
+    <Explanation>Munch used a distorted landscape to express anxiety.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Пастел</Option>
-      <Option Id="O2" IsCorrect="true">Фреска (стенопис)</Option>
-      <Option Id="O3" IsCorrect="false">Гравюра</Option>
-      <Option Id="O4" IsCorrect="false">Колаж</Option>
+      <Option Id="O1" IsCorrect="true">Edvard Munch</Option>
+      <Option Id="O2" IsCorrect="false">Hokusai</Option>
+      <Option Id="O3" IsCorrect="false">Gustav Klimt</Option>
+      <Option Id="O4" IsCorrect="false">Rembrandt</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D2_10" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой испански художник е един от създателите на кубизма и автор на 'Герника'?</Prompt>
+  <Question Id="ART_SC4_D1_010" Knowledge="Art" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the most widely distributed book in the world?</Prompt>
+    <Explanation>The Bible includes both the Old and New Testaments.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Салвадор Дали</Option>
-      <Option Id="O2" IsCorrect="true">Пабло Пикасо</Option>
-      <Option Id="O3" IsCorrect="false">Франсиско Гоя</Option>
-      <Option Id="O4" IsCorrect="false">Диего Веласкес</Option>
+      <Option Id="O1" IsCorrect="false">The Quran</Option>
+      <Option Id="O2" IsCorrect="false">The Little Prince</Option>
+      <Option Id="O3" IsCorrect="false">Don Quixote</Option>
+      <Option Id="O4" IsCorrect="true">The Bible</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D3_11" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кое художествено течение носи името си от картината 'Импресия, изгряващо слънце' на Клод Моне?</Prompt>
+  <Question Id="ART_SC4_D2_011" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who composed The Four Seasons?</Prompt>
+    <Explanation>Each of Vivaldi's four violin concertos represents a season.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Експресионизъм</Option>
-      <Option Id="O2" IsCorrect="true">Импресионизъм</Option>
-      <Option Id="O3" IsCorrect="false">Сюрреализъм</Option>
-      <Option Id="O4" IsCorrect="false">Барок</Option>
+      <Option Id="O1" IsCorrect="false">Pyotr Ilyich Tchaikovsky</Option>
+      <Option Id="O2" IsCorrect="false">Ludwig van Beethoven</Option>
+      <Option Id="O3" IsCorrect="true">Antonio Vivaldi</Option>
+      <Option Id="O4" IsCorrect="false">Wolfgang Amadeus Mozart</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D3_12" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кой норвежки художник е автор на прочутата картина 'Викът'?</Prompt>
+  <Question Id="ART_SC4_D2_012" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who composed the Ninth Symphony, including 'Ode to Joy'?</Prompt>
+    <Explanation>Beethoven's Ninth ends with a choral movement.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Едвард Мунк</Option>
-      <Option Id="O2" IsCorrect="false">Густав Климт</Option>
-      <Option Id="O3" IsCorrect="false">Егон Шиле</Option>
-      <Option Id="O4" IsCorrect="false">Анри Матис</Option>
+      <Option Id="O1" IsCorrect="false">Wolfgang Amadeus Mozart</Option>
+      <Option Id="O2" IsCorrect="true">Ludwig van Beethoven</Option>
+      <Option Id="O3" IsCorrect="false">Antonio Vivaldi</Option>
+      <Option Id="O4" IsCorrect="false">Pyotr Ilyich Tchaikovsky</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D3_13" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Как се нарича изкуството на красиво и художествено писане на букви?</Prompt>
+  <Question Id="ART_SC4_D2_013" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who composed The Magic Flute?</Prompt>
+    <Explanation>Mozart wrote operas as well as symphonies.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Типография</Option>
-      <Option Id="O2" IsCorrect="true">Калиграфия</Option>
-      <Option Id="O3" IsCorrect="false">Литография</Option>
-      <Option Id="O4" IsCorrect="false">Иконография</Option>
+      <Option Id="O1" IsCorrect="true">Wolfgang Amadeus Mozart</Option>
+      <Option Id="O2" IsCorrect="false">Ludwig van Beethoven</Option>
+      <Option Id="O3" IsCorrect="false">Pyotr Ilyich Tchaikovsky</Option>
+      <Option Id="O4" IsCorrect="false">Gustav Holst</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D3_14" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кой български художник е известен със своите портрети на български селяни и народни носии ('Момиче с ябълки')?</Prompt>
+  <Question Id="ART_SC4_D2_014" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who composed The Nutcracker ballet?</Prompt>
+    <Explanation>Tchaikovsky wrote scores for several ballets.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Златю Бояджиев</Option>
-      <Option Id="O2" IsCorrect="true">Владимир Димитров – Майстора</Option>
-      <Option Id="O3" IsCorrect="false">Иван Мърквичка</Option>
-      <Option Id="O4" IsCorrect="false">Дечко Узунов</Option>
+      <Option Id="O1" IsCorrect="false">Gustav Holst</Option>
+      <Option Id="O2" IsCorrect="false">Wolfgang Amadeus Mozart</Option>
+      <Option Id="O3" IsCorrect="true">Pyotr Ilyich Tchaikovsky</Option>
+      <Option Id="O4" IsCorrect="false">Antonio Vivaldi</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D3_15" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Как се нарича картината, изобразяваща природен пейзаж?</Prompt>
+  <Question Id="ART_SC4_D2_015" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who composed The Planets orchestral suite?</Prompt>
+    <Explanation>Holst gave each planet a distinct musical character.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Портрет</Option>
-      <Option Id="O2" IsCorrect="true">Пейзаж</Option>
-      <Option Id="O3" IsCorrect="false">Натюрморт</Option>
-      <Option Id="O4" IsCorrect="false">Шарж</Option>
+      <Option Id="O1" IsCorrect="false">Wolfgang Amadeus Mozart</Option>
+      <Option Id="O2" IsCorrect="true">Gustav Holst</Option>
+      <Option Id="O3" IsCorrect="false">Antonio Vivaldi</Option>
+      <Option Id="O4" IsCorrect="false">Pyotr Ilyich Tchaikovsky</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D4_16" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой художнически стил се характеризира със сънищни образи, подсъзнание и творби на Салвадор Дали и Рене Магрит?</Prompt>
+  <Question Id="ART_SC4_D2_016" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who wrote Hamlet?</Prompt>
+    <Explanation>Shakespeare wrote for the English stage.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Фовизъм</Option>
-      <Option Id="O2" IsCorrect="true">Сюрреализъм</Option>
-      <Option Id="O3" IsCorrect="false">Рококо</Option>
-      <Option Id="O4" IsCorrect="false">Класицизъм</Option>
+      <Option Id="O1" IsCorrect="false">Jane Austen</Option>
+      <Option Id="O2" IsCorrect="false">Miguel de Cervantes</Option>
+      <Option Id="O3" IsCorrect="false">Chinua Achebe</Option>
+      <Option Id="O4" IsCorrect="true">William Shakespeare</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D4_17" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Как се нарича техниката на силен контраст между светлина и сянка, развита от Караваджо и Рембранд?</Prompt>
+  <Question Id="ART_SC4_D2_017" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who wrote Don Quixote?</Prompt>
+    <Explanation>Cervantes made a would-be knight his hero.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Сфумато</Option>
-      <Option Id="O2" IsCorrect="true">Киароскуро (светлосянка)</Option>
-      <Option Id="O3" IsCorrect="false">Пуантилизъм</Option>
-      <Option Id="O4" IsCorrect="false">Импулсионизъм</Option>
+      <Option Id="O1" IsCorrect="false">Gabriel García Márquez</Option>
+      <Option Id="O2" IsCorrect="false">William Shakespeare</Option>
+      <Option Id="O3" IsCorrect="true">Miguel de Cervantes</Option>
+      <Option Id="O4" IsCorrect="false">Chinua Achebe</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D4_18" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Коя техника използва малки точки чист цвят, които се сливат в окото на зрителя (Жорж Сьора)?</Prompt>
+  <Question Id="ART_SC4_D2_018" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who wrote Pride and Prejudice?</Prompt>
+    <Explanation>Austen explored marriage and social class in England.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Кубизъм</Option>
-      <Option Id="O2" IsCorrect="true">Пуантилизъм</Option>
-      <Option Id="O3" IsCorrect="false">Дадаизъм</Option>
-      <Option Id="O4" IsCorrect="false">Футуризъм</Option>
+      <Option Id="O1" IsCorrect="false">Gabriel García Márquez</Option>
+      <Option Id="O2" IsCorrect="false">William Shakespeare</Option>
+      <Option Id="O3" IsCorrect="true">Jane Austen</Option>
+      <Option Id="O4" IsCorrect="false">Miguel de Cervantes</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D4_19" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой виенски художник е автор на прочутата златна картина 'Целувката'?</Prompt>
+  <Question Id="ART_SC4_D2_019" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who wrote Things Fall Apart?</Prompt>
+    <Explanation>Achebe wrote about Igbo life in Nigeria.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Оскар Кокошка</Option>
-      <Option Id="O2" IsCorrect="true">Густав Климт</Option>
-      <Option Id="O3" IsCorrect="false">Алфонс Муха</Option>
-      <Option Id="O4" IsCorrect="false">Егон Шиле</Option>
+      <Option Id="O1" IsCorrect="true">Chinua Achebe</Option>
+      <Option Id="O2" IsCorrect="false">Miguel de Cervantes</Option>
+      <Option Id="O3" IsCorrect="false">William Shakespeare</Option>
+      <Option Id="O4" IsCorrect="false">Gabriel García Márquez</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D4_20" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>В коя епоха възниква линейната перспектива в европейската живопис?</Prompt>
+  <Question Id="ART_SC4_D2_020" Knowledge="Art" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Who wrote One Hundred Years of Solitude?</Prompt>
+    <Explanation>Márquez set his novel in the fictional town of Macondo.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Средновековие</Option>
-      <Option Id="O2" IsCorrect="true">Ренесанс</Option>
-      <Option Id="O3" IsCorrect="false">Романтизъм</Option>
-      <Option Id="O4" IsCorrect="false">Античност</Option>
+      <Option Id="O1" IsCorrect="false">Jane Austen</Option>
+      <Option Id="O2" IsCorrect="false">Miguel de Cervantes</Option>
+      <Option Id="O3" IsCorrect="false">Chinua Achebe</Option>
+      <Option Id="O4" IsCorrect="true">Gabriel García Márquez</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D5_21" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Как се нарича техниката на Леонардо да Винчи за меко, димно преливане на контурите без резки линии?</Prompt>
+  <Question Id="ART_SC4_D3_021" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which art movement uses dreamlike and unexpected images?</Prompt>
+    <Explanation>Surrealists drew on dreams and the unconscious.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Импасто</Option>
-      <Option Id="O2" IsCorrect="true">Сфумато</Option>
-      <Option Id="O3" IsCorrect="false">Гризайл</Option>
-      <Option Id="O4" IsCorrect="false">Темпера</Option>
+      <Option Id="O1" IsCorrect="false">Pop art</Option>
+      <Option Id="O2" IsCorrect="false">Expressionism</Option>
+      <Option Id="O3" IsCorrect="true">Surrealism</Option>
+      <Option Id="O4" IsCorrect="false">Cubism</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D5_22" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой руски художник е автор на 'Черният квадрат' и основател на супрематизма?</Prompt>
+  <Question Id="ART_SC4_D3_022" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which movement broke subjects into geometric forms and viewpoints?</Prompt>
+    <Explanation>Cubists combined several viewpoints in a single image.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Василий Кандински</Option>
-      <Option Id="O2" IsCorrect="true">Казимир Малевич</Option>
-      <Option Id="O3" IsCorrect="false">Марк Шагал</Option>
-      <Option Id="O4" IsCorrect="false">Иля Репин</Option>
+      <Option Id="O1" IsCorrect="true">Cubism</Option>
+      <Option Id="O2" IsCorrect="false">Pop art</Option>
+      <Option Id="O3" IsCorrect="false">Surrealism</Option>
+      <Option Id="O4" IsCorrect="false">Impressionism</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D5_23" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой е създателят на школата 'Баухаус' във Ваймар през 1919 г.?</Prompt>
+  <Question Id="ART_SC4_D3_023" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which movement emphasized fleeting impressions of light?</Prompt>
+    <Explanation>Impressionists captured fleeting changes in light.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Льо Корбюзие</Option>
-      <Option Id="O2" IsCorrect="true">Валтер Гропиус</Option>
-      <Option Id="O3" IsCorrect="false">Франк Лойд Райт</Option>
-      <Option Id="O4" IsCorrect="false">Мис ван дер Рое</Option>
+      <Option Id="O1" IsCorrect="false">Expressionism</Option>
+      <Option Id="O2" IsCorrect="false">Cubism</Option>
+      <Option Id="O3" IsCorrect="false">Pop art</Option>
+      <Option Id="O4" IsCorrect="true">Impressionism</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D5_24" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Как се нарича монохромната живопис, изпълнена изцяло в нюанси на сивото?</Prompt>
+  <Question Id="ART_SC4_D3_024" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which movement uses mass-produced images and popular culture?</Prompt>
+    <Explanation>Pop artists borrowed imagery from mass culture.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Гризайл</Option>
-      <Option Id="O2" IsCorrect="false">Акварел</Option>
-      <Option Id="O3" IsCorrect="false">Гваш</Option>
-      <Option Id="O4" IsCorrect="false">Енкаустика</Option>
+      <Option Id="O1" IsCorrect="false">Impressionism</Option>
+      <Option Id="O2" IsCorrect="true">Pop art</Option>
+      <Option Id="O3" IsCorrect="false">Expressionism</Option>
+      <Option Id="O4" IsCorrect="false">Surrealism</Option>
     </Options>
   </Question>
-  <Question Id="ART_SC4_D5_25" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой древногръцки скулптор е автор на 'Дискохвъргач' (Дискобол)?</Prompt>
+  <Question Id="ART_SC4_D3_025" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which movement emphasized emotion through exaggerated forms and colors?</Prompt>
+    <Explanation>Expressionists distorted forms to convey emotions.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Фидий</Option>
-      <Option Id="O2" IsCorrect="true">Мирон</Option>
-      <Option Id="O3" IsCorrect="false">Поликлет</Option>
-      <Option Id="O4" IsCorrect="false">Праксител</Option>
+      <Option Id="O1" IsCorrect="false">Pop art</Option>
+      <Option Id="O2" IsCorrect="false">Impressionism</Option>
+      <Option Id="O3" IsCorrect="false">Cubism</Option>
+      <Option Id="O4" IsCorrect="true">Expressionism</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D1_01" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички основни (първични) цветове.</Prompt>
+  <Question Id="ART_SC4_D3_026" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which material is typically used to make traditional pottery?</Prompt>
+    <Explanation>Clay can be shaped while damp and hardened by firing.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Червен</Option>
-      <Option Id="O2" IsCorrect="true">Жълт</Option>
-      <Option Id="O3" IsCorrect="true">Син</Option>
-      <Option Id="O4" IsCorrect="false">Зелен</Option>
+      <Option Id="O1" IsCorrect="true">Clay</Option>
+      <Option Id="O2" IsCorrect="false">Glass</Option>
+      <Option Id="O3" IsCorrect="false">Textile</Option>
+      <Option Id="O4" IsCorrect="false">Wet plaster</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D1_02" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички материали, които се използват за рисуване.</Prompt>
+  <Question Id="ART_SC4_D3_027" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which material is used in the fresco technique?</Prompt>
+    <Explanation>In a fresco the pigment bonds with drying plaster.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Молив</Option>
-      <Option Id="O2" IsCorrect="true">Въглен</Option>
-      <Option Id="O3" IsCorrect="true">Пастел</Option>
-      <Option Id="O4" IsCorrect="false">Чук</Option>
+      <Option Id="O1" IsCorrect="false">Clay</Option>
+      <Option Id="O2" IsCorrect="false">Textile</Option>
+      <Option Id="O3" IsCorrect="true">Wet plaster</Option>
+      <Option Id="O4" IsCorrect="false">Glass</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D1_03" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички студени цветове.</Prompt>
+  <Question Id="ART_SC4_D3_028" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which material is traditionally carved in marble sculpture?</Prompt>
+    <Explanation>Carvers remove material to reveal the form.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Син</Option>
-      <Option Id="O2" IsCorrect="true">Зелен</Option>
-      <Option Id="O3" IsCorrect="true">Лилав</Option>
-      <Option Id="O4" IsCorrect="false">Оранжев</Option>
+      <Option Id="O1" IsCorrect="true">Stone</Option>
+      <Option Id="O2" IsCorrect="false">Textile</Option>
+      <Option Id="O3" IsCorrect="false">Wet plaster</Option>
+      <Option Id="O4" IsCorrect="false">Clay</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D1_04" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички топли цветове.</Prompt>
+  <Question Id="ART_SC4_D3_029" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which material is created by melting and cooling sand-based ingredients?</Prompt>
+    <Explanation>Stained glass uses light passing through coloured pieces.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Червен</Option>
-      <Option Id="O2" IsCorrect="true">Жълт</Option>
-      <Option Id="O3" IsCorrect="true">Оранжев</Option>
-      <Option Id="O4" IsCorrect="false">Син</Option>
+      <Option Id="O1" IsCorrect="false">Stone</Option>
+      <Option Id="O2" IsCorrect="true">Glass</Option>
+      <Option Id="O3" IsCorrect="false">Textile</Option>
+      <Option Id="O4" IsCorrect="false">Clay</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D1_05" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички жанрове в изобразителното изкуство.</Prompt>
+  <Question Id="ART_SC4_D3_030" Knowledge="Art" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which material is made by weaving threads at right angles?</Prompt>
+    <Explanation>Textiles are made from fibres or threads.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Портрет</Option>
-      <Option Id="O2" IsCorrect="true">Пейзаж</Option>
-      <Option Id="O3" IsCorrect="true">Натюрморт</Option>
-      <Option Id="O4" IsCorrect="false">Уравнение</Option>
+      <Option Id="O1" IsCorrect="true">Textile</Option>
+      <Option Id="O2" IsCorrect="false">Wet plaster</Option>
+      <Option Id="O3" IsCorrect="false">Glass</Option>
+      <Option Id="O4" IsCorrect="false">Clay</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D2_06" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички известни художници от епохата на Ренесанса.</Prompt>
+  <Question Id="ART_SC4_D4_031" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which architectural style is known for pointed arches and flying buttresses?</Prompt>
+    <Explanation>Pointed arches and flying buttresses are Gothic features.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Леонардо да Винчи</Option>
-      <Option Id="O2" IsCorrect="true">Микеланджело</Option>
-      <Option Id="O3" IsCorrect="true">Рафаело</Option>
-      <Option Id="O4" IsCorrect="false">Анди Уорхол</Option>
+      <Option Id="O1" IsCorrect="false">Baroque</Option>
+      <Option Id="O2" IsCorrect="true">Gothic</Option>
+      <Option Id="O3" IsCorrect="false">Neoclassical</Option>
+      <Option Id="O4" IsCorrect="false">Modernist</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D2_07" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички видове изобразително изкуство.</Prompt>
+  <Question Id="ART_SC4_D4_032" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which architectural style is characterized by rounded Roman-style arches and thick walls?</Prompt>
+    <Explanation>Romanesque buildings often have round arches and thick walls.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Живопис</Option>
-      <Option Id="O2" IsCorrect="true">Графика</Option>
-      <Option Id="O3" IsCorrect="true">Скулптура</Option>
-      <Option Id="O4" IsCorrect="false">Биология</Option>
+      <Option Id="O1" IsCorrect="false">Modernist</Option>
+      <Option Id="O2" IsCorrect="false">Baroque</Option>
+      <Option Id="O3" IsCorrect="false">Gothic</Option>
+      <Option Id="O4" IsCorrect="true">Romanesque</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D2_08" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички бои, които се разреждат с вода.</Prompt>
+  <Question Id="ART_SC4_D4_033" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which style is associated with classical symmetry and columns?</Prompt>
+    <Explanation>Neoclassicism revived Greek and Roman forms.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Акварел</Option>
-      <Option Id="O2" IsCorrect="true">Темпера</Option>
-      <Option Id="O3" IsCorrect="true">Гваш</Option>
-      <Option Id="O4" IsCorrect="false">Маслени бои</Option>
+      <Option Id="O1" IsCorrect="false">Modernist</Option>
+      <Option Id="O2" IsCorrect="false">Gothic</Option>
+      <Option Id="O3" IsCorrect="true">Neoclassical</Option>
+      <Option Id="O4" IsCorrect="false">Romanesque</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D2_09" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички световноизвестни художествени музеи.</Prompt>
+  <Question Id="ART_SC4_D4_034" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which architectural style often uses elaborate decoration and dramatic curves?</Prompt>
+    <Explanation>Baroque design favours drama and elaborate detail.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Лувър</Option>
-      <Option Id="O2" IsCorrect="true">Ермитаж</Option>
-      <Option Id="O3" IsCorrect="true">Прадо</Option>
-      <Option Id="O4" IsCorrect="false">Колизеум</Option>
+      <Option Id="O1" IsCorrect="true">Baroque</Option>
+      <Option Id="O2" IsCorrect="false">Gothic</Option>
+      <Option Id="O3" IsCorrect="false">Modernist</Option>
+      <Option Id="O4" IsCorrect="false">Neoclassical</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D2_10" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички произведения на Леонардо да Винчи.</Prompt>
+  <Question Id="ART_SC4_D4_035" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which style favors clean functional forms and minimal ornament?</Prompt>
+    <Explanation>Modernist design often prioritises function and simple forms.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Мона Лиза</Option>
-      <Option Id="O2" IsCorrect="true">Тайната вечеря</Option>
-      <Option Id="O3" IsCorrect="true">Дамата с хермелина</Option>
-      <Option Id="O4" IsCorrect="false">Звездна нощ</Option>
+      <Option Id="O1" IsCorrect="false">Baroque</Option>
+      <Option Id="O2" IsCorrect="true">Modernist</Option>
+      <Option Id="O3" IsCorrect="false">Gothic</Option>
+      <Option Id="O4" IsCorrect="false">Neoclassical</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D3_11" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички художници импресионисти.</Prompt>
+  <Question Id="ART_SC4_D4_036" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>In which city is the Louvre Museum located?</Prompt>
+    <Explanation>The Louvre stands on the Seine.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Клод Моне</Option>
-      <Option Id="O2" IsCorrect="true">Пиер-Огюст Реноар</Option>
-      <Option Id="O3" IsCorrect="true">Едгар Дега</Option>
-      <Option Id="O4" IsCorrect="false">Салвадор Дали</Option>
+      <Option Id="O1" IsCorrect="false">Madrid</Option>
+      <Option Id="O2" IsCorrect="true">Paris</Option>
+      <Option Id="O3" IsCorrect="false">Florence</Option>
+      <Option Id="O4" IsCorrect="false">Amsterdam</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D3_12" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички изявени български художници.</Prompt>
+  <Question Id="ART_SC4_D4_037" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>In which city is the Prado Museum located?</Prompt>
+    <Explanation>The Prado is in Spain's capital.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Владимир Димитров – Майстора</Option>
-      <Option Id="O2" IsCorrect="true">Златю Бояджиев</Option>
-      <Option Id="O3" IsCorrect="true">Цанко Лавренов</Option>
-      <Option Id="O4" IsCorrect="false">Клод Моне</Option>
+      <Option Id="O1" IsCorrect="false">New York City</Option>
+      <Option Id="O2" IsCorrect="true">Madrid</Option>
+      <Option Id="O3" IsCorrect="false">Paris</Option>
+      <Option Id="O4" IsCorrect="false">Florence</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D3_13" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички графични техники.</Prompt>
+  <Question Id="ART_SC4_D4_038" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>In which city is the Uffizi Gallery located?</Prompt>
+    <Explanation>The Uffizi is near the Arno in Tuscany.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Офорт</Option>
-      <Option Id="O2" IsCorrect="true">Литография</Option>
-      <Option Id="O3" IsCorrect="true">Ксилография (гравюра на дърво)</Option>
-      <Option Id="O4" IsCorrect="false">Фреска</Option>
+      <Option Id="O1" IsCorrect="true">Florence</Option>
+      <Option Id="O2" IsCorrect="false">Paris</Option>
+      <Option Id="O3" IsCorrect="false">Amsterdam</Option>
+      <Option Id="O4" IsCorrect="false">Madrid</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D3_14" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички архитектурни стилове.</Prompt>
+  <Question Id="ART_SC4_D4_039" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>In which city is the Rijksmuseum located?</Prompt>
+    <Explanation>The Rijksmuseum is in the Dutch capital.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Готика</Option>
-      <Option Id="O2" IsCorrect="true">Барок</Option>
-      <Option Id="O3" IsCorrect="true">Романтизъм (като архитектурен стил от XII в. — романски)</Option>
-      <Option Id="O4" IsCorrect="false">Кубизъм</Option>
+      <Option Id="O1" IsCorrect="false">Florence</Option>
+      <Option Id="O2" IsCorrect="true">Amsterdam</Option>
+      <Option Id="O3" IsCorrect="false">Madrid</Option>
+      <Option Id="O4" IsCorrect="false">New York City</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D3_15" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички елементи на композицията в рисунката.</Prompt>
+  <Question Id="ART_SC4_D4_040" Knowledge="Art" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>In which city is the Metropolitan Museum of Art located?</Prompt>
+    <Explanation>The museum is in Manhattan.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Перспектива</Option>
-      <Option Id="O2" IsCorrect="true">Пропорции</Option>
-      <Option Id="O3" IsCorrect="true">Контраст</Option>
-      <Option Id="O4" IsCorrect="false">Химична валентност</Option>
+      <Option Id="O1" IsCorrect="false">Paris</Option>
+      <Option Id="O2" IsCorrect="true">New York City</Option>
+      <Option Id="O3" IsCorrect="false">Madrid</Option>
+      <Option Id="O4" IsCorrect="false">Florence</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D4_16" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички представители на сюрреализма.</Prompt>
+  <Question Id="ART_SC4_D5_041" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which instrument family does the violin belong to?</Prompt>
+    <Explanation>A bow sets the violin's strings vibrating.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Салвадор Дали</Option>
-      <Option Id="O2" IsCorrect="true">Рене Магрит</Option>
-      <Option Id="O3" IsCorrect="true">Макс Ернст</Option>
-      <Option Id="O4" IsCorrect="false">Рембранд</Option>
+      <Option Id="O1" IsCorrect="false">Percussion</Option>
+      <Option Id="O2" IsCorrect="false">Brass</Option>
+      <Option Id="O3" IsCorrect="true">Strings</Option>
+      <Option Id="O4" IsCorrect="false">Keyboards</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D4_17" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички художници от нидерландския Златен век.</Prompt>
+  <Question Id="ART_SC4_D5_042" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which family does the flute belong to?</Prompt>
+    <Explanation>Air blown across an edge makes a flute sound, even when it is metal.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Рембранд ван Рейн</Option>
-      <Option Id="O2" IsCorrect="true">Йоханес Вермеер</Option>
-      <Option Id="O3" IsCorrect="true">Франс Халс</Option>
-      <Option Id="O4" IsCorrect="false">Анри Матис</Option>
+      <Option Id="O1" IsCorrect="false">Percussion</Option>
+      <Option Id="O2" IsCorrect="true">Woodwinds</Option>
+      <Option Id="O3" IsCorrect="false">Keyboards</Option>
+      <Option Id="O4" IsCorrect="false">Strings</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D4_18" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички техники, характерни за Високия Ренесанс.</Prompt>
+  <Question Id="ART_SC4_D5_043" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which family does the trumpet belong to?</Prompt>
+    <Explanation>The player's lips vibrate in a mouthpiece.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Линейна перспектива</Option>
-      <Option Id="O2" IsCorrect="true">Сфумато</Option>
-      <Option Id="O3" IsCorrect="true">Анатомична точност</Option>
-      <Option Id="O4" IsCorrect="false">Поп-арт ситопечат</Option>
+      <Option Id="O1" IsCorrect="false">Strings</Option>
+      <Option Id="O2" IsCorrect="false">Percussion</Option>
+      <Option Id="O3" IsCorrect="true">Brass</Option>
+      <Option Id="O4" IsCorrect="false">Woodwinds</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D4_19" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички авангардни течения от XX век.</Prompt>
+  <Question Id="ART_SC4_D5_044" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which family does the timpani belong to?</Prompt>
+    <Explanation>A mallet strikes the drumhead.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Кубизъм</Option>
-      <Option Id="O2" IsCorrect="true">Футуризъм</Option>
-      <Option Id="O3" IsCorrect="true">Абстрактен експресионизъм</Option>
-      <Option Id="O4" IsCorrect="false">Древногръцка архаика</Option>
+      <Option Id="O1" IsCorrect="true">Percussion</Option>
+      <Option Id="O2" IsCorrect="false">Brass</Option>
+      <Option Id="O3" IsCorrect="false">Woodwinds</Option>
+      <Option Id="O4" IsCorrect="false">Keyboards</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D4_20" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички творби на Микеланджело.</Prompt>
+  <Question Id="ART_SC4_D5_045" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which family does a traditional pipe organ usually belong to?</Prompt>
+    <Explanation>Organists press keys to control air flowing through pipes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Таванът на Сикстинската капела</Option>
-      <Option Id="O2" IsCorrect="true">Пиета</Option>
-      <Option Id="O3" IsCorrect="true">Давид</Option>
-      <Option Id="O4" IsCorrect="false">Раждането на Венера</Option>
+      <Option Id="O1" IsCorrect="true">Keyboards</Option>
+      <Option Id="O2" IsCorrect="false">Percussion</Option>
+      <Option Id="O3" IsCorrect="false">Woodwinds</Option>
+      <Option Id="O4" IsCorrect="false">Brass</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D5_21" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички пионери на абстрактното изкуство.</Prompt>
+  <Question Id="ART_SC4_D5_046" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which literary term describes a comparison using 'like' or 'as'?</Prompt>
+    <Explanation>A simile signals a comparison with like or as.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Василий Кандински</Option>
-      <Option Id="O2" IsCorrect="true">Казимир Малевич</Option>
-      <Option Id="O3" IsCorrect="true">Пийт Мондриан</Option>
-      <Option Id="O4" IsCorrect="false">Караваджо</Option>
+      <Option Id="O1" IsCorrect="false">Alliteration</Option>
+      <Option Id="O2" IsCorrect="false">Idiom</Option>
+      <Option Id="O3" IsCorrect="false">Metaphor</Option>
+      <Option Id="O4" IsCorrect="true">Simile</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D5_22" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички представители на Северния Ренесанс.</Prompt>
+  <Question Id="ART_SC4_D5_047" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes a direct comparison without 'like' or 'as'?</Prompt>
+    <Explanation>A metaphor describes one thing as another.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Ян ван Ейк</Option>
-      <Option Id="O2" IsCorrect="true">Албрехт Дюрер</Option>
-      <Option Id="O3" IsCorrect="true">Питер Брьогел Стария</Option>
-      <Option Id="O4" IsCorrect="false">Сандро Ботичели</Option>
+      <Option Id="O1" IsCorrect="false">Simile</Option>
+      <Option Id="O2" IsCorrect="false">Hyperbole</Option>
+      <Option Id="O3" IsCorrect="false">Idiom</Option>
+      <Option Id="O4" IsCorrect="true">Metaphor</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D5_23" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички древногръцки архитектурни ордери.</Prompt>
+  <Question Id="ART_SC4_D5_048" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes deliberate exaggeration?</Prompt>
+    <Explanation>Hyperbole exaggerates for emphasis.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Дорийски</Option>
-      <Option Id="O2" IsCorrect="true">Йонийски</Option>
-      <Option Id="O3" IsCorrect="true">Коринтски</Option>
-      <Option Id="O4" IsCorrect="false">Готически</Option>
+      <Option Id="O1" IsCorrect="true">Hyperbole</Option>
+      <Option Id="O2" IsCorrect="false">Idiom</Option>
+      <Option Id="O3" IsCorrect="false">Simile</Option>
+      <Option Id="O4" IsCorrect="false">Alliteration</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D5_24" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички техники в иконописта и средновековната живопис.</Prompt>
+  <Question Id="ART_SC4_D5_049" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes repetition of initial consonant sounds?</Prompt>
+    <Explanation>Alliteration repeats initial consonant sounds.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Яйчена темпера</Option>
-      <Option Id="O2" IsCorrect="true">Златен варак (позлата)</Option>
-      <Option Id="O3" IsCorrect="true">Енкаустика</Option>
-      <Option Id="O4" IsCorrect="false">Аерограф</Option>
+      <Option Id="O1" IsCorrect="false">Idiom</Option>
+      <Option Id="O2" IsCorrect="false">Metaphor</Option>
+      <Option Id="O3" IsCorrect="false">Hyperbole</Option>
+      <Option Id="O4" IsCorrect="true">Alliteration</Option>
     </Options>
   </Question>
-  <Question Id="ART_MC_D5_25" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички художници от течението Ар Нуво / Сецесион.</Prompt>
+  <Question Id="ART_SC4_D5_050" Knowledge="Art" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes an expression whose literal meaning differs from its intended meaning?</Prompt>
+    <Explanation>An idiom has a meaning beyond its individual words.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Алфонс Муха</Option>
-      <Option Id="O2" IsCorrect="true">Густав Климт</Option>
-      <Option Id="O3" IsCorrect="true">Анри дьо Тулуз-Лотрек</Option>
-      <Option Id="O4" IsCorrect="false">Джаксън Полък</Option>
+      <Option Id="O1" IsCorrect="false">Metaphor</Option>
+      <Option Id="O2" IsCorrect="false">Simile</Option>
+      <Option Id="O3" IsCorrect="true">Idiom</Option>
+      <Option Id="O4" IsCorrect="false">Alliteration</Option>
     </Options>
   </Question>
-  <Question Id="ART_NR_D1_01" Knowledge="Art" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко основни (първични) цвята има в традиционния цветен кръг?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D1_02" Knowledge="Art" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко цвята има в дъгата (традиционно)?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D1_03" Knowledge="Art" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко измерения има една плоска картина (ширина и височина)?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D1_04" Knowledge="Art" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко измерения има една скулптура?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D1_05" Knowledge="Art" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко хора са изобразени на портрета 'Мона Лиза'?</Prompt>
-    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D2_06" Knowledge="Art" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко апостоли са изобразени около Исус Христос в 'Тайната вечеря' на Леонардо?</Prompt>
-    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D2_07" Knowledge="Art" Kind="NumericRange" Difficulty="2">
-    <Prompt>В кой век е живял и творил Леонардо да Винчи (15-и или 16-и; въведете 15 или 16)?</Prompt>
-    <RangeAnswer MinValue="15" MaxValue="16" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D2_08" Knowledge="Art" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко струни има стандартната класическа китара?</Prompt>
-    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D2_09" Knowledge="Art" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко музикални ноти има в основната диатонична гама (до, ре, ми, фа, сол, ла, си)?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D2_10" Knowledge="Art" Kind="NumericRange" Difficulty="2">
-    <Prompt>В кой век е създаден импресионизмът във Франция?</Prompt>
-    <RangeAnswer MinValue="19" MaxValue="19" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D3_11" Knowledge="Art" Kind="NumericRange" Difficulty="3">
-    <Prompt>В коя година е завършена 'Герника' на Пабло Пикасо (1936–1938)?</Prompt>
-    <RangeAnswer MinValue="1936" MaxValue="1938" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D3_12" Knowledge="Art" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко части (пана) има един триптих?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D3_13" Knowledge="Art" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко части (пана) има един диптих?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D3_14" Knowledge="Art" Kind="NumericRange" Difficulty="3">
-    <Prompt>В коя година е открита Боянската църква с прочутите стенописи (1258–1260)?</Prompt>
-    <RangeAnswer MinValue="1258" MaxValue="1260" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D3_15" Knowledge="Art" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко години приблизително Микеланджело изографисва тавана на Сикстинската капела?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D4_16" Knowledge="Art" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година е основана школата 'Баухаус' (1918–1920)?</Prompt>
-    <RangeAnswer MinValue="1918" MaxValue="1920" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D4_17" Knowledge="Art" Kind="NumericRange" Difficulty="4">
-    <Prompt>Приблизително колко е златното сечение φ, умножено по 100 (161–162)?</Prompt>
-    <RangeAnswer MinValue="161" MaxValue="162" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D4_18" Knowledge="Art" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко части има полиптихът (минимум 4 или повече; въведете 4)?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D4_19" Knowledge="Art" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година Винсент ван Гог рисува 'Звездна нощ' (1888–1890)?</Prompt>
-    <RangeAnswer MinValue="1888" MaxValue="1890" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D4_20" Knowledge="Art" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко канонични глави (пропорции) се съдържат в идеалната човешка фигура според Поликлет?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="8" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D5_21" Knowledge="Art" Kind="NumericRange" Difficulty="5">
-    <Prompt>В коя година Казимир Малевич представя 'Черният квадрат' (1914–1916)?</Prompt>
-    <RangeAnswer MinValue="1914" MaxValue="1916" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D5_22" Knowledge="Art" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко е приблизителната височина в метри на статуята 'Давид' на Микеланджело (5 м)?</Prompt>
-    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D5_23" Knowledge="Art" Kind="NumericRange" Difficulty="5">
-    <Prompt>В кой век се развива италианското Куатроченто (Ранен Ренесанс)?</Prompt>
-    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D5_24" Knowledge="Art" Kind="NumericRange" Difficulty="5">
-    <Prompt>В кой век се развива италианското Чинкуеченто (Висок Ренесанс)?</Prompt>
-    <RangeAnswer MinValue="16" MaxValue="16" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_NR_D5_25" Knowledge="Art" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко музикални знака (бемоли/диези) има в тоналността До мажор?</Prompt>
-    <RangeAnswer MinValue="0" MaxValue="0" Inclusive="true"/>
-  </Question>
-  <Question Id="ART_SA_D1_01" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича картината, изобразяваща лицето или фигурата на човек? (една дума)</Prompt>
-    <ShortAnswer Expected="портрет" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D1_02" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича дъската, върху която художникът смесва боите си? (една дума)</Prompt>
-    <ShortAnswer Expected="палитра" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D1_03" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича стойката, върху която се поставя платното при рисуване? (една дума)</Prompt>
-    <ShortAnswer Expected="статив" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D1_04" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича изобразяването на неподвижни предмети като плодове, цветя и съдове? (една дума)</Prompt>
-    <ShortAnswer Expected="натюрморт" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D1_05" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича рисунка на природата, планини, море или град? (една дума)</Prompt>
-    <ShortAnswer Expected="пейзаж" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D2_06" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича стенната живопис върху влажна мазилка? (една дума)</Prompt>
-    <ShortAnswer Expected="фреска" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D2_07" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича образът на светец в православното изкуство? (една дума)</Prompt>
-    <ShortAnswer Expected="икона" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D2_08" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича триизмерната художествена творба от камък, дърво или метал? (една дума)</Prompt>
-    <ShortAnswer Expected="скулптура" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D2_09" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича бързата, предварителна рисунка с молив или въглен? (една дума)</Prompt>
-    <ShortAnswer Expected="скица" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D2_10" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича изображението, съставено от малки цветни камъчета или стъкълца? (една дума)</Prompt>
-    <ShortAnswer Expected="мозайка" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D3_11" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича изкуството на проектиране и строеж на сгради? (една дума)</Prompt>
-    <ShortAnswer Expected="архитектура" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D3_12" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича хумористичната рисунка, преувеличаваща чертите на човек? (една дума)</Prompt>
-    <ShortAnswer Expected="карикатура" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D3_13" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича картината с морски сюжет? (една дума)</Prompt>
-    <ShortAnswer Expected="марина" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D3_14" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича портретът, който художникът рисува на самия себе си? (една дума)</Prompt>
-    <ShortAnswer Expected="автопортрет" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D3_15" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича техниката на залепване на различни материали (хартия, плат) върху основа? (една дума)</Prompt>
-    <ShortAnswer Expected="колаж" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D4_16" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича скулптурното изображение, което изпъква върху плоска основа? (една дума)</Prompt>
-    <ShortAnswer Expected="релеф" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D4_17" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича италианската техника за меко преливане на светлосенките при Леонардо? (една дума)</Prompt>
-    <ShortAnswer Expected="сфумато" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D4_18" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича изкуството на гравиране върху метална плоча с киселина? (една дума)</Prompt>
-    <ShortAnswer Expected="офорт" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D4_19" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича орнаменталният стъклопис в готическите катедрали? (една дума)</Prompt>
-    <ShortAnswer Expected="витраж" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D4_20" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича изкуството на красивото ръкописно писмо? (една дума)</Prompt>
-    <ShortAnswer Expected="калиграфия" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D5_21" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича дебелият, релефен слой боя, нанесен с четка или шпатула? (една дума)</Prompt>
-    <ShortAnswer Expected="импасто" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D5_22" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича монохромната живопис в сиви тонове? (една дума)</Prompt>
-    <ShortAnswer Expected="гризайл" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D5_23" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича древногръцката поза с тежестта на тялото върху единия крак? (една дума)</Prompt>
-    <ShortAnswer Expected="контрапост" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D5_24" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича техниката на рисуване с разтопен цветен восък? (една дума)</Prompt>
-    <ShortAnswer Expected="енкаустика" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_SA_D5_25" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича художественото течение, основано от Казимир Малевич? (една дума)</Prompt>
-    <ShortAnswer Expected="супрематизъм" CaseSensitive="false"/>
-  </Question>
-  <Question Id="ART_TF_D1_01" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Смесването на червено и жълто дава оранжево.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D1_02" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Акварелните бои се разреждат с терпентин.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D1_03" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Леонардо да Винчи е италиански художник.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D1_04" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Натюрмортът изобразява само диви животни в движение.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D1_05" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Черното и бялото се наричат ахроматични цветове.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D2_06" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Винсент ван Гог е роден в Нидерландия.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D2_07" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Статуята 'Давид' на Микеланджело е изработена от дърво.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D2_08" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Зеленото е допълнителен (комплементарен) цвят на червеното.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D2_09" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Лувърът се намира в Мадрид.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D2_10" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Графиката използва линии, щрихи и петна върху хартия.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D3_11" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Импресионистите често рисуват на открито (пленер), за да уловят светлината.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D3_12" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Пабло Пикасо е живял през XVI век.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D3_13" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Боянската църква е известна със своите предренесансови стенописи от 1259 г.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D3_14" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Триптихът се състои от пет свързани картини.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D3_15" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Линейната перспектива създава илюзия за дълбочина върху плоска повърхност.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D4_16" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Сюрреализмът черпи вдъхновение от сънищата и психоанализата.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D4_17" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Готическата архитектура се отличава с ниски, дебели стени без прозорци.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D4_18" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Густав Климт е водеща фигура на Виенския сецесион.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D4_19" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Киароскуро означава използване единствено на пастелни цветове без сенки.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D4_20" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Златното сечение се използва като принцип за хармонични пропорции в изкуството.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D5_21" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Енкаустиката е древна техника на живопис с нагрят восък и пигменти.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D5_22" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Контрапостът е измислен едва през XX век от кубистите.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D5_23" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Школата 'Баухаус' обединява изящните изкуства, занаятите и индустриалния дизайн.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="ART_TF_D5_24" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Във фреската боята се нанася върху напълно изсъхнала мазилка.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="ART_TF_D5_25" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Василий Кандински свързва цветовете и формите с музикалните звуци.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="ART_MC_D1_001" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all painting media.</Prompt>
+    <Explanation>A painting medium carries pigment onto a surface.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Plastic pipe</Option>
+      <Option Id="O2" IsCorrect="true">Acrylic paint</Option>
+      <Option Id="O3" IsCorrect="false">Granite block</Option>
+      <Option Id="O4" IsCorrect="true">Watercolor</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_002" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all recognized art movements.</Prompt>
+    <Explanation>Art movements group artists who share ideas or techniques.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Gravitation</Option>
+      <Option Id="O2" IsCorrect="true">Impressionism</Option>
+      <Option Id="O3" IsCorrect="true">Expressionism</Option>
+      <Option Id="O4" IsCorrect="false">Electrolysis</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_003" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all traditional string instruments.</Prompt>
+    <Explanation>Vibrating strings produce the sound.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Flute</Option>
+      <Option Id="O2" IsCorrect="true">Violin</Option>
+      <Option Id="O3" IsCorrect="true">Harp</Option>
+      <Option Id="O4" IsCorrect="false">Trumpet</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_004" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all brass instruments.</Prompt>
+    <Explanation>Brass players buzz their lips against a mouthpiece.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Clarinet</Option>
+      <Option Id="O2" IsCorrect="false">Harp</Option>
+      <Option Id="O3" IsCorrect="true">French horn</Option>
+      <Option Id="O4" IsCorrect="true">Trumpet</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_005" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all woodwind instruments.</Prompt>
+    <Explanation>Woodwinds use reeds or an air stream across an edge.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Flute</Option>
+      <Option Id="O2" IsCorrect="false">Violin</Option>
+      <Option Id="O3" IsCorrect="true">Clarinet</Option>
+      <Option Id="O4" IsCorrect="false">Tuba</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_006" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all famous European art museums.</Prompt>
+    <Explanation>Check both the museum collection and its location in Europe.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">NASA</Option>
+      <Option Id="O2" IsCorrect="true">Uffizi</Option>
+      <Option Id="O3" IsCorrect="false">UNESCO</Option>
+      <Option Id="O4" IsCorrect="true">Rijksmuseum</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_007" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all literary devices.</Prompt>
+    <Explanation>Literary devices shape sound, meaning or imagery.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Oxidation</Option>
+      <Option Id="O2" IsCorrect="true">Metaphor</Option>
+      <Option Id="O3" IsCorrect="false">Dissolution</Option>
+      <Option Id="O4" IsCorrect="true">Alliteration</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_008" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all Renaissance artists.</Prompt>
+    <Explanation>The Renaissance revived interest in classical art and human anatomy.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Andy Warhol</Option>
+      <Option Id="O2" IsCorrect="true">Michelangelo</Option>
+      <Option Id="O3" IsCorrect="false">Banksy</Option>
+      <Option Id="O4" IsCorrect="true">Raphael</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_009" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all classical composers.</Prompt>
+    <Explanation>Composers write music for performers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Chaplin</Option>
+      <Option Id="O2" IsCorrect="false">Picasso</Option>
+      <Option Id="O3" IsCorrect="true">Mozart</Option>
+      <Option Id="O4" IsCorrect="true">Bach</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_010" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all visual arts.</Prompt>
+    <Explanation>Visual arts communicate through visible form and colour.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Geology</Option>
+      <Option Id="O2" IsCorrect="false">Chemistry</Option>
+      <Option Id="O3" IsCorrect="true">Painting</Option>
+      <Option Id="O4" IsCorrect="true">Sculpture</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_011" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are painting media?</Prompt>
+    <Explanation>A painting medium carries pigment onto a surface.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Steel beam</Option>
+      <Option Id="O2" IsCorrect="true">Watercolor</Option>
+      <Option Id="O3" IsCorrect="false">Concrete</Option>
+      <Option Id="O4" IsCorrect="true">Oil paint</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_012" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are recognized art movements?</Prompt>
+    <Explanation>Art movements group artists who share ideas or techniques.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Surrealism</Option>
+      <Option Id="O2" IsCorrect="false">Photosynthesis</Option>
+      <Option Id="O3" IsCorrect="true">Impressionism</Option>
+      <Option Id="O4" IsCorrect="false">Electrolysis</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_013" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are traditional string instruments?</Prompt>
+    <Explanation>Vibrating strings produce the sound.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Guitar</Option>
+      <Option Id="O2" IsCorrect="true">Cello</Option>
+      <Option Id="O3" IsCorrect="false">Oboe</Option>
+      <Option Id="O4" IsCorrect="false">Flute</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_014" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are brass instruments?</Prompt>
+    <Explanation>Brass players buzz their lips against a mouthpiece.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Trombone</Option>
+      <Option Id="O2" IsCorrect="true">French horn</Option>
+      <Option Id="O3" IsCorrect="false">Harp</Option>
+      <Option Id="O4" IsCorrect="false">Violin</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_015" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are woodwind instruments?</Prompt>
+    <Explanation>Woodwinds use reeds or an air stream across an edge.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Clarinet</Option>
+      <Option Id="O2" IsCorrect="true">Bassoon</Option>
+      <Option Id="O3" IsCorrect="false">Tuba</Option>
+      <Option Id="O4" IsCorrect="false">Cymbals</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_016" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are famous European art museums?</Prompt>
+    <Explanation>Check both the museum collection and its location in Europe.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Louvre</Option>
+      <Option Id="O2" IsCorrect="true">Rijksmuseum</Option>
+      <Option Id="O3" IsCorrect="false">UNESCO</Option>
+      <Option Id="O4" IsCorrect="false">NASA</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_017" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are literary devices?</Prompt>
+    <Explanation>Literary devices shape sound, meaning or imagery.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Simile</Option>
+      <Option Id="O2" IsCorrect="false">Oxidation</Option>
+      <Option Id="O3" IsCorrect="false">Dissolution</Option>
+      <Option Id="O4" IsCorrect="true">Metaphor</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_018" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are Renaissance artists?</Prompt>
+    <Explanation>The Renaissance revived interest in classical art and human anatomy.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Botticelli</Option>
+      <Option Id="O2" IsCorrect="false">Jackson Pollock</Option>
+      <Option Id="O3" IsCorrect="true">Michelangelo</Option>
+      <Option Id="O4" IsCorrect="false">Andy Warhol</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_019" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are classical composers?</Prompt>
+    <Explanation>Composers write music for performers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Monet</Option>
+      <Option Id="O2" IsCorrect="true">Beethoven</Option>
+      <Option Id="O3" IsCorrect="true">Vivaldi</Option>
+      <Option Id="O4" IsCorrect="false">Picasso</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_020" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are visual arts?</Prompt>
+    <Explanation>Visual arts communicate through visible form and colour.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Drawing</Option>
+      <Option Id="O2" IsCorrect="false">Chemistry</Option>
+      <Option Id="O3" IsCorrect="false">Geology</Option>
+      <Option Id="O4" IsCorrect="true">Photography</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D1_021" Knowledge="Art" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Choose the painting media.</Prompt>
+    <Explanation>A painting medium carries pigment onto a surface.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Concrete</Option>
+      <Option Id="O2" IsCorrect="true">Watercolor</Option>
+      <Option Id="O3" IsCorrect="false">Granite block</Option>
+      <Option Id="O4" IsCorrect="true">Oil paint</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D2_022" Knowledge="Art" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Choose the traditional string instruments.</Prompt>
+    <Explanation>Vibrating strings produce the sound.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Cello</Option>
+      <Option Id="O2" IsCorrect="false">Oboe</Option>
+      <Option Id="O3" IsCorrect="false">Trumpet</Option>
+      <Option Id="O4" IsCorrect="true">Guitar</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D3_023" Knowledge="Art" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Choose the woodwind instruments.</Prompt>
+    <Explanation>Woodwinds use reeds or an air stream across an edge.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Cymbals</Option>
+      <Option Id="O2" IsCorrect="false">Tuba</Option>
+      <Option Id="O3" IsCorrect="true">Bassoon</Option>
+      <Option Id="O4" IsCorrect="true">Flute</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D4_024" Knowledge="Art" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Choose the literary devices.</Prompt>
+    <Explanation>Literary devices shape sound, meaning or imagery.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Simile</Option>
+      <Option Id="O2" IsCorrect="false">Oxidation</Option>
+      <Option Id="O3" IsCorrect="true">Alliteration</Option>
+      <Option Id="O4" IsCorrect="false">Dissolution</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_MC_D5_025" Knowledge="Art" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Choose the classical composers.</Prompt>
+    <Explanation>Composers write music for performers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Beethoven</Option>
+      <Option Id="O2" IsCorrect="true">Vivaldi</Option>
+      <Option Id="O3" IsCorrect="false">Picasso</Option>
+      <Option Id="O4" IsCorrect="false">Monet</Option>
+    </Options>
+  </Question>
+  <Question Id="ART_TF_D1_001" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>According to the Bible, Jesus Christ died on the cross to forgive us and save us from our sins.</Prompt>
+    <Explanation>The New Testament links the crucifixion with forgiveness.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D1_002" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Michelangelo painted the Mona Lisa.</Prompt>
+    <Explanation>Leonardo da Vinci painted the Mona Lisa.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D1_003" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Vincent van Gogh painted The Starry Night.</Prompt>
+    <Explanation>Van Gogh painted this night sky at Saint-Rémy.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D1_004" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Pablo Picasso painted The Starry Night.</Prompt>
+    <Explanation>Van Gogh painted this night sky at Saint-Rémy.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D1_005" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Louvre is in Paris.</Prompt>
+    <Explanation>The Louvre stands on the Seine in Paris.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D1_006" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Louvre is in Tokyo.</Prompt>
+    <Explanation>The Louvre stands on the Seine in Paris.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D1_007" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Mozart was a composer.</Prompt>
+    <Explanation>Mozart wrote operas, concertos and symphonies.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D1_008" Knowledge="Art" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Mozart was primarily famous as a modern filmmaker.</Prompt>
+    <Explanation>Mozart wrote operas, concertos and symphonies.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D2_009" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A symphony is typically an extended musical composition for orchestra.</Prompt>
+    <Explanation>A symphony usually combines several orchestral movements.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D2_010" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A symphony must always be written for a solo drum.</Prompt>
+    <Explanation>A symphony usually combines several orchestral movements.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D2_011" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>An octave spans eight note names in a diatonic scale.</Prompt>
+    <Explanation>An octave goes from one note to the next of the same name.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D2_012" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>An octave always contains only two musical notes.</Prompt>
+    <Explanation>An octave goes from one note to the next of the same name.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D2_013" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The violin has four strings in standard configuration.</Prompt>
+    <Explanation>A violin is tuned to G, D, A and E.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D2_014" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>A standard violin has eight strings.</Prompt>
+    <Explanation>A violin is tuned to G, D, A and E.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D2_015" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Ballet is a form of dance.</Prompt>
+    <Explanation>Ballet tells stories through choreographed movement.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D2_016" Knowledge="Art" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Ballet is a form of ceramic glazing.</Prompt>
+    <Explanation>Ballet tells stories through choreographed movement.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D3_017" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Great Wave off Kanagawa is a Japanese woodblock print.</Prompt>
+    <Explanation>Hokusai created the wave as a Japanese woodblock print.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D3_018" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Great Wave off Kanagawa is an ancient Roman mosaic.</Prompt>
+    <Explanation>Hokusai created the wave as a Japanese woodblock print.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D3_019" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A sculpture is a three-dimensional art form.</Prompt>
+    <Explanation>Sculpture has volume and can be viewed from different angles.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D3_020" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>All sculptures must be painted on flat paper.</Prompt>
+    <Explanation>Sculpture has volume and can be viewed from different angles.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D3_021" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Impressionism is associated with artists such as Claude Monet.</Prompt>
+    <Explanation>Monet's Impression, Sunrise gave the movement its name.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D3_022" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Impressionism was founded by Isaac Newton.</Prompt>
+    <Explanation>Monet's Impression, Sunrise gave the movement its name.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D3_023" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The term 'fresco' refers to painting on plaster.</Prompt>
+    <Explanation>Fresco pigments bond with wet plaster.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D3_024" Knowledge="Art" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The term 'fresco' means carving in steel.</Prompt>
+    <Explanation>Fresco pigments bond with wet plaster.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D4_025" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>A sonnet typically consists of 14 lines.</Prompt>
+    <Explanation>An English sonnet has three quatrains and a couplet, or 12 + 2 lines.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D4_026" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>A traditional sonnet usually consists of 50 lines.</Prompt>
+    <Explanation>An English sonnet has three quatrains and a couplet, or 12 + 2 lines.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D4_027" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Shakespeare wrote Romeo and Juliet.</Prompt>
+    <Explanation>Shakespeare wrote plays including Romeo and Juliet.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D4_028" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Shakespeare wrote The Starry Night.</Prompt>
+    <Explanation>Van Gogh painted The Starry Night.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D4_029" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Taj Mahal is located in India.</Prompt>
+    <Explanation>The Taj Mahal stands in Agra, India.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D4_030" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Taj Mahal is located in Norway.</Prompt>
+    <Explanation>The Taj Mahal stands in Agra, India.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D4_031" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The piano is a keyboard instrument.</Prompt>
+    <Explanation>Piano keys operate hammers that strike strings.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D4_032" Knowledge="Art" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The piano is a brass instrument.</Prompt>
+    <Explanation>Piano keys operate hammers that strike strings.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D5_033" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Abstract art need not depict recognizable objects.</Prompt>
+    <Explanation>Abstract art can rely entirely on colour and shape.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D5_034" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>All abstract art must depict realistic portraits.</Prompt>
+    <Explanation>Abstract art can rely entirely on colour and shape.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D5_035" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Animation creates an illusion of movement from images.</Prompt>
+    <Explanation>A sequence of still images can create apparent motion.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D5_036" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Animation can only be made from live theatre performances.</Prompt>
+    <Explanation>A sequence of still images can create apparent motion.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D5_037" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Gothic cathedrals often feature pointed arches.</Prompt>
+    <Explanation>Gothic cathedrals often feature pointed arches.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D5_038" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Gothic architecture is best known for flat glass-only roofs.</Prompt>
+    <Explanation>Gothic cathedrals often feature pointed arches.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_TF_D5_039" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A metaphor compares things without necessarily using 'like' or 'as'.</Prompt>
+    <Explanation>A metaphor makes a direct comparison, while a simile can use like.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="ART_TF_D5_040" Knowledge="Art" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A metaphor must always contain the word 'like'.</Prompt>
+    <Explanation>A metaphor makes a direct comparison, while a simile can use like.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="ART_NR_D1_001" Knowledge="Art" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many strings does a standard violin have?</Prompt>
+    <Explanation>The strings are tuned to G, D, A and E.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D1_002" Knowledge="Art" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many keys does a standard modern piano usually have?</Prompt>
+    <Explanation>There are 52 white keys and 36 black keys.</Explanation>
+    <RangeAnswer MinValue="88" MaxValue="88" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D2_003" Knowledge="Art" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many lines are on a standard musical staff?</Prompt>
+    <Explanation>The lines enclose four spaces.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D2_004" Knowledge="Art" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many beats does a 4/4 bar contain when counting quarter notes?</Prompt>
+    <Explanation>The upper 4 counts beats and the lower 4 indicates quarter notes.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D3_005" Knowledge="Art" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many semitones are in an octave in Western equal temperament?</Prompt>
+    <Explanation>An octave contains six whole tones of two semitones each.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D3_006" Knowledge="Art" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many acts are in Shakespeare's Hamlet in its traditional division?</Prompt>
+    <Explanation>The duel takes place in Act V.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D4_007" Knowledge="Art" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many lines are in a traditional Shakespearean sonnet?</Prompt>
+    <Explanation>Three groups of four lines plus two give 14.</Explanation>
+    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D4_008" Knowledge="Art" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many primary colors are typically taught in traditional RYB painting?</Prompt>
+    <Explanation>RYB stands for red, yellow and blue.</Explanation>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D5_009" Knowledge="Art" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which century was Leonardo da Vinci born?</Prompt>
+    <Explanation>1452 falls between 1401 and 1500.</Explanation>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true" />
+  </Question>
+  <Question Id="ART_NR_D5_010" Knowledge="Art" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many strings does a standard six-string guitar have?</Prompt>
+    <Explanation>Standard tuning is E, A, D, G, B, E.</Explanation>
+    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true" />
+  </Question>
+  <Question Id="ART_SA_D1_001" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the art of folding paper called?</Prompt>
+    <Explanation>Origami builds forms by folding paper.</Explanation>
+    <ShortAnswer Expected="Origami" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D1_002" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the art of decorative handwriting called?</Prompt>
+    <Explanation>Calligraphy treats lettering as a visual art.</Explanation>
+    <ShortAnswer Expected="Calligraphy" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D1_003" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the art of creating images with small pieces of tile called?</Prompt>
+    <Explanation>A mosaic combines small pieces called tesserae.</Explanation>
+    <ShortAnswer Expected="Mosaic" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D1_004" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is an artwork painted directly onto a wall called?</Prompt>
+    <Explanation>A mural is made directly on a wall or similar surface.</Explanation>
+    <ShortAnswer Expected="Mural" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D1_005" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is a work of art made from assembled objects called?</Prompt>
+    <Explanation>Assemblage brings objects together in three dimensions.</Explanation>
+    <ShortAnswer Expected="Assemblage" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D2_006" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What musical term means gradually getting louder?</Prompt>
+    <Explanation>A crescendo increases volume gradually.</Explanation>
+    <ShortAnswer Expected="Crescendo" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D2_007" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What musical term means gradually getting softer?</Prompt>
+    <Explanation>A diminuendo gradually reduces volume.</Explanation>
+    <ShortAnswer Expected="Diminuendo" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D2_008" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What word indicates the speed of a musical piece?</Prompt>
+    <Explanation>Tempo sets the pace of the beat.</Explanation>
+    <ShortAnswer Expected="Tempo" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D2_009" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Which musical clef is commonly used for higher notes?</Prompt>
+    <Explanation>The treble clef marks the G above middle C.</Explanation>
+    <ShortAnswer Expected="Treble" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D2_010" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>Which musical clef is commonly used for lower notes?</Prompt>
+    <Explanation>The bass clef marks the F below middle C.</Explanation>
+    <ShortAnswer Expected="Bass" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D3_011" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which instrument is commonly associated with jazz improvisation and a reed mouthpiece?</Prompt>
+    <Explanation>A saxophone uses a single reed despite its metal body.</Explanation>
+    <ShortAnswer Expected="Saxophone" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D3_012" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is a piece of music for solo voice with orchestral accompaniment in opera called?</Prompt>
+    <Explanation>An aria lets a solo singer express a character's feelings.</Explanation>
+    <ShortAnswer Expected="Aria" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D3_013" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is a play performed with songs and spoken dialogue called?</Prompt>
+    <Explanation>Musicals combine songs with dramatic action.</Explanation>
+    <ShortAnswer Expected="Musical" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D3_014" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the Italian term for a fast musical tempo?</Prompt>
+    <Explanation>Allegro indicates a lively, quick tempo.</Explanation>
+    <ShortAnswer Expected="Allegro" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D3_015" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What term describes a painting of objects such as fruit and vases?</Prompt>
+    <Explanation>Still life focuses on arranged objects.</Explanation>
+    <ShortAnswer Expected="Still life" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D4_016" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is a painting of a person's face or figure called?</Prompt>
+    <Explanation>A portrait focuses on a person's likeness.</Explanation>
+    <ShortAnswer Expected="Portrait" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D4_017" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is a painting depicting countryside scenery called?</Prompt>
+    <Explanation>Landscape emphasises natural scenery.</Explanation>
+    <ShortAnswer Expected="Landscape" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D4_018" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the technique of applying pigment using a brush called?</Prompt>
+    <Explanation>Painting applies pigment to a surface.</Explanation>
+    <ShortAnswer Expected="Painting" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D4_019" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the art of shaping three-dimensional forms called?</Prompt>
+    <Explanation>Sculpture works in three dimensions.</Explanation>
+    <ShortAnswer Expected="Sculpture" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D4_020" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is a preliminary artist's drawing called?</Prompt>
+    <Explanation>A sketch captures the main forms quickly.</Explanation>
+    <ShortAnswer Expected="Sketch" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D5_021" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the study of the meaning of symbols and images in art called?</Prompt>
+    <Explanation>Iconography studies subjects and symbols in images.</Explanation>
+    <ShortAnswer Expected="Iconography" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D5_022" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is a formal arrangement of movement to music called?</Prompt>
+    <Explanation>Choreography arranges movement in time and space.</Explanation>
+    <ShortAnswer Expected="Choreography" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D5_023" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is a written work intended to be performed on stage called?</Prompt>
+    <Explanation>A play is written for actors to perform.</Explanation>
+    <ShortAnswer Expected="Play" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D5_024" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is a series of images creating the illusion of movement called?</Prompt>
+    <Explanation>Successive images create apparent movement.</Explanation>
+    <ShortAnswer Expected="Animation" CaseSensitive="false" />
+  </Question>
+  <Question Id="ART_SA_D5_025" Knowledge="Art" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the art of designing buildings called?</Prompt>
+    <Explanation>Architecture combines the design and function of buildings.</Explanation>
+    <ShortAnswer Expected="Architecture" CaseSensitive="false" />
   </Question>
 </Questions>

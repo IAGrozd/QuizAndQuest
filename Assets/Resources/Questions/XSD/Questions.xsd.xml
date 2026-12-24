@@ -18,8 +18,9 @@
           <xs:complexType>
             <xs:sequence>
               <xs:element name="Prompt" type="xs:string" minOccurs="1" maxOccurs="1" />
+              <xs:element name="Explanation" type="xs:string" minOccurs="0" />
 
-              <!-- За SingleChoice4 и MultipleChoice -->
+              <!-- For SingleChoice4 and MultipleChoice -->
               <xs:element name="Options" minOccurs="0" maxOccurs="1">
                 <xs:complexType>
                   <xs:sequence>
@@ -37,14 +38,14 @@
                 </xs:complexType>
               </xs:element>
 
-              <!-- За TrueFalse -->
+              <!-- For TrueFalse -->
               <xs:element name="TrueFalseAnswer" minOccurs="0" maxOccurs="1">
                 <xs:complexType>
                   <xs:attribute name="Value" type="xs:boolean" use="required" />
                 </xs:complexType>
               </xs:element>
 
-              <!-- За NumericRange -->
+              <!-- For NumericRange -->
               <xs:element name="RangeAnswer" minOccurs="0" maxOccurs="1">
                 <xs:complexType>
                   <xs:attribute name="MinValue" type="xs:decimal" use="required" />
@@ -53,7 +54,7 @@
                 </xs:complexType>
               </xs:element>
 
-              <!-- За ShortAnswerWord -->
+              <!-- For ShortAnswerWord -->
               <xs:element name="ShortAnswer" minOccurs="0" maxOccurs="1">
                 <xs:complexType>
                   <xs:attribute name="Expected" type="xs:string" use="required" />

@@ -12,6 +12,7 @@ public class BattleStageMovement : MonoBehaviour
     private Coroutine movementCoroutine;
 
     public bool IsMoving => movementCoroutine != null;
+    public float MoveSpeed => moveSpeed;
 
     public void MoveTo(Transform target, Action onArrival)
     {

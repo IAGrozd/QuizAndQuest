@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="ChemistryZone" MapId="9">
+  <!-- Main 41 -->
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Bandit_ToxicMutant" /></Stage>
+  </Level>
+  <!-- Main 42 -->
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Bandit_ToxicMutant" /><Enemy Id="Sorcerer_Alchemist" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_ExperimentalBeast" /></Stage>
+  </Level>
+  <!-- Main 43 -->
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Berserker_ExperimentalBeast" /><Enemy Id="Bandit_ToxicMutant" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_ToxicMutant" /><Enemy Id="Bandit_ToxicMutant" /></Stage>
+    <Stage Id="3"><Enemy Id="Sorcerer_Alchemist" /><Enemy Id="Berserker_ExperimentalBeast" /><Enemy Id="Sorcerer_Alchemist" /></Stage>
+  </Level>
+  <!-- Main 44 -->
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Sorcerer_Alchemist" /><Enemy Id="Bandit_ToxicMutant" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_ExperimentalBeast" /><Enemy Id="Berserker_ExperimentalBeast" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_ToxicMutant" /><Enemy Id="Sorcerer_Alchemist" /><Enemy Id="Berserker_ExperimentalBeast" /></Stage>
+    <Stage Id="4"><Enemy Id="Berserker_ExperimentalBeast" /><Enemy Id="Sorcerer_Alchemist" /><Enemy Id="Bandit_ToxicMutant" /></Stage>
+  </Level>
+  <!-- Main 45 -->
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Bandit_ToxicMutant" /><Enemy Id="Bandit_ToxicMutant" /></Stage>
+    <Stage Id="2"><Enemy Id="Berserker_ExperimentalBeast" /><Enemy Id="Sorcerer_Alchemist" /></Stage>
+    <Stage Id="3"><Enemy Id="Berserker_ExperimentalBeast" /><Enemy Id="Bandit_ToxicMutant" /><Enemy Id="Berserker_ExperimentalBeast" /></Stage>
+    <Stage Id="4"><Enemy Id="Sorcerer_Alchemist" /><Enemy Id="Bandit_ToxicMutant" /><Enemy Id="Berserker_ExperimentalBeast" /><Enemy Id="Bandit_ToxicMutant" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_MadAlchemist" /></Stage>
+  </Level>
+</Zone>

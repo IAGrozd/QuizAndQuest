@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="ArtZone" MapId="5">
+  <!-- Main 21 -->
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Sorcerer_Illusionist" /></Stage>
+  </Level>
+  <!-- Main 22 -->
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="2"><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+  </Level>
+  <!-- Main 23 -->
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Sorcerer_Illusionist" /></Stage>
+    <Stage Id="2"><Enemy Id="Brute_LivingStatue" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="3"><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Brute_LivingStatue" /></Stage>
+  </Level>
+  <!-- Main 24 -->
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="2"><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Sorcerer_Illusionist" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Brute_LivingStatue" /><Enemy Id="Sorcerer_Illusionist" /></Stage>
+    <Stage Id="4"><Enemy Id="Brute_LivingStatue" /><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+  </Level>
+  <!-- Main 25 -->
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="2"><Enemy Id="Brute_LivingStatue" /><Enemy Id="Sorcerer_Illusionist" /></Stage>
+    <Stage Id="3"><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Brute_LivingStatue" /></Stage>
+    <Stage Id="4"><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Brute_LivingStatue" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_MadPainter" /></Stage>
+  </Level>
+  <!-- Bonus 1 -->
+  <Level Id="6">
+    <Stage Id="1"><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="2"><Enemy Id="Brute_LivingStatue" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+  </Level>
+  <!-- Bonus 2 -->
+  <Level Id="7">
+    <Stage Id="1"><Enemy Id="Sorcerer_Illusionist" /></Stage>
+    <Stage Id="2"><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="3"><Enemy Id="Brute_LivingStatue" /><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Sorcerer_Illusionist" /></Stage>
+  </Level>
+  <!-- Bonus 3 -->
+  <Level Id="8">
+    <Stage Id="1"><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Brute_LivingStatue" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Sorcerer_Illusionist" /></Stage>
+    <Stage Id="3"><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Brute_LivingStatue" /><Enemy Id="Bandit_MaskedArtist" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_MaskedArtist" /><Enemy Id="Brute_LivingStatue" /><Enemy Id="Sorcerer_Illusionist" /><Enemy Id="Brute_LivingStatue" /></Stage>
+  </Level>
+</Zone>

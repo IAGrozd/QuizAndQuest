@@ -33,13 +33,13 @@ public class HeroTooltipUI : MonoBehaviour
             string reaction = hero.Defense != null ? hero.Defense.Reaction : "-";
             string abilityId = hero.SpecialAbility != null && !string.IsNullOrWhiteSpace(hero.SpecialAbility.Id)
                 ? hero.SpecialAbility.Id
-                : "Няма";
+                : "None";
 
             detailsText.text =
-                $"Знание: {hero.Knowledge}\n" +
-                $"HP: {maxHp} | Атака: {attack} | Мана: {manaCost}\n" +
-                $"Защита: {reaction}\n" +
-                $"Умение: {abilityId}";
+                $"Knowledge: {hero.Knowledge}\n" +
+                $"HP: {maxHp} | Attack: {attack} | Mana: {manaCost}\n" +
+                $"Defense: {reaction}\n" +
+                $"Ability: {abilityId}";
         }
 
         gameObject.SetActive(true);

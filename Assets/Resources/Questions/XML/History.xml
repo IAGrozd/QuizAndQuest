@@ -1,753 +1,1053 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="History">
   <Question Id="HIST_SC4_D1_01" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>В коя година е основана Българската държава от хан Аспарух?</Prompt>
+    <Prompt>Which ancient civilization built the pyramids of Giza?</Prompt>
+    <Explanation>The pyramids were tombs for Egyptian rulers.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">632 г.</Option>
-      <Option Id="O2" IsCorrect="true">681 г.</Option>
-      <Option Id="O3" IsCorrect="false">864 г.</Option>
-      <Option Id="O4" IsCorrect="false">1018 г.</Option>
+      <Option Id="O1" IsCorrect="false">The Vikings</Option>
+      <Option Id="O2" IsCorrect="false">The Romans</Option>
+      <Option Id="O3" IsCorrect="true">The Egyptians</Option>
+      <Option Id="O4" IsCorrect="false">The Greeks</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D1_02" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой български владетел въвежда християнството като официална религия в България?</Prompt>
+    <Prompt>Which river supported agriculture in ancient Egypt?</Prompt>
+    <Explanation>The Nile provided water and fertile soil.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Хан Крум</Option>
-      <Option Id="O2" IsCorrect="true">Княз Борис I</Option>
-      <Option Id="O3" IsCorrect="false">Цар Симеон I</Option>
-      <Option Id="O4" IsCorrect="false">Цар Самуил</Option>
+      <Option Id="O1" IsCorrect="false">Niger</Option>
+      <Option Id="O2" IsCorrect="false">Congo</Option>
+      <Option Id="O3" IsCorrect="true">Nile</Option>
+      <Option Id="O4" IsCorrect="false">Zambezi</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D1_03" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кои светии създават глаголицата през IX век?</Prompt>
+    <Prompt>Where did the ancient Olympic Games begin?</Prompt>
+    <Explanation>The ancient games took place at Olympia.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Паисий и Софроний</Option>
-      <Option Id="O2" IsCorrect="true">Св. св. Кирил и Методий</Option>
-      <Option Id="O3" IsCorrect="false">Климент и Наум</Option>
-      <Option Id="O4" IsCorrect="false">Иван Рилски и Евтимий</Option>
+      <Option Id="O1" IsCorrect="false">Italy</Option>
+      <Option Id="O2" IsCorrect="true">Greece</Option>
+      <Option Id="O3" IsCorrect="false">China</Option>
+      <Option Id="O4" IsCorrect="false">Egypt</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D1_04" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>На коя дата България чества Националния си празник (Освобождението от османско владичество)?</Prompt>
+    <Prompt>What did knights in the Middle Ages usually wear for protection?</Prompt>
+    <Explanation>Armour protected the wearer from weapons.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">6 септември</Option>
-      <Option Id="O2" IsCorrect="true">3 март</Option>
-      <Option Id="O3" IsCorrect="false">22 септември</Option>
-      <Option Id="O4" IsCorrect="false">24 май</Option>
+      <Option Id="O1" IsCorrect="false">Kimonos</Option>
+      <Option Id="O2" IsCorrect="false">Togas</Option>
+      <Option Id="O3" IsCorrect="true">Armour</Option>
+      <Option Id="O4" IsCorrect="false">Space suits</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D1_05" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Коя древна цивилизация построява пирамидите в Гиза?</Prompt>
+    <Prompt>For how many pieces of silver did Judas betray Jesus Christ?</Prompt>
+    <Explanation>In Matthew's account the chief priests agree to pay Judas thirty silver coins.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Римската</Option>
-      <Option Id="O2" IsCorrect="true">Древен Египет</Option>
-      <Option Id="O3" IsCorrect="false">Древна Гърция</Option>
-      <Option Id="O4" IsCorrect="false">Маите</Option>
+      <Option Id="O1" IsCorrect="false">20</Option>
+      <Option Id="O2" IsCorrect="true">30</Option>
+      <Option Id="O3" IsCorrect="false">40</Option>
+      <Option Id="O4" IsCorrect="false">50</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D2_06" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>При кой български владетел България изживява своя 'Златен век' на културата и книжнината?</Prompt>
+  <Question Id="HIST_SC4_D1_06" Knowledge="History" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which people are famous for their longships?</Prompt>
+    <Explanation>Norse seafarers travelled from Scandinavia.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Хан Омуртаг</Option>
-      <Option Id="O2" IsCorrect="true">Цар Симеон Велики</Option>
-      <Option Id="O3" IsCorrect="false">Цар Калоян</Option>
-      <Option Id="O4" IsCorrect="false">Цар Иван Асен II</Option>
+      <Option Id="O1" IsCorrect="false">The Mongols</Option>
+      <Option Id="O2" IsCorrect="false">The Persians</Option>
+      <Option Id="O3" IsCorrect="true">The Vikings</Option>
+      <Option Id="O4" IsCorrect="false">The Aztecs</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D2_07" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>В коя година се осъществява Съединението на Княжество България и Източна Румелия?</Prompt>
+    <Prompt>Who was the first person to walk on the Moon?</Prompt>
+    <Explanation>Armstrong left the Apollo 11 lunar module first.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">1878 г.</Option>
-      <Option Id="O2" IsCorrect="true">1885 г.</Option>
-      <Option Id="O3" IsCorrect="false">1908 г.</Option>
-      <Option Id="O4" IsCorrect="false">1876 г.</Option>
+      <Option Id="O1" IsCorrect="false">Yuri Gagarin</Option>
+      <Option Id="O2" IsCorrect="false">John Glenn</Option>
+      <Option Id="O3" IsCorrect="false">Buzz Aldrin</Option>
+      <Option Id="O4" IsCorrect="true">Neil Armstrong</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D2_08" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой написва 'История славянобългарска' през 1762 г.?</Prompt>
+    <Prompt>What is commonly celebrated on Victory in Europe Day in 1945?</Prompt>
+    <Explanation>Germany surrendered in May 1945.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Софроний Врачански</Option>
-      <Option Id="O2" IsCorrect="true">Паисий Хилендарски</Option>
-      <Option Id="O3" IsCorrect="false">Петър Берон</Option>
-      <Option Id="O4" IsCorrect="false">Неофит Рилски</Option>
+      <Option Id="O1" IsCorrect="false">End of the First World War</Option>
+      <Option Id="O2" IsCorrect="true">End of the Second World War in Europe</Option>
+      <Option Id="O3" IsCorrect="false">Founding of the Roman Empire</Option>
+      <Option Id="O4" IsCorrect="false">Fall of the Berlin Wall</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D2_09" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой мореплавател достига Америка през 1492 г., плавайки под испански флаг?</Prompt>
+    <Prompt>Which wall was built to protect China from northern invaders?</Prompt>
+    <Explanation>Connected fortifications guarded China's northern frontier.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Васко да Гама</Option>
-      <Option Id="O2" IsCorrect="true">Христофор Колумб</Option>
-      <Option Id="O3" IsCorrect="false">Фернандо Магелан</Option>
-      <Option Id="O4" IsCorrect="false">Джеймс Кук</Option>
+      <Option Id="O1" IsCorrect="false">The Berlin Wall</Option>
+      <Option Id="O2" IsCorrect="false">Hadrian's Wall</Option>
+      <Option Id="O3" IsCorrect="true">The Great Wall</Option>
+      <Option Id="O4" IsCorrect="false">The Western Wall</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D2_10" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>В коя година избухва Априлското въстание?</Prompt>
+    <Prompt>Who reached the Americas in 1492 while sailing for Spain?</Prompt>
+    <Explanation>Columbus crossed the Atlantic in 1492.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">1873 г.</Option>
-      <Option Id="O2" IsCorrect="true">1876 г.</Option>
-      <Option Id="O3" IsCorrect="false">1877 г.</Option>
-      <Option Id="O4" IsCorrect="false">1868 г.</Option>
+      <Option Id="O1" IsCorrect="false">Marco Polo</Option>
+      <Option Id="O2" IsCorrect="false">Vasco da Gama</Option>
+      <Option Id="O3" IsCorrect="false">James Cook</Option>
+      <Option Id="O4" IsCorrect="true">Christopher Columbus</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D3_11" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Коя битка през 917 г. завършва с решителна победа на цар Симеон I над Византия?</Prompt>
+  <Question Id="HIST_SC4_D2_11" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which city was the centre of the Roman Empire?</Prompt>
+    <Explanation>Roman power expanded from the city on the Tiber.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Битката при Върбишкия проход</Option>
-      <Option Id="O2" IsCorrect="true">Битката при Ахелой</Option>
-      <Option Id="O3" IsCorrect="false">Битката при Клокотница</Option>
-      <Option Id="O4" IsCorrect="false">Битката при Одрин</Option>
+      <Option Id="O1" IsCorrect="false">Paris</Option>
+      <Option Id="O2" IsCorrect="true">Rome</Option>
+      <Option Id="O3" IsCorrect="false">Athens</Option>
+      <Option Id="O4" IsCorrect="false">Cairo</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D3_12" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кой български цар разгромява епирския деспот Теодор Комнин при Клокотница през 1230 г.?</Prompt>
+  <Question Id="HIST_SC4_D2_12" Knowledge="History" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which ship sank in 1912 after hitting an iceberg?</Prompt>
+    <Explanation>The liner hit an iceberg on its first voyage.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Цар Калоян</Option>
-      <Option Id="O2" IsCorrect="true">Цар Иван Асен II</Option>
-      <Option Id="O3" IsCorrect="false">Цар Борил</Option>
-      <Option Id="O4" IsCorrect="false">Цар Иван Александър</Option>
+      <Option Id="O1" IsCorrect="false">Endeavour</Option>
+      <Option Id="O2" IsCorrect="false">Mayflower</Option>
+      <Option Id="O3" IsCorrect="false">Santa Maria</Option>
+      <Option Id="O4" IsCorrect="true">Titanic</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D3_13" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>В коя година пада Константинопол под властта на Османската империя?</Prompt>
+    <Prompt>Which event in 1914 helped trigger the First World War?</Prompt>
+    <Explanation>The Sarajevo assassination triggered the July Crisis.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">1396 г.</Option>
-      <Option Id="O2" IsCorrect="true">1453 г.</Option>
-      <Option Id="O3" IsCorrect="false">1492 г.</Option>
-      <Option Id="O4" IsCorrect="false">1526 г.</Option>
+      <Option Id="O1" IsCorrect="false">Fall of the Berlin Wall</Option>
+      <Option Id="O2" IsCorrect="false">Attack on Pearl Harbor</Option>
+      <Option Id="O3" IsCorrect="true">Assassination of Archduke Franz Ferdinand</Option>
+      <Option Id="O4" IsCorrect="false">Signing of the Treaty of Versailles</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D3_14" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>В коя година започва Първата световна война?</Prompt>
+    <Prompt>Who was the first President of the United States?</Prompt>
+    <Explanation>Washington took office in 1789.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">1912 г.</Option>
-      <Option Id="O2" IsCorrect="true">1914 г.</Option>
-      <Option Id="O3" IsCorrect="false">1918 г.</Option>
-      <Option Id="O4" IsCorrect="false">1939 г.</Option>
+      <Option Id="O1" IsCorrect="false">Abraham Lincoln</Option>
+      <Option Id="O2" IsCorrect="false">John Adams</Option>
+      <Option Id="O3" IsCorrect="true">George Washington</Option>
+      <Option Id="O4" IsCorrect="false">Thomas Jefferson</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D3_15" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кой обявява Независимостта на България във Велико Търново на 22 септември 1908 г.?</Prompt>
+    <Prompt>Which volcano buried the city of Pompeii?</Prompt>
+    <Explanation>Vesuvius buried Pompeii in AD 79.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Княз Александър I Батенберг</Option>
-      <Option Id="O2" IsCorrect="true">Цар Фердинанд I</Option>
-      <Option Id="O3" IsCorrect="false">Цар Борис III</Option>
-      <Option Id="O4" IsCorrect="false">Стефан Стамболов</Option>
+      <Option Id="O1" IsCorrect="false">Etna</Option>
+      <Option Id="O2" IsCorrect="false">Krakatoa</Option>
+      <Option Id="O3" IsCorrect="false">Fuji</Option>
+      <Option Id="O4" IsCorrect="true">Vesuvius</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D4_16" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>В коя година завършва Втората световна война?</Prompt>
+  <Question Id="HIST_SC4_D3_16" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Who was the first human in space?</Prompt>
+    <Explanation>Gagarin orbited Earth aboard Vostok 1.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">1943 г.</Option>
-      <Option Id="O2" IsCorrect="true">1945 г.</Option>
-      <Option Id="O3" IsCorrect="false">1947 г.</Option>
-      <Option Id="O4" IsCorrect="false">1941 г.</Option>
+      <Option Id="O1" IsCorrect="true">Yuri Gagarin</Option>
+      <Option Id="O2" IsCorrect="false">Neil Armstrong</Option>
+      <Option Id="O3" IsCorrect="false">Alan Shepard</Option>
+      <Option Id="O4" IsCorrect="false">Valentina Tereshkova</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D4_17" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой византийски император е победен от хан Крум във Върбишкия проход през 811 г.?</Prompt>
+  <Question Id="HIST_SC4_D3_17" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which empire was ruled by Julius Caesar's heir Augustus?</Prompt>
+    <Explanation>Augustus became Rome's first emperor.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Василий II</Option>
-      <Option Id="O2" IsCorrect="true">Никифор I Геник</Option>
-      <Option Id="O3" IsCorrect="false">Юстиниан I</Option>
-      <Option Id="O4" IsCorrect="false">Алексий I Комнин</Option>
+      <Option Id="O1" IsCorrect="true">Roman</Option>
+      <Option Id="O2" IsCorrect="false">Mongol</Option>
+      <Option Id="O3" IsCorrect="false">Ottoman</Option>
+      <Option Id="O4" IsCorrect="false">Persian</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D4_18" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кое събитие бележи началото на Френската революция на 14 юли 1789 г.?</Prompt>
+  <Question Id="HIST_SC4_D3_18" Knowledge="History" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which wall fell in 1989?</Prompt>
+    <Explanation>Berliners crossed the newly opened border in November 1989.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Битката при Ватерло</Option>
-      <Option Id="O2" IsCorrect="true">Превземането на Бастилията</Option>
-      <Option Id="O3" IsCorrect="false">Коронацията на Наполеон</Option>
-      <Option Id="O4" IsCorrect="false">Приемането на Наполеоновия кодекс</Option>
+      <Option Id="O1" IsCorrect="false">The Walls of Troy</Option>
+      <Option Id="O2" IsCorrect="true">The Berlin Wall</Option>
+      <Option Id="O3" IsCorrect="false">The Great Wall of China</Option>
+      <Option Id="O4" IsCorrect="false">Hadrian's Wall</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D4_19" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой български владетел сключва уния с папа Инокентий III през 1204 г.?</Prompt>
+    <Prompt>In which country did the Renaissance begin?</Prompt>
+    <Explanation>Florence was an early centre of Renaissance art.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Цар Петър IV</Option>
-      <Option Id="O2" IsCorrect="true">Цар Калоян</Option>
-      <Option Id="O3" IsCorrect="false">Цар Иван Асен II</Option>
-      <Option Id="O4" IsCorrect="false">Цар Константин Тих</Option>
+      <Option Id="O1" IsCorrect="false">Spain</Option>
+      <Option Id="O2" IsCorrect="true">Italy</Option>
+      <Option Id="O3" IsCorrect="false">Russia</Option>
+      <Option Id="O4" IsCorrect="false">England</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D4_20" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой мирен договор слага край на Първата световна война за България през 1919 г.?</Prompt>
+    <Prompt>Who founded the Mongol Empire?</Prompt>
+    <Explanation>Genghis Khan united Mongol tribes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Санстефанският договор</Option>
-      <Option Id="O2" IsCorrect="true">Ньойският договор</Option>
-      <Option Id="O3" IsCorrect="false">Берлинският договор</Option>
-      <Option Id="O4" IsCorrect="false">Букурещкият договор</Option>
+      <Option Id="O1" IsCorrect="false">Tamerlane</Option>
+      <Option Id="O2" IsCorrect="false">Kublai Khan</Option>
+      <Option Id="O3" IsCorrect="false">Attila</Option>
+      <Option Id="O4" IsCorrect="true">Genghis Khan</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D5_21" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>В коя година се провежда Вселенският събор в Константинопол, който решава църковния въпрос в полза на България?</Prompt>
+  <Question Id="HIST_SC4_D4_21" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which revolution began in 1789?</Prompt>
+    <Explanation>The storming of the Bastille marked the upheaval in 1789.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">864 г.</Option>
-      <Option Id="O2" IsCorrect="true">870 г.</Option>
-      <Option Id="O3" IsCorrect="false">886 г.</Option>
-      <Option Id="O4" IsCorrect="false">893 г.</Option>
+      <Option Id="O1" IsCorrect="true">The French Revolution</Option>
+      <Option Id="O2" IsCorrect="false">The American Revolution</Option>
+      <Option Id="O3" IsCorrect="false">The Russian Revolution</Option>
+      <Option Id="O4" IsCorrect="false">The Industrial Revolution</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D5_22" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой римски император издава Медиоланския едикт през 313 г., легализиращ християнството?</Prompt>
+  <Question Id="HIST_SC4_D4_22" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Who invented the printing press with movable type in Europe?</Prompt>
+    <Explanation>Gutenberg developed movable metal type printing in Europe.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Диоклециан</Option>
-      <Option Id="O2" IsCorrect="true">Константин Велики</Option>
-      <Option Id="O3" IsCorrect="false">Теодосий I</Option>
-      <Option Id="O4" IsCorrect="false">Марк Аврелий</Option>
+      <Option Id="O1" IsCorrect="false">Isaac Newton</Option>
+      <Option Id="O2" IsCorrect="true">Johannes Gutenberg</Option>
+      <Option Id="O3" IsCorrect="false">James Watt</Option>
+      <Option Id="O4" IsCorrect="false">Galileo Galilei</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D5_23" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой е последният патриарх на Търновската патриаршия преди падането на Търново през 1393 г.?</Prompt>
+  <Question Id="HIST_SC4_D4_23" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which leader is known for non-violent resistance in India?</Prompt>
+    <Explanation>Gandhi organised nonviolent resistance in India.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Патриарх Йоаким I</Option>
-      <Option Id="O2" IsCorrect="true">Патриарх Евтимий</Option>
-      <Option Id="O3" IsCorrect="false">Св. Теодосий Търновски</Option>
-      <Option Id="O4" IsCorrect="false">Григорий Цамблак</Option>
+      <Option Id="O1" IsCorrect="false">Ho Chi Minh</Option>
+      <Option Id="O2" IsCorrect="false">Jawaharlal Nehru</Option>
+      <Option Id="O3" IsCorrect="false">Mao Zedong</Option>
+      <Option Id="O4" IsCorrect="true">Mahatma Gandhi</Option>
     </Options>
   </Question>
-  <Question Id="HIST_SC4_D5_24" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>В коя година е подписана Великата харта на свободите (Магна харта) в Англия?</Prompt>
+  <Question Id="HIST_SC4_D4_24" Knowledge="History" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which civilization built Machu Picchu?</Prompt>
+    <Explanation>The Inca built settlements high in the Andes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">1066 г.</Option>
-      <Option Id="O2" IsCorrect="true">1215 г.</Option>
-      <Option Id="O3" IsCorrect="false">1415 г.</Option>
-      <Option Id="O4" IsCorrect="false">1689 г.</Option>
+      <Option Id="O1" IsCorrect="false">The Aztec</Option>
+      <Option Id="O2" IsCorrect="true">The Inca</Option>
+      <Option Id="O3" IsCorrect="false">The Olmec</Option>
+      <Option Id="O4" IsCorrect="false">The Maya</Option>
     </Options>
   </Question>
   <Question Id="HIST_SC4_D5_25" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой договор разделя Каролингската империя между внуците на Карл Велики през 843 г.?</Prompt>
+    <Prompt>Which city fell to the Ottomans in 1453?</Prompt>
+    <Explanation>The city became the Ottoman capital in 1453.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Вестфалският мирен договор</Option>
-      <Option Id="O2" IsCorrect="true">Вердюнският договор</Option>
-      <Option Id="O3" IsCorrect="false">Утрехтският договор</Option>
-      <Option Id="O4" IsCorrect="false">Аахенският договор</Option>
+      <Option Id="O1" IsCorrect="false">Vienna</Option>
+      <Option Id="O2" IsCorrect="true">Constantinople</Option>
+      <Option Id="O3" IsCorrect="false">Jerusalem</Option>
+      <Option Id="O4" IsCorrect="false">Venice</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_26" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which document limited the power of the English king in 1215?</Prompt>
+    <Explanation>The charter limited royal power in England.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Act of Union</Option>
+      <Option Id="O2" IsCorrect="false">Bill of Rights</Option>
+      <Option Id="O3" IsCorrect="false">Domesday Book</Option>
+      <Option Id="O4" IsCorrect="true">Magna Carta</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_27" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Who was the first emperor of a unified China?</Prompt>
+    <Explanation>Qin Shi Huang unified China under the Qin dynasty.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Qin Shi Huang</Option>
+      <Option Id="O2" IsCorrect="false">Kublai Khan</Option>
+      <Option Id="O3" IsCorrect="false">Sun Yat-sen</Option>
+      <Option Id="O4" IsCorrect="false">Confucius</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_28" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which treaty officially ended the war between Germany and the Allies after the First World War?</Prompt>
+    <Explanation>The treaty set peace terms for Germany after World War I.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Treaty of Versailles</Option>
+      <Option Id="O2" IsCorrect="false">Treaty of Rome</Option>
+      <Option Id="O3" IsCorrect="false">Treaty of Utrecht</Option>
+      <Option Id="O4" IsCorrect="false">Treaty of Tordesillas</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_29" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Between which two rivers did ancient Mesopotamia lie?</Prompt>
+    <Explanation>Mesopotamia means land between rivers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Indus and Ganges</Option>
+      <Option Id="O2" IsCorrect="false">Nile and Congo</Option>
+      <Option Id="O3" IsCorrect="false">Danube and Rhine</Option>
+      <Option Id="O4" IsCorrect="true">Tigris and Euphrates</Option>
+    </Options>
+  </Question>
+  <Question Id="HIST_SC4_D5_30" Knowledge="History" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which conflict was a rivalry between the USA and the USSR without direct war between them?</Prompt>
+    <Explanation>The US and USSR competed politically and militarily.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">The Crimean War</Option>
+      <Option Id="O2" IsCorrect="true">The Cold War</Option>
+      <Option Id="O3" IsCorrect="false">The Hundred Years' War</Option>
+      <Option Id="O4" IsCorrect="false">The Korean War</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D1_01" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички столици на Първото българско царство.</Prompt>
+    <Prompt>Select all the ancient civilizations.</Prompt>
+    <Explanation>These societies developed cities and organised government in antiquity.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Плиска</Option>
-      <Option Id="O2" IsCorrect="true">Велики Преслав</Option>
-      <Option Id="O3" IsCorrect="true">Охрид</Option>
-      <Option Id="O4" IsCorrect="false">София</Option>
+      <Option Id="O1" IsCorrect="false">American</Option>
+      <Option Id="O2" IsCorrect="true">Greek</Option>
+      <Option Id="O3" IsCorrect="true">Roman</Option>
+      <Option Id="O4" IsCorrect="true">Egyptian</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D1_02" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички български революционери от епохата на Възраждането.</Prompt>
+    <Prompt>Select all the things that did not exist in the Middle Ages.</Prompt>
+    <Explanation>The Middle Ages ended around 1500, before modern industry.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Васил Левски</Option>
-      <Option Id="O2" IsCorrect="true">Христо Ботев</Option>
-      <Option Id="O3" IsCorrect="true">Георги Раковски</Option>
-      <Option Id="O4" IsCorrect="false">Хан Аспарух</Option>
+      <Option Id="O1" IsCorrect="true">Smartphones</Option>
+      <Option Id="O2" IsCorrect="false">Castles</Option>
+      <Option Id="O3" IsCorrect="true">Cars</Option>
+      <Option Id="O4" IsCorrect="false">Swords</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D1_03" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички древни цивилизации.</Prompt>
+    <Prompt>Select all the things associated with ancient Egypt.</Prompt>
+    <Explanation>The Nile valley supported pharaohs, temples and pyramid building.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Древен Египет</Option>
-      <Option Id="O2" IsCorrect="true">Древна Гърция</Option>
-      <Option Id="O3" IsCorrect="true">Древен Рим</Option>
-      <Option Id="O4" IsCorrect="false">Европейски съюз</Option>
+      <Option Id="O1" IsCorrect="false">Igloos</Option>
+      <Option Id="O2" IsCorrect="true">Mummies</Option>
+      <Option Id="O3" IsCorrect="true">Pyramids</Option>
+      <Option Id="O4" IsCorrect="false">Skyscrapers</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D1_04" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички официални национални и официални празници на България.</Prompt>
+    <Prompt>Select all the famous explorers.</Prompt>
+    <Explanation>Explorers travelled and recorded routes to distant regions.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">3 март</Option>
-      <Option Id="O2" IsCorrect="true">6 септември</Option>
-      <Option Id="O3" IsCorrect="true">22 септември</Option>
-      <Option Id="O4" IsCorrect="false">4 юли</Option>
+      <Option Id="O1" IsCorrect="true">Ferdinand Magellan</Option>
+      <Option Id="O2" IsCorrect="false">Ludwig van Beethoven</Option>
+      <Option Id="O3" IsCorrect="true">Christopher Columbus</Option>
+      <Option Id="O4" IsCorrect="false">William Shakespeare</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D1_05" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички ученици на св. св. Кирил и Методий, пристигнали в България.</Prompt>
+    <Prompt>Select all the things knights used.</Prompt>
+    <Explanation>Knights used equipment for mounted combat and protection.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Климент</Option>
-      <Option Id="O2" IsCorrect="true">Наум</Option>
-      <Option Id="O3" IsCorrect="true">Ангеларий</Option>
-      <Option Id="O4" IsCorrect="false">Паисий Хилендарски</Option>
+      <Option Id="O1" IsCorrect="true">Shield</Option>
+      <Option Id="O2" IsCorrect="false">Camera</Option>
+      <Option Id="O3" IsCorrect="true">Sword</Option>
+      <Option Id="O4" IsCorrect="false">Radio</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D2_06" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички български владетели от Първото българско царство.</Prompt>
+  <Question Id="HIST_MC_D1_06" Knowledge="History" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all the ancient writing materials or systems.</Prompt>
+    <Explanation>Early writing used surfaces such as clay and papyrus.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Хан Тервел</Option>
-      <Option Id="O2" IsCorrect="true">Хан Крум</Option>
-      <Option Id="O3" IsCorrect="true">Княз Борис I</Option>
-      <Option Id="O4" IsCorrect="false">Цар Иван Асен II</Option>
+      <Option Id="O1" IsCorrect="true">Hieroglyphs</Option>
+      <Option Id="O2" IsCorrect="false">Typewriter</Option>
+      <Option Id="O3" IsCorrect="true">Papyrus</Option>
+      <Option Id="O4" IsCorrect="false">Email</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D2_07" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички български владетели от Второто българско царство.</Prompt>
+    <Prompt>Select all the famous Roman structures.</Prompt>
+    <Explanation>Roman builders used arches, vaults and concrete.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Цар Асен I</Option>
-      <Option Id="O2" IsCorrect="true">Цар Калоян</Option>
-      <Option Id="O3" IsCorrect="true">Цар Иван Асен II</Option>
-      <Option Id="O4" IsCorrect="false">Хан Омуртаг</Option>
+      <Option Id="O1" IsCorrect="true">Colosseum</Option>
+      <Option Id="O2" IsCorrect="false">Eiffel Tower</Option>
+      <Option Id="O3" IsCorrect="true">Aqueducts</Option>
+      <Option Id="O4" IsCorrect="false">Taj Mahal</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D2_08" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички книжовни школи в България през IX–X век.</Prompt>
+    <Prompt>Select all the people who were astronauts or cosmonauts.</Prompt>
+    <Explanation>Astronaut and cosmonaut both refer to space travellers.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Преславска книжовна школа</Option>
-      <Option Id="O2" IsCorrect="true">Охридска книжовна школа</Option>
-      <Option Id="O3" IsCorrect="false">Търновска книжовна школа (XIV в.)</Option>
-      <Option Id="O4" IsCorrect="false">Книжовна школа на Ченгелова</Option>
+      <Option Id="O1" IsCorrect="false">Albert Einstein</Option>
+      <Option Id="O2" IsCorrect="true">Yuri Gagarin</Option>
+      <Option Id="O3" IsCorrect="false">Charles Darwin</Option>
+      <Option Id="O4" IsCorrect="true">Neil Armstrong</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D2_09" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички велики географски откриватели.</Prompt>
+    <Prompt>Select all the inventions of the 20th century.</Prompt>
+    <Explanation>The twentieth century ran from 1901 through 2000.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Христофор Колумб</Option>
-      <Option Id="O2" IsCorrect="true">Васко да Гама</Option>
-      <Option Id="O3" IsCorrect="true">Фернандо Магелан</Option>
-      <Option Id="O4" IsCorrect="false">Юлий Цезар</Option>
+      <Option Id="O1" IsCorrect="true">Television</Option>
+      <Option Id="O2" IsCorrect="true">Personal computer</Option>
+      <Option Id="O3" IsCorrect="false">Wheel</Option>
+      <Option Id="O4" IsCorrect="false">Compass</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D2_10" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички войни, в които България участва през XX век.</Prompt>
+    <Prompt>Select all the rulers who were queens.</Prompt>
+    <Explanation>These women held a royal title.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Балканска война</Option>
-      <Option Id="O2" IsCorrect="true">Междусъюзническа война</Option>
-      <Option Id="O3" IsCorrect="true">Първа световна война</Option>
-      <Option Id="O4" IsCorrect="false">Стогодишна война</Option>
+      <Option Id="O1" IsCorrect="true">Cleopatra</Option>
+      <Option Id="O2" IsCorrect="false">Napoleon</Option>
+      <Option Id="O3" IsCorrect="false">Julius Caesar</Option>
+      <Option Id="O4" IsCorrect="true">Queen Victoria</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D3_11" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички постижения на хан Тервел.</Prompt>
+  <Question Id="HIST_MC_D2_11" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all the ancient Greek city-states.</Prompt>
+    <Explanation>A Greek polis governed itself and nearby territory.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Помага на Юстиниан II да си върне престола</Option>
-      <Option Id="O2" IsCorrect="true">Получава титлата 'кесар'</Option>
-      <Option Id="O3" IsCorrect="true">Участва в отблъскването на арабите при Константинопол (717–718 г.)</Option>
-      <Option Id="O4" IsCorrect="false">Покръства българите</Option>
+      <Option Id="O1" IsCorrect="true">Athens</Option>
+      <Option Id="O2" IsCorrect="false">London</Option>
+      <Option Id="O3" IsCorrect="true">Sparta</Option>
+      <Option Id="O4" IsCorrect="false">Madrid</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D3_12" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички дела на княз Борис I.</Prompt>
+  <Question Id="HIST_MC_D2_12" Knowledge="History" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all the ancient Wonders of the World.</Prompt>
+    <Explanation>The ancient list includes monuments around the eastern Mediterranean and beyond.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Покръстването на българите</Option>
-      <Option Id="O2" IsCorrect="true">Издействане на автономна Българска църква</Option>
-      <Option Id="O3" IsCorrect="true">Приемането на учениците на Кирил и Методий</Option>
-      <Option Id="O4" IsCorrect="false">Битката при Клокотница</Option>
+      <Option Id="O1" IsCorrect="false">Statue of Liberty</Option>
+      <Option Id="O2" IsCorrect="false">Eiffel Tower</Option>
+      <Option Id="O3" IsCorrect="true">Great Pyramid of Giza</Option>
+      <Option Id="O4" IsCorrect="true">Hanging Gardens of Babylon</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D3_13" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички градове, били столици на България в различни периоди.</Prompt>
+    <Prompt>Select all the events that happened in the 20th century.</Prompt>
+    <Explanation>Check whether the date falls between 1901 and 2000.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Плиска</Option>
-      <Option Id="O2" IsCorrect="true">Велики Преслав</Option>
-      <Option Id="O3" IsCorrect="true">Търновград</Option>
-      <Option Id="O4" IsCorrect="false">Варна</Option>
+      <Option Id="O1" IsCorrect="false">Fall of Constantinople</Option>
+      <Option Id="O2" IsCorrect="false">French Revolution</Option>
+      <Option Id="O3" IsCorrect="true">First World War</Option>
+      <Option Id="O4" IsCorrect="true">Moon landing</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D3_14" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички съюзници в Балканския съюз от 1912 г.</Prompt>
+    <Prompt>Select all the inventions that came from ancient China.</Prompt>
+    <Explanation>Chinese innovations included paper, printing, gunpowder and the compass.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">България</Option>
-      <Option Id="O2" IsCorrect="true">Сърбия</Option>
-      <Option Id="O3" IsCorrect="true">Гърция</Option>
-      <Option Id="O4" IsCorrect="false">Османската империя</Option>
+      <Option Id="O1" IsCorrect="false">Telephone</Option>
+      <Option Id="O2" IsCorrect="false">Steam engine</Option>
+      <Option Id="O3" IsCorrect="true">Paper</Option>
+      <Option Id="O4" IsCorrect="true">Gunpowder</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D3_15" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички древни чудеса на света от класическия списък на Античността.</Prompt>
+    <Prompt>Select all the famous scientists of the past.</Prompt>
+    <Explanation>These researchers used observation or mathematics to explain nature.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Египетските пирамиди в Гиза</Option>
-      <Option Id="O2" IsCorrect="true">Висящите градини на Семирамида</Option>
-      <Option Id="O3" IsCorrect="true">Александрийският фар</Option>
-      <Option Id="O4" IsCorrect="false">Айфеловата кула</Option>
+      <Option Id="O1" IsCorrect="true">Isaac Newton</Option>
+      <Option Id="O2" IsCorrect="false">Genghis Khan</Option>
+      <Option Id="O3" IsCorrect="false">Alexander the Great</Option>
+      <Option Id="O4" IsCorrect="true">Marie Curie</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D4_16" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички реформи на цар Симеон I Велики и Преславския събор от 893 г.</Prompt>
+  <Question Id="HIST_MC_D3_16" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all the major Allied powers of the Second World War.</Prompt>
+    <Explanation>The Allies fought against the Axis.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Преместване на столицата във Велики Преслав</Option>
-      <Option Id="O2" IsCorrect="true">Въвеждане на старобългарския език в богослужението и държавата</Option>
-      <Option Id="O3" IsCorrect="true">Разцвет на старобългарската литература</Option>
-      <Option Id="O4" IsCorrect="false">Сключване на уния с папата</Option>
+      <Option Id="O1" IsCorrect="true">United States</Option>
+      <Option Id="O2" IsCorrect="true">Soviet Union</Option>
+      <Option Id="O3" IsCorrect="false">Japan</Option>
+      <Option Id="O4" IsCorrect="true">United Kingdom</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D4_17" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички битки, спечелени от българската армия.</Prompt>
+  <Question Id="HIST_MC_D3_17" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all the civilizations that developed in the Americas.</Prompt>
+    <Explanation>These societies arose in the Americas before European conquest.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Битката при Онгъла (680 г.)</Option>
-      <Option Id="O2" IsCorrect="true">Битката при Ахелой (917 г.)</Option>
-      <Option Id="O3" IsCorrect="true">Битката при Одрин (1205 г.)</Option>
-      <Option Id="O4" IsCorrect="false">Битката при Беласица (1014 г.)</Option>
+      <Option Id="O1" IsCorrect="true">Maya</Option>
+      <Option Id="O2" IsCorrect="true">Aztec</Option>
+      <Option Id="O3" IsCorrect="false">Sumerian</Option>
+      <Option Id="O4" IsCorrect="true">Inca</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D4_18" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички причини за разпадането на Западната Римска империя.</Prompt>
+  <Question Id="HIST_MC_D3_18" Knowledge="History" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all the leaders known for struggles for civil rights or freedom.</Prompt>
+    <Explanation>These leaders challenged oppression or unequal rights.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Великото преселение на народите</Option>
-      <Option Id="O2" IsCorrect="true">Вътрешни политически и икономически кризи</Option>
-      <Option Id="O3" IsCorrect="true">Разделянето на империята на Западна и Източна</Option>
-      <Option Id="O4" IsCorrect="false">Откриването на Америка</Option>
+      <Option Id="O1" IsCorrect="false">Nero</Option>
+      <Option Id="O2" IsCorrect="true">Martin Luther King Jr.</Option>
+      <Option Id="O3" IsCorrect="false">Attila</Option>
+      <Option Id="O4" IsCorrect="true">Nelson Mandela</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D4_19" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички видни дейци на Българското възраждане.</Prompt>
+    <Prompt>Select all the artists of the Renaissance.</Prompt>
+    <Explanation>Renaissance artists studied classical forms and perspective.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Петър Берон</Option>
-      <Option Id="O2" IsCorrect="true">Васил Априлов</Option>
-      <Option Id="O3" IsCorrect="true">Любен Каравелов</Option>
-      <Option Id="O4" IsCorrect="false">Цар Борил</Option>
+      <Option Id="O1" IsCorrect="true">Leonardo da Vinci</Option>
+      <Option Id="O2" IsCorrect="true">Michelangelo</Option>
+      <Option Id="O3" IsCorrect="false">Pablo Picasso</Option>
+      <Option Id="O4" IsCorrect="false">Andy Warhol</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D4_20" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички договори, свързани с освобождението и границите на България през 1878 г.</Prompt>
+    <Prompt>Select all the Axis powers of the Second World War.</Prompt>
+    <Explanation>Germany, Italy and Japan formed the main Axis alliance.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Санстефански прелиминарен мирен договор</Option>
-      <Option Id="O2" IsCorrect="true">Берлински договор</Option>
-      <Option Id="O3" IsCorrect="false">Одрински мирен договор от 1829 г. (предхождащ)</Option>
-      <Option Id="O4" IsCorrect="false">Ньойски договор (1919 г.)</Option>
+      <Option Id="O1" IsCorrect="true">Germany</Option>
+      <Option Id="O2" IsCorrect="true">Japan</Option>
+      <Option Id="O3" IsCorrect="true">Italy</Option>
+      <Option Id="O4" IsCorrect="false">Canada</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D5_21" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички владетели от династията Асеневци.</Prompt>
+  <Question Id="HIST_MC_D4_21" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the things associated with the Industrial Revolution.</Prompt>
+    <Explanation>Mechanisation moved production into factories.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Иван Асен I</Option>
-      <Option Id="O2" IsCorrect="true">Петър IV</Option>
-      <Option Id="O3" IsCorrect="true">Калоян</Option>
-      <Option Id="O4" IsCorrect="false">Ивайло</Option>
+      <Option Id="O1" IsCorrect="false">Pyramids</Option>
+      <Option Id="O2" IsCorrect="false">Internet</Option>
+      <Option Id="O3" IsCorrect="true">Factories</Option>
+      <Option Id="O4" IsCorrect="true">Steam engine</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D5_22" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички дейци на Търновската книжовна школа.</Prompt>
+  <Question Id="HIST_MC_D4_22" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the military leaders.</Prompt>
+    <Explanation>These commanders directed armies in campaigns.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Патриарх Евтимий</Option>
-      <Option Id="O2" IsCorrect="true">Григорий Цамблак</Option>
-      <Option Id="O3" IsCorrect="true">Константин Костенечки</Option>
-      <Option Id="O4" IsCorrect="false">Черноризец Храбър</Option>
+      <Option Id="O1" IsCorrect="true">Hannibal</Option>
+      <Option Id="O2" IsCorrect="false">Vincent van Gogh</Option>
+      <Option Id="O3" IsCorrect="false">Isaac Newton</Option>
+      <Option Id="O4" IsCorrect="true">Napoleon Bonaparte</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D5_23" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички събития от XIV век в българската история.</Prompt>
+  <Question Id="HIST_MC_D4_23" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the events that happened before the year 1500.</Prompt>
+    <Explanation>Compare each date with the end of the fifteenth century.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Битката при Велбъжд (1330 г.)</Option>
-      <Option Id="O2" IsCorrect="true">Създаването на Четвероевангелието на цар Иван Александър</Option>
-      <Option Id="O3" IsCorrect="true">Падането на Търновград (1393 г.)</Option>
-      <Option Id="O4" IsCorrect="false">Въстанието на Петър и Асен (1185 г.)</Option>
+      <Option Id="O1" IsCorrect="false">American Declaration of Independence</Option>
+      <Option Id="O2" IsCorrect="true">Fall of the Western Roman Empire</Option>
+      <Option Id="O3" IsCorrect="false">French Revolution</Option>
+      <Option Id="O4" IsCorrect="true">Signing of Magna Carta</Option>
     </Options>
   </Question>
-  <Question Id="HIST_MC_D5_24" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички държави от Антантата в началото на Първата световна война (1914 г.).</Prompt>
+  <Question Id="HIST_MC_D4_24" Knowledge="History" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the gods worshipped in ancient Greece.</Prompt>
+    <Explanation>Greek gods were associated with domains such as sky and sea.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Великобритания</Option>
-      <Option Id="O2" IsCorrect="true">Франция</Option>
-      <Option Id="O3" IsCorrect="true">Руската империя</Option>
-      <Option Id="O4" IsCorrect="false">Германската империя</Option>
+      <Option Id="O1" IsCorrect="false">Thor</Option>
+      <Option Id="O2" IsCorrect="false">Anubis</Option>
+      <Option Id="O3" IsCorrect="true">Athena</Option>
+      <Option Id="O4" IsCorrect="true">Zeus</Option>
     </Options>
   </Question>
   <Question Id="HIST_MC_D5_25" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички реформи на император Диоклециан.</Prompt>
+    <Prompt>Select all the statements about the Vikings that are true.</Prompt>
+    <Explanation>Norse travellers traded, raided and settled overseas.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Въвеждане на Тетрархията</Option>
-      <Option Id="O2" IsCorrect="true">Административна и данъчна реформа</Option>
-      <Option Id="O3" IsCorrect="true">Военна реформа</Option>
-      <Option Id="O4" IsCorrect="false">Издаване на Медиоланския едикт</Option>
+      <Option Id="O1" IsCorrect="true">They reached North America before Columbus</Option>
+      <Option Id="O2" IsCorrect="false">They built the pyramids</Option>
+      <Option Id="O3" IsCorrect="false">They used steamships</Option>
+      <Option Id="O4" IsCorrect="true">They came from Scandinavia</Option>
     </Options>
   </Question>
-  <Question Id="HIST_NR_D1_01" Knowledge="History" Kind="NumericRange" Difficulty="1">
-    <Prompt>В коя година е основана Дунавска България?</Prompt>
-    <RangeAnswer MinValue="681" MaxValue="681" Inclusive="true"/>
+  <Question Id="HIST_MC_D5_26" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the people who were Roman emperors.</Prompt>
+    <Explanation>Roman emperors ruled after the Republic.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Pericles</Option>
+      <Option Id="O2" IsCorrect="false">Ramesses II</Option>
+      <Option Id="O3" IsCorrect="true">Nero</Option>
+      <Option Id="O4" IsCorrect="true">Augustus</Option>
+    </Options>
   </Question>
-  <Question Id="HIST_NR_D1_02" Knowledge="History" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко български царства е имало в средновековната история на България (Първо и Второ)?</Prompt>
-    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  <Question Id="HIST_MC_D5_27" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the empires that existed in history.</Prompt>
+    <Explanation>An empire rules multiple regions or peoples.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Byzantine</Option>
+      <Option Id="O2" IsCorrect="true">Persian</Option>
+      <Option Id="O3" IsCorrect="false">Antarctic</Option>
+      <Option Id="O4" IsCorrect="true">Ottoman</Option>
+    </Options>
   </Question>
-  <Question Id="HIST_NR_D1_03" Knowledge="History" Kind="NumericRange" Difficulty="1">
-    <Prompt>На коя дата през май се чества Денят на светите братя Кирил и Методий и българската просвета и култура?</Prompt>
-    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
+  <Question Id="HIST_MC_D5_28" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the organisations founded after the Second World War.</Prompt>
+    <Explanation>World War II ended in 1945 before these organisations emerged.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">United Nations</Option>
+      <Option Id="O2" IsCorrect="false">Hanseatic League</Option>
+      <Option Id="O3" IsCorrect="false">League of Nations</Option>
+      <Option Id="O4" IsCorrect="true">NATO</Option>
+    </Options>
   </Question>
-  <Question Id="HIST_NR_D1_04" Knowledge="History" Kind="NumericRange" Difficulty="1">
-    <Prompt>В коя година България се присъединява към Европейския съюз?</Prompt>
-    <RangeAnswer MinValue="2007" MaxValue="2007" Inclusive="true"/>
+  <Question Id="HIST_MC_D5_29" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the things that are associated with the Silk Road.</Prompt>
+    <Explanation>Caravan routes moved ideas and goods between Asia and Europe.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Trade between Asia and Europe</Option>
+      <Option Id="O2" IsCorrect="true">Caravans</Option>
+      <Option Id="O3" IsCorrect="false">Telegraph cables</Option>
+      <Option Id="O4" IsCorrect="false">Air travel</Option>
+    </Options>
   </Question>
-  <Question Id="HIST_NR_D1_05" Knowledge="History" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко години е продължило византийското владичество над българските земи (1018–1185 г. -&gt; 167 години)?</Prompt>
-    <RangeAnswer MinValue="167" MaxValue="167" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D2_06" Knowledge="History" Kind="NumericRange" Difficulty="2">
-    <Prompt>В коя година е Покръстването на българите при княз Борис I (864–865 г.)?</Prompt>
-    <RangeAnswer MinValue="864" MaxValue="865" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D2_07" Knowledge="History" Kind="NumericRange" Difficulty="2">
-    <Prompt>В коя година е Освобождението на България (Санстефанският договор)?</Prompt>
-    <RangeAnswer MinValue="1878" MaxValue="1878" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D2_08" Knowledge="History" Kind="NumericRange" Difficulty="2">
-    <Prompt>В коя година избухва въстанието на братята Петър и Асен, възстановило Българската държава?</Prompt>
-    <RangeAnswer MinValue="1185" MaxValue="1185" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D2_09" Knowledge="History" Kind="NumericRange" Difficulty="2">
-    <Prompt>В коя година Христофор Колумб достига бреговете на Америка?</Prompt>
-    <RangeAnswer MinValue="1492" MaxValue="1492" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D2_10" Knowledge="History" Kind="NumericRange" Difficulty="2">
-    <Prompt>В коя година е обявена Независимостта на България?</Prompt>
-    <RangeAnswer MinValue="1908" MaxValue="1908" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D3_11" Knowledge="History" Kind="NumericRange" Difficulty="3">
-    <Prompt>В коя година е битката при Ахелой?</Prompt>
-    <RangeAnswer MinValue="917" MaxValue="917" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D3_12" Knowledge="History" Kind="NumericRange" Difficulty="3">
-    <Prompt>В коя година е битката при Клокотница?</Prompt>
-    <RangeAnswer MinValue="1230" MaxValue="1230" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D3_13" Knowledge="History" Kind="NumericRange" Difficulty="3">
-    <Prompt>В коя година избухва Френската революция?</Prompt>
-    <RangeAnswer MinValue="1789" MaxValue="1789" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D3_14" Knowledge="History" Kind="NumericRange" Difficulty="3">
-    <Prompt>В коя година завършва Първата световна война?</Prompt>
-    <RangeAnswer MinValue="1918" MaxValue="1918" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D3_15" Knowledge="History" Kind="NumericRange" Difficulty="3">
-    <Prompt>В коя година е приета Търновската конституция?</Prompt>
-    <RangeAnswer MinValue="1879" MaxValue="1879" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D4_16" Knowledge="History" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година се провежда Преславският църковно-народен събор?</Prompt>
-    <RangeAnswer MinValue="893" MaxValue="893" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D4_17" Knowledge="History" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година пада Търновград под османска власт?</Prompt>
-    <RangeAnswer MinValue="1393" MaxValue="1393" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D4_18" Knowledge="History" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година пада Видинското царство (край на Второто българско царство)?</Prompt>
-    <RangeAnswer MinValue="1396" MaxValue="1396" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D4_19" Knowledge="History" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година е подписан Ньойският мирен договор?</Prompt>
-    <RangeAnswer MinValue="1919" MaxValue="1919" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D4_20" Knowledge="History" Kind="NumericRange" Difficulty="4">
-    <Prompt>В коя година е разделена Римската империя окончателно на Западна и Източна при Теодосий I?</Prompt>
-    <RangeAnswer MinValue="395" MaxValue="395" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D5_21" Knowledge="History" Kind="NumericRange" Difficulty="5">
-    <Prompt>В коя година Западната Римска империя престава да съществува след детронирането на Ромул Августул?</Prompt>
-    <RangeAnswer MinValue="476" MaxValue="476" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D5_22" Knowledge="History" Kind="NumericRange" Difficulty="5">
-    <Prompt>В коя година е сключен 30-годишният мирен договор между хан Омуртаг и Византия (815–816 г.)?</Prompt>
-    <RangeAnswer MinValue="815" MaxValue="816" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D5_23" Knowledge="History" Kind="NumericRange" Difficulty="5">
-    <Prompt>В коя година се състои битката при Велбъжд?</Prompt>
-    <RangeAnswer MinValue="1330" MaxValue="1330" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D5_24" Knowledge="History" Kind="NumericRange" Difficulty="5">
-    <Prompt>В коя година е подписан Вестфалският мирен договор, сложил край на Тридесетгодишната война?</Prompt>
-    <RangeAnswer MinValue="1648" MaxValue="1648" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_NR_D5_25" Knowledge="History" Kind="NumericRange" Difficulty="5">
-    <Prompt>В коя година е създаден Великият съюз на княз Симеон и проведена битката при Булгарофигон?</Prompt>
-    <RangeAnswer MinValue="896" MaxValue="896" Inclusive="true"/>
-  </Question>
-  <Question Id="HIST_SA_D1_01" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича основателят на Дунавска България? (една дума)</Prompt>
-    <ShortAnswer Expected="Аспарух" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D1_02" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Коя е първата столица на Дунавска България? (една дума)</Prompt>
-    <ShortAnswer Expected="Плиска" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D1_03" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича Апостола на свободата — Васил ...? (една дума)</Prompt>
-    <ShortAnswer Expected="Левски" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D1_04" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича първата славянска азбука, създадена от Кирил и Методий? (една дума)</Prompt>
-    <ShortAnswer Expected="глаголица" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D1_05" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Коя е настоящата столица на България? (една дума)</Prompt>
-    <ShortAnswer Expected="София" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D2_06" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича втората столица на Първото българско царство — Велики ...? (една дума)</Prompt>
-    <ShortAnswer Expected="Преслав" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D2_07" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича авторът на 'История славянобългарска'? (една дума)</Prompt>
-    <ShortAnswer Expected="Паисий" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D2_08" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича титлата на ранните български владетели преди покръстването? (една дума)</Prompt>
-    <ShortAnswer Expected="хан" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D2_09" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича столицата на Второто българско царство? (една дума)</Prompt>
-    <ShortAnswer Expected="Търново" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D2_10" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича авторът на 'Рибен буквар' — д-р Петър ...? (една дума)</Prompt>
-    <ShortAnswer Expected="Берон" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D3_11" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича титлата, която получава хан Тервел от византийския император? (една дума)</Prompt>
-    <ShortAnswer Expected="кесар" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D3_12" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича средновековната книга с поучения и разкази на Черноризец Храбър — 'За ...'? (една дума)</Prompt>
-    <ShortAnswer Expected="буквите" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D3_13" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича селският водач, станал български цар през 1277 г.? (една дума)</Prompt>
-    <ShortAnswer Expected="Ивайло" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D3_14" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича първият български княз след Освобождението — Александър I ...? (една дума)</Prompt>
-    <ShortAnswer Expected="Батенберг" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D3_15" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича епохата на възраждане на античната култура в Европа? (една дума)</Prompt>
-    <ShortAnswer Expected="Ренесанс" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D4_16" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича реформеният правопис и книжовна школа, създадена от патриарх Евтимий — ... школа? (една дума)</Prompt>
-    <ShortAnswer Expected="Търновска" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D4_17" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича системата на управление на Римската империя с четирима владетели при Диоклециан? (една дума)</Prompt>
-    <ShortAnswer Expected="тетрархия" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D4_18" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича известният скален релеф близо до Шумен, обект на ЮНЕСКО — Мадарски ...? (една дума)</Prompt>
-    <ShortAnswer Expected="конник" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D4_19" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича въстанието на българите през 1040 г., оглавено от Петър ...? (една дума)</Prompt>
-    <ShortAnswer Expected="Делян" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D4_20" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича периодът на противопоставяне между САЩ и СССР след Втората световна война — ... война? (една дума)</Prompt>
-    <ShortAnswer Expected="Студена" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D5_21" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича титлата на управителя на област в средновековна България? (една дума)</Prompt>
-    <ShortAnswer Expected="комит" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D5_22" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича известният указ на император Константин Велики от 313 г. — ... едикт? (една дума)</Prompt>
-    <ShortAnswer Expected="Медиолански" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D5_23" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича историческата наука за монетите? (една дума)</Prompt>
-    <ShortAnswer Expected="нумизматика" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D5_24" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича писмеността на древните шумери? (една дума)</Prompt>
-    <ShortAnswer Expected="клинопис" CaseSensitive="false"/>
-  </Question>
-  <Question Id="HIST_SA_D5_25" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича договорът от 1878 г., разпокъсал Санстефанска България? (една дума)</Prompt>
-    <ShortAnswer Expected="Берлински" CaseSensitive="false"/>
+  <Question Id="HIST_MC_D5_30" Knowledge="History" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the discoveries or ideas linked to Charles Darwin or Galileo.</Prompt>
+    <Explanation>Darwin studied species and Galileo observed the sky.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Observation of Jupiter's moons</Option>
+      <Option Id="O2" IsCorrect="false">Penicillin</Option>
+      <Option Id="O3" IsCorrect="true">Natural selection</Option>
+      <Option Id="O4" IsCorrect="false">Radioactivity</Option>
+    </Options>
   </Question>
   <Question Id="HIST_TF_D1_01" Knowledge="History" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Хан Аспарух основава Българската държава през 681 г.</Prompt>
+    <Prompt>The pyramids of Giza are in Egypt.</Prompt>
+    <Explanation>Giza is near Cairo on the west bank of the Nile.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
   <Question Id="HIST_TF_D1_02" Knowledge="History" Kind="TrueFalse" Difficulty="1">
-    <Prompt>София е била първата столица на България.</Prompt>
+    <Prompt>Dinosaurs and knights lived at the same time.</Prompt>
+    <Explanation>Non-avian dinosaurs died out millions of years before humans.</Explanation>
     <TrueFalseAnswer Value="false"/>
   </Question>
   <Question Id="HIST_TF_D1_03" Knowledge="History" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Кирилицата е наречена в чест на св. Кирил.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>The first airplanes flew before the first cars were built.</Prompt>
+    <Explanation>Motorcars appeared in the 1800s before powered flight in 1903.</Explanation>
+    <TrueFalseAnswer Value="false"/>
   </Question>
   <Question Id="HIST_TF_D1_04" Knowledge="History" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Васил Левски е роден в град Карлово.</Prompt>
+    <Prompt>Kings and queens often lived in castles.</Prompt>
+    <Explanation>Castles served as both residences and fortifications.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
   <Question Id="HIST_TF_D1_05" Knowledge="History" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Освобождението на България от османско владичество е през 1918 г.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="HIST_TF_D2_06" Knowledge="History" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Княз Борис I приема християнството през IX век.</Prompt>
+    <Prompt>People have walked on the Moon.</Prompt>
+    <Explanation>Apollo 11 landed on the Moon in 1969.</Explanation>
     <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D1_06" Knowledge="History" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The telephone was invented in ancient Rome.</Prompt>
+    <Explanation>The telephone dates to the nineteenth century.</Explanation>
+    <TrueFalseAnswer Value="false"/>
   </Question>
   <Question Id="HIST_TF_D2_07" Knowledge="History" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Цар Симеон I е син на цар Иван Асен II.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="HIST_TF_D2_08" Knowledge="History" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Мадарският конник е изсечен в скалите през VIII век.</Prompt>
+    <Prompt>The ancient Romans spoke Latin.</Prompt>
+    <Explanation>Latin was central to Roman law and administration.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
+  <Question Id="HIST_TF_D2_08" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Titanic completed its first voyage safely.</Prompt>
+    <Explanation>The Titanic sank on its first voyage in 1912.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
   <Question Id="HIST_TF_D2_09" Knowledge="History" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Съединението на България се осъществява през 1885 г.</Prompt>
+    <Prompt>Vikings came from Scandinavia.</Prompt>
+    <Explanation>Norse seafarers sailed from Scandinavia.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
   <Question Id="HIST_TF_D2_10" Knowledge="History" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Христо Ботев загива във Врачанския Балкан през 1876 г.</Prompt>
+    <Prompt>Leonardo da Vinci painted the Mona Lisa.</Prompt>
+    <Explanation>Leonardo painted the portrait during the Renaissance.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
-  <Question Id="HIST_TF_D3_11" Knowledge="History" Kind="TrueFalse" Difficulty="3">
-    <Prompt>В битката при Клокотница през 1230 г. побеждава цар Иван Асен II.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="HIST_TF_D3_12" Knowledge="History" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Санстефанският договор остава в сила окончателно без промени.</Prompt>
+  <Question Id="HIST_TF_D2_11" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Second World War happened before the First World War.</Prompt>
+    <Explanation>World War I ended in 1918 and World War II began in 1939.</Explanation>
     <TrueFalseAnswer Value="false"/>
   </Question>
+  <Question Id="HIST_TF_D2_12" Knowledge="History" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Great Wall is located in China.</Prompt>
+    <Explanation>The Great Wall protected northern China.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
   <Question Id="HIST_TF_D3_13" Knowledge="History" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Хан Омуртаг развива мащабна строителна дейност и оставя множество каменни надписи.</Prompt>
+    <Prompt>Cleopatra was a ruler of ancient Egypt.</Prompt>
+    <Explanation>Cleopatra ruled Egypt from Alexandria.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
   <Question Id="HIST_TF_D3_14" Knowledge="History" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Първата световна война започва през 1939 г.</Prompt>
+    <Prompt>Christopher Columbus sailed to the Americas by airplane.</Prompt>
+    <Explanation>Columbus crossed the Atlantic by ship in 1492.</Explanation>
     <TrueFalseAnswer Value="false"/>
   </Question>
   <Question Id="HIST_TF_D3_15" Knowledge="History" Kind="TrueFalse" Difficulty="3">
-    <Prompt>България спасява своите евреи от депортация в лагерите на смъртта по време на Втората световна война.</Prompt>
+    <Prompt>Ancient Greece is often called the birthplace of democracy.</Prompt>
+    <Explanation>Athens developed an early form of democracy.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
-  <Question Id="HIST_TF_D4_16" Knowledge="History" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Патриарх Евтимий ръководи отбраната на Търновград през 1393 г.</Prompt>
+  <Question Id="HIST_TF_D3_16" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Napoleon Bonaparte was a French leader.</Prompt>
+    <Explanation>Napoleon crowned himself emperor in 1804.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
-  <Question Id="HIST_TF_D4_17" Knowledge="History" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Княз Александър I Батенберг е владетел на България по време на Първата световна война.</Prompt>
+  <Question Id="HIST_TF_D3_17" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Berlin Wall fell in 1969.</Prompt>
+    <Explanation>The border opened in November 1989.</Explanation>
     <TrueFalseAnswer Value="false"/>
   </Question>
-  <Question Id="HIST_TF_D4_18" Knowledge="History" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Древна Атина е люлка на античната демокрация.</Prompt>
+  <Question Id="HIST_TF_D3_18" Knowledge="History" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Wright brothers are known for early powered flight.</Prompt>
+    <Explanation>The Wright brothers flew at Kitty Hawk in 1903.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
   <Question Id="HIST_TF_D4_19" Knowledge="History" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Ньойският договор увеличава територията на България.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Prompt>Julius Caesar was assassinated on the Ides of March.</Prompt>
+    <Explanation>Caesar was killed on the Ides of March in 44 BC.</Explanation>
+    <TrueFalseAnswer Value="true"/>
   </Question>
   <Question Id="HIST_TF_D4_20" Knowledge="History" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Френската революция приема Декларацията за правата на човека и гражданина през 1789 г.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="HIST_TF_D5_21" Knowledge="History" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Битката при Онгъла през 680 г. предхожда признаването на Българската държава от Византия.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="HIST_TF_D5_22" Knowledge="History" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Вердюнският договор от 843 г. обединява Европа в единна монархия.</Prompt>
+    <Prompt>The Renaissance came before the Stone Age.</Prompt>
+    <Explanation>The Stone Age predates the Renaissance by millennia.</Explanation>
     <TrueFalseAnswer Value="false"/>
   </Question>
-  <Question Id="HIST_TF_D5_23" Knowledge="History" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Император Юстиниан I кодифицира римското право в 'Corpus Juris Civilis'.</Prompt>
+  <Question Id="HIST_TF_D4_21" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Black Death was a deadly plague in the 14th century.</Prompt>
+    <Explanation>Plague spread through Europe in the 1300s.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
-  <Question Id="HIST_TF_D5_24" Knowledge="History" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Цар Борил свиква църковен събор срещу богомилите в Търново през 1211 г.</Prompt>
+  <Question Id="HIST_TF_D4_22" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The United Nations was founded in 1945.</Prompt>
+    <Explanation>The UN Charter took effect in 1945.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D4_23" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Alexander the Great was born in Macedon.</Prompt>
+    <Explanation>Alexander led armies from Macedonia into Asia.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D4_24" Knowledge="History" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Aztec capital Tenochtitlan stood where Mexico City is today.</Prompt>
+    <Explanation>Tenochtitlan stood on the site of Mexico City.</Explanation>
     <TrueFalseAnswer Value="true"/>
   </Question>
   <Question Id="HIST_TF_D5_25" Knowledge="History" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Реформацията в Германия започва през XVII век с Карл Маркс.</Prompt>
+    <Prompt>The American Civil War took place in the 20th century.</Prompt>
+    <Explanation>The war lasted from 1861 to 1865 in the nineteenth century.</Explanation>
     <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D5_26" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Nelson Mandela became President of South Africa.</Prompt>
+    <Explanation>Mandela became president in 1994.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D5_27" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The Byzantine Empire was the continuation of the Eastern Roman Empire.</Prompt>
+    <Explanation>The Byzantine Empire continued the eastern Roman state.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_TF_D5_28" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The Hundred Years' War lasted exactly 100 years.</Prompt>
+    <Explanation>The war ran from 1337 to 1453, with interruptions.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D5_29" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Magellan personally completed the first voyage around the world.</Prompt>
+    <Explanation>Magellan died in the Philippines and Elcano completed the voyage.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="HIST_TF_D5_30" Knowledge="History" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The Meiji Restoration took place in Japan in the 19th century.</Prompt>
+    <Explanation>The 1868 restoration returned political authority to the emperor.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_01" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many years are in a century?</Prompt>
+    <Explanation>Ten decades make one century.</Explanation>
+    <RangeAnswer MinValue="100" MaxValue="100" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_02" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many years are in a decade?</Prompt>
+    <Explanation>A decade is one tenth of a century.</Explanation>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_03" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many years are in a millennium?</Prompt>
+    <Explanation>Ten centuries form a millennium.</Explanation>
+    <RangeAnswer MinValue="1000" MaxValue="1000" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_04" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many World Wars have there been so far?</Prompt>
+    <Explanation>The two wars began in 1914 and 1939.</Explanation>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_05" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many Wonders are on the classical list of the Ancient World?</Prompt>
+    <Explanation>The Giza pyramid is the only one of the seven still largely standing.</Explanation>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D1_06" Knowledge="History" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many brothers are famous for the Wright airplane?</Prompt>
+    <Explanation>Wilbur and Orville worked together.</Explanation>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_07" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>In which year did Columbus first reach the Americas?</Prompt>
+    <Explanation>Columbus sailed west from Spain on his first Atlantic voyage.</Explanation>
+    <RangeAnswer MinValue="1492" MaxValue="1492" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_08" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>In which year did the Second World War end?</Prompt>
+    <Explanation>Germany surrendered in May and Japan in September of 1945.</Explanation>
+    <RangeAnswer MinValue="1945" MaxValue="1945" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_09" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>In which year did humans first land on the Moon?</Prompt>
+    <Explanation>Apollo 11 landed in July 1969.</Explanation>
+    <RangeAnswer MinValue="1969" MaxValue="1969" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_10" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>In which year did the First World War begin?</Prompt>
+    <Explanation>The Sarajevo assassination led to war that summer.</Explanation>
+    <RangeAnswer MinValue="1914" MaxValue="1914" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_11" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>In which year did the Second World War begin?</Prompt>
+    <Explanation>Germany invaded Poland in September 1939.</Explanation>
+    <RangeAnswer MinValue="1939" MaxValue="1939" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D2_12" Knowledge="History" Kind="NumericRange" Difficulty="2">
+    <Prompt>In which year did the First World War end?</Prompt>
+    <Explanation>The armistice took effect on 11 November 1918.</Explanation>
+    <RangeAnswer MinValue="1918" MaxValue="1918" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_13" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>In which year did the Titanic sink?</Prompt>
+    <Explanation>The Titanic sank in April 1912.</Explanation>
+    <RangeAnswer MinValue="1912" MaxValue="1912" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_14" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>In which year did the Berlin Wall fall?</Prompt>
+    <Explanation>The border opened a year before German reunification.</Explanation>
+    <RangeAnswer MinValue="1989" MaxValue="1989" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_15" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>In which century did the year 1500 fall?</Prompt>
+    <Explanation>The fifteenth century ran from 1401 to 1500.</Explanation>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_16" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>In which year did the French Revolution begin?</Prompt>
+    <Explanation>The Bastille fell on 14 July 1789.</Explanation>
+    <RangeAnswer MinValue="1789" MaxValue="1789" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_17" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>In which year was the American Declaration of Independence adopted?</Prompt>
+    <Explanation>Congress adopted the declaration on 4 July 1776.</Explanation>
+    <RangeAnswer MinValue="1776" MaxValue="1776" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D3_18" Knowledge="History" Kind="NumericRange" Difficulty="3">
+    <Prompt>In which year did Yuri Gagarin fly into space?</Prompt>
+    <Explanation>Gagarin orbited Earth eight years before Apollo 11.</Explanation>
+    <RangeAnswer MinValue="1961" MaxValue="1961" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_19" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>In which year was Magna Carta sealed?</Prompt>
+    <Explanation>King John sealed the charter at Runnymede.</Explanation>
+    <RangeAnswer MinValue="1215" MaxValue="1215" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_20" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>In which year did Constantinople fall to the Ottomans?</Prompt>
+    <Explanation>Mehmed II captured the city in 1453.</Explanation>
+    <RangeAnswer MinValue="1453" MaxValue="1453" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_21" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>In which year was the United Nations founded?</Prompt>
+    <Explanation>The UN Charter came into force as World War II ended.</Explanation>
+    <RangeAnswer MinValue="1945" MaxValue="1945" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_22" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>In which year did the Russian Revolution bring the Bolsheviks to power?</Prompt>
+    <Explanation>The October Revolution followed the February Revolution that year.</Explanation>
+    <RangeAnswer MinValue="1917" MaxValue="1917" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_23" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>In which year did the Soviet Union break up?</Prompt>
+    <Explanation>The USSR dissolved in December 1991.</Explanation>
+    <RangeAnswer MinValue="1991" MaxValue="1991" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D4_24" Knowledge="History" Kind="NumericRange" Difficulty="4">
+    <Prompt>In which year did the Normans win the Battle of Hastings?</Prompt>
+    <Explanation>William defeated Harold at Hastings in 1066.</Explanation>
+    <RangeAnswer MinValue="1066" MaxValue="1066" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_25" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which century did the Black Death sweep through Europe?</Prompt>
+    <Explanation>The plague reached Europe in the 1340s.</Explanation>
+    <RangeAnswer MinValue="14" MaxValue="14" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_26" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which year was Napoleon defeated at Waterloo?</Prompt>
+    <Explanation>Waterloo ended Napoleon's Hundred Days.</Explanation>
+    <RangeAnswer MinValue="1815" MaxValue="1815" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_27" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which year is the Western Roman Empire traditionally said to have fallen?</Prompt>
+    <Explanation>Romulus Augustulus was deposed in 476.</Explanation>
+    <RangeAnswer MinValue="476" MaxValue="476" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_28" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which year did Martin Luther publish his Ninety-five Theses?</Prompt>
+    <Explanation>The theses challenged the sale of indulgences.</Explanation>
+    <RangeAnswer MinValue="1517" MaxValue="1517" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_29" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which year did the Wright brothers make their first powered flight?</Prompt>
+    <Explanation>The brothers flew at Kitty Hawk in December 1903.</Explanation>
+    <RangeAnswer MinValue="1903" MaxValue="1903" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_NR_D5_30" Knowledge="History" Kind="NumericRange" Difficulty="5">
+    <Prompt>In which year did the American Civil War end?</Prompt>
+    <Explanation>Lee surrendered at Appomattox in April 1865.</Explanation>
+    <RangeAnswer MinValue="1865" MaxValue="1865" Inclusive="true"/>
+  </Question>
+  <Question Id="HIST_SA_D1_01" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What were the rulers of ancient Egypt called?</Prompt>
+    <Explanation>Pharaoh was the title of an Egyptian ruler.</Explanation>
+    <ShortAnswer Expected="pharaohs" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_02" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What do we call a large stone building where a medieval lord lived?</Prompt>
+    <Explanation>A castle combined a home with defensive walls.</Explanation>
+    <ShortAnswer Expected="castle" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_03" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>In which country are the pyramids of Giza?</Prompt>
+    <Explanation>The Nile sustained this ancient civilisation.</Explanation>
+    <ShortAnswer Expected="Egypt" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_04" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What do we call a preserved body from ancient Egypt?</Prompt>
+    <Explanation>Preservation slows the decay of a body.</Explanation>
+    <ShortAnswer Expected="mummy" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_05" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What do we call a man who rules a kingdom?</Prompt>
+    <Explanation>A king is a male monarch.</Explanation>
+    <ShortAnswer Expected="king" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D1_06" Knowledge="History" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the name of the place where old historical objects are displayed?</Prompt>
+    <Explanation>Museums preserve and exhibit historical objects.</Explanation>
+    <ShortAnswer Expected="museum" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_07" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What language did the ancient Romans speak?</Prompt>
+    <Explanation>Roman inscriptions often used Latin.</Explanation>
+    <ShortAnswer Expected="Latin" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_08" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>On which continent did the ancient Egyptians live?</Prompt>
+    <Explanation>Egypt lies mostly in northeastern Africa.</Explanation>
+    <ShortAnswer Expected="Africa" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_09" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What was the name of the famous ship that sank in 1912?</Prompt>
+    <Explanation>The liner sank after striking an iceberg.</Explanation>
+    <ShortAnswer Expected="Titanic" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_10" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>In which city is the Colosseum?</Prompt>
+    <Explanation>Rome grew on the banks of the Tiber.</Explanation>
+    <ShortAnswer Expected="Rome" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_11" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What do we call the Scandinavian seafarers who raided Europe from the late 8th century?</Prompt>
+    <Explanation>Norse seafarers traded and raided abroad.</Explanation>
+    <ShortAnswer Expected="Vikings" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D2_12" Knowledge="History" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What was the surname of the first man to walk on the Moon?</Prompt>
+    <Explanation>Neil Armstrong stepped onto the Moon first.</Explanation>
+    <ShortAnswer Expected="Armstrong" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_13" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the name of the picture writing used in ancient Egypt?</Prompt>
+    <Explanation>Egyptian scribes used picture-like signs.</Explanation>
+    <ShortAnswer Expected="hieroglyphs" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_14" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which French leader crowned himself emperor in 1804? (first name)</Prompt>
+    <Explanation>Napoleon was defeated at Waterloo.</Explanation>
+    <ShortAnswer Expected="Napoleon" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_15" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What do we call a scientist who studies the past by digging up remains?</Prompt>
+    <Explanation>Archaeologists study physical remains of the past.</Explanation>
+    <ShortAnswer Expected="archaeologist" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_16" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>Which Italian city was buried by ash in AD 79?</Prompt>
+    <Explanation>Vesuvius buried Pompeii under volcanic material.</Explanation>
+    <ShortAnswer Expected="Pompeii" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_17" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What was the surname of the first President of the United States?</Prompt>
+    <Explanation>Washington became president in 1789.</Explanation>
+    <ShortAnswer Expected="Washington" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D3_18" Knowledge="History" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What was the name of the trade route linking China to Europe? (The ___ Road)</Prompt>
+    <Explanation>Silk was a valuable commodity carried along these routes.</Explanation>
+    <ShortAnswer Expected="Silk" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_19" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What do we call a system of government in which citizens vote?</Prompt>
+    <Explanation>The Greek roots mean rule by the people.</Explanation>
+    <ShortAnswer Expected="democracy" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_20" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>In which country did the Olympic Games originate?</Prompt>
+    <Explanation>Athens was a Greek city-state.</Explanation>
+    <ShortAnswer Expected="Greece" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_21" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What do we call a period of one hundred years?</Prompt>
+    <Explanation>A century contains ten decades.</Explanation>
+    <ShortAnswer Expected="century" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_22" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What was the first name of the Egyptian queen allied with Mark Antony?</Prompt>
+    <Explanation>Cleopatra was the last active Ptolemaic ruler.</Explanation>
+    <ShortAnswer Expected="Cleopatra" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_23" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>Which empire did Genghis Khan found? (The ___ Empire)</Prompt>
+    <Explanation>Genghis Khan united Mongol tribes.</Explanation>
+    <ShortAnswer Expected="Mongol" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D4_24" Knowledge="History" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the French word for the 14th–16th century revival of art and learning?</Prompt>
+    <Explanation>Renaissance means rebirth of classical learning.</Explanation>
+    <ShortAnswer Expected="Renaissance" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_25" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which Macedonian king conquered the Persian Empire? (first name)</Prompt>
+    <Explanation>Alexander led Macedonian conquests into Asia.</Explanation>
+    <ShortAnswer Expected="Alexander" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_26" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What was the surname of the English naturalist who wrote 'On the Origin of Species'?</Prompt>
+    <Explanation>Darwin explained evolution through natural selection.</Explanation>
+    <ShortAnswer Expected="Darwin" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_27" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>In which country did the Industrial Revolution begin? (7 letters, starts with 'B')</Prompt>
+    <Explanation>Early industrialisation took off in British textile mills.</Explanation>
+    <ShortAnswer Expected="Britain" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_28" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What do we call the system in which land was held in exchange for loyalty and service in medieval Europe?</Prompt>
+    <Explanation>Feudal ties exchanged land or protection for service.</Explanation>
+    <ShortAnswer Expected="feudalism" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_29" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What was the name of the ship that carried the Pilgrims to America in 1620?</Prompt>
+    <Explanation>The Mayflower carried settlers to Plymouth in 1620.</Explanation>
+    <ShortAnswer Expected="Mayflower" CaseSensitive="false"/>
+  </Question>
+  <Question Id="HIST_SA_D5_30" Knowledge="History" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the name of the ancient writing system of the Sumerians, made with wedge-shaped marks?</Prompt>
+    <Explanation>Scribes pressed wedge-shaped marks into clay.</Explanation>
+    <ShortAnswer Expected="cuneiform" CaseSensitive="false"/>
   </Question>
 </Questions>

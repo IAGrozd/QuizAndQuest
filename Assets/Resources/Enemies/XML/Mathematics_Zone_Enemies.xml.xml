@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Enemies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="../../Enemies/XSD/Enemies.xsd.xml">
+
+  <Enemy Id="Berserker_GeometricGuardian">
+    <Role>Standard</Role>
+    <Knowledge>Mathematics</Knowledge>
+    <PrefabId>Berserker_GeometricGuardian</PrefabId>
+    <Stats MaxHp="105"
+           AttackDamage="22"
+           DodgeChancePercent="5"
+           CounterChancePercent="10"
+           CounterDamagePercent="60" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Sorcerer_MathWizard">
+    <Role>Standard</Role>
+    <Knowledge>Mathematics</Knowledge>
+    <PrefabId>Sorcerer_MathWizard</PrefabId>
+    <Stats MaxHp="81"
+           AttackDamage="24"
+           DodgeChancePercent="5"
+           CounterChancePercent="0"
+           CounterDamagePercent="0" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Brute_StoneGolem">
+    <Role>Standard</Role>
+    <Knowledge>Mathematics</Knowledge>
+    <PrefabId>Brute_StoneGolem</PrefabId>
+    <Stats MaxHp="130"
+           AttackDamage="20"
+           DodgeChancePercent="0"
+           CounterChancePercent="15"
+           CounterDamagePercent="75" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="20" />
+  </Enemy>
+
+  <Enemy Id="Boss_NumberLord">
+    <Role>Boss</Role>
+    <Knowledge>Mathematics</Knowledge>
+    <PrefabId>Boss_NumberLord</PrefabId>
+    <Stats MaxHp="350"
+           AttackDamage="26"
+           DodgeChancePercent="5"
+           CounterChancePercent="10"
+           CounterDamagePercent="50" />
+    <TargetingAI LowHpThresholdPercent="30"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
+                  HpThresholdPercent="25"
+                  DamageBonusPercent="20"
+                  DefenseReductionPercent="25" />
+  </Enemy>
+
+</Enemies>

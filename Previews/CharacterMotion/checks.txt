@@ -1,0 +1,73 @@
+Тест на движение в Play Mode. Изолирана сцена, 30 кадъра/сек, мащаб 5.
+MOVED показва персонажа, отклонението от целта, отклонението след връщане, скоростта на Animator при атака и след връщане, крайното състояние и видимата геометрия.
+COPY показва формата на друида, контролера и резултата за Attack. RESTORE показва възстановяването на оригиналния модел.
+DONE Idle
+DONE Walking
+DONE Attack
+DONE Ability
+DONE Dodge
+DONE Hit
+DONE CounterAttack
+DONE Victory
+DONE Death
+PASS 47
+MOVED Bandit_MaskedArtist 0 0 1 1 Idle tripo_node_671c87f5
+MOVED Brute_LivingStatue 0 0 1 1 Idle tripo_node_cab9936a
+MOVED Sorcerer_Illusionist 0 0 1 1 Idle Sorcerer_Illusionist_Body
+MOVED Bandit_Mutant 0 0 1 1 Idle tripo_node_52944384
+MOVED Berserker_Werewolf 0 0 1 1 Idle Berserker_Werewolf
+MOVED Shaman_MushroomHealer 0 0 1 1 Idle tripo_node_23946955
+MOVED Bandit_ToxicMutant 0 0 1 1 Idle tripo_node_c5001f5f
+MOVED Berserker_ExperimentalBeast 0 0 1 1 Idle Berserker_ExperimentalBeast
+MOVED Sorcerer_Alchemist 0 0 1 1 Idle tripo_node_fe48d5a2
+MOVED Bandit_Bandit 0 0 1 1 Idle tripo_node_7f1dce0a
+MOVED Boss_CursedLibrarian 0 0 1 1 Idle tripo_node_cc930c9e
+MOVED Sorcerer_BookWorm 0 0 1 1 Idle tripo_node_c3bb0110
+MOVED Trickster_Dragon 0 0 1 1 Idle tripo_node_f5071560
+MOVED Bandit_Pirate 0 0 1 1 Idle tripo_node_62cf8354
+MOVED Sorcerer_ForestWizard 0 0 1 1 Idle tripo_node_df4a0884
+MOVED Trickster_DesertBandit 0 0 1 1 Idle tripo_node_0db6d702
+MOVED Bandit_Skeleton 0 0 1 1 Idle tripo_node_ed2884a7
+MOVED Brute_Zombie 0 0 1 1 Idle tripo_node_44273312
+MOVED Shaman_AncientWitch 0 0 1 1 Idle tripo_node_41b994e7
+MOVED Bandit_ShadowGuardian 0 0 1 1 Idle tripo_node_1af8b444
+MOVED Shaman_ShadowHumanoid 0 0 1 1 Idle tripo_node_32caa223
+MOVED Trickster_Doppelganger 0 0 1 1 Idle tripo_node_4bda09f9
+MOVED Berserker_GeometricGuardian 0 0 1 1 Idle tripo_node_c4e9cb23
+MOVED Brute_StoneGolem 0 0 1 1 Idle tripo_node_b4cc7957
+MOVED Sorcerer_MathWizard 0 0 1 1 Idle tripo_node_40cf566e
+MOVED Bandit_FrankenEinstein 0 0 1 1 Idle tripo_node_9a1a9252
+MOVED Brute_HeavyRobot 0 0 1 1 Idle tripo_node_93d696ed
+MOVED Sorcerer_ElectricWizard 0 0 1 1 Idle tripo_node_7c29ace4
+MOVED Champ 0 0 1 1 Idle tripo_node_492e401c
+MOVED Gladiator 0 0 1 1 Idle tripo_node_096acc71
+MOVED Royal_Warrior 0 0 1 1 Idle tripo_node_07d1e17a
+MOVED Hero_Assassin 0 0 1 1 Idle Hero_Assassin_body
+MOVED Hero_Druid 0 0 1 1 Idle Hero_Druid_Body
+MOVED Hero_Healer 0 0 1 1 Idle tripo_node_513e9ecf
+MOVED Hero_Knight 0 0 1 1 Idle tripo_17cf94a7_dffd_4f86_b503_41ed47846f79
+MOVED Hero_Mage 0 0 1 1 Idle tripo_node_67016307-011a-4ced-b48e-130e8c53bfe5.001
+MOVED Hero_Tank 0 0 1 1 Idle tripo_9e2bc672_03a4_4ee4_bd6d_98add51500f7
+MOVED Hero_Zombe 0 0 1 1 Idle Hero_Zombe
+MOVED Boss_CursedCaptain 0 0 1 1 Idle tripo_node_c4be99c4
+MOVED Boss_MutationKing 0 0 1 1 Idle KingBody
+MOVED Boss_GravityLord 0 0 1 1 Idle tripo_node_9a182066
+MOVED Boss_MadPainter 0 0 1 1 Idle tripo_node_a60290cf
+MOVED Boss_MadAlchemist 0 0 1 1 Idle tripo_node_5725f389
+MOVED KingWorrier 0 0 1 1 Idle tripo_node_44d26c05
+MOVED Boss_ImmortalEmperor 0 0 1 1 Idle tripo_node_422abd46
+MOVED Boss_NumberLord 0 0 1 1 Idle tripo_node_5d8bc2cf
+MOVED Boss_RiddleMaster 0 0 1 1 Idle tripo_node_1835d37b
+TRAVEL 47
+COPY Hero_Assassin AC_Assassin True
+RESTORE True
+COPY Hero_Healer AC_Healer True
+RESTORE True
+COPY Hero_Knight AC_Hero True
+RESTORE True
+COPY Hero_Mage AC_Mage True
+RESTORE True
+COPY Hero_Tank AC_Tank True
+RESTORE True
+COPY Hero_Zombe AC_Undead True
+RESTORE True

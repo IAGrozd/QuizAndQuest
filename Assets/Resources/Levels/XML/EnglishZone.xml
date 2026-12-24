@@ -25,4 +25,15 @@
     <Stage Id="4"><Enemy Id="Bandit_Bandit" /><Enemy Id="Trickster_Dragon" /><Enemy Id="Sorcerer_BookWorm" /><Enemy Id="Bandit_Bandit" /></Stage>
     <Stage Id="5"><Enemy Id="Boss_CursedLibrarian" /></Stage>
   </Level>
+  <!-- Bonus 1 -->
+  <Level Id="6">
+    <Stage Id="1"><Enemy Id="Trickster_Dragon" /></Stage>
+    <Stage Id="2"><Enemy Id="Trickster_Dragon" /><Enemy Id="Bandit_Bandit" /></Stage>
+  </Level>
+  <!-- Bonus 2 -->
+  <Level Id="7">
+    <Stage Id="1"><Enemy Id="Sorcerer_BookWorm" /></Stage>
+    <Stage Id="2"><Enemy Id="Sorcerer_BookWorm" /><Enemy Id="Trickster_Dragon" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Bandit" /><Enemy Id="Sorcerer_BookWorm" /><Enemy Id="Trickster_Dragon" /></Stage>
+  </Level>
 </Zone>

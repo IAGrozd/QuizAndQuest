@@ -229,6 +229,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 984839dc7f53c4a4faf62fffad55475b, type: 2}
     - target: {fileID: 5866666021909216657, guid: 912038ea52fc8ae408e67d5a8552a52a, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 326b41eaad2a02445a013b52dc31f89f, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 912038ea52fc8ae408e67d5a8552a52a, type: 3}
       propertyPath: m_ApplyRootMotion
       value: 0
       objectReference: {fileID: 0}
@@ -250,11 +254,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1852576806548013000, guid: 912038ea52fc8ae408e67d5a8552a52a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1611609196153029036}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 912038ea52fc8ae408e67d5a8552a52a, type: 3}
       insertIndex: -1
       addedObject: {fileID: -4823333455682008497}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 912038ea52fc8ae408e67d5a8552a52a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3140785851763896780}
   m_SourcePrefab: {fileID: 100100000, guid: 912038ea52fc8ae408e67d5a8552a52a, type: 3}
 --- !u!1 &440976460373382303 stripped
 GameObject:
@@ -284,3 +294,108 @@ CapsuleCollider:
   m_Height: 1.16
   m_Direction: 1
   m_Center: {x: 0, y: 0.37, z: 0}
+--- !u!114 &3140785851763896780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 440976460373382303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9b3e4c14132947448aeb6350bf0aec4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossCombat
+  style: 1
+  knowledge: Sport
+  health: 230
+  damage: 22
+  spellColor: {r: 1, g: 0.74509805, b: 0.26666668, a: 1}
+  description: '20% armor. Slam halves Tank armor.'
+--- !u!4 &1399050320893154822 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1852576806548013000, guid: 912038ea52fc8ae408e67d5a8552a52a, type: 3}
+  m_PrefabInstance: {fileID: 783556039412836814}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &9143714715974204105
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1399050320893154822}
+    m_Modifications:
+    - target: {fileID: 3296471903458664885, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_Name
+      value: Boss_ArenaKing
+      objectReference: {fileID: 0}
+    - target: {fileID: 3296471903458664885, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0103
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.0667
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0151
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.022178482
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.6941724
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6716613
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.25788352
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+--- !u!4 &1611609196153029036 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7545946174349589349, guid: 892474d97005a464db3536aaca0a0932, type: 3}
+  m_PrefabInstance: {fileID: 9143714715974204105}
+  m_PrefabAsset: {fileID: 0}

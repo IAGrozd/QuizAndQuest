@@ -3,18 +3,18 @@
          xsi:noNamespaceSchemaLocation="../../Enemies/XSD/Enemies.xsd.xml">
 
   <Enemy Id="Bandit_Bandit">
-    <Role>AssassinPriority</Role>
+    <Role>Standard</Role>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Enemy_Bandit</PrefabId>
-    <Stats MaxHp="70"
-           AttackDamage="15"
+    <Stats MaxHp="60"
+           AttackDamage="14"
            DodgeChancePercent="10"
            CounterChancePercent="5"
            CounterDamagePercent="50" />
     <TargetingAI LowHpThresholdPercent="30"
-                 LowHpTargetChancePercent="70"
-                 PreferredTargetClasses="Mage,Healer"
-                 PreferredClassChancePercent="40" />
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
     <EnragedPhase Enabled="false"
                   HpThresholdPercent="25"
                   DamageBonusPercent="20"
@@ -25,13 +25,13 @@
     <Role>Standard</Role>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Enemy_TricksterDragon</PrefabId>
-    <Stats MaxHp="95"
-           AttackDamage="20"
-           DodgeChancePercent="15"
-           CounterChancePercent="10"
-           CounterDamagePercent="60" />
+    <Stats MaxHp="70"
+           AttackDamage="16"
+           DodgeChancePercent="20"
+           CounterChancePercent="5"
+           CounterDamagePercent="50" />
     <TargetingAI LowHpThresholdPercent="30"
-                 LowHpTargetChancePercent="70"
+                 LowHpTargetChancePercent="0"
                  PreferredTargetClasses=""
                  PreferredClassChancePercent="0" />
     <EnragedPhase Enabled="false"
@@ -44,15 +44,15 @@
     <Role>Standard</Role>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Enemy_SorcererBookWorm</PrefabId>
-    <Stats MaxHp="85"
-           AttackDamage="22"
-           DodgeChancePercent="8"
-           CounterChancePercent="12"
-           CounterDamagePercent="50" />
+    <Stats MaxHp="65"
+           AttackDamage="20"
+           DodgeChancePercent="5"
+           CounterChancePercent="0"
+           CounterDamagePercent="0" />
     <TargetingAI LowHpThresholdPercent="30"
-                 LowHpTargetChancePercent="70"
-                 PreferredTargetClasses="Mage"
-                 PreferredClassChancePercent="35" />
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
     <EnragedPhase Enabled="false"
                   HpThresholdPercent="25"
                   DamageBonusPercent="20"
@@ -63,16 +63,16 @@
     <Role>Boss</Role>
     <Knowledge>English</Knowledge>
     <PrefabId>PF_Boss_CursedLibrarian</PrefabId>
-    <Stats MaxHp="220"
-           AttackDamage="30"
-           DodgeChancePercent="12"
-           CounterChancePercent="15"
-           CounterDamagePercent="70" />
+    <Stats MaxHp="200"
+           AttackDamage="20"
+           DodgeChancePercent="5"
+           CounterChancePercent="5"
+           CounterDamagePercent="50" />
     <TargetingAI LowHpThresholdPercent="30"
-                 LowHpTargetChancePercent="70"
-                 PreferredTargetClasses="Healer,Mage"
-                 PreferredClassChancePercent="45" />
-    <EnragedPhase Enabled="true"
+                 LowHpTargetChancePercent="0"
+                 PreferredTargetClasses=""
+                 PreferredClassChancePercent="0" />
+    <EnragedPhase Enabled="false"
                   HpThresholdPercent="25"
                   DamageBonusPercent="20"
                   DefenseReductionPercent="25" />

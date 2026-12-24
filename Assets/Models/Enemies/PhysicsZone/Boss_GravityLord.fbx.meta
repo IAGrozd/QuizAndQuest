@@ -424,16 +424,16 @@ ModelImporter:
     - name: mixamorig:Neck
       parentName: mixamorig:Spine2
       position: {x: -5.1457025e-14, y: 0.00081301865, z: -4.8895346e-11}
-      rotation: {x: 0.96598583, y: -0.000000043947463, z: -0.0000015849394, w: 0.25859523}
+      rotation: {x: -0.067878947, y: 0, z: 0, w: 0.997693564}
       scale: {x: 1, y: 1, z: 0.9999999}
     - name: mixamorig:Head
       parentName: mixamorig:Neck
-      position: {x: -5.1630565e-14, y: -0.00001953125, z: -0.0000008037686}
+      position: {x: 0, y: 0.00033, z: 0}
       rotation: {x: 0.000000007450581, y: 0.0000000029103844, z: -0.0000000023646867, w: 1}
       scale: {x: 1, y: 1, z: 1.0000001}
     - name: mixamorig:HeadTop_End
       parentName: mixamorig:Head
-      position: {x: -3.783875e-14, y: 0.0015519338, z: 0.000063866}
+      position: {x: 0, y: 0.0012024026, z: 0.00006306223}
       rotation: {x: -0, y: -0, z: -2.1684053e-17, w: 1}
       scale: {x: 1, y: 1, z: 1.0000001}
     - name: mixamorig:HeadTop_End_end

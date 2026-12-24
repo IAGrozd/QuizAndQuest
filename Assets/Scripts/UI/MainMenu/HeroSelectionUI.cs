@@ -21,13 +21,7 @@ public class HeroSelectionUI : MonoBehaviour
     [SerializeField] private bool autoRegisterAllKnowledgeAreas = true;
     [Tooltip("Assign HeroesScrollView / Viewport / Content, or leave empty for auto-search under this object.")]
     [SerializeField] private Transform contentRoot;
-    [Tooltip("The order must match the ten sections under Content.")]
-    [SerializeField]
-    private string[] knowledgeAreas =
-    {
-        "English", "Mathematics", "History", "Geography", "Physics",
-        "Sport", "Biology", "Chemistry", "Logic", "Art & Culture"
-    };
+    private string[] knowledgeAreas;
 
     [Header("Button Colors")]
     [SerializeField] private Color normalColor = Color.white;
@@ -45,15 +39,27 @@ public class HeroSelectionUI : MonoBehaviour
             return;
         }
 
+        knowledgeAreas = new List<string>(gameManager.Progress.IslandNames).ToArray();
         BuildButtonEntries();
+        // Bind the existing HeroSelectionPanel/ItemsToolTip without touching hero selection.
+        HeroSelectionTooltip hoverTooltip = GetComponent<HeroSelectionTooltip>();
+        if (hoverTooltip == null) hoverTooltip = gameObject.AddComponent<HeroSelectionTooltip>();
+        hoverTooltip.Configure(activeHeroes, contentRoot);
         for (int i = 0; i < activeHeroes.Count; i++)
         {
             HeroButtonEntry entry = activeHeroes[i];
             // Capture the entry, not the loop index: exactly one listener per discovered button.
             if (entry != null && entry.Button != null)
+            {
+                var icon = entry.Button.GetComponentInChildren<HeroKnowledgeIcon>(true);
+                if (icon != null && gameManager.Data != null &&
+                    gameManager.Data.Heroes.TryGetValue(entry.HeroId, out var definition))
+                    icon.Show(definition);
                 entry.Button.onClick.AddListener(() => ToggleHero(entry));
+            }
         }
 
+        gameObject.AddComponent<HeroShop>().Bind(gameManager, activeHeroes);
         gameManager.OnHeroSelectionChanged += RefreshUI;
         RefreshUI();
     }
@@ -155,7 +161,7 @@ public class HeroSelectionUI : MonoBehaviour
         Debug.Log($"HeroSelectionUI: Registered {activeHeroes.Count} buttons across {sectionIndex} knowledge areas.", this);
     }
 
-    private static string ClassFromButton(string name)
+    internal static string ClassFromButton(string name)
     {
         const string prefix = "HeroButton_";
         if (!name.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) return null;
@@ -173,7 +179,7 @@ public class HeroSelectionUI : MonoBehaviour
         }
     }
 
-    private static string ToIdPart(string name)
+    internal static string ToIdPart(string name)
     {
         // Only ASCII letters/digits remain in Hero IDs; readable IDs for complex zone names.
         if (name.Equals("Logic & Critical Thinking", StringComparison.OrdinalIgnoreCase) ||
@@ -195,7 +201,7 @@ public class HeroSelectionUI : MonoBehaviour
     private void ToggleHero(HeroButtonEntry hero)
     {
         if (gameManager == null || hero == null || hero.HeroPrefab == null ||
-            string.IsNullOrWhiteSpace(hero.HeroId)) return;
+            !gameManager.CanUseHero(hero.HeroId)) return;
 
         for (int i = 0; i < 3; i++)
         {
@@ -216,6 +222,21 @@ public class HeroSelectionUI : MonoBehaviour
             }
         }
         Debug.Log("HeroSelectionUI: All 3 hero slots are occupied.");
+    }
+
+    internal Button TutorialHero()
+    {
+        foreach (var hero in activeHeroes)
+        {
+            if (hero?.Button == null || !hero.Button.isActiveAndEnabled ||
+                !hero.Button.IsInteractable() || !gameManager.CanUseHero(hero.HeroId)) continue;
+            var scroll = hero.Button.GetComponentInParent<UnityEngine.UI.ScrollRect>();
+            var rect = (RectTransform)hero.Button.transform;
+            if (!scroll || !scroll.viewport || scroll.viewport.rect.Contains(
+                scroll.viewport.InverseTransformPoint(rect.TransformPoint(rect.rect.center))))
+                return hero.Button;
+        }
+        return null;
     }
 
     private void RefreshUI()

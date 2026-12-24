@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 690d06e4a7ab659408d9852889688427, type: 3}
+  m_Name: GameSounds
+  m_EditorClassIdentifier: Assembly-CSharp::SoundBank
+  masterVolume: 1
+  Click:
+    clip: {fileID: 8300000, guid: 72db785b095c29a4394f63068e71d8fb, type: 3}
+    volume: 0.63
+    volumeVariationPercent: 6
+    minPitch: 0.95
+    maxPitch: 1.05
+  Question:
+    clip: {fileID: 8300000, guid: 44f2f50dbd067e14c9bc4c85640b627a, type: 3}
+    volume: 0.32
+    volumeVariationPercent: 6
+    minPitch: 0.95
+    maxPitch: 1.05
+  Correct:
+    clip: {fileID: 8300000, guid: 0d8bfeb6547302245b94ca5167b734eb, type: 3}
+    volume: 0.49
+    volumeVariationPercent: 4
+    minPitch: 0.975
+    maxPitch: 1.025
+  Wrong:
+    clip: {fileID: 8300000, guid: 2fbe5d106ebb1f44b8f68e445337a501, type: 3}
+    volume: 0.42
+    volumeVariationPercent: 4
+    minPitch: 0.97
+    maxPitch: 1.03
+  Equip:
+    clip: {fileID: 8300000, guid: 14c0adb8b35c4db1a2c5acb50b1bf75b, type: 3}
+    volume: 0.7
+    volumeVariationPercent: 6
+    minPitch: 0.95
+    maxPitch: 1.05
+  Unequip:
+    clip: {fileID: 8300000, guid: 596b08c991b346e39bf4816fa399736f, type: 3}
+    volume: 0.44
+    volumeVariationPercent: 6
+    minPitch: 0.95
+    maxPitch: 1.05
+  Play:
+    clip: {fileID: 8300000, guid: 4112066773c34d47843dbeea3211a31b, type: 3}
+    volume: 0.49
+    volumeVariationPercent: 6
+    minPitch: 0.97
+    maxPitch: 1.03
+  Level:
+    clip: {fileID: 8300000, guid: 162fcb13b9944291a725be4cab49d95d, type: 3}
+    volume: 0.51
+    volumeVariationPercent: 6
+    minPitch: 0.97
+    maxPitch: 1.03
+  Target:
+    clip: {fileID: 8300000, guid: e395e6d40184426b9692b3bd4b5e06c4, type: 3}
+    volume: 0.65
+    volumeVariationPercent: 6
+    minPitch: 0.96
+    maxPitch: 1.04
+  HeroSpawn:
+    clip: {fileID: 8300000, guid: a97a75c3e0a54672a1d900230c3e9136, type: 3}
+    volume: 0.29
+    volumeVariationPercent: 6
+    minPitch: 0.95
+    maxPitch: 1.05
+  HeroDespawn:
+    clip: {fileID: 8300000, guid: bdb21c4dfe05403593794b3c7fbe413a, type: 3}
+    volume: 0.43
+    volumeVariationPercent: 6
+    minPitch: 0.95
+    maxPitch: 1.05
+  Hit:
+    clip: {fileID: 8300000, guid: a83faa677fddfc145828f2dcdb174de8, type: 3}
+    volume: 0.37
+    volumeVariationPercent: 8
+    minPitch: 0.92
+    maxPitch: 1.08
+  Glance:
+    clip: {fileID: 8300000, guid: c2127f8c810108a43a50694901aae02c, type: 3}
+    volume: 0.27
+    volumeVariationPercent: 8
+    minPitch: 0.9299999999999999
+    maxPitch: 1.07
+  Dodge:
+    clip: {fileID: 8300000, guid: 2ee586ec39c96ff43b2ae8ec37c1e230, type: 3}
+    volume: 0.34
+    volumeVariationPercent: 8
+    minPitch: 0.92
+    maxPitch: 1.08
+  Heal:
+    clip: {fileID: 8300000, guid: 2dc6a1109b763df45928165cdecc0737, type: 3}
+    volume: 0.34
+    volumeVariationPercent: 6
+    minPitch: 0.96
+    maxPitch: 1.04
+  Item:
+    clip: {fileID: 8300000, guid: 65753fa140a1fba40ba090d95844b856, type: 3}
+    volume: 0.58
+    volumeVariationPercent: 6
+    minPitch: 0.95
+    maxPitch: 1.05
+  Attack:
+    clip: {fileID: 8300000, guid: 330239c0781f45b1bc60587c8dd239a4, type: 3}
+    volume: 0.47
+    volumeVariationPercent: 8
+    minPitch: 0.9299999999999999
+    maxPitch: 1.07
+  Counter:
+    clip: {fileID: 8300000, guid: 1029370689e94a37a7bcef9371280fc3, type: 3}
+    volume: 0.44
+    volumeVariationPercent: 8
+    minPitch: 0.94
+    maxPitch: 1.06
+  Chest:
+    clip: {fileID: 8300000, guid: 53629ec3606ff324da8d290543e64946, type: 3}
+    volume: 0.65
+    volumeVariationPercent: 6
+    minPitch: 0.92
+    maxPitch: 1.08
+  Reward:
+    clip: {fileID: 8300000, guid: 0043649834c98a14ea4682e1f85bb786, type: 3}
+    volume: 0.56
+    volumeVariationPercent: 6
+    minPitch: 0.96
+    maxPitch: 1.03
+  Victory:
+    clip: {fileID: 8300000, guid: 870689ff6b2717a48b61dbcd6aec51a8, type: 3}
+    volume: 0.78
+    volumeVariationPercent: 4
+    minPitch: 0.99
+    maxPitch: 1.01
+  Defeat:
+    clip: {fileID: 8300000, guid: a42d4f500826fda4389058622325f567, type: 3}
+    volume: 0.9
+    volumeVariationPercent: 4
+    minPitch: 0.985
+    maxPitch: 1.015

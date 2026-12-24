@@ -1,753 +1,1053 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Mathematics">
   <Question Id="MATH_SC4_D1_01" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Колко е 15 + 27?</Prompt>
+    <Prompt>What is 7 + 8?</Prompt>
+    <Explanation>Split 8 into 3 and 5 to make 10 + 5.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">32</Option>
-      <Option Id="O2" IsCorrect="true">42</Option>
-      <Option Id="O3" IsCorrect="false">52</Option>
-      <Option Id="O4" IsCorrect="false">41</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D1_02" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Колко е 8 × 7?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">54</Option>
-      <Option Id="O2" IsCorrect="true">56</Option>
-      <Option Id="O3" IsCorrect="false">48</Option>
-      <Option Id="O4" IsCorrect="false">64</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D1_03" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Колко е 63 ÷ 9?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">6</Option>
-      <Option Id="O2" IsCorrect="true">7</Option>
-      <Option Id="O3" IsCorrect="false">8</Option>
-      <Option Id="O4" IsCorrect="false">9</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D1_04" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Колко страни има петоъгълникът?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">4</Option>
-      <Option Id="O2" IsCorrect="true">5</Option>
-      <Option Id="O3" IsCorrect="false">6</Option>
-      <Option Id="O4" IsCorrect="false">7</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D1_05" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Коя от дробите е равна на 0,5?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">1/4</Option>
-      <Option Id="O2" IsCorrect="true">1/2</Option>
-      <Option Id="O3" IsCorrect="false">2/3</Option>
-      <Option Id="O4" IsCorrect="false">3/4</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D2_06" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Колко е 25% от 200?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">25</Option>
-      <Option Id="O2" IsCorrect="true">50</Option>
-      <Option Id="O3" IsCorrect="false">75</Option>
-      <Option Id="O4" IsCorrect="false">100</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D2_07" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Решете уравнението: 3x + 5 = 20.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">x = 3</Option>
-      <Option Id="O2" IsCorrect="true">x = 5</Option>
-      <Option Id="O3" IsCorrect="false">x = 15</Option>
-      <Option Id="O4" IsCorrect="false">x = 7</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D2_08" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Колко е лицето на правоъгълник със страни 6 см и 9 см?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">15 кв. см</Option>
-      <Option Id="O2" IsCorrect="true">54 кв. см</Option>
-      <Option Id="O3" IsCorrect="false">30 кв. см</Option>
-      <Option Id="O4" IsCorrect="false">45 кв. см</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D2_09" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Колко е (-12) + 19?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">-7</Option>
-      <Option Id="O2" IsCorrect="true">7</Option>
-      <Option Id="O3" IsCorrect="false">31</Option>
-      <Option Id="O4" IsCorrect="false">-31</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D2_10" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кое е най-малкото общо кратно (НОК) на 4 и 6?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">8</Option>
-      <Option Id="O2" IsCorrect="true">12</Option>
-      <Option Id="O3" IsCorrect="false">24</Option>
-      <Option Id="O4" IsCorrect="false">2</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D3_11" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Колко е √144 + 5²?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">17</Option>
-      <Option Id="O2" IsCorrect="true">37</Option>
-      <Option Id="O3" IsCorrect="false">29</Option>
-      <Option Id="O4" IsCorrect="false">49</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D3_12" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>В правоъгълен триъгълник с катети 6 и 8, колко е хипотенузата?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">12</Option>
-      <Option Id="O2" IsCorrect="true">10</Option>
-      <Option Id="O3" IsCorrect="false">14</Option>
-      <Option Id="O4" IsCorrect="false">9</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D3_13" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Колко градуса е сумата от вътрешните ъгли на четириъгълник?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">180°</Option>
-      <Option Id="O2" IsCorrect="true">360°</Option>
-      <Option Id="O3" IsCorrect="false">270°</Option>
-      <Option Id="O4" IsCorrect="false">540°</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D3_14" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Опростете израза: (x³ · x⁴) ÷ x².</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">x⁵</Option>
-      <Option Id="O2" IsCorrect="false">x⁹</Option>
-      <Option Id="O3" IsCorrect="false">x⁶</Option>
-      <Option Id="O4" IsCorrect="false">x¹⁰</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D3_15" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Колко е log₂(32)?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">4</Option>
-      <Option Id="O2" IsCorrect="true">5</Option>
-      <Option Id="O3" IsCorrect="false">6</Option>
+      <Option Id="O1" IsCorrect="false">13</Option>
+      <Option Id="O2" IsCorrect="false">14</Option>
+      <Option Id="O3" IsCorrect="true">15</Option>
       <Option Id="O4" IsCorrect="false">16</Option>
     </Options>
   </Question>
-  <Question Id="MATH_SC4_D4_16" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кои са корените на квадратното уравнение x² - 5x + 6 = 0?</Prompt>
+  <Question Id="MATH_SC4_D1_02" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is 20 - 6?</Prompt>
+    <Explanation>Subtract 5 first, then one more.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">x₁ = 1, x₂ = 6</Option>
-      <Option Id="O2" IsCorrect="true">x₁ = 2, x₂ = 3</Option>
-      <Option Id="O3" IsCorrect="false">x₁ = -2, x₂ = -3</Option>
-      <Option Id="O4" IsCorrect="false">x₁ = -1, x₂ = 6</Option>
+      <Option Id="O1" IsCorrect="false">12</Option>
+      <Option Id="O2" IsCorrect="false">16</Option>
+      <Option Id="O3" IsCorrect="false">13</Option>
+      <Option Id="O4" IsCorrect="true">14</Option>
     </Options>
   </Question>
-  <Question Id="MATH_SC4_D4_17" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Колко е sin(30°) + cos(60°)?</Prompt>
+  <Question Id="MATH_SC4_D1_03" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which shape has three sides?</Prompt>
+    <Explanation>Tri means three, as in three sides.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">0,5</Option>
-      <Option Id="O2" IsCorrect="true">1</Option>
-      <Option Id="O3" IsCorrect="false">√3/2</Option>
-      <Option Id="O4" IsCorrect="false">0</Option>
+      <Option Id="O1" IsCorrect="false">Square</Option>
+      <Option Id="O2" IsCorrect="true">Triangle</Option>
+      <Option Id="O3" IsCorrect="false">Pentagon</Option>
+      <Option Id="O4" IsCorrect="false">Circle</Option>
     </Options>
   </Question>
-  <Question Id="MATH_SC4_D4_18" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Колко е детерминантата на матрицата [[3, 2], [1, 4]]?</Prompt>
+  <Question Id="MATH_SC4_D1_04" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is half of 30?</Prompt>
+    <Explanation>Divide 30 into two equal parts.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">12</Option>
+      <Option Id="O2" IsCorrect="false">20</Option>
+      <Option Id="O3" IsCorrect="true">15</Option>
+      <Option Id="O4" IsCorrect="false">10</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D1_05" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>Which number comes right after 99?</Prompt>
+    <Explanation>Adding one carries into the hundreds place.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">101</Option>
+      <Option Id="O2" IsCorrect="true">100</Option>
+      <Option Id="O3" IsCorrect="false">98</Option>
+      <Option Id="O4" IsCorrect="false">1000</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D1_06" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is 3 × 4?</Prompt>
+    <Explanation>Add three groups of four.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">10</Option>
+      <Option Id="O2" IsCorrect="false">14</Option>
+      <Option Id="O3" IsCorrect="true">12</Option>
+      <Option Id="O4" IsCorrect="false">7</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_07" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is 9 × 7?</Prompt>
+    <Explanation>Use 10 × 7 minus 7.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">56</Option>
+      <Option Id="O2" IsCorrect="false">67</Option>
+      <Option Id="O3" IsCorrect="false">72</Option>
+      <Option Id="O4" IsCorrect="true">63</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_08" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is 84 ÷ 7?</Prompt>
+    <Explanation>Check by multiplying 12 by 7.</Explanation>
     <Options>
       <Option Id="O1" IsCorrect="false">14</Option>
-      <Option Id="O2" IsCorrect="true">10</Option>
-      <Option Id="O3" IsCorrect="false">5</Option>
-      <Option Id="O4" IsCorrect="false">-10</Option>
+      <Option Id="O2" IsCorrect="true">12</Option>
+      <Option Id="O3" IsCorrect="false">13</Option>
+      <Option Id="O4" IsCorrect="false">11</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_09" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>How many sides does a hexagon have?</Prompt>
+    <Explanation>Hexa means six.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">5</Option>
+      <Option Id="O2" IsCorrect="false">7</Option>
+      <Option Id="O3" IsCorrect="true">6</Option>
+      <Option Id="O4" IsCorrect="false">8</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_10" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which fraction is the same as 0.25?</Prompt>
+    <Explanation>25 hundredths reduces to one quarter.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">1/2</Option>
+      <Option Id="O2" IsCorrect="false">2/5</Option>
+      <Option Id="O3" IsCorrect="false">1/5</Option>
+      <Option Id="O4" IsCorrect="true">1/4</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_11" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>What is 1000 - 375?</Prompt>
+    <Explanation>Subtract 400 and add back 25.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">575</Option>
+      <Option Id="O2" IsCorrect="true">625</Option>
+      <Option Id="O3" IsCorrect="false">725</Option>
+      <Option Id="O4" IsCorrect="false">635</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D2_12" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which of these numbers is odd?</Prompt>
+    <Explanation>37 leaves a remainder of one when divided by two.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">90</Option>
+      <Option Id="O2" IsCorrect="false">24</Option>
+      <Option Id="O3" IsCorrect="false">58</Option>
+      <Option Id="O4" IsCorrect="true">37</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_13" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is 10% of 250?</Prompt>
+    <Explanation>Ten percent is one tenth.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">20</Option>
+      <Option Id="O2" IsCorrect="false">50</Option>
+      <Option Id="O3" IsCorrect="true">25</Option>
+      <Option Id="O4" IsCorrect="false">2.5</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_14" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is the value of 2 + 3 × 4?</Prompt>
+    <Explanation>Multiply first to get 2 + 12.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">20</Option>
+      <Option Id="O2" IsCorrect="false">11</Option>
+      <Option Id="O3" IsCorrect="true">14</Option>
+      <Option Id="O4" IsCorrect="false">24</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_15" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is an angle of exactly 90 degrees called?</Prompt>
+    <Explanation>A right angle is one quarter turn.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Acute angle</Option>
+      <Option Id="O2" IsCorrect="false">Straight angle</Option>
+      <Option Id="O3" IsCorrect="false">Obtuse angle</Option>
+      <Option Id="O4" IsCorrect="true">Right angle</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_16" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is the square root of 81?</Prompt>
+    <Explanation>9 × 9 gives 81.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">9</Option>
+      <Option Id="O2" IsCorrect="false">8</Option>
+      <Option Id="O3" IsCorrect="false">7</Option>
+      <Option Id="O4" IsCorrect="false">11</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_17" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which is the largest number?</Prompt>
+    <Explanation>Compare place values, starting with tenths.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">0.9</Option>
+      <Option Id="O2" IsCorrect="false">0.109</Option>
+      <Option Id="O3" IsCorrect="false">0.19</Option>
+      <Option Id="O4" IsCorrect="false">0.099</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D3_18" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>What is the perimeter of a square with side 5 cm?</Prompt>
+    <Explanation>Multiply the side length by four.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">15 cm</Option>
+      <Option Id="O2" IsCorrect="true">20 cm</Option>
+      <Option Id="O3" IsCorrect="false">25 cm</Option>
+      <Option Id="O4" IsCorrect="false">10 cm</Option>
     </Options>
   </Question>
   <Question Id="MATH_SC4_D4_19" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Колко различни пермутации могат да се образуват от 4 различни елемента?</Prompt>
+    <Prompt>Solve: 2x + 6 = 18. What is x?</Prompt>
+    <Explanation>Subtract six from both sides and divide by two.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">16</Option>
-      <Option Id="O2" IsCorrect="true">24</Option>
-      <Option Id="O3" IsCorrect="false">12</Option>
-      <Option Id="O4" IsCorrect="false">8</Option>
+      <Option Id="O1" IsCorrect="false">8</Option>
+      <Option Id="O2" IsCorrect="true">6</Option>
+      <Option Id="O3" IsCorrect="false">4</Option>
+      <Option Id="O4" IsCorrect="false">12</Option>
     </Options>
   </Question>
   <Question Id="MATH_SC4_D4_20" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой е 10-ият член на аритметична прогресия с a₁ = 3 и d = 4?</Prompt>
+    <Prompt>What is 3/4 of 120?</Prompt>
+    <Explanation>Divide 120 by four and multiply by three.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">36</Option>
-      <Option Id="O2" IsCorrect="true">39</Option>
-      <Option Id="O3" IsCorrect="false">43</Option>
-      <Option Id="O4" IsCorrect="false">40</Option>
+      <Option Id="O1" IsCorrect="false">100</Option>
+      <Option Id="O2" IsCorrect="false">80</Option>
+      <Option Id="O3" IsCorrect="false">75</Option>
+      <Option Id="O4" IsCorrect="true">90</Option>
     </Options>
   </Question>
-  <Question Id="MATH_SC4_D5_21" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко е първата производна на f(x) = 4x³ - 2x + 7?</Prompt>
+  <Question Id="MATH_SC4_D4_21" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>What is the area of a triangle with base 8 and height 5?</Prompt>
+    <Explanation>Multiply base by height and divide by two.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">12x² - 2</Option>
-      <Option Id="O2" IsCorrect="false">4x² - 2</Option>
-      <Option Id="O3" IsCorrect="false">12x³ - 2</Option>
-      <Option Id="O4" IsCorrect="false">8x² - 2</Option>
+      <Option Id="O1" IsCorrect="true">20</Option>
+      <Option Id="O2" IsCorrect="false">13</Option>
+      <Option Id="O3" IsCorrect="false">40</Option>
+      <Option Id="O4" IsCorrect="false">26</Option>
     </Options>
   </Question>
-  <Question Id="MATH_SC4_D5_22" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко е границата lim(x→0) (sin(x) / x)?</Prompt>
+  <Question Id="MATH_SC4_D4_22" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>What is the median of 3, 9, 4, 7, 5?</Prompt>
+    <Explanation>Sort the list as 3, 4, 5, 7, 9 and take the middle.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">0</Option>
-      <Option Id="O2" IsCorrect="true">1</Option>
-      <Option Id="O3" IsCorrect="false">∞</Option>
-      <Option Id="O4" IsCorrect="false">-1</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D5_23" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко е определеният интеграл ∫₀² 3x² dx?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">6</Option>
-      <Option Id="O2" IsCorrect="true">8</Option>
-      <Option Id="O3" IsCorrect="false">12</Option>
-      <Option Id="O4" IsCorrect="false">4</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_SC4_D5_24" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко е модулът на комплексното число z = 3 + 4i?</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="false">7</Option>
+      <Option Id="O1" IsCorrect="false">4</Option>
       <Option Id="O2" IsCorrect="true">5</Option>
-      <Option Id="O3" IsCorrect="false">25</Option>
-      <Option Id="O4" IsCorrect="false">1</Option>
+      <Option Id="O3" IsCorrect="false">5.6</Option>
+      <Option Id="O4" IsCorrect="false">7</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D4_23" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>What is (-6) × (-4)?</Prompt>
+    <Explanation>Two negative signs give a positive product.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">-10</Option>
+      <Option Id="O2" IsCorrect="false">-24</Option>
+      <Option Id="O3" IsCorrect="false">10</Option>
+      <Option Id="O4" IsCorrect="true">24</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D4_24" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>A price of 80 is reduced by 25%. What is the new price?</Prompt>
+    <Explanation>A quarter of 80 is 20, leaving 60.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">65</Option>
+      <Option Id="O2" IsCorrect="true">60</Option>
+      <Option Id="O3" IsCorrect="false">20</Option>
+      <Option Id="O4" IsCorrect="false">55</Option>
     </Options>
   </Question>
   <Question Id="MATH_SC4_D5_25" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Колко е биномният коефициент C(6, 2)?</Prompt>
+    <Prompt>What is the value of pi rounded to two decimal places?</Prompt>
+    <Explanation>The third decimal of 3.14159 is below five.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">12</Option>
-      <Option Id="O2" IsCorrect="true">15</Option>
-      <Option Id="O3" IsCorrect="false">30</Option>
-      <Option Id="O4" IsCorrect="false">8</Option>
+      <Option Id="O1" IsCorrect="false">3.12</Option>
+      <Option Id="O2" IsCorrect="true">3.14</Option>
+      <Option Id="O3" IsCorrect="false">3.41</Option>
+      <Option Id="O4" IsCorrect="false">3.16</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_26" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is 2 to the power of 6?</Prompt>
+    <Explanation>Multiply six factors of two.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">36</Option>
+      <Option Id="O2" IsCorrect="false">32</Option>
+      <Option Id="O3" IsCorrect="false">12</Option>
+      <Option Id="O4" IsCorrect="true">64</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_27" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the probability of getting heads with one toss of a fair coin?</Prompt>
+    <Explanation>One of two equally likely outcomes is heads.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">1/2</Option>
+      <Option Id="O2" IsCorrect="false">1/3</Option>
+      <Option Id="O3" IsCorrect="false">1</Option>
+      <Option Id="O4" IsCorrect="false">1/4</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_28" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>In a right triangle with legs 3 and 4, how long is the hypotenuse?</Prompt>
+    <Explanation>The squares of the legs add to 9 + 16 = 25.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">5</Option>
+      <Option Id="O2" IsCorrect="false">6</Option>
+      <Option Id="O3" IsCorrect="false">7</Option>
+      <Option Id="O4" IsCorrect="false">25</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_29" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the least common multiple of 6 and 8?</Prompt>
+    <Explanation>24 is the first multiple common to both lists.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">14</Option>
+      <Option Id="O2" IsCorrect="false">48</Option>
+      <Option Id="O3" IsCorrect="false">12</Option>
+      <Option Id="O4" IsCorrect="true">24</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_SC4_D5_30" Knowledge="Mathematics" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the Roman numeral for 50?</Prompt>
+    <Explanation>In Roman numerals L is half of C.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">C</Option>
+      <Option Id="O2" IsCorrect="true">L</Option>
+      <Option Id="O3" IsCorrect="false">X</Option>
+      <Option Id="O4" IsCorrect="false">D</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D1_01" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички четни числа.</Prompt>
+    <Prompt>Select all the even numbers.</Prompt>
+    <Explanation>Even numbers divide by two without a remainder.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">4</Option>
-      <Option Id="O2" IsCorrect="false">7</Option>
-      <Option Id="O3" IsCorrect="true">12</Option>
-      <Option Id="O4" IsCorrect="true">18</Option>
+      <Option Id="O1" IsCorrect="false">9</Option>
+      <Option Id="O2" IsCorrect="true">10</Option>
+      <Option Id="O3" IsCorrect="false">5</Option>
+      <Option Id="O4" IsCorrect="true">2</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D1_02" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички числа, които се делят на 5 без остатък.</Prompt>
+    <Prompt>Select all the numbers greater than 20.</Prompt>
+    <Explanation>Exclude 20 itself and smaller numbers.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">10</Option>
-      <Option Id="O2" IsCorrect="false">13</Option>
-      <Option Id="O3" IsCorrect="true">25</Option>
-      <Option Id="O4" IsCorrect="true">40</Option>
+      <Option Id="O1" IsCorrect="true">21</Option>
+      <Option Id="O2" IsCorrect="false">12</Option>
+      <Option Id="O3" IsCorrect="true">45</Option>
+      <Option Id="O4" IsCorrect="false">19</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D1_03" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички геометрични фигури с 4 страни.</Prompt>
+    <Prompt>Select all the shapes with four sides.</Prompt>
+    <Explanation>A quadrilateral has four straight sides.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Квадрат</Option>
-      <Option Id="O2" IsCorrect="false">Триъгълник</Option>
-      <Option Id="O3" IsCorrect="true">Правоъгълник</Option>
-      <Option Id="O4" IsCorrect="true">Ромб</Option>
+      <Option Id="O1" IsCorrect="false">Circle</Option>
+      <Option Id="O2" IsCorrect="true">Rectangle</Option>
+      <Option Id="O3" IsCorrect="true">Square</Option>
+      <Option Id="O4" IsCorrect="false">Triangle</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D1_04" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички числа, по-големи от 50.</Prompt>
+    <Prompt>Select all the sums that equal 10.</Prompt>
+    <Explanation>Add each pair and compare with ten.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">51</Option>
-      <Option Id="O2" IsCorrect="false">49</Option>
-      <Option Id="O3" IsCorrect="true">75</Option>
-      <Option Id="O4" IsCorrect="true">100</Option>
+      <Option Id="O1" IsCorrect="true">7 + 3</Option>
+      <Option Id="O2" IsCorrect="false">8 + 3</Option>
+      <Option Id="O3" IsCorrect="true">6 + 4</Option>
+      <Option Id="O4" IsCorrect="false">5 + 4</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D1_05" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички правилни равенства.</Prompt>
+    <Prompt>Select all the odd numbers.</Prompt>
+    <Explanation>Odd numbers leave one when divided by two.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">3 + 4 = 7</Option>
-      <Option Id="O2" IsCorrect="false">9 - 5 = 3</Option>
-      <Option Id="O3" IsCorrect="true">2 × 6 = 12</Option>
-      <Option Id="O4" IsCorrect="true">15 ÷ 3 = 5</Option>
+      <Option Id="O1" IsCorrect="true">7</Option>
+      <Option Id="O2" IsCorrect="true">13</Option>
+      <Option Id="O3" IsCorrect="true">1</Option>
+      <Option Id="O4" IsCorrect="false">8</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D2_06" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички прости числа.</Prompt>
+  <Question Id="MATH_MC_D1_06" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all the three-dimensional shapes.</Prompt>
+    <Explanation>Three-dimensional objects have volume.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">2</Option>
-      <Option Id="O2" IsCorrect="false">9</Option>
-      <Option Id="O3" IsCorrect="true">11</Option>
-      <Option Id="O4" IsCorrect="true">17</Option>
+      <Option Id="O1" IsCorrect="true">Sphere</Option>
+      <Option Id="O2" IsCorrect="false">Triangle</Option>
+      <Option Id="O3" IsCorrect="true">Cube</Option>
+      <Option Id="O4" IsCorrect="false">Square</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D2_07" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички делители на числото 18.</Prompt>
+    <Prompt>Select all the multiples of 3.</Prompt>
+    <Explanation>The digits of a multiple of three add to a multiple of three.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">2</Option>
-      <Option Id="O2" IsCorrect="false">4</Option>
-      <Option Id="O3" IsCorrect="true">6</Option>
-      <Option Id="O4" IsCorrect="true">9</Option>
+      <Option Id="O1" IsCorrect="true">9</Option>
+      <Option Id="O2" IsCorrect="true">21</Option>
+      <Option Id="O3" IsCorrect="true">15</Option>
+      <Option Id="O4" IsCorrect="false">22</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D2_08" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички стойности, равни на 3/4.</Prompt>
+    <Prompt>Select all the factors of 12.</Prompt>
+    <Explanation>A factor divides 12 without a remainder.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">0,75</Option>
-      <Option Id="O2" IsCorrect="true">75%</Option>
-      <Option Id="O3" IsCorrect="false">0,34</Option>
-      <Option Id="O4" IsCorrect="true">6/8</Option>
+      <Option Id="O1" IsCorrect="false">5</Option>
+      <Option Id="O2" IsCorrect="true">4</Option>
+      <Option Id="O3" IsCorrect="false">8</Option>
+      <Option Id="O4" IsCorrect="true">3</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D2_09" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички остри ъгли.</Prompt>
+    <Prompt>Select all the expressions that equal 24.</Prompt>
+    <Explanation>Apply multiplication and division before addition and subtraction.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">35°</Option>
-      <Option Id="O2" IsCorrect="false">90°</Option>
-      <Option Id="O3" IsCorrect="true">60°</Option>
-      <Option Id="O4" IsCorrect="true">89°</Option>
+      <Option Id="O1" IsCorrect="true">6 × 4</Option>
+      <Option Id="O2" IsCorrect="true">48 ÷ 2</Option>
+      <Option Id="O3" IsCorrect="false">5 × 5</Option>
+      <Option Id="O4" IsCorrect="false">30 - 7</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D2_10" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички отрицателни числа.</Prompt>
+    <Prompt>Select all the fractions equal to 1/2.</Prompt>
+    <Explanation>The denominator must be twice the numerator.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">-5</Option>
-      <Option Id="O2" IsCorrect="false">0</Option>
-      <Option Id="O3" IsCorrect="true">-12,4</Option>
-      <Option Id="O4" IsCorrect="true">-1</Option>
+      <Option Id="O1" IsCorrect="true">2/4</Option>
+      <Option Id="O2" IsCorrect="false">2/3</Option>
+      <Option Id="O3" IsCorrect="false">3/5</Option>
+      <Option Id="O4" IsCorrect="true">5/10</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D3_11" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички ирационални числа.</Prompt>
+  <Question Id="MATH_MC_D2_11" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all the units of length.</Prompt>
+    <Explanation>Length measures distance in one dimension.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">√2</Option>
-      <Option Id="O2" IsCorrect="false">√9</Option>
-      <Option Id="O3" IsCorrect="true">π</Option>
-      <Option Id="O4" IsCorrect="true">√5</Option>
+      <Option Id="O1" IsCorrect="true">Metre</Option>
+      <Option Id="O2" IsCorrect="false">Litre</Option>
+      <Option Id="O3" IsCorrect="true">Mile</Option>
+      <Option Id="O4" IsCorrect="false">Kilogram</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D3_12" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички решения на неравенството 2x - 4 &gt; 6.</Prompt>
+  <Question Id="MATH_MC_D2_12" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all the numbers divisible by 5.</Prompt>
+    <Explanation>Multiples of five end in zero or five.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">6</Option>
-      <Option Id="O2" IsCorrect="false">5</Option>
-      <Option Id="O3" IsCorrect="true">8</Option>
-      <Option Id="O4" IsCorrect="true">10</Option>
+      <Option Id="O1" IsCorrect="false">48</Option>
+      <Option Id="O2" IsCorrect="false">52</Option>
+      <Option Id="O3" IsCorrect="true">35</Option>
+      <Option Id="O4" IsCorrect="true">100</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D3_13" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички правилни твърдения за успоредника.</Prompt>
+    <Prompt>Select all the prime numbers.</Prompt>
+    <Explanation>Primes have exactly two positive factors.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Срещуположните страни са равни</Option>
-      <Option Id="O2" IsCorrect="false">Всички ъгли винаги са 90°</Option>
-      <Option Id="O3" IsCorrect="true">Срещуположните ъгли са равни</Option>
-      <Option Id="O4" IsCorrect="true">Диагоналите се разполовяват</Option>
+      <Option Id="O1" IsCorrect="false">21</Option>
+      <Option Id="O2" IsCorrect="false">15</Option>
+      <Option Id="O3" IsCorrect="true">3</Option>
+      <Option Id="O4" IsCorrect="true">13</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D3_14" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички изрази, равни на 16.</Prompt>
+    <Prompt>Select all the values equal to 50%.</Prompt>
+    <Explanation>50 percent means half of a whole.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">2⁴</Option>
-      <Option Id="O2" IsCorrect="true">4²</Option>
-      <Option Id="O3" IsCorrect="false">8²</Option>
-      <Option Id="O4" IsCorrect="true">(-4)²</Option>
+      <Option Id="O1" IsCorrect="false">0.05</Option>
+      <Option Id="O2" IsCorrect="false">5/100</Option>
+      <Option Id="O3" IsCorrect="true">0.5</Option>
+      <Option Id="O4" IsCorrect="true">1/2</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D3_15" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички точни квадрати на цели числа.</Prompt>
+    <Prompt>Select all the acute angles.</Prompt>
+    <Explanation>Acute angles are between zero and 90 degrees.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">36</Option>
-      <Option Id="O2" IsCorrect="false">50</Option>
-      <Option Id="O3" IsCorrect="true">81</Option>
-      <Option Id="O4" IsCorrect="true">121</Option>
+      <Option Id="O1" IsCorrect="true">15 degrees</Option>
+      <Option Id="O2" IsCorrect="false">90 degrees</Option>
+      <Option Id="O3" IsCorrect="false">120 degrees</Option>
+      <Option Id="O4" IsCorrect="true">89 degrees</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D4_16" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички корени на уравнението x³ - x = 0.</Prompt>
+  <Question Id="MATH_MC_D3_16" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all the square numbers.</Prompt>
+    <Explanation>Square numbers are products of an integer with itself.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">0</Option>
-      <Option Id="O2" IsCorrect="true">1</Option>
+      <Option Id="O1" IsCorrect="false">27</Option>
+      <Option Id="O2" IsCorrect="true">49</Option>
+      <Option Id="O3" IsCorrect="false">50</Option>
+      <Option Id="O4" IsCorrect="true">16</Option>
+    </Options>
+  </Question>
+  <Question Id="MATH_MC_D3_17" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all the negative numbers.</Prompt>
+    <Explanation>Negative numbers lie to the left of zero.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">-1</Option>
+      <Option Id="O2" IsCorrect="true">-0.5</Option>
       <Option Id="O3" IsCorrect="false">2</Option>
-      <Option Id="O4" IsCorrect="true">-1</Option>
+      <Option Id="O4" IsCorrect="false">0</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D4_17" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички тригонометрични стойности, равни на 0.</Prompt>
+  <Question Id="MATH_MC_D3_18" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all the quadrilaterals.</Prompt>
+    <Explanation>Quadrilaterals have four straight sides.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">sin(0°)</Option>
-      <Option Id="O2" IsCorrect="true">cos(90°)</Option>
-      <Option Id="O3" IsCorrect="false">sin(90°)</Option>
-      <Option Id="O4" IsCorrect="true">tan(0°)</Option>
-    </Options>
-  </Question>
-  <Question Id="MATH_MC_D4_18" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички сходящи числови редици.</Prompt>
-    <Options>
-      <Option Id="O1" IsCorrect="true">aₙ = 1 / n</Option>
-      <Option Id="O2" IsCorrect="false">aₙ = n²</Option>
-      <Option Id="O3" IsCorrect="true">aₙ = (1/2)ⁿ</Option>
-      <Option Id="O4" IsCorrect="true">aₙ = 5</Option>
+      <Option Id="O1" IsCorrect="false">Triangle</Option>
+      <Option Id="O2" IsCorrect="true">Trapezium</Option>
+      <Option Id="O3" IsCorrect="false">Pentagon</Option>
+      <Option Id="O4" IsCorrect="true">Rhombus</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D4_19" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички свойства на логаритмите (при a &gt; 0, a ≠ 1, x, y &gt; 0).</Prompt>
+    <Prompt>Select all the true statements.</Prompt>
+    <Explanation>Check each equality by calculating both sides.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">logₐ(x·y) = logₐ(x) + logₐ(y)</Option>
-      <Option Id="O2" IsCorrect="true">logₐ(x/y) = logₐ(x) - logₐ(y)</Option>
-      <Option Id="O3" IsCorrect="false">logₐ(x + y) = logₐ(x) + logₐ(y)</Option>
-      <Option Id="O4" IsCorrect="true">logₐ(xᵏ) = k·logₐ(x)</Option>
+      <Option Id="O1" IsCorrect="true">7 × 6 = 42</Option>
+      <Option Id="O2" IsCorrect="true">8 × 8 = 64</Option>
+      <Option Id="O3" IsCorrect="false">9 × 6 = 56</Option>
+      <Option Id="O4" IsCorrect="false">12 × 3 = 38</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D4_20" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички Питагорови тройки.</Prompt>
+    <Prompt>Select all the solutions of x² = 25.</Prompt>
+    <Explanation>Both positive and negative five give 25 when squared.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">(3, 4, 5)</Option>
-      <Option Id="O2" IsCorrect="true">(5, 12, 13)</Option>
-      <Option Id="O3" IsCorrect="false">(4, 5, 6)</Option>
-      <Option Id="O4" IsCorrect="true">(8, 15, 17)</Option>
+      <Option Id="O1" IsCorrect="true">5</Option>
+      <Option Id="O2" IsCorrect="false">10</Option>
+      <Option Id="O3" IsCorrect="true">-5</Option>
+      <Option Id="O4" IsCorrect="false">12.5</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D5_21" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички функции, чиято производна е равна на самата функция или с обратен знак при многократно диференциране.</Prompt>
+  <Question Id="MATH_MC_D4_21" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the fractions greater than 1/2.</Prompt>
+    <Explanation>Double the numerator and check whether it exceeds the denominator.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">f(x) = eˣ</Option>
-      <Option Id="O2" IsCorrect="true">f(x) = sin(x)</Option>
-      <Option Id="O3" IsCorrect="false">f(x) = x³</Option>
-      <Option Id="O4" IsCorrect="true">f(x) = cos(x)</Option>
+      <Option Id="O1" IsCorrect="false">2/5</Option>
+      <Option Id="O2" IsCorrect="false">1/3</Option>
+      <Option Id="O3" IsCorrect="true">3/4</Option>
+      <Option Id="O4" IsCorrect="true">2/3</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D5_22" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички реални или комплексни корени на z⁴ = 1.</Prompt>
+  <Question Id="MATH_MC_D4_22" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the properties that every square has.</Prompt>
+    <Explanation>A square combines four equal sides with four right angles.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">1</Option>
-      <Option Id="O2" IsCorrect="true">-1</Option>
-      <Option Id="O3" IsCorrect="false">2</Option>
-      <Option Id="O4" IsCorrect="true">i</Option>
+      <Option Id="O1" IsCorrect="true">Four right angles</Option>
+      <Option Id="O2" IsCorrect="false">Exactly one line of symmetry</Option>
+      <Option Id="O3" IsCorrect="false">Three corners</Option>
+      <Option Id="O4" IsCorrect="true">Four equal sides</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D5_23" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички безкрайно намаляващи геометрични прогресии (|q| &lt; 1).</Prompt>
+  <Question Id="MATH_MC_D4_23" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the cube numbers.</Prompt>
+    <Explanation>Cube numbers multiply three identical integer factors.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">1, 1/2, 1/4, ...</Option>
-      <Option Id="O2" IsCorrect="true">3, -1, 1/3, ...</Option>
-      <Option Id="O3" IsCorrect="false">2, 4, 8, ...</Option>
-      <Option Id="O4" IsCorrect="true">5, 0.5, 0.05, ...</Option>
+      <Option Id="O1" IsCorrect="true">64</Option>
+      <Option Id="O2" IsCorrect="true">8</Option>
+      <Option Id="O3" IsCorrect="false">36</Option>
+      <Option Id="O4" IsCorrect="true">27</Option>
     </Options>
   </Question>
-  <Question Id="MATH_MC_D5_24" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички операции, при които множеството на рационалните числа Q е затворено.</Prompt>
+  <Question Id="MATH_MC_D4_24" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all the integers.</Prompt>
+    <Explanation>Integers include zero and negative whole numbers.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Събиране</Option>
-      <Option Id="O2" IsCorrect="true">Изваждане</Option>
-      <Option Id="O3" IsCorrect="true">Умножение</Option>
-      <Option Id="O4" IsCorrect="false">Коренуване на произволно положително число</Option>
+      <Option Id="O1" IsCorrect="false">1.5</Option>
+      <Option Id="O2" IsCorrect="false">2/7</Option>
+      <Option Id="O3" IsCorrect="true">0</Option>
+      <Option Id="O4" IsCorrect="true">-3</Option>
     </Options>
   </Question>
   <Question Id="MATH_MC_D5_25" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички условия, при които квадратна матрица A е обратима.</Prompt>
+    <Prompt>Select all the true statements about circles.</Prompt>
+    <Explanation>The diameter spans two radii through the centre.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">det(A) ≠ 0</Option>
-      <Option Id="O2" IsCorrect="true">Рангът на A е равен на реда ѝ</Option>
-      <Option Id="O3" IsCorrect="false">A е нулевата матрица</Option>
-      <Option Id="O4" IsCorrect="true">Редовете на A са линейно независими</Option>
+      <Option Id="O1" IsCorrect="true">The circumference is pi times the diameter</Option>
+      <Option Id="O2" IsCorrect="false">A circle has two straight sides</Option>
+      <Option Id="O3" IsCorrect="false">The radius is longer than the diameter</Option>
+      <Option Id="O4" IsCorrect="true">The diameter is twice the radius</Option>
     </Options>
   </Question>
-  <Question Id="MATH_NR_D1_01" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко е 45 + 35?</Prompt>
-    <RangeAnswer MinValue="80" MaxValue="80" Inclusive="true"/>
+  <Question Id="MATH_MC_D5_26" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the irrational numbers.</Prompt>
+    <Explanation>Irrational numbers cannot be expressed as a ratio of integers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">0.75</Option>
+      <Option Id="O2" IsCorrect="false">Square root of 16</Option>
+      <Option Id="O3" IsCorrect="true">Square root of 2</Option>
+      <Option Id="O4" IsCorrect="true">pi</Option>
+    </Options>
   </Question>
-  <Question Id="MATH_NR_D1_02" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко минути има в 2 часа?</Prompt>
-    <RangeAnswer MinValue="120" MaxValue="120" Inclusive="true"/>
+  <Question Id="MATH_MC_D5_27" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the sets that can be the sides of a right triangle.</Prompt>
+    <Explanation>The squares of the shorter sides must add to the longest side squared.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">2, 3, 4</Option>
+      <Option Id="O2" IsCorrect="true">5, 12, 13</Option>
+      <Option Id="O3" IsCorrect="false">4, 5, 6</Option>
+      <Option Id="O4" IsCorrect="true">3, 4, 5</Option>
+    </Options>
   </Question>
-  <Question Id="MATH_NR_D1_03" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко е обиколката на квадрат със страна 6 см?</Prompt>
-    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
+  <Question Id="MATH_MC_D5_28" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the statements that are true for every even number.</Prompt>
+    <Explanation>Write an even number as twice an integer.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">It is divisible by 2</Option>
+      <Option Id="O2" IsCorrect="false">It is greater than 0</Option>
+      <Option Id="O3" IsCorrect="false">It is divisible by 4</Option>
+      <Option Id="O4" IsCorrect="true">Adding 1 to it gives an odd number</Option>
+    </Options>
   </Question>
-  <Question Id="MATH_NR_D1_04" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко е 9 × 6?</Prompt>
-    <RangeAnswer MinValue="54" MaxValue="54" Inclusive="true"/>
+  <Question Id="MATH_MC_D5_29" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the expressions equal to 1.</Prompt>
+    <Explanation>Simplify each expression and compare with one.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">5 to the power of 0</Option>
+      <Option Id="O2" IsCorrect="true">7 ÷ 7</Option>
+      <Option Id="O3" IsCorrect="false">1 + 1</Option>
+      <Option Id="O4" IsCorrect="false">0 × 1</Option>
+    </Options>
   </Question>
-  <Question Id="MATH_NR_D1_05" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко ъгъла има шестоъгълникът?</Prompt>
-    <RangeAnswer MinValue="6" MaxValue="6" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D2_06" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко е 15% от 400?</Prompt>
-    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D2_07" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
-    <Prompt>Намерете x, ако 5x - 10 = 35.</Prompt>
-    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D2_08" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко е лицето на триъгълник с основа 10 см и височина 7 см?</Prompt>
-    <RangeAnswer MinValue="35" MaxValue="35" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D2_09" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко е средното аритметично на числата 10, 15 и 20?</Prompt>
-    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D2_10" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко е 2⁵?</Prompt>
-    <RangeAnswer MinValue="32" MaxValue="32" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D3_11" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко градуса е третият ъгъл в триъгълник, ако другите два са 48° и 72°?</Prompt>
-    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D3_12" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко е сумата на първите 10 естествени числа (1 + 2 + ... + 10)?</Prompt>
-    <RangeAnswer MinValue="55" MaxValue="55" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D3_13" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко е обемът на куб с ръб 4 см?</Prompt>
-    <RangeAnswer MinValue="64" MaxValue="64" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D3_14" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко е хипотенузата на правоъгълен триъгълник с катети 9 и 12?</Prompt>
-    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D3_15" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко е 7! ÷ 6!?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D4_16" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко е дискриминантата на уравнението 2x² - 7x + 3 = 0?</Prompt>
-    <RangeAnswer MinValue="25" MaxValue="25" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D4_17" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко комбинации без повторение има от 5 елемента по 2 (C(5,2))?</Prompt>
-    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D4_18" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко е сумата на безкрайната геометрична прогресия 12 + 6 + 3 + ...?</Prompt>
-    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D4_19" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко е стойността на f(3), ако f(x) = 2x² - 4x + 1?</Prompt>
-    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D4_20" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко диагонала има изпъкнал осмоъгълник?</Prompt>
-    <RangeAnswer MinValue="20" MaxValue="20" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D5_21" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко е стойността на производната f'(2) за f(x) = x³ - 3x?</Prompt>
-    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D5_22" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко е определеният интеграл ∫₀³ 2x dx?</Prompt>
-    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D5_23" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко е детерминантата на 3×3 единичната матрица I₃?</Prompt>
-    <RangeAnswer MinValue="1" MaxValue="1" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D5_24" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко е скаларното произведение на векторите a = (2, 3, -1) и b = (4, -1, 2)?</Prompt>
-    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_NR_D5_25" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко е сумата от корените на уравнението x² - 11x + 28 = 0 по формулите на Виет?</Prompt>
-    <RangeAnswer MinValue="11" MaxValue="11" Inclusive="true"/>
-  </Question>
-  <Question Id="MATH_SA_D1_01" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича триъгълник с три равни страни? (една дума)</Prompt>
-    <ShortAnswer Expected="равностранен" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D1_02" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича резултатът от събирането на две числа? (една дума)</Prompt>
-    <ShortAnswer Expected="сбор" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D1_03" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича геометричната фигура с три страни? (една дума)</Prompt>
-    <ShortAnswer Expected="триъгълник" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D1_04" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича отсечката, свързваща центъра на окръжност с точка от нея? (една дума)</Prompt>
-    <ShortAnswer Expected="радиус" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D1_05" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Коя е мерната единица за ъгъл, равна на 1/360 от пълния оборот? (една дума)</Prompt>
-    <ShortAnswer Expected="градус" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D2_06" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича четириъгълник с четири прави ъгъла и четири равни страни? (една дума)</Prompt>
-    <ShortAnswer Expected="квадрат" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D2_07" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича хорда, минаваща през центъра на окръжността? (една дума)</Prompt>
-    <ShortAnswer Expected="диаметър" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D2_08" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича число, което има точно два естествени делителя — 1 и себе си? (една дума)</Prompt>
-    <ShortAnswer Expected="просто" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D2_09" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича сумата от дължините на всички страни на многоъгълник? (една дума)</Prompt>
-    <ShortAnswer Expected="периметър" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D2_10" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича дроб, чийто знаменател е 100? (една дума)</Prompt>
-    <ShortAnswer Expected="процент" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D3_11" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича най-дългата страна в правоъгълен триъгълник? (една дума)</Prompt>
-    <ShortAnswer Expected="хипотенуза" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D3_12" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича правата, която има точно една обща точка с окръжност? (една дума)</Prompt>
-    <ShortAnswer Expected="допирателна" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D3_13" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича графиката на квадратна функция y = ax² + bx + c? (една дума)</Prompt>
-    <ShortAnswer Expected="парабола" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D3_14" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича отсечката в триъгълник, свързваща връх със средата на срещуположната страна? (една дума)</Prompt>
-    <ShortAnswer Expected="медиана" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D3_15" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича произведението 1 · 2 · 3 · ... · n? (една дума)</Prompt>
-    <ShortAnswer Expected="факториел" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D4_16" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича графиката на функцията y = k/x при k ≠ 0? (една дума)</Prompt>
-    <ShortAnswer Expected="хипербола" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D4_17" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича подредена n-орка от числа или насочена отсечка? (една дума)</Prompt>
-    <ShortAnswer Expected="вектор" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D4_18" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича числовата характеристика на квадратна матрица, белязана с det(A)? (една дума)</Prompt>
-    <ShortAnswer Expected="детерминанта" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D4_19" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича права, към която графиката на функция се приближава безкрайно близо? (една дума)</Prompt>
-    <ShortAnswer Expected="асимптота" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D4_20" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича функцията, обратна на степенуването? (една дума)</Prompt>
-    <ShortAnswer Expected="логаритъм" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D5_21" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича границата на отношението Δy/Δx при Δx → 0? (една дума)</Prompt>
-    <ShortAnswer Expected="производна" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D5_22" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича операция, обратна на диференцирането? (една дума)</Prompt>
-    <ShortAnswer Expected="интегриране" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D5_23" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича точка, в която функцията сменя посоката си на вдлъбнатост/изпъкналост? (една дума)</Prompt>
-    <ShortAnswer Expected="инфлексна" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D5_24" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича матрица, чиято транспонирана е равна на самата нея? (една дума)</Prompt>
-    <ShortAnswer Expected="симетрична" CaseSensitive="false"/>
-  </Question>
-  <Question Id="MATH_SA_D5_25" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича вектор с дължина единица? (една дума)</Prompt>
-    <ShortAnswer Expected="единичен" CaseSensitive="false"/>
+  <Question Id="MATH_MC_D5_30" Knowledge="Mathematics" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all the pairs of numbers with a product of 36.</Prompt>
+    <Explanation>Each pair must be a factor pair of 36.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">3 and 12</Option>
+      <Option Id="O2" IsCorrect="false">5 and 7</Option>
+      <Option Id="O3" IsCorrect="true">4 and 9</Option>
+      <Option Id="O4" IsCorrect="false">6 and 8</Option>
+    </Options>
   </Question>
   <Question Id="MATH_TF_D1_01" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Числото 0 е естествено положително число.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Prompt>5 is greater than 3.</Prompt>
+    <Explanation>Five lies two steps to the right of three.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D1_02" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Всеки квадрат е правоъгълник.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>A triangle has four corners.</Prompt>
+    <Explanation>Three sides meet at three vertices.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="MATH_TF_D1_03" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
-    <Prompt>7 × 8 = 56.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>10 + 10 = 20.</Prompt>
+    <Explanation>Two tens make twenty.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D1_04" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Триъгълникът може да има два прави ъгъла.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Prompt>Zero multiplied by any number is zero.</Prompt>
+    <Explanation>Zero groups of any size contain nothing.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D1_05" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
-    <Prompt>1 километър е равен на 1000 метра.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>The number 7 is even.</Prompt>
+    <Explanation>Seven divides into three pairs with one left over.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
-  <Question Id="MATH_TF_D2_06" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Числото 1 е просто число.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+  <Question Id="MATH_TF_D1_06" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="1">
+    <Prompt>A circle has no corners.</Prompt>
+    <Explanation>A circle curves continuously without vertices.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D2_07" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Сумата от ъглите в всеки триъгълник е 180°.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>There are 100 centimetres in one metre.</Prompt>
+    <Explanation>Centi means one hundredth.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D2_08" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Произведението на две отрицателни числа е положително число.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>A rectangle always has four equal sides.</Prompt>
+    <Explanation>A 2 by 3 rectangle has unequal adjacent sides.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="MATH_TF_D2_09" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
-    <Prompt>3/5 е по-голямо от 0,7.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Prompt>The number 15 is divisible by 4.</Prompt>
+    <Explanation>15 is one less than 4 × 4.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="MATH_TF_D2_10" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Диагоналите на квадрата са перпендикулярни.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>Half of 100 is 50.</Prompt>
+    <Explanation>Two groups of 50 make 100.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
-  <Question Id="MATH_TF_D3_11" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Числото π е рационално число.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+  <Question Id="MATH_TF_D2_11" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>One kilometre is 100 metres.</Prompt>
+    <Explanation>Kilo means a thousand.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
-  <Question Id="MATH_TF_D3_12" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
-    <Prompt>В правоъгълен триъгълник квадратът на хипотенузата е равен на сбора от квадратите на катетите.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="MATH_TF_D2_12" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="2">
+    <Prompt>An octagon has eight sides.</Prompt>
+    <Explanation>Octa means eight.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D3_13" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Функцията y = 2x + 3 е линейна.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>The number 2 is the only even prime number.</Prompt>
+    <Explanation>Every larger even number has two as an extra divisor.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D3_14" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Корен квадратен от 64 в реалните числа има отрицателна стойност -8 като аритметичен корен.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Prompt>The number 1 is a prime number.</Prompt>
+    <Explanation>One has only one positive divisor, while primes have two.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="MATH_TF_D3_15" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Всеки ромб има четири равни страни.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>The angles of a triangle add up to 180 degrees.</Prompt>
+    <Explanation>The interior angles form a straight angle when placed together.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
-  <Question Id="MATH_TF_D4_16" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
-    <Prompt>sin²(α) + cos²(α) = 1 за всеки ъгъл α.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="MATH_TF_D3_16" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>0.5 and 1/2 represent the same value.</Prompt>
+    <Explanation>Five tenths reduces to one half.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
-  <Question Id="MATH_TF_D4_17" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Квадратно уравнение с отрицателна дискриминанта има два различни реални корена.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+  <Question Id="MATH_TF_D3_17" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>A negative number multiplied by a negative number is negative.</Prompt>
+    <Explanation>Multiplying by a negative reverses the sign.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
-  <Question Id="MATH_TF_D4_18" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Логаритъм от 1 при всяка допустима основа е 0.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="MATH_TF_D3_18" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Parallel lines on a flat surface never meet.</Prompt>
+    <Explanation>Distinct parallel lines stay the same distance apart.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D4_19" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Умножението на матрици винаги е комутативно (A·B = B·A).</Prompt>
-    <TrueFalseAnswer Value="false"/>
+    <Prompt>The average of 4 and 10 is 7.</Prompt>
+    <Explanation>Add 4 and 8 and divide by two.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
   <Question Id="MATH_TF_D4_20" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Функцията f(x) = x² е четна функция.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>Every square is a rectangle.</Prompt>
+    <Explanation>A square meets the rectangle rule of four right angles.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
-  <Question Id="MATH_TF_D5_21" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Производната на константа винаги е равна на 0.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="MATH_TF_D4_21" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>An obtuse angle is smaller than 90 degrees.</Prompt>
+    <Explanation>An obtuse angle lies between 90 and 180 degrees.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
-  <Question Id="MATH_TF_D5_22" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Всяка непрекъсната функция в дадена точка е задължително диференцируема в нея.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+  <Question Id="MATH_TF_D4_22" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The square root of 100 is 50.</Prompt>
+    <Explanation>Ten times ten equals 100.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
-  <Question Id="MATH_TF_D5_23" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Модулът на комплексно число никога не може да бъде отрицателен.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="MATH_TF_D4_23" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>20% of 50 is 10.</Prompt>
+    <Explanation>Twenty percent is one fifth.</Explanation>
+    <TrueFalseAnswer Value="true" />
   </Question>
-  <Question Id="MATH_TF_D5_24" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Хармоничният ред ∑(1/n) е сходящ.</Prompt>
-    <TrueFalseAnswer Value="false"/>
+  <Question Id="MATH_TF_D4_24" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The diameter of a circle is half of its radius.</Prompt>
+    <Explanation>A diameter contains two radii.</Explanation>
+    <TrueFalseAnswer Value="false" />
   </Question>
   <Question Id="MATH_TF_D5_25" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Детерминантата на матрица с два еднакви реда е равна на 0.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+    <Prompt>3 squared is greater than 2 cubed.</Prompt>
+    <Explanation>Three squared is nine and two cubed is eight.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="MATH_TF_D5_26" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The sum of two odd numbers is always even.</Prompt>
+    <Explanation>The two unpaired units form another pair.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="MATH_TF_D5_27" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Pi can be written exactly as a fraction of two integers.</Prompt>
+    <Explanation>Pi is irrational, so fractions only approximate it.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="MATH_TF_D5_28" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The mode of a data set is its most frequent value.</Prompt>
+    <Explanation>Count occurrences and choose the highest frequency.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="MATH_TF_D5_29" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A number is divisible by 9 if the sum of its digits is divisible by 9.</Prompt>
+    <Explanation>Each decimal place value leaves remainder one when divided by nine.</Explanation>
+    <TrueFalseAnswer Value="true" />
+  </Question>
+  <Question Id="MATH_TF_D5_30" Knowledge="Mathematics" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Increasing a value by 50% and then decreasing it by 50% gives the original value.</Prompt>
+    <Explanation>Starting at 100 gives 150 and then 75.</Explanation>
+    <TrueFalseAnswer Value="false" />
+  </Question>
+  <Question Id="MATH_NR_D1_01" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>What is 4 + 5?</Prompt>
+    <Explanation>Add one more to double four.</Explanation>
+    <RangeAnswer MinValue="9" MaxValue="9" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D1_02" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>What is 10 - 7?</Prompt>
+    <Explanation>Count back seven steps from ten.</Explanation>
+    <RangeAnswer MinValue="3" MaxValue="3" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D1_03" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many sides does a square have?</Prompt>
+    <Explanation>A square has two pairs of opposite sides.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D1_04" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>What is 5 + 5 + 5?</Prompt>
+    <Explanation>Three groups of five make fifteen.</Explanation>
+    <RangeAnswer MinValue="15" MaxValue="15" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D1_05" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many fingers are on two human hands, including thumbs?</Prompt>
+    <Explanation>Count five fingers on each hand.</Explanation>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D1_06" Knowledge="Mathematics" Kind="NumericRange" Difficulty="1">
+    <Prompt>What is double 9?</Prompt>
+    <Explanation>Add nine to itself.</Explanation>
+    <RangeAnswer MinValue="18" MaxValue="18" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D2_07" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>What is 6 × 8?</Prompt>
+    <Explanation>Six groups of eight make 48.</Explanation>
+    <RangeAnswer MinValue="48" MaxValue="48" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D2_08" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>What is 56 ÷ 8?</Prompt>
+    <Explanation>Check that seven times eight gives 56.</Explanation>
+    <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D2_09" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many minutes are in one hour?</Prompt>
+    <Explanation>Four quarter hours contain 4 × 15 minutes.</Explanation>
+    <RangeAnswer MinValue="60" MaxValue="60" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D2_10" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>What is 45 + 38?</Prompt>
+    <Explanation>Add 40 and subtract two.</Explanation>
+    <RangeAnswer MinValue="83" MaxValue="83" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D2_11" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many sides does a pentagon have?</Prompt>
+    <Explanation>Penta means five.</Explanation>
+    <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D2_12" Knowledge="Mathematics" Kind="NumericRange" Difficulty="2">
+    <Prompt>What is one quarter of 100?</Prompt>
+    <Explanation>Divide 100 into four equal parts.</Explanation>
+    <RangeAnswer MinValue="25" MaxValue="25" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D3_13" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many degrees are in a full circle?</Prompt>
+    <Explanation>A full turn contains four right angles.</Explanation>
+    <RangeAnswer MinValue="360" MaxValue="360" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D3_14" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>What is 12 × 12?</Prompt>
+    <Explanation>Use 12 × 10 plus 12 × 2.</Explanation>
+    <RangeAnswer MinValue="144" MaxValue="144" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D3_15" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many seconds are in five minutes?</Prompt>
+    <Explanation>Each minute has 60 seconds.</Explanation>
+    <RangeAnswer MinValue="300" MaxValue="300" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D3_16" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>What is the area of a rectangle 7 by 6?</Prompt>
+    <Explanation>Multiply length by width.</Explanation>
+    <RangeAnswer MinValue="42" MaxValue="42" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D3_17" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>What is 1000 ÷ 8?</Prompt>
+    <Explanation>Halve 1000 three times.</Explanation>
+    <RangeAnswer MinValue="125" MaxValue="125" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D3_18" Knowledge="Mathematics" Kind="NumericRange" Difficulty="3">
+    <Prompt>What is 15% of 200?</Prompt>
+    <Explanation>Add ten percent and five percent of 200.</Explanation>
+    <RangeAnswer MinValue="30" MaxValue="30" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D4_19" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>Solve: x - 17 = 25. What is x?</Prompt>
+    <Explanation>Add 17 to both sides.</Explanation>
+    <RangeAnswer MinValue="42" MaxValue="42" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D4_20" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>What is the average of 8, 12 and 16?</Prompt>
+    <Explanation>Divide the sum of 36 by three.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D4_21" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>What is the volume of a cube with side length 3?</Prompt>
+    <Explanation>Multiply length, width and height: 3 × 3 × 3.</Explanation>
+    <RangeAnswer MinValue="27" MaxValue="27" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D4_22" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>What is the next number: 2, 4, 8, 16, ...?</Prompt>
+    <Explanation>Double the previous number.</Explanation>
+    <RangeAnswer MinValue="32" MaxValue="32" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D4_23" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many degrees is the third angle of a triangle if the other two are 50 and 60?</Prompt>
+    <Explanation>Subtract 50 and 60 from 180.</Explanation>
+    <RangeAnswer MinValue="70" MaxValue="70" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D4_24" Knowledge="Mathematics" Kind="NumericRange" Difficulty="4">
+    <Prompt>What is 5 factorial (5!)?</Prompt>
+    <Explanation>Multiply 5 × 4 × 3 × 2 × 1.</Explanation>
+    <RangeAnswer MinValue="120" MaxValue="120" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D5_25" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>What is the sum of the whole numbers from 1 to 20?</Prompt>
+    <Explanation>Ten pairs each sum to 21.</Explanation>
+    <RangeAnswer MinValue="210" MaxValue="210" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D5_26" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>What is the hypotenuse of a right triangle with legs 6 and 8?</Prompt>
+    <Explanation>The squares add to 36 + 64 = 100.</Explanation>
+    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D5_27" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>A car travels at 60 km/h for 2.5 hours. How many kilometres does it travel?</Prompt>
+    <Explanation>Multiply speed by time.</Explanation>
+    <RangeAnswer MinValue="150" MaxValue="150" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D5_28" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>If 3 notebooks cost 12 coins, how many coins do 7 notebooks cost?</Prompt>
+    <Explanation>Each notebook costs three coins.</Explanation>
+    <RangeAnswer MinValue="28" MaxValue="28" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D5_29" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>What is the greatest common divisor of 48 and 36?</Prompt>
+    <Explanation>48 and 36 are four and three groups of twelve.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_NR_D5_30" Knowledge="Mathematics" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many edges does a cube have?</Prompt>
+    <Explanation>Count four edges on top, four below and four joining them.</Explanation>
+    <RangeAnswer MinValue="12" MaxValue="12" Inclusive="true" />
+  </Question>
+  <Question Id="MATH_SA_D1_01" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the English word for the number 2?</Prompt>
+    <Explanation>Two names a pair.</Explanation>
+    <ShortAnswer Expected="two" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D1_02" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What do we call a shape with three sides?</Prompt>
+    <Explanation>Three straight sides meet at three vertices.</Explanation>
+    <ShortAnswer Expected="triangle" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D1_03" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the name of a perfectly round flat shape?</Prompt>
+    <Explanation>Every point on the circle is equally far from the centre.</Explanation>
+    <ShortAnswer Expected="circle" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D1_04" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What do we call the result of an addition?</Prompt>
+    <Explanation>Addition produces a sum.</Explanation>
+    <ShortAnswer Expected="sum" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D1_05" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>Write the number 10 as a word.</Prompt>
+    <Explanation>Ten single units make one ten.</Explanation>
+    <ShortAnswer Expected="ten" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D1_06" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What shape has four equal sides and four right angles?</Prompt>
+    <Explanation>A square has four equal sides and four right angles.</Explanation>
+    <ShortAnswer Expected="square" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D2_07" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What do we call the result of a multiplication?</Prompt>
+    <Explanation>Multiplication produces a product.</Explanation>
+    <ShortAnswer Expected="product" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D2_08" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What do we call the result of a subtraction?</Prompt>
+    <Explanation>Subtraction gives a difference.</Explanation>
+    <ShortAnswer Expected="difference" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D2_09" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What word means twelve of something?</Prompt>
+    <Explanation>A dozen contains twelve units.</Explanation>
+    <ShortAnswer Expected="dozen" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D2_10" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What do we call the distance around the outside of a shape?</Prompt>
+    <Explanation>Add all side lengths to find the perimeter.</Explanation>
+    <ShortAnswer Expected="perimeter" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D2_11" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What do we call one of four equal parts of a whole?</Prompt>
+    <Explanation>Four quarters make a whole.</Explanation>
+    <ShortAnswer Expected="quarter" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D2_12" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What do we call the result of a division?</Prompt>
+    <Explanation>Division produces a quotient.</Explanation>
+    <ShortAnswer Expected="quotient" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D3_13" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the top number of a fraction called?</Prompt>
+    <Explanation>The top number counts the selected parts.</Explanation>
+    <ShortAnswer Expected="numerator" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D3_14" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the bottom number of a fraction called?</Prompt>
+    <Explanation>The bottom number counts equal parts per whole.</Explanation>
+    <ShortAnswer Expected="denominator" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D3_15" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What do we call a shape with five sides?</Prompt>
+    <Explanation>Penta means five.</Explanation>
+    <ShortAnswer Expected="pentagon" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D3_16" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What do we call the line from the centre of a circle to its edge?</Prompt>
+    <Explanation>A radius runs from centre to edge.</Explanation>
+    <ShortAnswer Expected="radius" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D3_17" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What do we call a line passing through the centre that joins two points on a circle?</Prompt>
+    <Explanation>A diameter crosses the centre and spans two radii.</Explanation>
+    <ShortAnswer Expected="diameter" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D3_18" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What do we call a number that has exactly two positive divisors?</Prompt>
+    <Explanation>A prime has exactly two positive divisors.</Explanation>
+    <ShortAnswer Expected="prime" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D4_19" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What do we call the amount of surface inside a flat shape?</Prompt>
+    <Explanation>Area measures coverage in square units.</Explanation>
+    <ShortAnswer Expected="area" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D4_20" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What do we call a triangle with three equal sides?</Prompt>
+    <Explanation>Equilateral means all sides have equal length.</Explanation>
+    <ShortAnswer Expected="equilateral" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D4_21" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the longest side of a right triangle called?</Prompt>
+    <Explanation>The hypotenuse lies opposite the right angle.</Explanation>
+    <ShortAnswer Expected="hypotenuse" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D4_22" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the middle value of an ordered list of numbers called?</Prompt>
+    <Explanation>Sort the numbers before finding the middle.</Explanation>
+    <ShortAnswer Expected="median" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D4_23" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What do we call an angle between 90 and 180 degrees?</Prompt>
+    <Explanation>An obtuse angle exceeds a right angle but is less than a straight angle.</Explanation>
+    <ShortAnswer Expected="obtuse" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D4_24" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What do we call a triangle with exactly two equal sides?</Prompt>
+    <Explanation>An isosceles triangle has two equal sides.</Explanation>
+    <ShortAnswer Expected="isosceles" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D5_25" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What do we call the distance around a circle?</Prompt>
+    <Explanation>Circumference measures the distance around a circle.</Explanation>
+    <ShortAnswer Expected="circumference" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D5_26" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>Which branch of mathematics uses letters to represent unknown numbers?</Prompt>
+    <Explanation>Algebra uses symbols to represent values.</Explanation>
+    <ShortAnswer Expected="algebra" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D5_27" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What do we call the number of times a value is multiplied by itself, written as a small raised number? (starts with 'e')</Prompt>
+    <Explanation>The exponent indicates a power of the base.</Explanation>
+    <ShortAnswer Expected="exponent" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D5_28" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the name of a polygon with ten sides?</Prompt>
+    <Explanation>Deca means ten.</Explanation>
+    <ShortAnswer Expected="decagon" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D5_29" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What do we call a straight line that touches a circle at exactly one point?</Prompt>
+    <Explanation>A tangent is perpendicular to the radius at the contact point.</Explanation>
+    <ShortAnswer Expected="tangent" CaseSensitive="false" />
+  </Question>
+  <Question Id="MATH_SA_D5_30" Knowledge="Mathematics" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the inverse operation of raising a number to a power, written as 'log'?</Prompt>
+    <Explanation>A logarithm finds the exponent needed to produce a value.</Explanation>
+    <ShortAnswer Expected="logarithm" CaseSensitive="false" />
   </Question>
 </Questions>

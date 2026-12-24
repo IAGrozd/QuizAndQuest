@@ -1,0 +1,1 @@
+Walking5 Walking13 Walking22 Walking32 Edict15 Edict27 Edict31 Edict32 landed=32 Edict34 Reap18 Reap23 Reap25 Reap26 landed=26 Reap28 Phalanx32 Phalanx40 Phalanx50 Phalanx51 landed=51 Phalanx53 Judgment27 Judgment32 Judgment40 Judgment41 landed=41 Judgment43 Counter6 Counter10 Counter19 Counter22 landed=22 Counter24 Hit5 Hit14 Defeat18 Defeat36 Defeat50 Defeat67 Defeat81 

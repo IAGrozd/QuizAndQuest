@@ -41,7 +41,7 @@ public class BattleHeroesSpawner : MonoBehaviour
                 gameManager.GetSelectedHero(i);
 
             // Empty hero slots remain empty.
-            if (selectedHero == null || selectedHero.Prefab == null)
+            if (selectedHero == null || selectedHero.Prefab == null || !gameManager.CanUseHero(selectedHero.HeroId))
                 continue;
 
             if (spawnPoints == null ||
@@ -64,6 +64,7 @@ public class BattleHeroesSpawner : MonoBehaviour
                 spawnedHeroesParent
             );
 
+            HeroSkin.Apply(spawnedHeroes[i], selectedHero.HeroId);
             spawnedHeroes[i].name =
                 $"BattleHero_{i + 1}_{selectedHero.Prefab.name}";
         }

@@ -350,7 +350,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1852576806548013000, guid: dff1a5d2705f2d64bb1fb048b9c7e591, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3342432963989809096}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dff1a5d2705f2d64bb1fb048b9c7e591, type: 3}
       insertIndex: -1
@@ -384,3 +387,90 @@ CapsuleCollider:
   m_Height: 1.16
   m_Direction: 1
   m_Center: {x: 0, y: 0.37, z: 0}
+--- !u!4 &4125944179452914339 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1852576806548013000, guid: dff1a5d2705f2d64bb1fb048b9c7e591, type: 3}
+  m_PrefabInstance: {fileID: 2375614257708029291}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4667962155694278242
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4125944179452914339}
+    m_Modifications:
+    - target: {fileID: 5907022736915116434, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_Name
+      value: Sorcerer_Staff
+      objectReference: {fileID: 0}
+    - target: {fileID: 5907022736915116434, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.018463982
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.089724876
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.014696291
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.5221891
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.13710693
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.12280378
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.8327301
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 200.34799
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -186.128
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -63.080994
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+--- !u!4 &3342432963989809096 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7972879643356488106, guid: 811a0ab7c05369643a8c2295a0bbfefd, type: 3}
+  m_PrefabInstance: {fileID: 4667962155694278242}
+  m_PrefabAsset: {fileID: 0}

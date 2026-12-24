@@ -37,6 +37,7 @@ public class BattleCombatFeedback : MonoBehaviour
     private readonly List<FlashPart> parts = new List<FlashPart>();
     private Coroutine flashRoutine;
     private static Canvas overlay;
+    private static BattleCombatFeedback floatingNumberHost;
     private static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
     private static readonly int ColorId = Shader.PropertyToID("_Color");
 
@@ -45,8 +46,10 @@ public class BattleCombatFeedback : MonoBehaviour
     private void CacheRenderers()
     {
         parts.Clear();
+        bool sampledCaster = TryGetComponent<SampledBossSpells>(out _);
         foreach (Renderer r in GetComponentsInChildren<Renderer>(true))
         {
+            if (sampledCaster && r is not SkinnedMeshRenderer) continue;
             if (r == null || r.gameObject.name.StartsWith("__EnemyOutline_")) continue;
             Material[] materials = r.sharedMaterials;
             for (int i = 0; i < materials.Length; i++)
@@ -60,9 +63,12 @@ public class BattleCombatFeedback : MonoBehaviour
                 r.GetPropertyBlock(original, i);
                 parts.Add(new FlashPart
                 {
-                    renderer = r, slot = i, original = original,
+                    renderer = r,
+                    slot = i,
+                    original = original,
                     working = new MaterialPropertyBlock(),
-                    hasBase = hasBase, hasOld = hasOld,
+                    hasBase = hasBase,
+                    hasOld = hasOld,
                     baseColor = hasBase ? mat.GetColor(BaseColorId) : Color.white,
                     oldColor = hasOld ? mat.GetColor(ColorId) : Color.white
                 });
@@ -73,13 +79,32 @@ public class BattleCombatFeedback : MonoBehaviour
     public void ShowDamage(int actualDamage, bool reduced)
     {
         if (actualDamage <= 0) return;
+        GameSounds.Play(reduced ? GameSounds.Bank?.Glance : GameSounds.Bank?.Hit);
         Flash(damageFlashColor);
         SpawnNumber("-" + actualDamage, reduced ? reducedDamageColor : fullDamageColor);
+    }
+
+    // Visual feedback for a successful Dodge, independent of HP damage.
+    // Uses the same floating-number animation and works for both heroes and enemies.
+    public void ShowDodge()
+    {
+        GameSounds.Play(GameSounds.Bank?.Dodge);
+        SpawnNumber("DODGE", Color.yellow, 55f);
+    }
+
+    // Shown above the actual damage popup on the unit receiving the counterattack.
+    // Visual only: damage calculations and counterattack rules stay unchanged.
+    public void ShowBossEffect(string text) => SpawnNumber(text, new Color(1f, .83f, .32f), 95f);
+
+    public void ShowCounterAttack()
+    {
+        SpawnNumber("COUNTER ATTACK", new Color(0.25f, 0.70f, 1f, 1f), 65f);
     }
 
     public void ShowHeal(int actualHealing)
     {
         if (actualHealing <= 0) return;
+        GameSounds.Play(GameSounds.Bank?.Heal);
         Flash(healFlashColor);
         SpawnNumber("+" + actualHealing, healingColor);
     }
@@ -137,24 +162,57 @@ public class BattleCombatFeedback : MonoBehaviour
 
     private static Canvas GetOverlay()
     {
-        if (overlay != null) return overlay;
+        if (overlay != null)
+        {
+            if (floatingNumberHost == null) floatingNumberHost = overlay.GetComponent<BattleCombatFeedback>() ?? overlay.gameObject.AddComponent<BattleCombatFeedback>();
+            return overlay;
+        }
         var root = new GameObject("__BattleCombatFloatingNumbersCanvas", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
         overlay = root.GetComponent<Canvas>();
         overlay.renderMode = RenderMode.ScreenSpaceOverlay;
         overlay.overrideSorting = true;
         overlay.sortingOrder = 5000;
         var scaler = root.GetComponent<CanvasScaler>();
-        scaler.uiScaleMode = CanvasScaler.ScaleMode.ConstantPixelSize;
+        scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+        scaler.referenceResolution = new Vector2(1920f, 1080f);
+        scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
         root.GetComponent<GraphicRaycaster>().enabled = false;
+        // Independent host: death/despawn of a target cannot cancel its floating text.
+        floatingNumberHost = root.AddComponent<BattleCombatFeedback>();
         return overlay;
+    }
+
+    private Mesh popupPose;
+
+    void OnDestroy()
+    {
+        if (popupPose) Destroy(popupPose);
     }
 
     private Vector3 GetHeadPosition()
     {
         bool found = false;
         Bounds combined = new Bounds(transform.position, Vector3.zero);
+        bool sampledCaster = TryGetComponent<SampledBossSpells>(out var boss);
+        // Boss culling bounds include every attack pose. Sample only the body at impact.
+        if (sampledCaster && boss.BodyRenderer && boss.BodyRenderer.sharedMesh)
+        {
+            var body = boss.BodyRenderer;
+            if (!popupPose) popupPose = new Mesh { name = "Boss popup pose" };
+            body.BakeMesh(popupPose);
+            popupPose.RecalculateBounds();
+            var bounds = popupPose.bounds;
+            // Baked vertices are already scaled. Only rotate and translate them.
+            var center = body.transform.position + body.transform.rotation * bounds.center;
+            var up = body.transform.InverseTransformDirection(Vector3.up);
+            var extent = bounds.extents;
+            center.y += Mathf.Abs(up.x * extent.x) + Mathf.Abs(up.y * extent.y)
+                      + Mathf.Abs(up.z * extent.z) + .1f;
+            return center;
+        }
         foreach (Renderer r in GetComponentsInChildren<Renderer>())
         {
+            if (sampledCaster && r is not SkinnedMeshRenderer) continue;
             if (r == null || r.gameObject.name.StartsWith("__EnemyOutline_")) continue;
             if (!found) { combined = r.bounds; found = true; }
             else combined.Encapsulate(r.bounds);
@@ -164,21 +222,26 @@ public class BattleCombatFeedback : MonoBehaviour
             : transform.position + Vector3.up * (2f + headOffset);
     }
 
-    private void SpawnNumber(string text, Color color)
+    private void SpawnNumber(string text, Color color, float verticalOffsetPixels = 0f)
     {
+        if (TryGetComponent<SampledBossSpells>(out _) && (text == "DODGE" || text == "COUNTER ATTACK"))
+            verticalOffsetPixels = 30f;
         Canvas canvas = GetOverlay();
         var popup = new GameObject("CombatNumber_" + text, typeof(RectTransform));
         popup.transform.SetParent(canvas.transform, false);
         var rect = (RectTransform)popup.transform;
-        rect.sizeDelta = new Vector2(220f, 100f);
         rect.pivot = new Vector2(0.5f, 0.5f);
 
         // Two TMP text layers provide a bright readable, glow-like look without requiring Bloom.
         TextMeshProUGUI glow = MakeText(popup.transform, "Glow", text, new Color(color.r, color.g, color.b, 0.38f), 53f);
         TextMeshProUGUI main = MakeText(popup.transform, "Number", text, color, 39f);
+        rect.sizeDelta = new Vector2(Mathf.Ceil(main.preferredWidth) + 24f, 100f);
         main.outlineWidth = 0.22f;
         main.outlineColor = new Color(0.08f, 0.025f, 0.03f, 0.95f);
-        StartCoroutine(AnimateNumber(rect, glow, main, GetHeadPosition()));
+        // Run the animation on the persistent overlay, not on this target.
+        // A killed enemy may be disabled or destroyed immediately after TakeDamage().
+        floatingNumberHost.StartCoroutine(floatingNumberHost.AnimateNumber(
+            rect, glow, main, GetHeadPosition(), numberDuration, numberRisePixels, verticalOffsetPixels));
     }
 
     private static TextMeshProUGUI MakeText(Transform parent, string name, string content, Color color, float size)
@@ -200,7 +263,8 @@ public class BattleCombatFeedback : MonoBehaviour
         return label;
     }
 
-    private IEnumerator AnimateNumber(RectTransform rect, TextMeshProUGUI glow, TextMeshProUGUI main, Vector3 worldStart)
+    private IEnumerator AnimateNumber(RectTransform rect, TextMeshProUGUI glow, TextMeshProUGUI main,
+        Vector3 worldStart, float duration, float risePixels, float verticalOffsetPixels)
     {
         glow.enabled = false;
 
@@ -208,9 +272,9 @@ public class BattleCombatFeedback : MonoBehaviour
         Color normal = main.color;
         Color halo = glow.color;
         float xOffset = Random.Range(-15f, 15f);
-        while (elapsed < numberDuration)
+        while (elapsed < duration)
         {
-            float t = Mathf.Clamp01(elapsed / Mathf.Max(0.01f, numberDuration));
+            float t = Mathf.Clamp01(elapsed / Mathf.Max(0.01f, duration));
             Camera cam = Camera.main;
             if (cam != null)
             {
@@ -220,8 +284,15 @@ public class BattleCombatFeedback : MonoBehaviour
                     Vector2 pos;
                     RectTransformUtility.ScreenPointToLocalPointInRectangle(
                         (RectTransform)overlay.transform,
-                        new Vector2(screen.x + xOffset, screen.y + t * numberRisePixels),
+                        screen,
                         null, out pos);
+                    var bounds = ((RectTransform)overlay.transform).rect;
+                    var half = rect.rect.size * 0.5f;
+                    // Keep floating labels clear of the health portraits along the left edge.
+                    float leftInset = pos.y + verticalOffsetPixels + risePixels > 0f ? 240f : 8f;
+                    pos.x = Mathf.Clamp(pos.x + xOffset, bounds.xMin + leftInset + half.x, bounds.xMax - half.x - 8f);
+                    pos.y = Mathf.Clamp(pos.y + verticalOffsetPixels + t * risePixels,
+                        bounds.yMin + half.y, bounds.yMax - half.y);
                     rect.anchoredPosition = pos;
                 }
                 else
@@ -244,3 +315,4 @@ public class BattleCombatFeedback : MonoBehaviour
         RestoreColors();
     }
 }
+

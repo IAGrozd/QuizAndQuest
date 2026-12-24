@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="GeographyZone" MapId="3">
+  <!-- Main 11 -->
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Bandit_Pirate" /></Stage>
+  </Level>
+  <!-- Main 12 -->
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Bandit_Pirate" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Pirate" /><Enemy Id="Trickster_DesertBandit" /></Stage>
+  </Level>
+  <!-- Main 13 -->
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Bandit_Pirate" /><Enemy Id="Bandit_Pirate" /></Stage>
+    <Stage Id="2"><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Sorcerer_ForestWizard" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Pirate" /><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Bandit_Pirate" /></Stage>
+  </Level>
+  <!-- Main 14 -->
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Bandit_Pirate" /><Enemy Id="Trickster_DesertBandit" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_Pirate" /><Enemy Id="Sorcerer_ForestWizard" /></Stage>
+    <Stage Id="3"><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Bandit_Pirate" /></Stage>
+    <Stage Id="4"><Enemy Id="Sorcerer_ForestWizard" /><Enemy Id="Bandit_Pirate" /><Enemy Id="Trickster_DesertBandit" /></Stage>
+  </Level>
+  <!-- Main 15 -->
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Bandit_Pirate" /><Enemy Id="Bandit_Pirate" /></Stage>
+    <Stage Id="2"><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Sorcerer_ForestWizard" /></Stage>
+    <Stage Id="3"><Enemy Id="Bandit_Pirate" /><Enemy Id="Sorcerer_ForestWizard" /><Enemy Id="Trickster_DesertBandit" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_Pirate" /><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Sorcerer_ForestWizard" /><Enemy Id="Bandit_Pirate" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_CursedCaptain" /></Stage>
+  </Level>
+  <!-- Bonus 1 -->
+  <Level Id="6">
+    <Stage Id="1"><Enemy Id="Trickster_DesertBandit" /></Stage>
+    <Stage Id="2"><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Bandit_Pirate" /></Stage>
+  </Level>
+  <!-- Bonus 2 -->
+  <Level Id="7">
+    <Stage Id="1"><Enemy Id="Sorcerer_ForestWizard" /></Stage>
+    <Stage Id="2"><Enemy Id="Sorcerer_ForestWizard" /><Enemy Id="Bandit_Pirate" /></Stage>
+    <Stage Id="3"><Enemy Id="Trickster_DesertBandit" /><Enemy Id="Sorcerer_ForestWizard" /><Enemy Id="Trickster_DesertBandit" /></Stage>
+  </Level>
+</Zone>

@@ -40,7 +40,9 @@
 		<xs:restriction base="xs:string">
 			<xs:enumeration value="Instant" />
 			<xs:enumeration value="Turns" />
+			<xs:enumeration value="Hits" />
 			<xs:enumeration value="UntilNextAction" />
+			<xs:enumeration value="UntilNextAttack" />
 			<xs:enumeration value="UntilDeathOrRevive" />
 			<xs:enumeration value="UntilBattleEndOrSwitch" />
 			<xs:enumeration value="UntilStageEnd" />

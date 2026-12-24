@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Zone Id="LogicZone" MapId="8">
+  <!-- Main 36 -->
+  <Level Id="1">
+    <Stage Id="1"><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+  </Level>
+  <!-- Main 37 -->
+  <Level Id="2">
+    <Stage Id="1"><Enemy Id="Trickster_Doppelganger" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+  </Level>
+  <!-- Main 38 -->
+  <Level Id="3">
+    <Stage Id="1"><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+    <Stage Id="2"><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Trickster_Doppelganger" /></Stage>
+    <Stage Id="3"><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+  </Level>
+  <!-- Main 39 -->
+  <Level Id="4">
+    <Stage Id="1"><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+    <Stage Id="2"><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+    <Stage Id="3"><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Trickster_Doppelganger" /></Stage>
+  </Level>
+  <!-- Main 40 -->
+  <Level Id="5">
+    <Stage Id="1"><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Trickster_Doppelganger" /></Stage>
+    <Stage Id="2"><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+    <Stage Id="3"><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+    <Stage Id="4"><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+    <Stage Id="5"><Enemy Id="Boss_RiddleMaster" /></Stage>
+  </Level>
+  <!-- Bonus 1 -->
+  <Level Id="6">
+    <Stage Id="1"><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+    <Stage Id="2"><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Trickster_Doppelganger" /></Stage>
+  </Level>
+  <!-- Bonus 2 -->
+  <Level Id="7">
+    <Stage Id="1"><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+    <Stage Id="2"><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+    <Stage Id="3"><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+  </Level>
+  <!-- Bonus 3 -->
+  <Level Id="8">
+    <Stage Id="1"><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+    <Stage Id="2"><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Bandit_ShadowGuardian" /></Stage>
+    <Stage Id="3"><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Trickster_Doppelganger" /></Stage>
+    <Stage Id="4"><Enemy Id="Bandit_ShadowGuardian" /><Enemy Id="Trickster_Doppelganger" /><Enemy Id="Shaman_ShadowHumanoid" /><Enemy Id="Shaman_ShadowHumanoid" /></Stage>
+  </Level>
+</Zone>

@@ -24,6 +24,7 @@ public class BattleReactionPanel : MonoBehaviour
 
     public void Begin(float seconds)
     {
+        QuestTutorial.Point(marker => marker.Mark(keyText));
         Hide();
         total = Mathf.Max(0.1f, seconds);
         remaining = total;
@@ -39,7 +40,7 @@ public class BattleReactionPanel : MonoBehaviour
 
     private void Update()
     {
-        if (!IsActive) return;
+        if (!IsActive || BattlePause.BlockInput) return;
         // A wrong key counts as a failed reaction; no key before timeout also fails.
         foreach (KeyCode key in Keys)
         {
@@ -61,6 +62,7 @@ public class BattleReactionPanel : MonoBehaviour
     private void Resolve(bool success)
     {
         Succeeded = success;
+        if (!success) GameSounds.Play(GameSounds.Bank?.Wrong);
         IsResolved = true;
         IsActive = false;
         if (panel != null) panel.SetActive(false);

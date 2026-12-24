@@ -19,7 +19,7 @@ public class BattleEnemyHPTooltip : MonoBehaviour
 
     private GameObject canvasObject;
     private RectTransform panel;
-    private Text nameText;
+    private Text nameText, bossText;
     private Text healthText;
     private RectTransform healthFillRect;
     private bool hasWarnedAboutFont;
@@ -37,7 +37,7 @@ public class BattleEnemyHPTooltip : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (highlighter == null || panel == null)
+        if (highlighter == null || panel == null || BattlePause.BlockInput || BattlePanelFit.ModalVisible)
         {
             Show(false);
             return;
@@ -58,14 +58,21 @@ public class BattleEnemyHPTooltip : MonoBehaviour
         }
 
         Show(true);
-        nameText.text = hovered.gameObject.name.Replace("(Clone)", "").Trim();
+        nameText.text = string.IsNullOrWhiteSpace(stats.ClassName) ? "Enemy" : stats.ClassName;
+        var boss = hovered.GetComponent<BossCombat>();
+        bool details = boss || stats.Tactics != null;
+        bossText.gameObject.SetActive(details);
+        if (boss) bossText.text = boss.Tooltip();
+        else if (stats.Tactics != null) bossText.text = stats.Tactics.Description;
+        Vector2 size = panelSize + (details ? Vector2.up * 62f : Vector2.zero);
+        panel.sizeDelta = size;
         healthText.text = stats.Hp + " / " + stats.MaxHp + " HP";
         float hpRatio = Mathf.Clamp01(stats.Hp / (float)stats.MaxHp);
         healthFillRect.anchorMax = new Vector2(hpRatio, 1f);
 
         Vector2 mouse = Input.mousePosition;
         float x = Mathf.Clamp(mouse.x + cursorOffset.x, 0f, Mathf.Max(0f, Screen.width - panelSize.x));
-        float y = Mathf.Clamp(mouse.y + cursorOffset.y - panelSize.y, 0f, Mathf.Max(0f, Screen.height - panelSize.y));
+        float y = Mathf.Clamp(mouse.y + cursorOffset.y - size.y, 0f, Mathf.Max(0f, Screen.height - size.y));
         panel.anchoredPosition = new Vector2(x, y);
     }
 
@@ -87,7 +94,10 @@ public class BattleEnemyHPTooltip : MonoBehaviour
         panel.pivot = Vector2.zero;
         panel.sizeDelta = panelSize;
         Image background = panelObject.GetComponent<Image>();
-        background.color = backgroundColor;
+        background.sprite = Resources.Load<Sprite>("EnemyTooltipFrame");
+        background.type = Image.Type.Sliced;
+        background.pixelsPerUnitMultiplier = 2.5f;
+        background.color = background.sprite ? RewardArt.Tint(0x80584a) : backgroundColor;
         background.raycastTarget = false;
 
         Font font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
@@ -97,13 +107,17 @@ public class BattleEnemyHPTooltip : MonoBehaviour
             hasWarnedAboutFont = true;
         }
 
+        bossText = CreateText("BossTrait", font, 14, FontStyle.Normal, TextAnchor.MiddleLeft,
+            new Vector2(16f, panelSize.y - 10f), new Vector2(panelSize.x - 32f, 62f));
+        bossText.color = new Color(1f, .85f, .5f);
         nameText = CreateText("EnemyName", font, 15, FontStyle.Bold, TextAnchor.MiddleLeft,
-            new Vector2(10f, 47f), new Vector2(panelSize.x - 20f, 24f));
+            new Vector2(16f, 43f), new Vector2(panelSize.x - 32f, 24f));
+        nameText.color = RewardArt.Tint(0xffda86);
         healthText = CreateText("HPValue", font, 13, FontStyle.Normal, TextAnchor.MiddleRight,
-            new Vector2(10f, 25f), new Vector2(panelSize.x - 20f, 20f));
+            new Vector2(16f, 25f), new Vector2(panelSize.x - 32f, 20f));
 
         GameObject trackObj = CreateImage("HPTrack", healthBackgroundColor,
-            new Vector2(10f, 11f), new Vector2(panelSize.x - 20f, 12f), panel);
+            new Vector2(16f, 13f), new Vector2(panelSize.x - 32f, 10f), panel);
         GameObject fillObj = CreateImage("HPFill", healthColor,
             Vector2.zero, Vector2.zero, trackObj.GetComponent<RectTransform>());
         RectTransform fillRect = fillObj.GetComponent<RectTransform>();
@@ -132,7 +146,10 @@ public class BattleEnemyHPTooltip : MonoBehaviour
         label.font = font;
         label.fontSize = size;
         label.fontStyle = style;
-        label.color = Color.white;
+        label.color = RewardArt.Tint(0xffefd0);
+        label.resizeTextForBestFit = true;
+        label.resizeTextMinSize = 10;
+        label.resizeTextMaxSize = size;
         label.alignment = alignment;
         label.raycastTarget = false;
         label.supportRichText = false;

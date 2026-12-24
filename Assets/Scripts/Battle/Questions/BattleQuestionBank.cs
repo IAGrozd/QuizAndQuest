@@ -10,7 +10,7 @@ public class BattleQuestionBank : MonoBehaviour
     [Serializable]
     public class Question
     {
-        public string Id, Knowledge, Kind, Prompt;
+        public string Id, Knowledge, Kind, Prompt, Explanation;
         public int Difficulty;
         public List<string> Options = new List<string>();
         public List<bool> Correct = new List<bool>();
@@ -19,6 +19,20 @@ public class BattleQuestionBank : MonoBehaviour
         public bool Inclusive = true;
         public string Expected;
         public bool CaseSensitive;
+
+        public string Answer()
+        {
+            if (Kind == "TrueFalse") return TrueFalseValue ? "True" : "False";
+            if (Kind == "ShortAnswerWord") return Expected;
+            if (Kind == "NumericRange")
+            {
+                string min = MinValue.ToString(CultureInfo.InvariantCulture);
+                if (MinValue == MaxValue) return min;
+                string max = MaxValue.ToString(CultureInfo.InvariantCulture);
+                return Inclusive ? min + " to " + max : min + " < x < " + max;
+            }
+            return string.Join(", ", Options.Where((option,i) => Correct[i]));
+        }
 
         public bool Check(IReadOnlyCollection<int> choices, string typed)
         {
@@ -48,7 +62,14 @@ public class BattleQuestionBank : MonoBehaviour
 
     private void Awake()
     {
-        foreach (TextAsset asset in questionXmlFiles)
+        questions.AddRange(Parse(questionXmlFiles));
+        Debug.Log($"BattleQuestionBank: {questions.Count} loaded questions", this);
+    }
+
+    public static List<Question> Parse(IEnumerable<TextAsset> files)
+    {
+        var result = new List<Question>();
+        foreach (TextAsset asset in files)
         {
             if (asset == null) continue;
             try
@@ -62,6 +83,7 @@ public class BattleQuestionBank : MonoBehaviour
                         Knowledge = (string)element.Attribute("Knowledge"),
                         Kind = (string)element.Attribute("Kind"),
                         Difficulty = (int?)element.Attribute("Difficulty") ?? 1,
+                        Explanation = (string)element.Element("Explanation"),
                         Prompt = (string)element.Element("Prompt") ?? ""
                     };
                     if (q.Kind == "SingleChoice4" || q.Kind == "MultipleChoice")
@@ -82,17 +104,17 @@ public class BattleQuestionBank : MonoBehaviour
                         q.CaseSensitive = (bool?)element.Element("ShortAnswer")?.Attribute("CaseSensitive") ?? false;
                     }
                     else continue;
-                    questions.Add(q);
+                    result.Add(q);
                 }
             }
-            catch (Exception ex) { Debug.LogError($"Question XML '{asset.name}' invalid: {ex.Message}", this); }
+            catch (Exception ex) { Debug.LogError($"Question XML '{asset.name}' invalid: {ex.Message}", asset); }
         }
-        Debug.Log($"BattleQuestionBank: {questions.Count} loaded questions", this);
+        return result;
     }
 
     // Heroes.xml uses display-area names while question XML uses short bank names.
     // Normalize only known aliases; NEVER substitute English as a fallback.
-    private static string CanonicalKnowledge(string knowledge)
+    public static string CanonicalKnowledge(string knowledge)
     {
         string value = (knowledge ?? "").Trim();
         if (value.Equals("Sport", StringComparison.OrdinalIgnoreCase) ||
@@ -110,6 +132,45 @@ public class BattleQuestionBank : MonoBehaviour
 
     public bool HasQuestions(string knowledge) => questions.Any(q =>
         KnowledgeMatches(q.Knowledge, knowledge));
+
+    // Level 1: D1 only. Levels 2-5: 80% current level, 20% previous.
+    // Never reselect an already-used question while an eligible unused question remains.
+    public Question DrawForLevel(string knowledge, int level)
+    {
+        int currentDifficulty = Mathf.Clamp(level, 1, 5);
+        int previousDifficulty = Mathf.Max(1, currentDifficulty - 1);
+
+        List<Question> eligibleQuestions = questions.Where(q =>
+            KnowledgeMatches(q.Knowledge, knowledge) &&
+            (q.Difficulty == currentDifficulty || q.Difficulty == previousDifficulty)).ToList();
+
+        if (eligibleQuestions.Count == 0)
+        {
+            Debug.LogWarning($"BattleQuestionBank: No questions for '{knowledge}' at difficulty {currentDifficulty} or {previousDifficulty}.", this);
+            return null;
+        }
+
+        List<Question> unused = eligibleQuestions.Where(q => !recentlyUsed.Contains(q.Id)).ToList();
+        if (unused.Count == 0)
+        {
+            // The entire eligible pool has been seen; start a fresh cycle.
+            foreach (Question q in eligibleQuestions) recentlyUsed.Remove(q.Id);
+            unused = eligibleQuestions;
+        }
+
+        List<Question> current = unused.Where(q => q.Difficulty == currentDifficulty).ToList();
+        List<Question> previous = unused.Where(q => q.Difficulty == previousDifficulty &&
+            q.Difficulty != currentDifficulty).ToList();
+
+        // The 80/20 split applies when both pools still contain unused questions.
+        // If one is empty, use the other rather than repeating an earlier question.
+        bool chooseCurrent = previous.Count == 0 ||
+            (current.Count > 0 && UnityEngine.Random.value < 0.8f);
+        List<Question> chosenPool = chooseCurrent ? current : previous;
+        Question selected = chosenPool[UnityEngine.Random.Range(0, chosenPool.Count)];
+        recentlyUsed.Add(selected.Id);
+        return selected;
+    }
 
     public Question Draw(string knowledge, int difficulty)
     {

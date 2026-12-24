@@ -8,6 +8,7 @@ public class LevelButtonUI : MonoBehaviour
 {
     [Header("Level Identification")]
     [SerializeField] private string levelId = "main_001";
+    internal bool IsFirstLevel => levelId == "main_001";
 
     [Header("Temporary Battle Scene")]
     [SerializeField] private string battleSceneName = "Map_1";
@@ -46,7 +47,7 @@ public class LevelButtonUI : MonoBehaviour
             RefreshButton();
     }
 
-    private void RefreshButton()
+    internal void RefreshButton()
     {
         if (progress == null || !progress.IsReady ||
             !progress.TryGetLevel(levelId, out var info))
@@ -56,21 +57,20 @@ public class LevelButtonUI : MonoBehaviour
         }
 
         bool unlocked = progress.IsUnlocked(levelId);
-        bool completed = progress.IsCompleted(levelId);
 
-        button.interactable = unlocked;
+        button.interactable = progress.CanStart(levelId);
 
         if (lockedIndicator != null)
             lockedIndicator.SetActive(!unlocked);
 
         if (completedIndicator != null)
-            completedIndicator.SetActive(completed);
+            completedIndicator.SetActive(false);
     }
 
     public void PlayLevel()
     {
         if (progress == null || !progress.IsReady ||
-            !progress.IsUnlocked(levelId))
+            !progress.CanStart(levelId))
         {
             Debug.LogWarning($"Level {levelId} is locked!");
             return;
@@ -78,19 +78,6 @@ public class LevelButtonUI : MonoBehaviour
 
         if (!progress.TryGetLevel(levelId, out var info))
             return;
-
-        // Currently only English main levels 1-5
-        // have a complete Battle Scene and XML loader.
-        if (info.Kind != "Main" ||
-            info.ZoneId != "english" ||
-            info.MainNumber < 1 ||
-            info.MainNumber > 5)
-        {
-            Debug.LogWarning(
-                $"Level {levelId} does not have a battle configuration yet."
-            );
-            return;
-        }
 
         if (GameManager.Instance == null)
             return;
@@ -103,7 +90,8 @@ public class LevelButtonUI : MonoBehaviour
             return;
         }
 
-        GameManager.Instance.SelectLevel(info.MainNumber);
+        GameManager.Instance.SelectLevel(info);
+        GameSounds.Play(GameSounds.Bank?.Level);
 
         Debug.Log($"Starting level: {levelId}");
 

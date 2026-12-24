@@ -1,75 +1,93 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LevelPath>
-    <Zone Id="english" Name="English">
+    <Zone Id="english" Name="English" AreaId="EnglishZone">
         <Level Id="main_001" Kind="Main" MainNumber="1" />
         <Level Id="main_002" Kind="Main" MainNumber="2" Requires="main_001" />
         <Level Id="main_003" Kind="Main" MainNumber="3" Requires="main_002" />
         <Level Id="main_004" Kind="Main" MainNumber="4" Requires="main_003" />
         <Level Id="main_005" Kind="Main" MainNumber="5" Requires="main_004" />
-        <Level Id="english_side_01" Kind="Side" Requires="main_002" />
-        <Level Id="english_side_02" Kind="MiniBoss" Requires="english_side_01" />
+        <Level Id="english_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_004" />
+        <Level Id="english_side_02" Kind="Side" Encounter="7" Battle="3" Requires="english_side_01" />
     </Zone>
-    <Zone Id="sport" Name="Sport">
+    <Zone Id="sport" Name="Sport" AreaId="SportZone">
         <Level Id="main_006" Kind="Main" MainNumber="6" Requires="main_005" />
         <Level Id="main_007" Kind="Main" MainNumber="7" Requires="main_006" />
         <Level Id="main_008" Kind="Main" MainNumber="8" Requires="main_007" />
         <Level Id="main_009" Kind="Main" MainNumber="9" Requires="main_008" />
         <Level Id="main_010" Kind="Main" MainNumber="10" Requires="main_009" />
+        <Level Id="sport_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_009" />
+        <Level Id="sport_side_02" Kind="Side" Encounter="7" Battle="3" Requires="sport_side_01" />
+        <Level Id="sport_side_03" Kind="Side" Encounter="8" Battle="4" Requires="sport_side_02" />
     </Zone>
-    <Zone Id="geography" Name="Geography">
+    <Zone Id="geography" Name="Geography" AreaId="GeographyZone">
         <Level Id="main_011" Kind="Main" MainNumber="11" Requires="main_010" />
         <Level Id="main_012" Kind="Main" MainNumber="12" Requires="main_011" />
         <Level Id="main_013" Kind="Main" MainNumber="13" Requires="main_012" />
         <Level Id="main_014" Kind="Main" MainNumber="14" Requires="main_013" />
         <Level Id="main_015" Kind="Main" MainNumber="15" Requires="main_014" />
+        <Level Id="geography_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_013" />
+        <Level Id="geography_side_02" Kind="Side" Encounter="7" Battle="3" Requires="geography_side_01" />
     </Zone>
-    <Zone Id="history" Name="History">
+    <Zone Id="history" Name="History" AreaId="HistoryZone">
         <Level Id="main_016" Kind="Main" MainNumber="16" Requires="main_015" />
         <Level Id="main_017" Kind="Main" MainNumber="17" Requires="main_016" />
         <Level Id="main_018" Kind="Main" MainNumber="18" Requires="main_017" />
         <Level Id="main_019" Kind="Main" MainNumber="19" Requires="main_018" />
         <Level Id="main_020" Kind="Main" MainNumber="20" Requires="main_019" />
+        <Level Id="history_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_019" />
+        <Level Id="history_side_02" Kind="Side" Encounter="7" Battle="3" Requires="history_side_01" />
+        <Level Id="history_side_03" Kind="Side" Encounter="8" Battle="4" Requires="history_side_02" />
     </Zone>
-    <Zone Id="artculture" Name="Art &amp; Culture">
+    <Zone Id="artculture" Name="Art &amp; Culture" AreaId="ArtZone">
         <Level Id="main_021" Kind="Main" MainNumber="21" Requires="main_020" />
         <Level Id="main_022" Kind="Main" MainNumber="22" Requires="main_021" />
         <Level Id="main_023" Kind="Main" MainNumber="23" Requires="main_022" />
         <Level Id="main_024" Kind="Main" MainNumber="24" Requires="main_023" />
         <Level Id="main_025" Kind="Main" MainNumber="25" Requires="main_024" />
+        <Level Id="artculture_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_024" />
+        <Level Id="artculture_side_02" Kind="Side" Encounter="7" Battle="3" Requires="artculture_side_01" />
+        <Level Id="artculture_side_03" Kind="Side" Encounter="8" Battle="4" Requires="artculture_side_02" />
     </Zone>
-    <Zone Id="biology" Name="Biology">
+    <Zone Id="biology" Name="Biology" AreaId="BiologyZone">
         <Level Id="main_026" Kind="Main" MainNumber="26" Requires="main_025" />
         <Level Id="main_027" Kind="Main" MainNumber="27" Requires="main_026" />
         <Level Id="main_028" Kind="Main" MainNumber="28" Requires="main_027" />
         <Level Id="main_029" Kind="Main" MainNumber="29" Requires="main_028" />
         <Level Id="main_030" Kind="Main" MainNumber="30" Requires="main_029" />
+        <Level Id="biology_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_029" />
+        <Level Id="biology_side_02" Kind="Side" Encounter="7" Battle="3" Requires="biology_side_01" />
     </Zone>
-    <Zone Id="mathematics" Name="Mathematics">
+    <Zone Id="mathematics" Name="Mathematics" AreaId="MathematicsZone">
         <Level Id="main_031" Kind="Main" MainNumber="31" Requires="main_030" />
         <Level Id="main_032" Kind="Main" MainNumber="32" Requires="main_031" />
         <Level Id="main_033" Kind="Main" MainNumber="33" Requires="main_032" />
         <Level Id="main_034" Kind="Main" MainNumber="34" Requires="main_033" />
         <Level Id="main_035" Kind="Main" MainNumber="35" Requires="main_034" />
     </Zone>
-    <Zone Id="logic" Name="Logic">
+    <Zone Id="logic" Name="Logic" AreaId="LogicZone">
         <Level Id="main_036" Kind="Main" MainNumber="36" Requires="main_035" />
         <Level Id="main_037" Kind="Main" MainNumber="37" Requires="main_036" />
         <Level Id="main_038" Kind="Main" MainNumber="38" Requires="main_037" />
         <Level Id="main_039" Kind="Main" MainNumber="39" Requires="main_038" />
         <Level Id="main_040" Kind="Main" MainNumber="40" Requires="main_039" />
+        <Level Id="logic_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_039" />
+        <Level Id="logic_side_02" Kind="Side" Encounter="7" Battle="3" Requires="logic_side_01" />
+        <Level Id="logic_side_03" Kind="Side" Encounter="8" Battle="4" Requires="logic_side_02" />
     </Zone>
-    <Zone Id="chemistry" Name="Chemistry">
+    <Zone Id="chemistry" Name="Chemistry" AreaId="ChemistryZone">
         <Level Id="main_041" Kind="Main" MainNumber="41" Requires="main_040" />
         <Level Id="main_042" Kind="Main" MainNumber="42" Requires="main_041" />
         <Level Id="main_043" Kind="Main" MainNumber="43" Requires="main_042" />
         <Level Id="main_044" Kind="Main" MainNumber="44" Requires="main_043" />
         <Level Id="main_045" Kind="Main" MainNumber="45" Requires="main_044" />
     </Zone>
-    <Zone Id="physics" Name="Physics">
+    <Zone Id="physics" Name="Physics" AreaId="PhysicsZone">
         <Level Id="main_046" Kind="Main" MainNumber="46" Requires="main_045" />
         <Level Id="main_047" Kind="Main" MainNumber="47" Requires="main_046" />
         <Level Id="main_048" Kind="Main" MainNumber="48" Requires="main_047" />
         <Level Id="main_049" Kind="Main" MainNumber="49" Requires="main_048" />
         <Level Id="main_050" Kind="Main" MainNumber="50" Requires="main_049" />
+        <Level Id="physics_side_01" Kind="Side" Encounter="6" Battle="2" Requires="main_048" />
+        <Level Id="physics_side_02" Kind="Side" Encounter="7" Battle="3" Requires="physics_side_01" />
     </Zone>
 </LevelPath>

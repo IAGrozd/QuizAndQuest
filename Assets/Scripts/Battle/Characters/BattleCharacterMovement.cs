@@ -14,6 +14,9 @@ public class BattleCharacterMovement : MonoBehaviour
     private Vector3 homeLocalPosition;
     private Quaternion homeLocalRotation;
 
+    // Includes the idle wait for defensive items and the return trip.
+    public bool IsOnAttackRun { get; private set; }
+
     public void CaptureHome()
     {
         originalParent = transform.parent;
@@ -25,15 +28,19 @@ public class BattleCharacterMovement : MonoBehaviour
     public IEnumerator PerformTestAttack(Transform attackPoint)
     {
         if (animation == null) animation = GetComponent<BattleCharacterAnimator>();
+        if (GetComponent<BattleUnit>() is BattleUnit unit && !unit.IsAlive) yield break;
+        IsOnAttackRun = true;
         if (attackPoint != null)
         {
             animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
             yield return MoveTo(attackPoint.position);
         }
 
+        if (GetComponent<BattleUnit>() is BattleUnit unitAfterApproach && !unitAfterApproach.IsAlive) yield break;
         animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
         yield return new WaitForSeconds(temporaryAttackDuration);
 
+        if (GetComponent<BattleUnit>() is BattleUnit unitBeforeReturn && !unitBeforeReturn.IsAlive) yield break;
         animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
         Vector3 homeWorld = originalParent != null
             ? originalParent.TransformPoint(homeLocalPosition)
@@ -46,21 +53,27 @@ public class BattleCharacterMovement : MonoBehaviour
     public IEnumerator ApproachCombatTarget(Transform attackPoint)
     {
         if (animation == null) animation = GetComponent<BattleCharacterAnimator>();
+        if (GetComponent<BattleUnit>() is BattleUnit unit && !unit.IsAlive) yield break;
+        IsOnAttackRun = true;
         if (attackPoint != null)
         {
             animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
             yield return MoveTo(attackPoint.position);
         }
+        if (GetComponent<BattleUnit>() is BattleUnit unitAfterArrival && !unitAfterArrival.IsAlive) yield break;
         animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
     }
 
     // Attack destination can be computed dynamically from the selected enemy's spawn point.
     // Existing Transform overload stays intact for enemy attacks and older callers.
-    public IEnumerator ApproachCombatTarget(Vector3 worldPoint, Transform faceTarget = null)
+    public IEnumerator ApproachCombatTarget(Vector3 worldPoint, Transform faceTarget = null, bool playAttackOnArrival = true)
     {
+        IsOnAttackRun = true;
         if (animation == null) animation = GetComponent<BattleCharacterAnimator>();
         animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
         yield return MoveTo(worldPoint);
+
+        if (GetComponent<BattleUnit>() is BattleUnit unitAfterMovement && !unitAfterMovement.IsAlive) yield break;
 
         if (faceTarget != null)
         {
@@ -69,13 +82,19 @@ public class BattleCharacterMovement : MonoBehaviour
             if (direction.sqrMagnitude > 0.0001f)
                 transform.rotation = Quaternion.LookRotation(direction);
         }
-        animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
+        // Counterattack movement should finish at the destination without playing
+        // the normal Attack animation just before CounterAttack.
+        if (playAttackOnArrival)
+            animation?.SetMotion(BattleCharacterAnimator.Motion.Attack);
+        else
+            animation?.SetMotion(BattleCharacterAnimator.Motion.Idle);
     }
 
     public IEnumerator ReturnFromCombatTarget()
     {
         var unit = GetComponent<BattleUnit>();
         if (unit != null && !unit.IsAlive) yield break;
+        if (GetComponent<BattleUnit>() is BattleUnit unitBeforeReturn && !unitBeforeReturn.IsAlive) yield break;
         animation?.SetMotion(BattleCharacterAnimator.Motion.Walking);
         Vector3 homeWorld = originalParent != null
             ? originalParent.TransformPoint(homeLocalPosition)
@@ -86,22 +105,34 @@ public class BattleCharacterMovement : MonoBehaviour
 
     private IEnumerator MoveTo(Vector3 worldPoint)
     {
+        var unit = GetComponent<BattleUnit>();
+        if (unit != null && !unit.IsAlive) yield break;
         float y = transform.position.y;
         Vector3 destination = new Vector3(worldPoint.x, y, worldPoint.z);
+        float travelSpeed = TryGetComponent<ImmortalEmperorSpells>(out var emperor)
+            ? emperor.WalkSpeed : TryGetComponent<SampledBossSpells>(out var sampled) && sampled.MotionSpeed>0
+            ? sampled.MotionSpeed : speed * 2;
+        if (TryGetComponent<SampledBossSpells>(out _)) travelSpeed *= SampledBossSpells.WalkRate;
+        animation?.MatchRunSpeed(travelSpeed);
         while ((transform.position - destination).sqrMagnitude > stopDistance * stopDistance)
         {
+            if (unit != null && !unit.IsAlive) yield break;
             Vector3 direction = destination - transform.position;
             if (direction.sqrMagnitude > 0.0001f)
                 transform.rotation = Quaternion.RotateTowards(transform.rotation,
                     Quaternion.LookRotation(direction), rotationSpeed * Time.deltaTime);
-            transform.position = Vector3.MoveTowards(transform.position, destination, speed * 2 * Time.deltaTime);
+            transform.position = Vector3.MoveTowards(transform.position, destination, travelSpeed * Time.deltaTime);
             yield return null;
         }
+        if (unit != null && !unit.IsAlive) yield break;
         transform.position = destination;
     }
 
     public void RestoreHome()
     {
+        // Dead heroes must remain at their death world position, even across stages.
+        var currentUnit = GetComponent<BattleUnit>();
+        if (currentUnit != null && currentUnit.Team == BattleUnit.Side.Hero && !currentUnit.IsAlive) return;
         if (originalParent != null)
         {
             transform.SetParent(originalParent, true);
@@ -113,6 +144,7 @@ public class BattleCharacterMovement : MonoBehaviour
             transform.position = homeLocalPosition;
             transform.rotation = homeLocalRotation;
         }
+        IsOnAttackRun = false;
         var unit = GetComponent<BattleUnit>();
         animation?.SetMotion(unit != null && !unit.IsAlive
             ? BattleCharacterAnimator.Motion.Death

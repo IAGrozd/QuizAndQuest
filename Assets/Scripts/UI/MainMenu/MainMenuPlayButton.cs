@@ -28,6 +28,7 @@ public class MainMenuPlayButton : MonoBehaviour
             $" on Map {GameManager.Instance.SelectedMapId}"
         );
 
+        GameSounds.Play(GameSounds.Bank?.Play);
         SceneManager.LoadScene(battleSceneName);
     }
 }

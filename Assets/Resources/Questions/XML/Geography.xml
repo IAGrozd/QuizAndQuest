@@ -1,753 +1,1128 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Questions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Questions/XSD/Questions.xsd.xml" Knowledge="Geography">
-  <Question Id="GEO_SC4_D1_01" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой е най-големият континент на Земята?</Prompt>
+  <Question Id="GEO_SC4_D1_001" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Canada?</Prompt>
+    <Explanation>Parliament Hill overlooks the Ottawa River.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Африка</Option>
-      <Option Id="O2" IsCorrect="true">Азия</Option>
-      <Option Id="O3" IsCorrect="false">Северна Америка</Option>
-      <Option Id="O4" IsCorrect="false">Европа</Option>
+      <Option Id="O1" IsCorrect="false">Brasília</Option>
+      <Option Id="O2" IsCorrect="true">Ottawa</Option>
+      <Option Id="O3" IsCorrect="false">Canberra</Option>
+      <Option Id="O4" IsCorrect="false">Tokyo</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D1_02" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Кой е най-големият океан на Земята?</Prompt>
+  <Question Id="GEO_SC4_D1_002" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Australia?</Prompt>
+    <Explanation>Canberra was chosen between Sydney and Melbourne.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Атлантически океан</Option>
-      <Option Id="O2" IsCorrect="true">Тихи океан</Option>
-      <Option Id="O3" IsCorrect="false">Индийски океан</Option>
-      <Option Id="O4" IsCorrect="false">Северен ледовит океан</Option>
+      <Option Id="O1" IsCorrect="false">Brasília</Option>
+      <Option Id="O2" IsCorrect="true">Canberra</Option>
+      <Option Id="O3" IsCorrect="false">Cairo</Option>
+      <Option Id="O4" IsCorrect="false">Tokyo</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D1_03" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Коя е най-високата планина в България и на Балканския полуостров?</Prompt>
+  <Question Id="GEO_SC4_D1_003" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Brazil?</Prompt>
+    <Explanation>Brazil moved its capital inland from Rio in 1960.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Стара планина</Option>
-      <Option Id="O2" IsCorrect="true">Рила</Option>
-      <Option Id="O3" IsCorrect="false">Пирин</Option>
-      <Option Id="O4" IsCorrect="false">Родопи</Option>
+      <Option Id="O1" IsCorrect="false">Tokyo</Option>
+      <Option Id="O2" IsCorrect="true">Brasília</Option>
+      <Option Id="O3" IsCorrect="false">Ottawa</Option>
+      <Option Id="O4" IsCorrect="false">Canberra</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D1_04" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>Коя е столицата на Франция?</Prompt>
+  <Question Id="GEO_SC4_D1_004" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Japan?</Prompt>
+    <Explanation>Tokyo was formerly called Edo.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Берлин</Option>
-      <Option Id="O2" IsCorrect="true">Париж</Option>
-      <Option Id="O3" IsCorrect="false">Мадрид</Option>
-      <Option Id="O4" IsCorrect="false">Рим</Option>
+      <Option Id="O1" IsCorrect="false">Canberra</Option>
+      <Option Id="O2" IsCorrect="false">Brasília</Option>
+      <Option Id="O3" IsCorrect="true">Tokyo</Option>
+      <Option Id="O4" IsCorrect="false">Ottawa</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D1_05" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
-    <Prompt>На кой континент се намира България?</Prompt>
+  <Question Id="GEO_SC4_D1_005" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Egypt?</Prompt>
+    <Explanation>Cairo lies on the Nile near its delta.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Азия</Option>
-      <Option Id="O2" IsCorrect="true">Европа</Option>
-      <Option Id="O3" IsCorrect="false">Африка</Option>
-      <Option Id="O4" IsCorrect="false">Австралия</Option>
+      <Option Id="O1" IsCorrect="false">Canberra</Option>
+      <Option Id="O2" IsCorrect="true">Cairo</Option>
+      <Option Id="O3" IsCorrect="false">Ottawa</Option>
+      <Option Id="O4" IsCorrect="false">Tokyo</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D2_06" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой е най-високият връх в света?</Prompt>
+  <Question Id="GEO_SC4_D1_006" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Kenya?</Prompt>
+    <Explanation>Nairobi grew around a railway station in Kenya.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">К2</Option>
-      <Option Id="O2" IsCorrect="true">Еверест (Джомолунгма)</Option>
-      <Option Id="O3" IsCorrect="false">Монблан</Option>
-      <Option Id="O4" IsCorrect="false">Килиманджаро</Option>
+      <Option Id="O1" IsCorrect="false">Seoul</Option>
+      <Option Id="O2" IsCorrect="true">Nairobi</Option>
+      <Option Id="O3" IsCorrect="false">Bangkok</Option>
+      <Option Id="O4" IsCorrect="false">Buenos Aires</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D2_07" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Коя река образува по-голямата част от северната граница на България?</Prompt>
+  <Question Id="GEO_SC4_D1_007" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Argentina?</Prompt>
+    <Explanation>Buenos Aires faces the Río de la Plata.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Марица</Option>
-      <Option Id="O2" IsCorrect="true">Дунав</Option>
-      <Option Id="O3" IsCorrect="false">Искър</Option>
-      <Option Id="O4" IsCorrect="false">Струма</Option>
+      <Option Id="O1" IsCorrect="false">Nairobi</Option>
+      <Option Id="O2" IsCorrect="true">Buenos Aires</Option>
+      <Option Id="O3" IsCorrect="false">Bangkok</Option>
+      <Option Id="O4" IsCorrect="false">Seoul</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D2_08" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Коя е най-дългата река, извираща и течаща изцяло на територията на България?</Prompt>
+  <Question Id="GEO_SC4_D1_008" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of Thailand?</Prompt>
+    <Explanation>Bangkok stands on the Chao Phraya River.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Марица</Option>
-      <Option Id="O2" IsCorrect="true">Искър</Option>
-      <Option Id="O3" IsCorrect="false">Янтра</Option>
-      <Option Id="O4" IsCorrect="false">Камчия</Option>
+      <Option Id="O1" IsCorrect="false">Nairobi</Option>
+      <Option Id="O2" IsCorrect="false">Seoul</Option>
+      <Option Id="O3" IsCorrect="true">Bangkok</Option>
+      <Option Id="O4" IsCorrect="false">Buenos Aires</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D2_09" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой е най-високият връх в България (2925 м)?</Prompt>
+  <Question Id="GEO_SC4_D1_009" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>What is the capital of South Korea?</Prompt>
+    <Explanation>Seoul lies on the Han River.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Вихрен</Option>
-      <Option Id="O2" IsCorrect="true">Мусала</Option>
-      <Option Id="O3" IsCorrect="false">Ботев</Option>
-      <Option Id="O4" IsCorrect="false">Черни връх</Option>
+      <Option Id="O1" IsCorrect="false">Nairobi</Option>
+      <Option Id="O2" IsCorrect="false">Oslo</Option>
+      <Option Id="O3" IsCorrect="false">Buenos Aires</Option>
+      <Option Id="O4" IsCorrect="true">Seoul</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D2_10" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
-    <Prompt>Кой е най-големият остров в света (без да броим континента Австралия)?</Prompt>
+  <Question Id="GEO_SC4_D1_010" Knowledge="Geography" Kind="SingleChoice4" Difficulty="1">
+    <Prompt>According to the New Testament, where was Jesus Christ born?</Prompt>
+    <Explanation>Matthew and Luke describe a birth in Bethlehem.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Мадагаскар</Option>
-      <Option Id="O2" IsCorrect="true">Гренландия</Option>
-      <Option Id="O3" IsCorrect="false">Борнео</Option>
-      <Option Id="O4" IsCorrect="false">Исландия</Option>
+      <Option Id="O1" IsCorrect="true">Bethlehem</Option>
+      <Option Id="O2" IsCorrect="false">Jerusalem</Option>
+      <Option Id="O3" IsCorrect="false">Nazareth</Option>
+      <Option Id="O4" IsCorrect="false">Jericho</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D3_11" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Коя е най-голямата гореща пустиня в света?</Prompt>
+  <Question Id="GEO_SC4_D2_011" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>In which city did Jesus Christ grow up?</Prompt>
+    <Explanation>The Gospels describe Jesus growing up in Nazareth.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Гоби</Option>
-      <Option Id="O2" IsCorrect="true">Сахара</Option>
-      <Option Id="O3" IsCorrect="false">Атакама</Option>
-      <Option Id="O4" IsCorrect="false">Калахари</Option>
+      <Option Id="O1" IsCorrect="false">Bethlehem</Option>
+      <Option Id="O2" IsCorrect="false">Capernaum</Option>
+      <Option Id="O3" IsCorrect="true">Nazareth</Option>
+      <Option Id="O4" IsCorrect="false">Jerusalem</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D3_12" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>През коя държава тече река Амазонка предимно, преди да се влее в Атлантическия океан?</Prompt>
+  <Question Id="GEO_SC4_D2_012" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which country contains the city of Kyoto?</Prompt>
+    <Explanation>Kyoto was an imperial capital of Japan.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Аржентина</Option>
-      <Option Id="O2" IsCorrect="true">Бразилия</Option>
-      <Option Id="O3" IsCorrect="false">Чили</Option>
-      <Option Id="O4" IsCorrect="false">Мексико</Option>
+      <Option Id="O1" IsCorrect="false">Peru</Option>
+      <Option Id="O2" IsCorrect="false">Spain</Option>
+      <Option Id="O3" IsCorrect="false">India</Option>
+      <Option Id="O4" IsCorrect="true">Japan</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D3_13" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кой проток разделя Европа от Африка между Испания и Мароко?</Prompt>
+  <Question Id="GEO_SC4_D2_013" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which country contains the city of Mumbai?</Prompt>
+    <Explanation>Mumbai is on India's west coast.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Босфорът</Option>
-      <Option Id="O2" IsCorrect="true">Гибралтарският проток</Option>
-      <Option Id="O3" IsCorrect="false">Ламаншът</Option>
-      <Option Id="O4" IsCorrect="false">Беринговият проток</Option>
+      <Option Id="O1" IsCorrect="false">Spain</Option>
+      <Option Id="O2" IsCorrect="true">India</Option>
+      <Option Id="O3" IsCorrect="false">Morocco</Option>
+      <Option Id="O4" IsCorrect="false">Japan</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D3_14" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Кой е най-високият връх в Стара планина (2376 м)?</Prompt>
+  <Question Id="GEO_SC4_D2_014" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which country contains the city of Cusco?</Prompt>
+    <Explanation>Cusco was the Inca capital in the Peruvian Andes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Мусала</Option>
-      <Option Id="O2" IsCorrect="true">Ботев</Option>
-      <Option Id="O3" IsCorrect="false">Вежен</Option>
-      <Option Id="O4" IsCorrect="false">Ком</Option>
+      <Option Id="O1" IsCorrect="false">Japan</Option>
+      <Option Id="O2" IsCorrect="true">Peru</Option>
+      <Option Id="O3" IsCorrect="false">Morocco</Option>
+      <Option Id="O4" IsCorrect="false">India</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D3_15" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
-    <Prompt>Коя е столицата на Япония?</Prompt>
+  <Question Id="GEO_SC4_D2_015" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which country contains the city of Barcelona?</Prompt>
+    <Explanation>Barcelona is the capital of Catalonia in Spain.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Сеул</Option>
-      <Option Id="O2" IsCorrect="true">Токио</Option>
-      <Option Id="O3" IsCorrect="false">Пекин</Option>
-      <Option Id="O4" IsCorrect="false">Осака</Option>
+      <Option Id="O1" IsCorrect="false">India</Option>
+      <Option Id="O2" IsCorrect="false">Peru</Option>
+      <Option Id="O3" IsCorrect="false">Japan</Option>
+      <Option Id="O4" IsCorrect="true">Spain</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D4_16" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кое е най-дълбокото сладководно езеро в света?</Prompt>
+  <Question Id="GEO_SC4_D2_016" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which ocean lies between Africa and Australia?</Prompt>
+    <Explanation>The Indian Ocean touches east Africa and west Australia.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Виктория</Option>
-      <Option Id="O2" IsCorrect="true">Байкал</Option>
-      <Option Id="O3" IsCorrect="false">Танганика</Option>
-      <Option Id="O4" IsCorrect="false">Горно езеро</Option>
+      <Option Id="O1" IsCorrect="false">Arctic Ocean</Option>
+      <Option Id="O2" IsCorrect="false">Atlantic Ocean</Option>
+      <Option Id="O3" IsCorrect="false">Pacific Ocean</Option>
+      <Option Id="O4" IsCorrect="true">Indian Ocean</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D4_17" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Коя е най-дългата планинска верига на сушата в света?</Prompt>
+  <Question Id="GEO_SC4_D2_017" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which ocean lies between Europe and North America?</Prompt>
+    <Explanation>The Atlantic separates the Americas from Europe and Africa.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Хималаите</Option>
-      <Option Id="O2" IsCorrect="true">Андите</Option>
-      <Option Id="O3" IsCorrect="false">Алпите</Option>
-      <Option Id="O4" IsCorrect="false">Скалистите планини</Option>
+      <Option Id="O1" IsCorrect="false">Pacific Ocean</Option>
+      <Option Id="O2" IsCorrect="false">Indian Ocean</Option>
+      <Option Id="O3" IsCorrect="true">Atlantic Ocean</Option>
+      <Option Id="O4" IsCorrect="false">Southern Ocean</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D4_18" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>През колко часови пояса преминава земното кълбо теоретично (360° ÷ 15°)?</Prompt>
+  <Question Id="GEO_SC4_D2_018" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which ocean is the largest?</Prompt>
+    <Explanation>The Pacific stretches from Asia to the Americas.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">12</Option>
-      <Option Id="O2" IsCorrect="true">24</Option>
-      <Option Id="O3" IsCorrect="false">36</Option>
-      <Option Id="O4" IsCorrect="false">48</Option>
+      <Option Id="O1" IsCorrect="true">Pacific Ocean</Option>
+      <Option Id="O2" IsCorrect="false">Arctic Ocean</Option>
+      <Option Id="O3" IsCorrect="false">Indian Ocean</Option>
+      <Option Id="O4" IsCorrect="false">Atlantic Ocean</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D4_19" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Кой канал свързва Средиземно море с Червено море?</Prompt>
+  <Question Id="GEO_SC4_D2_019" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which ocean surrounds the North Pole?</Prompt>
+    <Explanation>The Arctic is centred near the North Pole.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Панамският канал</Option>
-      <Option Id="O2" IsCorrect="true">Суецкият канал</Option>
-      <Option Id="O3" IsCorrect="false">Килският канал</Option>
-      <Option Id="O4" IsCorrect="false">Коринтският канал</Option>
+      <Option Id="O1" IsCorrect="false">Southern Ocean</Option>
+      <Option Id="O2" IsCorrect="true">Arctic Ocean</Option>
+      <Option Id="O3" IsCorrect="false">Pacific Ocean</Option>
+      <Option Id="O4" IsCorrect="false">Atlantic Ocean</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D4_20" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
-    <Prompt>Коя е най-ниската точка на сушата на Земята (около -430 м под морското равнище)?</Prompt>
+  <Question Id="GEO_SC4_D2_020" Knowledge="Geography" Kind="SingleChoice4" Difficulty="2">
+    <Prompt>Which ocean surrounds Antarctica?</Prompt>
+    <Explanation>The Southern Ocean encircles Antarctica.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Долината на смъртта</Option>
-      <Option Id="O2" IsCorrect="true">Брегът на Мъртво море</Option>
-      <Option Id="O3" IsCorrect="false">Каспийската низина</Option>
-      <Option Id="O4" IsCorrect="false">Падината Турфан</Option>
+      <Option Id="O1" IsCorrect="false">Arctic Ocean</Option>
+      <Option Id="O2" IsCorrect="false">Pacific Ocean</Option>
+      <Option Id="O3" IsCorrect="false">Atlantic Ocean</Option>
+      <Option Id="O4" IsCorrect="true">Southern Ocean</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D5_21" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Коя е най-дълбоката океанска падина на Земята (~10 994 м)?</Prompt>
+  <Question Id="GEO_SC4_D3_021" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which continent includes the Sahara Desert?</Prompt>
+    <Explanation>The Sahara spans northern Africa.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Яванската падина</Option>
-      <Option Id="O2" IsCorrect="true">Марианската падина</Option>
-      <Option Id="O3" IsCorrect="false">Пуерториканската падина</Option>
-      <Option Id="O4" IsCorrect="false">Тонганската падина</Option>
+      <Option Id="O1" IsCorrect="true">Africa</Option>
+      <Option Id="O2" IsCorrect="false">South America</Option>
+      <Option Id="O3" IsCorrect="false">Asia</Option>
+      <Option Id="O4" IsCorrect="false">Europe</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D5_22" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>На коя географска ширина се намира Северният тропик (Тропикът на Рака) приблизително?</Prompt>
+  <Question Id="GEO_SC4_D3_022" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which continent includes the Andes?</Prompt>
+    <Explanation>The Andes follow South America's western edge.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">23,5° с.ш.</Option>
-      <Option Id="O2" IsCorrect="false">66,5° с.ш.</Option>
-      <Option Id="O3" IsCorrect="false">0°</Option>
-      <Option Id="O4" IsCorrect="false">45° с.ш.</Option>
+      <Option Id="O1" IsCorrect="false">Europe</Option>
+      <Option Id="O2" IsCorrect="true">South America</Option>
+      <Option Id="O3" IsCorrect="false">Australia</Option>
+      <Option Id="O4" IsCorrect="false">Asia</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D5_23" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой тип климат е характерен за южното българско Черноморие и долината на Струма?</Prompt>
+  <Question Id="GEO_SC4_D3_023" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which continent includes the Alps?</Prompt>
+    <Explanation>The Alps cross several European countries.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Субарктичен</Option>
-      <Option Id="O2" IsCorrect="true">Преходносредиземноморски</Option>
-      <Option Id="O3" IsCorrect="false">Екваториален</Option>
-      <Option Id="O4" IsCorrect="false">Мусонен</Option>
+      <Option Id="O1" IsCorrect="false">Africa</Option>
+      <Option Id="O2" IsCorrect="true">Europe</Option>
+      <Option Id="O3" IsCorrect="false">South America</Option>
+      <Option Id="O4" IsCorrect="false">Asia</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D5_24" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Кой е единственият континент, през който минават и Екваторът, и Гринуичкият (нулевият) меридиан?</Prompt>
+  <Question Id="GEO_SC4_D3_024" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which continent includes the Himalayas?</Prompt>
+    <Explanation>The Himalayas rise north of the Indian subcontinent.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Южна Америка</Option>
-      <Option Id="O2" IsCorrect="true">Африка</Option>
-      <Option Id="O3" IsCorrect="false">Азия</Option>
-      <Option Id="O4" IsCorrect="false">Австралия</Option>
+      <Option Id="O1" IsCorrect="false">Australia</Option>
+      <Option Id="O2" IsCorrect="false">Africa</Option>
+      <Option Id="O3" IsCorrect="true">Asia</Option>
+      <Option Id="O4" IsCorrect="false">South America</Option>
     </Options>
   </Question>
-  <Question Id="GEO_SC4_D5_25" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
-    <Prompt>Как се нарича границата в земната кора между кората и мантията?</Prompt>
+  <Question Id="GEO_SC4_D3_025" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which continent includes the Great Dividing Range?</Prompt>
+    <Explanation>The Great Dividing Range follows eastern Australia.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="false">Граница на Гутенберг</Option>
-      <Option Id="O2" IsCorrect="true">Граница на Мохоровичич (Мохо)</Option>
-      <Option Id="O3" IsCorrect="false">Астеносфера</Option>
-      <Option Id="O4" IsCorrect="false">Тропопауза</Option>
+      <Option Id="O1" IsCorrect="false">Europe</Option>
+      <Option Id="O2" IsCorrect="false">Africa</Option>
+      <Option Id="O3" IsCorrect="false">South America</Option>
+      <Option Id="O4" IsCorrect="true">Australia</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D1_01" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички континенти на Земята.</Prompt>
+  <Question Id="GEO_SC4_D3_026" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which river passes through London?</Prompt>
+    <Explanation>The Thames flows under Tower Bridge.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Европа</Option>
-      <Option Id="O2" IsCorrect="true">Азия</Option>
-      <Option Id="O3" IsCorrect="true">Африка</Option>
-      <Option Id="O4" IsCorrect="false">Атлантида</Option>
+      <Option Id="O1" IsCorrect="true">Thames</Option>
+      <Option Id="O2" IsCorrect="false">Tigris</Option>
+      <Option Id="O3" IsCorrect="false">Seine</Option>
+      <Option Id="O4" IsCorrect="false">Nile</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D1_02" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички океани на Земята.</Prompt>
+  <Question Id="GEO_SC4_D3_027" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which river passes through Paris?</Prompt>
+    <Explanation>The Seine passes Notre-Dame.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Тихи океан</Option>
-      <Option Id="O2" IsCorrect="true">Атлантически океан</Option>
-      <Option Id="O3" IsCorrect="true">Индийски океан</Option>
-      <Option Id="O4" IsCorrect="false">Черно море</Option>
+      <Option Id="O1" IsCorrect="true">Seine</Option>
+      <Option Id="O2" IsCorrect="false">Thames</Option>
+      <Option Id="O3" IsCorrect="false">Danube</Option>
+      <Option Id="O4" IsCorrect="false">Nile</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D1_03" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички съседни на България държави.</Prompt>
+  <Question Id="GEO_SC4_D3_028" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which river passes through Cairo?</Prompt>
+    <Explanation>The Nile flows north through Egypt.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Румъния</Option>
-      <Option Id="O2" IsCorrect="true">Сърбия</Option>
-      <Option Id="O3" IsCorrect="true">Гърция</Option>
-      <Option Id="O4" IsCorrect="false">Италия</Option>
+      <Option Id="O1" IsCorrect="false">Thames</Option>
+      <Option Id="O2" IsCorrect="true">Nile</Option>
+      <Option Id="O3" IsCorrect="false">Seine</Option>
+      <Option Id="O4" IsCorrect="false">Danube</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D1_04" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички основни посоки на света.</Prompt>
+  <Question Id="GEO_SC4_D3_029" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which river passes through Budapest?</Prompt>
+    <Explanation>The Danube separates Buda and Pest.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Север</Option>
-      <Option Id="O2" IsCorrect="true">Юг</Option>
-      <Option Id="O3" IsCorrect="true">Изток</Option>
-      <Option Id="O4" IsCorrect="false">Диагонал</Option>
+      <Option Id="O1" IsCorrect="true">Danube</Option>
+      <Option Id="O2" IsCorrect="false">Thames</Option>
+      <Option Id="O3" IsCorrect="false">Seine</Option>
+      <Option Id="O4" IsCorrect="false">Tigris</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D1_05" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
-    <Prompt>Изберете всички големи планини в България.</Prompt>
+  <Question Id="GEO_SC4_D3_030" Knowledge="Geography" Kind="SingleChoice4" Difficulty="3">
+    <Prompt>Which river passes through Baghdad?</Prompt>
+    <Explanation>Baghdad grew on the banks of the Tigris.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Рила</Option>
-      <Option Id="O2" IsCorrect="true">Пирин</Option>
-      <Option Id="O3" IsCorrect="true">Стара планина</Option>
-      <Option Id="O4" IsCorrect="false">Алпи</Option>
+      <Option Id="O1" IsCorrect="false">Danube</Option>
+      <Option Id="O2" IsCorrect="false">Thames</Option>
+      <Option Id="O3" IsCorrect="false">Nile</Option>
+      <Option Id="O4" IsCorrect="true">Tigris</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D2_06" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички реки, които текат през България.</Prompt>
+  <Question Id="GEO_SC4_D4_031" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country is home to Mount Fuji?</Prompt>
+    <Explanation>Fuji is on Japan's island of Honshu.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Дунав</Option>
-      <Option Id="O2" IsCorrect="true">Искър</Option>
-      <Option Id="O3" IsCorrect="true">Марица</Option>
-      <Option Id="O4" IsCorrect="false">Темза</Option>
+      <Option Id="O1" IsCorrect="true">Japan</Option>
+      <Option Id="O2" IsCorrect="false">Italy</Option>
+      <Option Id="O3" IsCorrect="false">Tanzania</Option>
+      <Option Id="O4" IsCorrect="false">New Zealand</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D2_07" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички държави, разположени на Балканския полуостров.</Prompt>
+  <Question Id="GEO_SC4_D4_032" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country is home to Mount Kilimanjaro?</Prompt>
+    <Explanation>Kilimanjaro is in northern Tanzania near Kenya.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">България</Option>
-      <Option Id="O2" IsCorrect="true">Гърция</Option>
-      <Option Id="O3" IsCorrect="true">Албания</Option>
-      <Option Id="O4" IsCorrect="false">Норвегия</Option>
+      <Option Id="O1" IsCorrect="true">Tanzania</Option>
+      <Option Id="O2" IsCorrect="false">New Zealand</Option>
+      <Option Id="O3" IsCorrect="false">South Africa</Option>
+      <Option Id="O4" IsCorrect="false">Japan</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D2_08" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички европейски столици.</Prompt>
+  <Question Id="GEO_SC4_D4_033" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country is home to Mount Etna?</Prompt>
+    <Explanation>Etna rises on Sicily.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">София</Option>
-      <Option Id="O2" IsCorrect="true">Виена</Option>
-      <Option Id="O3" IsCorrect="true">Мадрид</Option>
-      <Option Id="O4" IsCorrect="false">Кайро</Option>
+      <Option Id="O1" IsCorrect="false">New Zealand</Option>
+      <Option Id="O2" IsCorrect="false">Japan</Option>
+      <Option Id="O3" IsCorrect="true">Italy</Option>
+      <Option Id="O4" IsCorrect="false">Tanzania</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D2_09" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички природни зони на Земята.</Prompt>
+  <Question Id="GEO_SC4_D4_034" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country is home to Table Mountain?</Prompt>
+    <Explanation>Table Mountain overlooks Cape Town.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Тундра</Option>
-      <Option Id="O2" IsCorrect="true">Тайга</Option>
-      <Option Id="O3" IsCorrect="true">Савана</Option>
-      <Option Id="O4" IsCorrect="false">Йоносфера</Option>
+      <Option Id="O1" IsCorrect="true">South Africa</Option>
+      <Option Id="O2" IsCorrect="false">Tanzania</Option>
+      <Option Id="O3" IsCorrect="false">Japan</Option>
+      <Option Id="O4" IsCorrect="false">Italy</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D2_10" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
-    <Prompt>Изберете всички морета, принадлежащи към басейна на Атлантическия океан.</Prompt>
+  <Question Id="GEO_SC4_D4_035" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country is home to Mount Cook (Aoraki)?</Prompt>
+    <Explanation>Aoraki is in the Southern Alps of New Zealand.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Средиземно море</Option>
-      <Option Id="O2" IsCorrect="true">Черно море</Option>
-      <Option Id="O3" IsCorrect="true">Балтийско море</Option>
-      <Option Id="O4" IsCorrect="false">Червено море (към Индийския океан)</Option>
+      <Option Id="O1" IsCorrect="false">Tanzania</Option>
+      <Option Id="O2" IsCorrect="false">Japan</Option>
+      <Option Id="O3" IsCorrect="true">New Zealand</Option>
+      <Option Id="O4" IsCorrect="false">Italy</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D3_11" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички върхове в България с височина над 2900 метра.</Prompt>
+  <Question Id="GEO_SC4_D4_036" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country is known for the ancient city of Petra?</Prompt>
+    <Explanation>Petra is carved into rock in southern Jordan.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Мусала (2925 м)</Option>
-      <Option Id="O2" IsCorrect="true">Вихрен (2914 м)</Option>
-      <Option Id="O3" IsCorrect="false">Ботев (2376 м)</Option>
-      <Option Id="O4" IsCorrect="true">Кутело (2908 м)</Option>
+      <Option Id="O1" IsCorrect="false">Mexico</Option>
+      <Option Id="O2" IsCorrect="true">Jordan</Option>
+      <Option Id="O3" IsCorrect="false">India</Option>
+      <Option Id="O4" IsCorrect="false">Peru</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D3_12" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички държави, през които преминава Екваторът.</Prompt>
+  <Question Id="GEO_SC4_D4_037" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country contains Angkor Wat?</Prompt>
+    <Explanation>Angkor Wat is near Siem Reap.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Еквадор</Option>
-      <Option Id="O2" IsCorrect="true">Бразилия</Option>
-      <Option Id="O3" IsCorrect="true">Кения</Option>
-      <Option Id="O4" IsCorrect="false">Египет</Option>
+      <Option Id="O1" IsCorrect="false">India</Option>
+      <Option Id="O2" IsCorrect="true">Cambodia</Option>
+      <Option Id="O3" IsCorrect="false">Jordan</Option>
+      <Option Id="O4" IsCorrect="false">Mexico</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D3_13" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички полуострови в Европа.</Prompt>
+  <Question Id="GEO_SC4_D4_038" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country contains Machu Picchu?</Prompt>
+    <Explanation>Machu Picchu lies in the Peruvian Andes.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Балкански полуостров</Option>
-      <Option Id="O2" IsCorrect="true">Апенински полуостров</Option>
-      <Option Id="O3" IsCorrect="true">Пиренейски полуостров</Option>
-      <Option Id="O4" IsCorrect="false">Арабски полуостров</Option>
+      <Option Id="O1" IsCorrect="false">Cambodia</Option>
+      <Option Id="O2" IsCorrect="false">Mexico</Option>
+      <Option Id="O3" IsCorrect="false">India</Option>
+      <Option Id="O4" IsCorrect="true">Peru</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D3_14" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички планински вериги в Азия.</Prompt>
+  <Question Id="GEO_SC4_D4_039" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country contains the Taj Mahal?</Prompt>
+    <Explanation>The Taj Mahal stands in Agra.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Хималаи</Option>
-      <Option Id="O2" IsCorrect="true">Каракорум</Option>
-      <Option Id="O3" IsCorrect="true">Тяншан</Option>
-      <Option Id="O4" IsCorrect="false">Карпати</Option>
+      <Option Id="O1" IsCorrect="false">Cambodia</Option>
+      <Option Id="O2" IsCorrect="true">India</Option>
+      <Option Id="O3" IsCorrect="false">Peru</Option>
+      <Option Id="O4" IsCorrect="false">Mexico</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D3_15" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
-    <Prompt>Изберете всички български черноморски градове.</Prompt>
+  <Question Id="GEO_SC4_D4_040" Knowledge="Geography" Kind="SingleChoice4" Difficulty="4">
+    <Prompt>Which country contains Chichén Itzá?</Prompt>
+    <Explanation>Chichén Itzá lies on the Yucatán Peninsula.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Варна</Option>
-      <Option Id="O2" IsCorrect="true">Бургас</Option>
-      <Option Id="O3" IsCorrect="true">Несебър</Option>
-      <Option Id="O4" IsCorrect="false">Пловдив</Option>
+      <Option Id="O1" IsCorrect="true">Mexico</Option>
+      <Option Id="O2" IsCorrect="false">Jordan</Option>
+      <Option Id="O3" IsCorrect="false">India</Option>
+      <Option Id="O4" IsCorrect="false">Peru</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D4_16" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички държави, през които тече река Дунав.</Prompt>
+  <Question Id="GEO_SC4_D5_041" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>What is the world's largest hot desert?</Prompt>
+    <Explanation>The Sahara is the largest hot desert.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Германия</Option>
-      <Option Id="O2" IsCorrect="true">Австрия</Option>
-      <Option Id="O3" IsCorrect="true">Унгария</Option>
-      <Option Id="O4" IsCorrect="false">Полша</Option>
+      <Option Id="O1" IsCorrect="false">Atacama</Option>
+      <Option Id="O2" IsCorrect="true">Sahara</Option>
+      <Option Id="O3" IsCorrect="false">Arabian Desert</Option>
+      <Option Id="O4" IsCorrect="false">Kalahari</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D4_17" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички тектонски плочи на литосферата.</Prompt>
+  <Question Id="GEO_SC4_D5_042" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which desert covers much of Mongolia and northern China?</Prompt>
+    <Explanation>The Gobi spans Mongolia and China.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Евразийска плоча</Option>
-      <Option Id="O2" IsCorrect="true">Тихоокеанска плоча</Option>
-      <Option Id="O3" IsCorrect="true">Африканска плоча</Option>
-      <Option Id="O4" IsCorrect="false">Стратосферна плоча</Option>
+      <Option Id="O1" IsCorrect="false">Arabian Desert</Option>
+      <Option Id="O2" IsCorrect="true">Gobi</Option>
+      <Option Id="O3" IsCorrect="false">Atacama</Option>
+      <Option Id="O4" IsCorrect="false">Sahara</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D4_18" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички видове скали според произхода им.</Prompt>
+  <Question Id="GEO_SC4_D5_043" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which desert extends along the coast of northern Chile?</Prompt>
+    <Explanation>The Atacama lies along northern Chile.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Магмени</Option>
-      <Option Id="O2" IsCorrect="true">Седиментни (утаечни)</Option>
-      <Option Id="O3" IsCorrect="true">Метаморфни</Option>
-      <Option Id="O4" IsCorrect="false">Атмосферни</Option>
+      <Option Id="O1" IsCorrect="false">Arabian Desert</Option>
+      <Option Id="O2" IsCorrect="false">Kalahari</Option>
+      <Option Id="O3" IsCorrect="true">Atacama</Option>
+      <Option Id="O4" IsCorrect="false">Sahara</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D4_19" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички фактори, определящи климата на дадено място.</Prompt>
+  <Question Id="GEO_SC4_D5_044" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which desert occupies much of the Arabian Peninsula?</Prompt>
+    <Explanation>This desert occupies much of the Arabian Peninsula.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Географска ширина</Option>
-      <Option Id="O2" IsCorrect="true">Надморска височина</Option>
-      <Option Id="O3" IsCorrect="true">Океански течения и близост до водни басейни</Option>
-      <Option Id="O4" IsCorrect="false">Брой на жителите в селото</Option>
+      <Option Id="O1" IsCorrect="false">Sahara</Option>
+      <Option Id="O2" IsCorrect="true">Arabian Desert</Option>
+      <Option Id="O3" IsCorrect="false">Gobi</Option>
+      <Option Id="O4" IsCorrect="false">Atacama</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D4_20" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
-    <Prompt>Изберете всички естествени езера в България.</Prompt>
+  <Question Id="GEO_SC4_D5_045" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which desert covers large parts of southern Africa?</Prompt>
+    <Explanation>The Kalahari extends across southern Africa.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Седемте рилски езера</Option>
-      <Option Id="O2" IsCorrect="true">Езерото Сребърна</Option>
-      <Option Id="O3" IsCorrect="true">Атанасовско езеро</Option>
-      <Option Id="O4" IsCorrect="false">Язовир Искър (изкуствен)</Option>
+      <Option Id="O1" IsCorrect="false">Arabian Desert</Option>
+      <Option Id="O2" IsCorrect="true">Kalahari</Option>
+      <Option Id="O3" IsCorrect="false">Sahara</Option>
+      <Option Id="O4" IsCorrect="false">Gobi</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D5_21" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички слоеве на земната атмосфера (отдолу нагоре).</Prompt>
+  <Question Id="GEO_SC4_D5_046" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which geographical term describes a narrow strip of land connecting larger landmasses?</Prompt>
+    <Explanation>An isthmus joins two larger land areas.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Тропосфера</Option>
-      <Option Id="O2" IsCorrect="true">Стратосфера</Option>
-      <Option Id="O3" IsCorrect="true">Мезосфера</Option>
-      <Option Id="O4" IsCorrect="false">Литосфера</Option>
+      <Option Id="O1" IsCorrect="false">Peninsula</Option>
+      <Option Id="O2" IsCorrect="true">Isthmus</Option>
+      <Option Id="O3" IsCorrect="false">Island</Option>
+      <Option Id="O4" IsCorrect="false">Strait</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D5_22" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички географски окръжности (паралели с особено астрономическо значение).</Prompt>
+  <Question Id="GEO_SC4_D5_047" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes a large body of land surrounded by water?</Prompt>
+    <Explanation>Water surrounds an island on all sides.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Екватор (0°)</Option>
-      <Option Id="O2" IsCorrect="true">Северен тропик (23,5° с.ш.)</Option>
-      <Option Id="O3" IsCorrect="true">Южен полярен кръг (66,5° ю.ш.)</Option>
-      <Option Id="O4" IsCorrect="false">Гринуички меридиан</Option>
+      <Option Id="O1" IsCorrect="false">Strait</Option>
+      <Option Id="O2" IsCorrect="false">Peninsula</Option>
+      <Option Id="O3" IsCorrect="false">Delta</Option>
+      <Option Id="O4" IsCorrect="true">Island</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D5_23" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички ендогенни (вътрешни) земни процеси.</Prompt>
+  <Question Id="GEO_SC4_D5_048" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes a narrow waterway connecting two larger bodies of water?</Prompt>
+    <Explanation>A strait links two bodies of water.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Вулканизъм</Option>
-      <Option Id="O2" IsCorrect="true">Земетресения</Option>
-      <Option Id="O3" IsCorrect="true">Планинообразуване (орогенеза)</Option>
-      <Option Id="O4" IsCorrect="false">Ветрова ерозия</Option>
+      <Option Id="O1" IsCorrect="false">Island</Option>
+      <Option Id="O2" IsCorrect="false">Delta</Option>
+      <Option Id="O3" IsCorrect="false">Peninsula</Option>
+      <Option Id="O4" IsCorrect="true">Strait</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D5_24" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички големи топли океански течения.</Prompt>
+  <Question Id="GEO_SC4_D5_049" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes land extending into water on three sides?</Prompt>
+    <Explanation>A peninsula remains attached to a mainland.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Гълфстрийм</Option>
-      <Option Id="O2" IsCorrect="true">Курошио</Option>
-      <Option Id="O3" IsCorrect="true">Бразилско течение</Option>
-      <Option Id="O4" IsCorrect="false">Хумболтово (Перуанско) студено течение</Option>
+      <Option Id="O1" IsCorrect="false">Island</Option>
+      <Option Id="O2" IsCorrect="false">Strait</Option>
+      <Option Id="O3" IsCorrect="false">Isthmus</Option>
+      <Option Id="O4" IsCorrect="true">Peninsula</Option>
     </Options>
   </Question>
-  <Question Id="GEO_MC_D5_25" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
-    <Prompt>Изберете всички държави без излаз на море.</Prompt>
+  <Question Id="GEO_SC4_D5_050" Knowledge="Geography" Kind="SingleChoice4" Difficulty="5">
+    <Prompt>Which term describes a fan-shaped deposit at a river mouth?</Prompt>
+    <Explanation>Sediment builds up as a river slows at its mouth.</Explanation>
     <Options>
-      <Option Id="O1" IsCorrect="true">Швейцария</Option>
-      <Option Id="O2" IsCorrect="true">Австрия</Option>
-      <Option Id="O3" IsCorrect="true">Монголия</Option>
-      <Option Id="O4" IsCorrect="false">Португалия</Option>
+      <Option Id="O1" IsCorrect="false">Strait</Option>
+      <Option Id="O2" IsCorrect="true">Delta</Option>
+      <Option Id="O3" IsCorrect="false">Island</Option>
+      <Option Id="O4" IsCorrect="false">Peninsula</Option>
     </Options>
   </Question>
-  <Question Id="GEO_NR_D1_01" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко континента има на Земята (по стандартния 7-континентален модел)?</Prompt>
+  <Question Id="GEO_MC_D1_001" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all countries in South America.</Prompt>
+    <Explanation>The Andes trace the western edge of South America.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Spain</Option>
+      <Option Id="O2" IsCorrect="true">Chile</Option>
+      <Option Id="O3" IsCorrect="false">Portugal</Option>
+      <Option Id="O4" IsCorrect="true">Peru</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_002" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Select all countries in Africa.</Prompt>
+    <Explanation>Africa lies south of the Mediterranean and west of the Indian Ocean.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Spain</Option>
+      <Option Id="O2" IsCorrect="false">Brazil</Option>
+      <Option Id="O3" IsCorrect="true">Ethiopia</Option>
+      <Option Id="O4" IsCorrect="true">Morocco</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_003" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all countries in Asia.</Prompt>
+    <Explanation>Asia extends from the eastern Mediterranean to the Pacific.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Japan</Option>
+      <Option Id="O2" IsCorrect="true">Thailand</Option>
+      <Option Id="O3" IsCorrect="false">Argentina</Option>
+      <Option Id="O4" IsCorrect="false">Canada</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_004" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Select all countries in Europe.</Prompt>
+    <Explanation>Europe lies west of the Ural Mountains.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Italy</Option>
+      <Option Id="O2" IsCorrect="true">Norway</Option>
+      <Option Id="O3" IsCorrect="false">Japan</Option>
+      <Option Id="O4" IsCorrect="false">Kenya</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_005" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all oceans on Earth.</Prompt>
+    <Explanation>The five oceans form a connected body of salt water.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Indian Ocean</Option>
+      <Option Id="O2" IsCorrect="false">Mediterranean Sea</Option>
+      <Option Id="O3" IsCorrect="true">Atlantic Ocean</Option>
+      <Option Id="O4" IsCorrect="false">Black Sea</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_006" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Select all mountain ranges.</Prompt>
+    <Explanation>A range is a chain of mountains.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Sahara</Option>
+      <Option Id="O2" IsCorrect="true">Andes</Option>
+      <Option Id="O3" IsCorrect="true">Rocky Mountains</Option>
+      <Option Id="O4" IsCorrect="false">Amazon</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_007" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all rivers.</Prompt>
+    <Explanation>Rivers flow along channels towards lakes, seas or other rivers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Danube</Option>
+      <Option Id="O2" IsCorrect="false">Kilimanjaro</Option>
+      <Option Id="O3" IsCorrect="true">Thames</Option>
+      <Option Id="O4" IsCorrect="false">Everest</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_008" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Select all capital cities.</Prompt>
+    <Explanation>A capital serves as a seat of government.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Toronto</Option>
+      <Option Id="O2" IsCorrect="true">Canberra</Option>
+      <Option Id="O3" IsCorrect="true">Nairobi</Option>
+      <Option Id="O4" IsCorrect="false">Osaka</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_009" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all islands.</Prompt>
+    <Explanation>Water surrounds an island on all sides.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Greenland</Option>
+      <Option Id="O2" IsCorrect="true">Madagascar</Option>
+      <Option Id="O3" IsCorrect="false">Switzerland</Option>
+      <Option Id="O4" IsCorrect="false">Paraguay</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_010" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Select all deserts.</Prompt>
+    <Explanation>Deserts receive very little precipitation.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Amazon Basin</Option>
+      <Option Id="O2" IsCorrect="false">Great Lakes</Option>
+      <Option Id="O3" IsCorrect="true">Sahara</Option>
+      <Option Id="O4" IsCorrect="true">Atacama</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_011" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are countries in South America?</Prompt>
+    <Explanation>The Andes trace the western edge of South America.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Panama</Option>
+      <Option Id="O2" IsCorrect="true">Peru</Option>
+      <Option Id="O3" IsCorrect="true">Brazil</Option>
+      <Option Id="O4" IsCorrect="false">Spain</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_012" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Which of these are countries in Africa?</Prompt>
+    <Explanation>Africa lies south of the Mediterranean and west of the Indian Ocean.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Ethiopia</Option>
+      <Option Id="O2" IsCorrect="false">India</Option>
+      <Option Id="O3" IsCorrect="true">Ghana</Option>
+      <Option Id="O4" IsCorrect="false">Spain</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_013" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are countries in Asia?</Prompt>
+    <Explanation>Asia extends from the eastern Mediterranean to the Pacific.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Egypt</Option>
+      <Option Id="O2" IsCorrect="true">India</Option>
+      <Option Id="O3" IsCorrect="false">Argentina</Option>
+      <Option Id="O4" IsCorrect="true">Vietnam</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_014" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Which of these are countries in Europe?</Prompt>
+    <Explanation>Europe lies west of the Ural Mountains.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Nigeria</Option>
+      <Option Id="O2" IsCorrect="false">Japan</Option>
+      <Option Id="O3" IsCorrect="true">Poland</Option>
+      <Option Id="O4" IsCorrect="true">Austria</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_015" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are oceans on Earth?</Prompt>
+    <Explanation>The five oceans form a connected body of salt water.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Pacific Ocean</Option>
+      <Option Id="O2" IsCorrect="false">Black Sea</Option>
+      <Option Id="O3" IsCorrect="true">Arctic Ocean</Option>
+      <Option Id="O4" IsCorrect="false">Mediterranean Sea</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_016" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Which of these are mountain ranges?</Prompt>
+    <Explanation>A range is a chain of mountains.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Danube</Option>
+      <Option Id="O2" IsCorrect="false">Great Barrier Reef</Option>
+      <Option Id="O3" IsCorrect="true">Rocky Mountains</Option>
+      <Option Id="O4" IsCorrect="true">Andes</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_017" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are rivers?</Prompt>
+    <Explanation>Rivers flow along channels towards lakes, seas or other rivers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Gobi</Option>
+      <Option Id="O2" IsCorrect="true">Danube</Option>
+      <Option Id="O3" IsCorrect="true">Amazon</Option>
+      <Option Id="O4" IsCorrect="false">Sahara</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_018" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Which of these are capital cities?</Prompt>
+    <Explanation>A capital serves as a seat of government.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Nairobi</Option>
+      <Option Id="O2" IsCorrect="true">Canberra</Option>
+      <Option Id="O3" IsCorrect="false">Sydney</Option>
+      <Option Id="O4" IsCorrect="false">Toronto</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_019" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are islands?</Prompt>
+    <Explanation>Water surrounds an island on all sides.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Mongolia</Option>
+      <Option Id="O2" IsCorrect="false">Nepal</Option>
+      <Option Id="O3" IsCorrect="true">Sri Lanka</Option>
+      <Option Id="O4" IsCorrect="true">Greenland</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_020" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Which of these are deserts?</Prompt>
+    <Explanation>Deserts receive very little precipitation.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Amazon Basin</Option>
+      <Option Id="O2" IsCorrect="true">Kalahari</Option>
+      <Option Id="O3" IsCorrect="true">Gobi</Option>
+      <Option Id="O4" IsCorrect="false">Alps</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D1_021" Knowledge="Geography" Kind="MultipleChoice" Difficulty="1">
+    <Prompt>Choose the countries in South America.</Prompt>
+    <Explanation>The Andes trace the western edge of South America.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Brazil</Option>
+      <Option Id="O2" IsCorrect="false">Spain</Option>
+      <Option Id="O3" IsCorrect="false">Mexico</Option>
+      <Option Id="O4" IsCorrect="true">Chile</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D2_022" Knowledge="Geography" Kind="MultipleChoice" Difficulty="2">
+    <Prompt>Choose the countries in Asia.</Prompt>
+    <Explanation>Asia extends from the eastern Mediterranean to the Pacific.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Japan</Option>
+      <Option Id="O2" IsCorrect="false">Portugal</Option>
+      <Option Id="O3" IsCorrect="true">Thailand</Option>
+      <Option Id="O4" IsCorrect="false">Argentina</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D3_023" Knowledge="Geography" Kind="MultipleChoice" Difficulty="3">
+    <Prompt>Choose the oceans on Earth.</Prompt>
+    <Explanation>The five oceans form a connected body of salt water.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Black Sea</Option>
+      <Option Id="O2" IsCorrect="false">Mediterranean Sea</Option>
+      <Option Id="O3" IsCorrect="true">Pacific Ocean</Option>
+      <Option Id="O4" IsCorrect="true">Atlantic Ocean</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D4_024" Knowledge="Geography" Kind="MultipleChoice" Difficulty="4">
+    <Prompt>Choose the rivers.</Prompt>
+    <Explanation>Rivers flow along channels towards lakes, seas or other rivers.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="false">Kilimanjaro</Option>
+      <Option Id="O2" IsCorrect="false">Everest</Option>
+      <Option Id="O3" IsCorrect="true">Nile</Option>
+      <Option Id="O4" IsCorrect="true">Thames</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_MC_D5_025" Knowledge="Geography" Kind="MultipleChoice" Difficulty="5">
+    <Prompt>Choose the islands.</Prompt>
+    <Explanation>Water surrounds an island on all sides.</Explanation>
+    <Options>
+      <Option Id="O1" IsCorrect="true">Sri Lanka</Option>
+      <Option Id="O2" IsCorrect="false">Switzerland</Option>
+      <Option Id="O3" IsCorrect="false">Mongolia</Option>
+      <Option Id="O4" IsCorrect="true">Greenland</Option>
+    </Options>
+  </Question>
+  <Question Id="GEO_TF_D1_001" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Equator divides Earth into Northern and Southern Hemispheres.</Prompt>
+    <Explanation>The Equator lies halfway between the poles at zero latitude.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D1_002" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Equator passes through both geographic poles.</Prompt>
+    <Explanation>The Equator lies halfway between the poles at zero latitude.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D1_003" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Prime Meridian passes through Greenwich in London.</Prompt>
+    <Explanation>Greenwich defines zero longitude.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D1_004" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Prime Meridian is located at 180 degrees longitude.</Prompt>
+    <Explanation>Greenwich defines zero longitude.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D1_005" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Earth has seven commonly recognized continents.</Prompt>
+    <Explanation>The seven-continent model counts the Americas separately.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D1_006" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>Earth has only four continents.</Prompt>
+    <Explanation>The seven-continent model counts the Americas separately.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D1_007" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Pacific Ocean is larger than the Atlantic Ocean.</Prompt>
+    <Explanation>The Pacific covers more area than the Atlantic.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D1_008" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
+    <Prompt>The Atlantic Ocean is the world's largest ocean.</Prompt>
+    <Explanation>The Pacific covers more area than the Atlantic.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D2_009" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Mount Everest is part of the Himalayas.</Prompt>
+    <Explanation>Everest is in the Himalayas on the Nepal-China border.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D2_010" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>Mount Everest is part of the Andes.</Prompt>
+    <Explanation>Everest is in the Himalayas on the Nepal-China border.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D2_011" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Amazon rainforest is mainly in South America.</Prompt>
+    <Explanation>Most Amazon rainforest lies in Brazil.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D2_012" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Amazon rainforest is mainly in Europe.</Prompt>
+    <Explanation>Most Amazon rainforest lies in Brazil.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D2_013" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Mediterranean Sea lies between Europe, Africa and Asia.</Prompt>
+    <Explanation>The Mediterranean touches Europe, Africa and Asia.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D2_014" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Mediterranean Sea lies entirely within Africa.</Prompt>
+    <Explanation>The Mediterranean touches Europe, Africa and Asia.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D2_015" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Dead Sea is a salt lake.</Prompt>
+    <Explanation>The Dead Sea is a salty inland lake.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D2_016" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
+    <Prompt>The Dead Sea is an ocean.</Prompt>
+    <Explanation>The Dead Sea is a salty inland lake.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D3_017" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Andes run along western South America.</Prompt>
+    <Explanation>The Andes follow western South America.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D3_018" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Andes run through northern Africa.</Prompt>
+    <Explanation>The Andes follow western South America.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D3_019" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>New Zealand is in the Southern Hemisphere.</Prompt>
+    <Explanation>New Zealand lies south of the Equator.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D3_020" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>New Zealand is entirely in the Northern Hemisphere.</Prompt>
+    <Explanation>New Zealand lies south of the Equator.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D3_021" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Iceland is in the North Atlantic Ocean.</Prompt>
+    <Explanation>Iceland lies in the North Atlantic.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D3_022" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>Iceland is in the Indian Ocean.</Prompt>
+    <Explanation>Iceland lies in the North Atlantic.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D3_023" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Nile flows through Egypt.</Prompt>
+    <Explanation>The Nile flows north through Egypt.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D3_024" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
+    <Prompt>The Nile flows through Japan.</Prompt>
+    <Explanation>The Nile flows north through Egypt.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D4_025" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Sahara stretches across North Africa.</Prompt>
+    <Explanation>The Sahara stretches across northern Africa.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D4_026" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Sahara covers most of Antarctica.</Prompt>
+    <Explanation>The Sahara stretches across northern Africa.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D4_027" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Bangladesh is in South Asia.</Prompt>
+    <Explanation>Bangladesh lies east of India in South Asia.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D4_028" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>Bangladesh is in South America.</Prompt>
+    <Explanation>Bangladesh lies east of India in South Asia.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D4_029" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Alps run through several European countries.</Prompt>
+    <Explanation>The Alps extend across several countries including Switzerland.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D4_030" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Alps are located entirely in Spain.</Prompt>
+    <Explanation>The Alps extend across several countries including Switzerland.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D4_031" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Philippines is an archipelago.</Prompt>
+    <Explanation>The Philippines is an archipelago in the Pacific.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D4_032" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
+    <Prompt>The Philippines is a landlocked country.</Prompt>
+    <Explanation>The Philippines is an archipelago in the Pacific.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D5_033" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The Panama Canal connects the Atlantic and Pacific Oceans.</Prompt>
+    <Explanation>The Panama Canal links the Atlantic and Pacific.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D5_034" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The Panama Canal connects the Indian and Arctic Oceans.</Prompt>
+    <Explanation>The Panama Canal links the Atlantic and Pacific.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D5_035" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The Great Barrier Reef lies off Australia's northeast coast.</Prompt>
+    <Explanation>The reef lies off Queensland in Australia.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D5_036" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>The Great Barrier Reef lies off Canada's west coast.</Prompt>
+    <Explanation>The reef lies off Queensland in Australia.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D5_037" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Chile stretches along South America's Pacific coast.</Prompt>
+    <Explanation>Chile has a long Pacific coastline.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D5_038" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>Chile has no coastline.</Prompt>
+    <Explanation>Chile has a long Pacific coastline.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_TF_D5_039" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A delta may form where a river deposits sediment near its mouth.</Prompt>
+    <Explanation>A delta forms when a river deposits sediment.</Explanation>
+    <TrueFalseAnswer Value="true"/>
+  </Question>
+  <Question Id="GEO_TF_D5_040" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
+    <Prompt>A delta is always formed by a volcano.</Prompt>
+    <Explanation>A delta forms when a river deposits sediment.</Explanation>
+    <TrueFalseAnswer Value="false"/>
+  </Question>
+  <Question Id="GEO_NR_D1_001" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many continents are commonly recognized?</Prompt>
+    <Explanation>Count the Americas separately and include Antarctica.</Explanation>
     <RangeAnswer MinValue="7" MaxValue="7" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D1_02" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко основни посоки на света има (север, юг, изток, запад)?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
+  <Question Id="GEO_NR_D1_002" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
+    <Prompt>How many degrees of latitude separate the Equator and North Pole?</Prompt>
+    <Explanation>A pole is a quarter turn from the Equator.</Explanation>
+    <RangeAnswer MinValue="90" MaxValue="90" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D1_03" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко градуса географска ширина има Екваторът?</Prompt>
-    <RangeAnswer MinValue="0" MaxValue="0" Inclusive="true"/>
+  <Question Id="GEO_NR_D2_003" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many degrees of longitude make a full circle?</Prompt>
+    <Explanation>A full turn equals four right angles.</Explanation>
+    <RangeAnswer MinValue="360" MaxValue="360" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D1_04" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
-    <Prompt>С колко държави граничи България по суша и река Дунав?</Prompt>
+  <Question Id="GEO_NR_D2_004" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
+    <Prompt>How many oceans are commonly recognized today?</Prompt>
+    <Explanation>The Southern Ocean is counted alongside the other four.</Explanation>
     <RangeAnswer MinValue="5" MaxValue="5" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D1_05" Knowledge="Geography" Kind="NumericRange" Difficulty="1">
-    <Prompt>Колко океана има на Земята (по съвременната класификация с Южния океан — 5, или 4 класически; приемете 4–5)?</Prompt>
-    <RangeAnswer MinValue="4" MaxValue="5" Inclusive="true"/>
+  <Question Id="GEO_NR_D3_005" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
+    <Prompt>What is the latitude of the Equator in degrees?</Prompt>
+    <Explanation>Latitude measures distance north or south from the Equator.</Explanation>
+    <RangeAnswer MinValue="0" MaxValue="0" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D2_06" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко метра е висок връх Мусала?</Prompt>
-    <RangeAnswer MinValue="2925" MaxValue="2925" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D2_07" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко метра е висок връх Вихрен?</Prompt>
-    <RangeAnswer MinValue="2914" MaxValue="2914" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D2_08" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко градуса е наклонът на земната ос спрямо перпендикуляра на орбиталната равнина (около 23,5° -&gt; 23–24)?</Prompt>
-    <RangeAnswer MinValue="23" MaxValue="24" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D2_09" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко километра е дълга река Искър (368 км)?</Prompt>
-    <RangeAnswer MinValue="368" MaxValue="368" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D2_10" Knowledge="Geography" Kind="NumericRange" Difficulty="2">
-    <Prompt>Колко метра е висок връх Ботев?</Prompt>
-    <RangeAnswer MinValue="2376" MaxValue="2376" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D3_11" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко метра е висок връх Еверест (8848–8849 м)?</Prompt>
-    <RangeAnswer MinValue="8848" MaxValue="8849" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D3_12" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко часови пояса има на Земята?</Prompt>
-    <RangeAnswer MinValue="24" MaxValue="24" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D3_13" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко държави пресича река Дунав от извора до устието си (10 държави)?</Prompt>
-    <RangeAnswer MinValue="10" MaxValue="10" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D3_14" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко метра е висок връх Черни връх на Витоша?</Prompt>
-    <RangeAnswer MinValue="2290" MaxValue="2290" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D3_15" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
-    <Prompt>Колко километра приблизително е дължината на Екватора (40 075 км)?</Prompt>
-    <RangeAnswer MinValue="40000" MaxValue="40100" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D4_16" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко области (административни) има в Република България?</Prompt>
-    <RangeAnswer MinValue="28" MaxValue="28" Inclusive="true"/>
-  </Question>
-  <Question Id="GEO_NR_D4_17" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко градуса географска дължина има крайният меридиан на смяна на датата (180°)?</Prompt>
+  <Question Id="GEO_NR_D3_006" Knowledge="Geography" Kind="NumericRange" Difficulty="3">
+    <Prompt>How many degrees is half a full rotation around Earth?</Prompt>
+    <Explanation>Half of 360 degrees is 180.</Explanation>
     <RangeAnswer MinValue="180" MaxValue="180" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D4_18" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко километра е приблизително дължината на река Дунав (2850–2860 км)?</Prompt>
-    <RangeAnswer MinValue="2850" MaxValue="2860" Inclusive="true"/>
+  <Question Id="GEO_NR_D4_007" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many hemispheres are created by dividing Earth along the Equator?</Prompt>
+    <Explanation>The Equator separates north from south.</Explanation>
+    <RangeAnswer MinValue="2" MaxValue="2" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D4_19" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко метра приблизително е дълбоко езерото Байкал (1642 м)?</Prompt>
-    <RangeAnswer MinValue="1640" MaxValue="1645" Inclusive="true"/>
+  <Question Id="GEO_NR_D4_008" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
+    <Prompt>How many cardinal compass directions are there?</Prompt>
+    <Explanation>The main directions are north, east, south and west.</Explanation>
+    <RangeAnswer MinValue="4" MaxValue="4" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D4_20" Knowledge="Geography" Kind="NumericRange" Difficulty="4">
-    <Prompt>Колко е средната соленост на Световния океан в промили (‰)?</Prompt>
-    <RangeAnswer MinValue="35" MaxValue="35" Inclusive="true"/>
+  <Question Id="GEO_NR_D5_009" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
+    <Prompt>How many degrees east is the meridian directly opposite Greenwich?</Prompt>
+    <Explanation>The opposite meridian lies half a turn away.</Explanation>
+    <RangeAnswer MinValue="180" MaxValue="180" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D5_21" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко метра приблизително е дълбочината на Марианската падина (10 984–11 034 м)?</Prompt>
-    <RangeAnswer MinValue="10980" MaxValue="11040" Inclusive="true"/>
+  <Question Id="GEO_NR_D5_010" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
+    <Prompt>At what latitude is the North Pole, in degrees north?</Prompt>
+    <Explanation>The pole lies a quarter turn north of the Equator.</Explanation>
+    <RangeAnswer MinValue="90" MaxValue="90" Inclusive="true"/>
   </Question>
-  <Question Id="GEO_NR_D5_22" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко километра е средният радиус на Земята (6371 км)?</Prompt>
-    <RangeAnswer MinValue="6370" MaxValue="6375" Inclusive="true"/>
+  <Question Id="GEO_SA_D1_001" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the capital of France?</Prompt>
+    <Explanation>The French government sits on the Seine.</Explanation>
+    <ShortAnswer Expected="Paris" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_NR_D5_23" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко градуса е географската ширина на Северния и Южния полярен кръг (около 66,5° -&gt; 66–67)?</Prompt>
-    <RangeAnswer MinValue="66" MaxValue="67" Inclusive="true"/>
+  <Question Id="GEO_SA_D1_002" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the capital of Germany?</Prompt>
+    <Explanation>Berlin became the capital of reunified Germany.</Explanation>
+    <ShortAnswer Expected="Berlin" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_NR_D5_24" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко километра приблизително е площта на Република България (110 994 кв. км)?</Prompt>
-    <RangeAnswer MinValue="110900" MaxValue="111000" Inclusive="true"/>
+  <Question Id="GEO_SA_D1_003" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the capital of Italy?</Prompt>
+    <Explanation>Rome stands on the Tiber.</Explanation>
+    <ShortAnswer Expected="Rome" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_NR_D5_25" Knowledge="Geography" Kind="NumericRange" Difficulty="5">
-    <Prompt>Колко активни щата съставляват Съединените американски щати (САЩ)?</Prompt>
-    <RangeAnswer MinValue="50" MaxValue="50" Inclusive="true"/>
+  <Question Id="GEO_SA_D1_004" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the capital of Greece?</Prompt>
+    <Explanation>The Acropolis overlooks Athens.</Explanation>
+    <ShortAnswer Expected="Athens" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D1_01" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Как се нарича въображаемата окръжност, разделяща Земята на Северно и Южно полукълбо? (една дума)</Prompt>
-    <ShortAnswer Expected="Екватор" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D1_005" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
+    <Prompt>What is the capital of Portugal?</Prompt>
+    <Explanation>Lisbon stands at the mouth of the Tagus.</Explanation>
+    <ShortAnswer Expected="Lisbon" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D1_02" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Коя е столицата на България? (една дума)</Prompt>
-    <ShortAnswer Expected="София" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D2_006" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the capital of Poland?</Prompt>
+    <Explanation>Warsaw stands on the Vistula.</Explanation>
+    <ShortAnswer Expected="Warsaw" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D1_03" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Кое море мие източния бряг на България — ... море? (една дума)</Prompt>
-    <ShortAnswer Expected="Черно" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D2_007" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the capital of Ireland?</Prompt>
+    <Explanation>Dublin lies on the River Liffey.</Explanation>
+    <ShortAnswer Expected="Dublin" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D1_04" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Кой е най-високият връх в България? (една дума)</Prompt>
-    <ShortAnswer Expected="Мусала" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D2_008" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the capital of Iceland?</Prompt>
+    <Explanation>Reykjavik lies in southwest Iceland.</Explanation>
+    <ShortAnswer Expected="Reykjavik" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D1_05" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="1">
-    <Prompt>Кой е най-студеният, покрит с лед континент около Южния полюс? (една дума)</Prompt>
-    <ShortAnswer Expected="Антарктида" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D2_009" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the capital of Austria?</Prompt>
+    <Explanation>Vienna sits on the Danube.</Explanation>
+    <ShortAnswer Expected="Vienna" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D2_06" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича най-големият полуостров, на който се намира България? (една дума)</Prompt>
-    <ShortAnswer Expected="Балкански" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D2_010" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
+    <Prompt>What is the capital of Turkey?</Prompt>
+    <Explanation>Ankara replaced Istanbul as capital in 1923.</Explanation>
+    <ShortAnswer Expected="Ankara" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D2_07" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича най-дългата планинска верига в България — ... планина? (една дума)</Prompt>
-    <ShortAnswer Expected="Стара" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D3_011" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the capital of China?</Prompt>
+    <Explanation>The Forbidden City stands in Beijing.</Explanation>
+    <ShortAnswer Expected="Beijing" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D2_08" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Коя е най-голямата река в Африка? (една дума)</Prompt>
-    <ShortAnswer Expected="Нил" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D3_012" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the capital of Pakistan?</Prompt>
+    <Explanation>Islamabad was built as a planned capital.</Explanation>
+    <ShortAnswer Expected="Islamabad" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D2_09" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Как се нарича уредът с магнитна стрелка за ориентиране по посоките на света? (една дума)</Prompt>
-    <ShortAnswer Expected="компас" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D3_013" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the capital of Vietnam?</Prompt>
+    <Explanation>Hanoi lies on the Red River.</Explanation>
+    <ShortAnswer Expected="Hanoi" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D2_10" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="2">
-    <Prompt>Коя е столицата на Италия? (една дума)</Prompt>
-    <ShortAnswer Expected="Рим" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D3_014" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the capital of Bangladesh?</Prompt>
+    <Explanation>Dhaka lies on the Buriganga River.</Explanation>
+    <ShortAnswer Expected="Dhaka" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D3_11" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича меридианът 0°, минаващ през Лондон? (една дума)</Prompt>
-    <ShortAnswer Expected="Гринуички" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D3_015" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
+    <Prompt>What is the capital of Colombia?</Prompt>
+    <Explanation>Bogotá lies high in the Andes.</Explanation>
+    <ShortAnswer Expected="Bogota" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D3_12" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича най-пълноводната река в света, течаща в Южна Америка? (една дума)</Prompt>
-    <ShortAnswer Expected="Амазонка" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D4_016" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the capital of Chile?</Prompt>
+    <Explanation>Santiago lies near the Andes in central Chile.</Explanation>
+    <ShortAnswer Expected="Santiago" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D3_13" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича устието на река, разделено на множество ръкави с триъгълна форма? (една дума)</Prompt>
-    <ShortAnswer Expected="делта" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D4_017" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the capital of Cuba?</Prompt>
+    <Explanation>Havana is on Cuba's north coast.</Explanation>
+    <ShortAnswer Expected="Havana" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D3_14" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича най-високият връх в Пирин? (една дума)</Prompt>
-    <ShortAnswer Expected="Вихрен" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D4_018" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the capital of Ethiopia?</Prompt>
+    <Explanation>Addis Ababa is in the Ethiopian highlands.</Explanation>
+    <ShortAnswer Expected="Addis Ababa" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D3_15" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="3">
-    <Prompt>Как се нарича разтопената скална маса, излязла на повърхността при вулканично изригване? (една дума)</Prompt>
-    <ShortAnswer Expected="лава" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D4_019" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the capital of Ghana?</Prompt>
+    <Explanation>Accra is on the Gulf of Guinea.</Explanation>
+    <ShortAnswer Expected="Accra" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D4_16" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича науката за съставяне и изучаване на географски карти? (една дума)</Prompt>
-    <ShortAnswer Expected="картография" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D4_020" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
+    <Prompt>What is the capital of Nigeria?</Prompt>
+    <Explanation>Abuja replaced Lagos as capital in 1991.</Explanation>
+    <ShortAnswer Expected="Abuja" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D4_17" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича ветровата система в Южна и Югоизточна Азия, сменяща посоката си сезонно? (една дума)</Prompt>
-    <ShortAnswer Expected="мусон" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D5_021" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the name of the imaginary line halfway between the poles?</Prompt>
+    <Explanation>The Equator marks zero latitude.</Explanation>
+    <ShortAnswer Expected="Equator" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D4_18" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича най-ниският слой на земната атмосфера, в който се формира времето? (една дума)</Prompt>
-    <ShortAnswer Expected="тропосфера" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D5_022" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the name of the 0° line of longitude?</Prompt>
+    <Explanation>The Prime Meridian marks zero longitude.</Explanation>
+    <ShortAnswer Expected="Prime Meridian" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D4_19" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича тесният воден път, свързващ два по-големи водни басейна? (една дума)</Prompt>
-    <ShortAnswer Expected="проток" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D5_023" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What do we call a large mass of ice moving slowly over land?</Prompt>
+    <Explanation>Glacier ice flows under its own weight.</Explanation>
+    <ShortAnswer Expected="Glacier" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D4_20" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="4">
-    <Prompt>Как се нарича безотточният район в пустиня с растителност и вода? (една дума)</Prompt>
-    <ShortAnswer Expected="оазис" CaseSensitive="false"/>
+  <Question Id="GEO_SA_D5_024" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What do we call molten rock after it reaches Earth's surface?</Prompt>
+    <Explanation>Magma becomes lava at the surface.</Explanation>
+    <ShortAnswer Expected="Lava" CaseSensitive="false"/>
   </Question>
-  <Question Id="GEO_SA_D5_21" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича твърдата външна обвивка на Земята, включваща кората и най-горната мантия? (една дума)</Prompt>
-    <ShortAnswer Expected="литосфера" CaseSensitive="false"/>
-  </Question>
-  <Question Id="GEO_SA_D5_22" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича древният единен суперконтинент, съществувал в края на палеозоя и началото на мезозоя? (една дума)</Prompt>
-    <ShortAnswer Expected="Пангея" CaseSensitive="false"/>
-  </Question>
-  <Question Id="GEO_SA_D5_23" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича линията на картата, свързваща точки с еднаква надморска височина? (една дума)</Prompt>
-    <ShortAnswer Expected="хоризонтал" CaseSensitive="false"/>
-  </Question>
-  <Question Id="GEO_SA_D5_24" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича точката в земните недра, където възниква земетресението? (една дума)</Prompt>
-    <ShortAnswer Expected="хипоцентър" CaseSensitive="false"/>
-  </Question>
-  <Question Id="GEO_SA_D5_25" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
-    <Prompt>Как се нарича залив с тесен, дълбок и стръмен ледников произход (характерен за Норвегия)? (една дума)</Prompt>
-    <ShortAnswer Expected="фиорд" CaseSensitive="false"/>
-  </Question>
-  <Question Id="GEO_TF_D1_01" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Земята има форма на геоид (сплеснато при полюсите кълбо).</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D1_02" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Австралия е едновременно държава и континент.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D1_03" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Черно море се намира на запад от България.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D1_04" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Слънцето изгрява от изток и залязва на запад.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D1_05" Knowledge="Geography" Kind="TrueFalse" Difficulty="1">
-    <Prompt>Река Дунав се влива в Черно море.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D2_06" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Африка е вторият по големина континент след Азия.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D2_07" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Монблан е най-високият връх на Балканския полуостров.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D2_08" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Екваторът е най-дългият паралел на Земята.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D2_09" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
-    <Prompt>България граничи по суша с Унгария.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D2_10" Knowledge="Geography" Kind="TrueFalse" Difficulty="2">
-    <Prompt>Рила е най-високата планина в България.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D3_11" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Всички меридиани на Земята имат еднаква дължина (полуокръжности от полюс до полюс).</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D3_12" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Гълфстрийм е студено океанско течение.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D3_13" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Суецкият канал преминава през територията на Египет.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D3_14" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Река Искър извира от Стара планина.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D3_15" Knowledge="Geography" Kind="TrueFalse" Difficulty="3">
-    <Prompt>Пустинята Атакама в Южна Америка е сред най-сухите места на Земята.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D4_16" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Силата на Кориолис отклонява движещите се въздушни маси надясно в Северното полукълбо.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D4_17" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Езерото Байкал е солено езеро в Африка.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D4_18" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Марианската падина се намира в западната част на Тихия океан.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D4_19" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Озоновият слой е разположен основно в тропосферата.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D4_20" Knowledge="Geography" Kind="TrueFalse" Difficulty="4">
-    <Prompt>Исландия е разположена върху границата между Северноамериканската и Евразийската тектонска плоча.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D5_21" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Епицентърът на земетресението е проекцията на хипоцентъра върху земната повърхност.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D5_22" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Всички паралели на Земята са с еднаква обиколка.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D5_23" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Явлението Ел Ниньо е свързано с аномално затопляне на повърхностните води в източната екваториална част на Тихия океан.</Prompt>
-    <TrueFalseAnswer Value="true"/>
-  </Question>
-  <Question Id="GEO_TF_D5_24" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Границата на Мохоровичич отделя външното от вътрешното ядро на Земята.</Prompt>
-    <TrueFalseAnswer Value="false"/>
-  </Question>
-  <Question Id="GEO_TF_D5_25" Knowledge="Geography" Kind="TrueFalse" Difficulty="5">
-    <Prompt>Карстовите форми се образуват при разтваряне на варовикови скали от водата.</Prompt>
-    <TrueFalseAnswer Value="true"/>
+  <Question Id="GEO_SA_D5_025" Knowledge="Geography" Kind="ShortAnswerWord" Difficulty="5">
+    <Prompt>What is the name for a seasonal reversal of prevailing winds?</Prompt>
+    <Explanation>Monsoons involve a seasonal shift in prevailing winds.</Explanation>
+    <ShortAnswer Expected="Monsoon" CaseSensitive="false"/>
   </Question>
 </Questions>

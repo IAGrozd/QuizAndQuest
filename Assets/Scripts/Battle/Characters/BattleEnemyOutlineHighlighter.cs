@@ -24,6 +24,22 @@ public class BattleEnemyOutlineHighlighter : MonoBehaviour
     private bool allyTargetMode;
     private BattleUnit hovered;
     private bool hoverEnabled = true;
+    private bool itemTargeting;
+
+    public void BeginItemTargeting(List<BattleUnit> candidates, bool allies)
+    {
+        if (allies) BeginAllyTargeting(candidates);
+        else ClearSelectedTargets();
+        itemTargeting = true;
+        SetHoverEnabled(true);
+    }
+
+    public void EndItemTargeting()
+    {
+        itemTargeting = false;
+        if (allyTargetMode) EndAllyTargeting();
+        else ClearSelectedTargets();
+    }
 
     public BattleUnit HoveredEnemy { get; private set; }
 
@@ -59,8 +75,10 @@ public class BattleEnemyOutlineHighlighter : MonoBehaviour
 
             var shells = new List<Renderer>();
 
+            bool sampledCaster = unit.TryGetComponent<SampledBossSpells>(out _);
             foreach (Renderer source in unit.GetComponentsInChildren<Renderer>(true))
             {
+                if (sampledCaster && source is not SkinnedMeshRenderer) continue;
                 if (source.gameObject.name.StartsWith("__EnemyOutline_"))
                     continue;
 
@@ -192,7 +210,7 @@ public class BattleEnemyOutlineHighlighter : MonoBehaviour
 
     private void Update()
     {
-        BattleUnit next = hoverEnabled ? GetHoveredUnit() : null;
+        BattleUnit next = hoverEnabled && !BattlePause.BlockInput ? GetHoveredUnit() : null;
 
         if (next != hovered)
         {
@@ -228,7 +246,13 @@ public class BattleEnemyOutlineHighlighter : MonoBehaviour
             EventSystem.current.IsPointerOverGameObject())
             return null;
 
-        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+        return UnitAt(Input.mousePosition);
+    }
+
+    public BattleUnit UnitAt(Vector3 screenPosition)
+    {
+        if (!Camera.main) return null;
+        Ray ray = Camera.main.ScreenPointToRay(screenPosition);
 
         RaycastHit[] hits = Physics.RaycastAll(
             ray,
@@ -241,6 +265,10 @@ public class BattleEnemyOutlineHighlighter : MonoBehaviour
         foreach (RaycastHit hit in hits)
         {
             BattleUnit unit = hit.collider.GetComponentInParent<BattleUnit>();
+            // An excluded character in front must not select someone behind it.
+            if (itemTargeting && unit != null)
+                return unit.IsAlive && (allyTargetMode ? allyOutlines.ContainsKey(unit) : outlines.ContainsKey(unit))
+                    ? unit : null;
 
             if (unit != null &&
                 unit.IsAlive &&
@@ -361,6 +389,7 @@ public class BattleEnemyOutlineHighlighter : MonoBehaviour
 
     public void ClearAll()
     {
+        itemTargeting = false;
         EndAllyTargeting();
 
         hovered = null;

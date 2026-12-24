@@ -1,0 +1,150 @@
+MAP 1 main_005
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_CursedLibrarian 220
+attacks 1
+HP 66.81818
+HP 41.81818
+HP 17.72727
+1 low ambient
+overlay ambient
+DONE 1 True True heroes=3 chest=True
+claimed True items=4 panel=True gems=True
+1 reward ambient
+MAP 2 main_010
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_ArenaKing 320
+attacks 1
+HP 67.8125
+HP 42.5
+HP 18.4375
+2 low ArenaCrowd strength=0.65
+overlay ArenaCrowd strength=1
+DONE 2 True True heroes=3 chest=True
+claimed True items=1 panel=True gems=True
+2 reward ArenaCrowd strength=1
+MAP 3 main_015
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_CursedCaptain 328
+attacks 1
+HP 66.7683
+HP 41.76829
+HP 17.9878
+3 low ambient
+overlay ambient
+DONE 3 True True heroes=3 chest=True
+claimed True items=3 panel=True gems=True
+3 reward ambient
+MAP 4 main_020
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_ImmortalEmperor 336
+attacks 1
+HP 66.96429
+HP 41.96429
+HP 17.85714
+4 low ambient
+overlay ambient
+DONE 4 True True heroes=3 chest=True
+claimed True items=2 panel=True gems=True
+4 reward ambient
+MAP 5 main_025
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_MadPainter 344
+attacks 1
+HP 66.86047
+HP 41.86047
+HP 17.73256
+5 low ambient
+overlay ambient
+DONE 5 True True heroes=3 chest=True
+claimed True items=4 panel=True gems=True
+5 reward ambient
+MAP 6 main_030
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_MutationKing 352
+attacks 1
+HP 66.76136
+HP 41.76136
+HP 17.89773
+6 low BiologyForest recovery=0 won=False
+6 effect BiologyForest recovery=1 won=True
+overlay BiologyForest recovery=1 won=True
+DONE 6 True True heroes=3 chest=True
+claimed True items=2 panel=True gems=True
+6 reward BiologyForest recovery=1 won=True
+MAP 7 main_035
+stage 1 enemies 2 turns True
+guardian Bandit_GeometricGuardian
+7 portrait NumberOrrery alignment=0 won=False
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_NumberLord 360
+attacks 1
+HP 66.94444
+HP 41.94444
+HP 17.77778
+7 low NumberOrrery alignment=0 won=False
+7 effect NumberOrrery alignment=1 won=True
+overlay NumberOrrery alignment=1 won=True
+DONE 7 True True heroes=3 chest=True
+claimed True items=2 panel=True gems=True
+7 reward NumberOrrery alignment=1 won=True
+MAP 8 main_040
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_RiddleMaster 368
+attacks 1
+HP 66.84782
+HP 41.84783
+HP 17.93478
+8 low ambient
+overlay ambient
+DONE 8 True True heroes=3 chest=True
+claimed True items=4 panel=True gems=True
+8 reward ambient
+MAP 9 main_045
+stage 1 enemies 2 turns True
+stage 2 enemies 2 turns True
+stage 3 enemies 3 turns True
+stage 4 enemies 4 turns True
+stage 5 enemies 1 turns True
+Boss_MadAlchemist 376
+attacks 1
+HP 66.75532
+HP 41.75532
+HP 17.81915
+9 low FoundryReactor power=1 complete=False
+9 effect FoundryReactor power=0 complete=True
+overlay FoundryReactor power=0 complete=True
+DONE 9 True True heroes=3 chest=True
+claimed True items=2 panel=True gems=True
+9 reward FoundryReactor power=0 complete=True
+ALL DONE warnings/errors 0
