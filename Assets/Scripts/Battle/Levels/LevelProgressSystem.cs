@@ -46,7 +46,7 @@ public sealed partial class LevelProgressSystem : MonoBehaviour
         TextAsset asset = Resources.Load<TextAsset>("Levels/LevelPathCatalog");
         if (asset == null)
         {
-            Debug.LogError("LevelProgressSystem: Assets/Resources/Levels/LevelPathCatalog.xml missing.", this);
+            Debug.LogError("LevelProgressSystem: Assets/Data/XML/Resources/Levels/LevelPathCatalog.xml missing.", this);
             return;
         }
 

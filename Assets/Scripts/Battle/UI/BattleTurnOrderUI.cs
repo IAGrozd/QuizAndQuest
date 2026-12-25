@@ -21,6 +21,21 @@ public sealed class BattleTurnOrderUI : MonoBehaviour
 
     private readonly Dictionary<string, Sprite> portraits = new Dictionary<string, Sprite>(StringComparer.OrdinalIgnoreCase);
     private bool enemiesLoaded;
+    RectTransform strip;
+    Vector2 originalPosition;
+
+    void Awake()
+    {
+        strip = (RectTransform)transform;
+        originalPosition = strip.anchoredPosition;
+    }
+
+    void LateUpdate()
+    {
+        float offset = QuestTutorial.TurnOrderOffset(strip.rect.width * strip.localScale.x * .5f);
+        var position = originalPosition + Vector2.right * offset;
+        if (strip.anchoredPosition != position) strip.anchoredPosition = position;
+    }
 
     private Sprite PortraitFor(BattleUnit unit)
     {

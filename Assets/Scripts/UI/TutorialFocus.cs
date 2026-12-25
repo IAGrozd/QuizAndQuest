@@ -68,7 +68,14 @@ public sealed class TutorialFocus : MaskableGraphic
     {
         if (count == frames.Length || !rectTransform.rect.Contains((min+max)*.5f)
             || max.x-min.x < 2 || max.y-min.y < 2) return false;
-        var r = Rect.MinMaxRect(min.x-6,min.y-6,max.x+6,max.y+6);
+        // Projected hitboxes can extend past a narrow viewport. Reserve the
+        // maximum outer gold stroke and keep the pointer on the visible part.
+        Rect view = rectTransform.rect;
+        const float inset = 5f;
+        var r = Rect.MinMaxRect(Mathf.Max(view.xMin+inset,min.x-6),
+            Mathf.Max(view.yMin+inset,min.y-6),Mathf.Min(view.xMax-inset,max.x+6),
+            Mathf.Min(view.yMax-inset,max.y+6));
+        if (r.width < 8 || r.height < 8) return false;
         group = count == 0 ? r : Rect.MinMaxRect(Mathf.Min(group.xMin,r.xMin),
             Mathf.Min(group.yMin,r.yMin),Mathf.Max(group.xMax,r.xMax),Mathf.Max(group.yMax,r.yMax));
         frames[count++] = r;

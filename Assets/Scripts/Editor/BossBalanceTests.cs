@@ -160,9 +160,9 @@ public static class BossBalanceTests
     public static string Simulate()
     {
         Mechanics();
-        var heroes = XDocument.Load("Assets/Resources/Heroes/XML/Heroes.xml").Root.Elements("Hero")
+        var heroes = XDocument.Load("Assets/Data/XML/Resources/Heroes/XML/Heroes.xml").Root.Elements("Hero")
             .Select(x=>new Stats(x)).GroupBy(s=>s.role).ToDictionary(g=>g.Key,g=>g.First());
-        var bosses = Directory.GetFiles("Assets/Resources/Enemies/XML","*.xml")
+        var bosses = Directory.GetFiles("Assets/Data/XML/Resources/Enemies/XML","*.xml")
             .SelectMany(file=>XDocument.Load(file).Root.Elements("Enemy"))
             .Where(x=>((string)x.Attribute("Id")).StartsWith("Boss_"))
             .ToDictionary(x=>(Style)Enum.Parse(typeof(Style),((string)x.Attribute("Id")).Substring(5)));
@@ -175,7 +175,7 @@ public static class BossBalanceTests
             var boss = new Stats(xml);
             Check(!(bool)xml.Element("EnragedPhase").Attribute("Enabled"),style+" legacy enrage");
             string file = style==Style.ArenaKing ? "KingWorrier" : "Boss_"+style;
-            string path = Directory.GetFiles("Assets/Prefabs/Enemies",file+".prefab",SearchOption.AllDirectories).Single();
+            string path = Directory.GetFiles("Assets/Prefabs/Bosses",file+".prefab",SearchOption.AllDirectories).Single();
             var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path).GetComponent<BossCombat>();
             Check(prefab.style==style && prefab.health==boss.hp && prefab.damage==boss.damage,style+" prefab");
             foreach(string roles in new[]{"Hero Tank Assassin","Tank Healer Undead","Mage Assassin Druid"})

@@ -93,15 +93,21 @@ public sealed class BossCombat : MonoBehaviour
     public string Tooltip()
     {
         string next = style switch {
-            Style.CursedCaptain => Pattern.Cooldown == 0 ? "Execution ready" : $"Cooldown {Pattern.Cooldown}",
-            Style.MadPainter => Pattern.Cycle == 0 ? "Next Bolt" : Pattern.Cycle == 1 ? "Next Slash" : "Next Explosion",
-            Style.MadAlchemist => $"Acid {Pattern.Stacks}/3",
-            Style.RiddleMaster => (Pattern.Solved ? "Weak spell" : $"Curse {Pattern.Stacks}/3") + (Pattern.Exposed ? " | Exposed" : ""),
-            Style.NumberLord => $"Next {(Pattern.Cycle == 0 ? 75 : Pattern.Cycle == 1 ? 100 : 175)}%",
-            Style.CursedLibrarian => $"Life Drain in {Pattern.UntilSpecial}",
-            Style.ArenaKing => $"Ground Slam in {Pattern.UntilSpecial}",
-            _ => $"Phase {Pattern.Phase} | Special in {Pattern.UntilSpecial}"
+            Style.CursedCaptain => Pattern.Cooldown == 0 ? "Execution ready against low-HP heroes" : $"Attacks before Execution is ready: {Pattern.Cooldown}",
+            Style.MadPainter => "Next attack: " + (Pattern.Cycle == 0 ? "Bolt" : Pattern.Cycle == 1 ? "Brush Slash" : "Color Explosion"),
+            Style.MadAlchemist => $"Acid stacks: {Pattern.Stacks}/3",
+            Style.RiddleMaster => (Pattern.Solved ? "Next spell: half damage" : $"Curse bonus: +{10 * Pattern.Stacks}%") + (Pattern.Exposed ? "\nYour next direct hit: +20%" : ""),
+            Style.NumberLord => $"Next attack: {Pattern.Cycle + 1} of 3",
+            Style.GravityLord => Pattern.Phase == 3 ? "Black Hole" : "Gravity Wave",
+            Style.ImmortalEmperor => "Imperial Strike",
+            Style.MutationKing => "Savage Mutation",
+            Style.CursedLibrarian => "Life Drain",
+            Style.ArenaKing => "Ground Slam",
+            _ => ""
         };
-        return description + "\n" + next;
+        if (style is Style.GravityLord or Style.ImmortalEmperor or Style.MutationKing
+            or Style.CursedLibrarian or Style.ArenaKing)
+            return description + "\n\n" + next + " — " + EnemyTactics.AttackTiming(Pattern.UntilSpecial);
+        return description + "\n\n<b>" + next + "</b>";
     }
 }

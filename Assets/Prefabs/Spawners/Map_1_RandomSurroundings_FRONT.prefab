@@ -104,13 +104,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RandomEnvironmentSpawner
   possiblePrefabs:
-  - prefab: {fileID: 259891086417716662, guid: cdd8ddef573ab19409a41aab90972bc0, type: 3}
+  - prefab: {fileID: 7346698505063501692, guid: 22f4b35b007569848a6fcd8e4f8f911d, type: 3}
     minScale: 0.88
     maxScale: 1.2
-  - prefab: {fileID: 7480469091568925595, guid: d0e6cd83456b55145a65ebcd5e1319e8, type: 3}
+  - prefab: {fileID: 2153524381417325396, guid: 1c260cb9db04a0e4ab16de913c3ce8aa, type: 3}
     minScale: 0.88
     maxScale: 1.2
-  - prefab: {fileID: 1259389491432139292, guid: 95e9a60141ecdc946ac85d5843765e66, type: 3}
+  - prefab: {fileID: 925335325798372840, guid: d0fa89232e05a5b48ab8027d4a5b186d, type: 3}
     minScale: 0.88
     maxScale: 1.2
   - prefab: {fileID: 4133473725531676744, guid: 1dfd1f337b936c14da1734572ef934ea, type: 3}

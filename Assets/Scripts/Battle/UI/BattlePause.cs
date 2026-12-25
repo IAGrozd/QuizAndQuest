@@ -98,10 +98,6 @@ public sealed class BattlePause : MonoBehaviour
     void Exit()
     {
         Resume();
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
+        MenuSettings.Quit();
     }
 }

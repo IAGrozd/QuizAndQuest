@@ -64,14 +64,24 @@ public class BattleEnemyHPTooltip : MonoBehaviour
         bossText.gameObject.SetActive(details);
         if (boss) bossText.text = boss.Tooltip();
         else if (stats.Tactics != null) bossText.text = stats.Tactics.Description;
-        Vector2 size = panelSize + (details ? Vector2.up * 62f : Vector2.zero);
+        Vector2 size = panelSize;
+        size.x = Mathf.Min(Screen.width, details ? Mathf.Max(320f, size.x) : size.x);
+        if (details)
+        {
+            bossText.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, size.x - 32f);
+            float height = Mathf.Ceil(bossText.preferredHeight);
+            bossText.rectTransform.sizeDelta = new Vector2(size.x - 32f, height);
+            size.y += height;
+        }
         panel.sizeDelta = size;
         healthText.text = stats.Hp + " / " + stats.MaxHp + " HP";
         float hpRatio = Mathf.Clamp01(stats.Hp / (float)stats.MaxHp);
         healthFillRect.anchorMax = new Vector2(hpRatio, 1f);
 
         Vector2 mouse = Input.mousePosition;
-        float x = Mathf.Clamp(mouse.x + cursorOffset.x, 0f, Mathf.Max(0f, Screen.width - panelSize.x));
+        float x = mouse.x + cursorOffset.x;
+        if (x + size.x > Screen.width) x = mouse.x - cursorOffset.x - size.x;
+        x = Mathf.Clamp(x, 0f, Mathf.Max(0f, Screen.width - size.x));
         float y = Mathf.Clamp(mouse.y + cursorOffset.y - size.y, 0f, Mathf.Max(0f, Screen.height - size.y));
         panel.anchoredPosition = new Vector2(x, y);
     }
@@ -107,9 +117,12 @@ public class BattleEnemyHPTooltip : MonoBehaviour
             hasWarnedAboutFont = true;
         }
 
-        bossText = CreateText("BossTrait", font, 14, FontStyle.Normal, TextAnchor.MiddleLeft,
-            new Vector2(16f, panelSize.y - 10f), new Vector2(panelSize.x - 32f, 62f));
-        bossText.color = new Color(1f, .85f, .5f);
+        bossText = CreateText("BossTrait", font, 15, FontStyle.Normal, TextAnchor.UpperLeft,
+            new Vector2(16f, 16f), new Vector2(panelSize.x - 32f, 62f));
+        bossText.supportRichText = true;
+        bossText.resizeTextForBestFit = false;
+        bossText.lineSpacing = 1.1f;
+        bossText.verticalOverflow = VerticalWrapMode.Overflow;
         nameText = CreateText("EnemyName", font, 15, FontStyle.Bold, TextAnchor.MiddleLeft,
             new Vector2(16f, 43f), new Vector2(panelSize.x - 32f, 24f));
         nameText.color = RewardArt.Tint(0xffda86);
@@ -118,6 +131,9 @@ public class BattleEnemyHPTooltip : MonoBehaviour
 
         GameObject trackObj = CreateImage("HPTrack", healthBackgroundColor,
             new Vector2(16f, 13f), new Vector2(panelSize.x - 32f, 10f), panel);
+        PlaceHeader(nameText.rectTransform, 16f, 110f, -14f, 24f);
+        PlaceHeader(healthText.rectTransform, 0f, 16f, -14f, 24f);
+        PlaceHeader(trackObj.GetComponent<RectTransform>(), 16f, 16f, -43f, 10f);
         GameObject fillObj = CreateImage("HPFill", healthColor,
             Vector2.zero, Vector2.zero, trackObj.GetComponent<RectTransform>());
         RectTransform fillRect = fillObj.GetComponent<RectTransform>();
@@ -129,6 +145,15 @@ public class BattleEnemyHPTooltip : MonoBehaviour
         // A Simple Image without a sprite renders a solid color.
         // Shrinking the right anchor controls how much HP remains.
         fillObj.GetComponent<Image>().type = Image.Type.Simple;
+    }
+
+    private static void PlaceHeader(RectTransform rect, float left, float right, float top, float height)
+    {
+        rect.anchorMin = Vector2.up;
+        rect.anchorMax = Vector2.one;
+        rect.pivot = Vector2.up;
+        rect.anchoredPosition = new Vector2(left, top);
+        rect.sizeDelta = new Vector2(-left-right, height);
     }
 
     private Text CreateText(string objectName, Font font, int size, FontStyle style, TextAnchor alignment,

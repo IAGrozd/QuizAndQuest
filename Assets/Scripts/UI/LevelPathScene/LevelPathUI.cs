@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 public class LevelPathUI : MonoBehaviour
@@ -16,6 +17,7 @@ public class LevelPathUI : MonoBehaviour
     [Header("Navigation Buttons")]
     [SerializeField] private Button leftArrowButton;
     [SerializeField] private Button rightArrowButton;
+    [SerializeField] private GameObject settingsPanel;
     [Header("Optional Zone Name")]
     [SerializeField] private TMP_Text zoneNameText;
 
@@ -55,6 +57,19 @@ public class LevelPathUI : MonoBehaviour
             zoneNameText.text = id == "artculture" ? "Art & Culture" :
                 char.ToUpperInvariant(id[0]) + id.Substring(1);
         }
+    }
+
+    public void ReturnToMenu()
+    {
+        if (!settingsPanel.activeSelf) SceneManager.LoadScene("SampleScene");
+    }
+
+    public void OpenSettings() => settingsPanel.SetActive(true);
+
+    private void Update()
+    {
+        if (settingsPanel && Input.GetKeyDown(KeyCode.Escape))
+            settingsPanel.SetActive(!settingsPanel.activeSelf);
     }
 
     public void NextZone() => ShowZone(currentZoneIndex + 1);

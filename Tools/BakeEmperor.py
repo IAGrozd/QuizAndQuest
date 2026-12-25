@@ -1,7 +1,7 @@
 """Blender 5.1: blender -b -Y -P Tools/BakeEmperor.py -- <guard directory> <output directory>.
 
 The combined .blend contains evaluated FK keys, not live IK. Keep the nine
-source scenes for editing. Copy EmperorMotion.bytes into Assets/Resources.
+source scenes for editing. Copy EmperorMotion.bytes into Assets/Animations/Bosses/Resources.
 """
 import bpy
 import io

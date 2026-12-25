@@ -65,7 +65,7 @@ public sealed class CampaignBalance
         public float attack,defense;
         public Dataset()
         {
-            XElement Read(string file)=>XDocument.Load("Assets/Resources/"+file).Root;
+            XElement Read(string file)=>XDocument.Load("Assets/Data/XML/Resources/"+file).Root;
             var items=Read("Items/XML/Items.xml.xml").Elements("Item").ToDictionary(e=>(string)e.Attribute("Id"));
             float Item(string id)=>(float)items[id].Element("Effect").Attribute("Value");
             attack=Item("Item_Damage_1_5x"); defense=Item("Item_IncomingDamage_0_75x");
@@ -76,10 +76,10 @@ public sealed class CampaignBalance
             for(int i=0;i<roles.Length;i++)
                 for(int j=i+1;j<roles.Length;j++)
                     for(int k=j+1;k<roles.Length;k++) teams.Add(new[]{roles[i],roles[j],roles[k]});
-            var foes=Directory.GetFiles("Assets/Resources/Enemies/XML","*.xml")
+            var foes=Directory.GetFiles("Assets/Data/XML/Resources/Enemies/XML","*.xml")
                 .SelectMany(f=>XDocument.Load(f).Root.Elements("Enemy"))
                 .ToDictionary(x=>(string)x.Attribute("Id"),x=>new Spec(x,abilities));
-            foreach(string path in Directory.GetFiles("Assets/Resources/Levels/XML","*.xml"))
+            foreach(string path in Directory.GetFiles("Assets/Data/XML/Resources/Levels/XML","*.xml"))
             {
                 var zone=XDocument.Load(path).Root;
                 foreach(var level in zone.Elements("Level").Where(l=>(int)l.Attribute("Id")<=5))

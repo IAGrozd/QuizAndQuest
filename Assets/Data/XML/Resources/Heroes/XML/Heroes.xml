@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Heroes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Heroes/XSD/Heroes.xsd.xml">
+	<Hero Id="Hero_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>English</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_English.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>English</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_English.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>English</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_English.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Mage" UnlockedByDefault="false">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>English</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_English.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Healer" UnlockedByDefault="false">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>English</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_English.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Undead" UnlockedByDefault="false">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>English</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_English.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Druid" UnlockedByDefault="false">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>English</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_English.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_Mathematics_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Mathematics</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_Mathematics.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Mathematics_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Mathematics</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_Mathematics.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Mathematics_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Mathematics</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_Mathematics.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Mathematics_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Mathematics</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_Mathematics.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Mathematics_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Mathematics</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_Mathematics.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Mathematics_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Mathematics</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_Mathematics.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Mathematics_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Mathematics</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_Mathematics.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_History_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>History</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_History.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_History_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>History</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_History.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_History_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>History</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_History.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_History_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>History</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_History.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_History_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>History</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_History.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_History_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>History</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_History.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_History_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>History</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_History.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_Geography_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Geography</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_Geography.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Geography_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Geography</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_Geography.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Geography_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Geography</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_Geography.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Geography_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Geography</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_Geography.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Geography_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Geography</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_Geography.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Geography_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Geography</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_Geography.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Geography_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Geography</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_Geography.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_Physics_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Physics</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_Physics.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Physics_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Physics</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_Physics.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Physics_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Physics</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_Physics.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Physics_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Physics</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_Physics.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Physics_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Physics</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_Physics.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Physics_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Physics</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_Physics.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Physics_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Physics</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_Physics.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_Sport_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Sport</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_Sport.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Sport_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Sport</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_Sport.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Sport_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Sport</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_Sport.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Sport_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Sport</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_Sport.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Sport_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Sport</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_Sport.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Sport_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Sport</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_Sport.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Sport_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Sport</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_Sport.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_Biology_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Biology</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_Biology.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Biology_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Biology</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_Biology.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Biology_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Biology</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_Biology.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Biology_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Biology</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_Biology.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Biology_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Biology</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_Biology.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Biology_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Biology</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_Biology.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Biology_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Biology</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_Biology.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_Chemistry_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Chemistry</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_Chemistry.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Chemistry_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Chemistry</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_Chemistry.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Chemistry_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Chemistry</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_Chemistry.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Chemistry_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Chemistry</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_Chemistry.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Chemistry_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Chemistry</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_Chemistry.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Chemistry_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Chemistry</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_Chemistry.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Chemistry_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Chemistry</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_Chemistry.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_Logic_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Logic</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_Logic.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Logic_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Logic</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_Logic.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_Logic_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Logic</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_Logic.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_Logic_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Logic</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_Logic.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_Logic_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Logic</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_Logic.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_Logic_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Logic</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_Logic.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_Logic_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Logic</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_Logic.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+	<Hero Id="Hero_ArtCulture_Hero" UnlockedByDefault="true">
+		<Name>Arthur</Name>
+		<Class>Hero</Class>
+		<Knowledge>Art &amp; Culture</Knowledge>
+		<PrefabId>PF_Hero_Knight</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Knight_ArtCulture.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="22" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="75" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Shield_50Percent" PowerPercent="50" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_ArtCulture_Tank" UnlockedByDefault="true">
+		<Name>Bruno</Name>
+		<Class>Tank</Class>
+		<Knowledge>Art &amp; Culture</Knowledge>
+		<PrefabId>PF_Hero_Tank</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Tank_ArtCulture.png</Avatar>
+		<Stats MaxHp="175" AttackDamage="15" SpecialManaCost="20" />
+		<Defense Reaction="CounterAttack" DamageTakenPercent="0" CounterDamagePercent="80" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Taunt_NextEnemyTurn" PowerPercent="100" DurationTurns="2" />
+	</Hero>
+	<Hero Id="Hero_ArtCulture_Assassin" UnlockedByDefault="true">
+		<Name>Lyra</Name>
+		<Class>Assassin</Class>
+		<Knowledge>Art &amp; Culture</Knowledge>
+		<PrefabId>PF_Hero_Assassin</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Assassin_ArtCulture.png</Avatar>
+		<Stats MaxHp="95" AttackDamage="35" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="0" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="BlockAttack_NextEnemyTurn" PowerPercent="100" DurationTurns="1" />
+	</Hero>
+	<Hero Id="Hero_ArtCulture_Mage" UnlockedByDefault="true">
+		<Name>Elin</Name>
+		<Class>Mage</Class>
+		<Knowledge>Art &amp; Culture</Knowledge>
+		<PrefabId>PF_Hero_Mage</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Mage_ArtCulture.png</Avatar>
+		<Stats MaxHp="100" AttackDamage="27" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="20" CounterDamagePercent="0" ManaRegenOnCounter="10" />
+		<SpecialAbility Id="PartyDamageBuff" PowerPercent="35" DurationTurns="1" MultiTargetCount="3" />
+	</Hero>
+	<Hero Id="Hero_ArtCulture_Healer" UnlockedByDefault="true">
+		<Name>Selena</Name>
+		<Class>Healer</Class>
+		<Knowledge>Art &amp; Culture</Knowledge>
+		<PrefabId>PF_Hero_Healer</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Healer_ArtCulture.png</Avatar>
+		<Stats MaxHp="110" AttackDamage="16" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="5" />
+		<SpecialAbility Id="Heal_PercentMaxHp" PowerPercent="40" DurationTurns="0" />
+	</Hero>
+	<Hero Id="Hero_ArtCulture_Undead" UnlockedByDefault="true">
+		<Name>Malkor</Name>
+		<Class>Undead</Class>
+		<Knowledge>Art &amp; Culture</Knowledge>
+		<PrefabId>PF_Hero_Undead</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Undead_ArtCulture.png</Avatar>
+		<Stats MaxHp="135" AttackDamage="20" SpecialManaCost="25" />
+		<Defense Reaction="Dodge" DamageTakenPercent="35" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Undead_ReviveAndPoison" PowerPercent="40" DurationTurns="3" ManaCostEscalation="15" />
+	</Hero>
+	<Hero Id="Hero_ArtCulture_Druid" UnlockedByDefault="true">
+		<Name>Taril</Name>
+		<Class>Druid</Class>
+		<Knowledge>Art &amp; Culture</Knowledge>
+		<PrefabId>PF_Hero_Druid</PrefabId>
+		<Avatar>Heroes/Avatars/Hero_Druid_ArtCulture.png</Avatar>
+		<Stats MaxHp="125" AttackDamage="23" SpecialManaCost="0" />
+		<Defense Reaction="Dodge" DamageTakenPercent="25" CounterDamagePercent="0" ManaRegenOnCounter="0" />
+		<SpecialAbility Id="Druid_Transform" PowerPercent="100" DurationTurns="-1" />
+	</Hero>
+</Heroes>

@@ -4,7 +4,7 @@ import bpy, sys, struct, pathlib
 from mathutils import Matrix
 
 root = pathlib.Path(sys.argv[sys.argv.index('--')+1])
-out = (root/'Assets/Resources/MutationKing.bytes').open('wb')
+out = (root/'Assets/Animations/Bosses/Resources/MutationKing.bytes').open('wb')
 def write(fmt,*args):
     out.write(struct.pack('<'+fmt,*args))
 def name(n):

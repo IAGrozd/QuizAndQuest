@@ -71,13 +71,23 @@ public sealed class EnemyTactics
         return Class == "Bandit" && targetHP < 40 ? 1.25f : 1f;
     }
 
+    public static string AttackTiming(int remaining) => remaining == 1
+        ? "<b>Next attack!</b>" : $"<b>In {remaining} attacks</b>";
+
+    string ThirdAttack(string name) =>
+        $"<b>Skill: {name}</b> (every 3rd attack)\n{AttackTiming(3 - attacks % 3)}";
+
     public string Description => Class switch {
-        "Bandit" => "+25% damage below 40% target HP. Every third hit: Ambush (150%).",
-        "Brute" => "15% armor. Every third hit deals 160% and halves Tank armor.",
-        "Berserker" => "Rage increases damage as HP falls. Last Stand: one 175% hit at 25% HP.",
-        "Sorcerer" => "Halves Tank armor. Every third attack hits the whole party.",
-        "Shaman" => $"Heals a wounded non-Shaman for 25% HP. Uses left: {2-heals}. Cooldown: {cooldown}.",
-        "Trickster" => "Dodges 75% of damage. Every third hit: 125% damage and drains 10 mana if undefended.",
+        "Bandit" => $"{ThirdAttack("Ambush")}\nTargets the hero with the lowest HP percentage and deals 50% extra damage.\n<b>Normal attacks</b> deal 25% extra damage to heroes below 40% HP.",
+        "Brute" => $"{ThirdAttack("Crushing Blow")}\nDeals 60% extra damage and ignores half the Tank's armor.\n<b>Passive:</b> Takes 15% less damage except from poison.",
+        "Berserker" => "<b>Skill: Last Stand</b> (once per battle)\nAt 25% HP or less, the Berserker's next attack deals 75% extra damage.\n" +
+            (lastStandUsed ? "<b>Already used</b>" : lastStandReady ? "<b>Next attack!</b>" : "<b>Not triggered yet</b>") +
+            $"\n<b>Rage:</b> Normal attacks get stronger as HP falls. Current bonus: {Mathf.RoundToInt((Rage-1f)*100)}%.",
+        "Sorcerer" => $"{ThirdAttack("Explosion")}\nHits every living hero for 60% of normal damage each. With two heroes, each takes 80%. A lone hero takes 125%.\n<b>All attacks</b> ignore half the Tank's armor.",
+        "Shaman" => "<b>Skill: Heal</b> (instead of attacking)\nRestores 25% of an ally's maximum HP if they have 50% HP or less. Cannot heal Shamans.\n" +
+            (heals >= 2 ? "<b>No heals left</b>" : $"<b>Heals left: {2-heals}</b>\n" +
+                (cooldown == 0 ? "Ready when an ally needs healing." : $"Must attack {cooldown} more time{(cooldown == 1 ? "" : "s")} before healing again.")),
+        "Trickster" => $"{ThirdAttack("Deception")}\nDeals 25% extra damage. If you fail to defend, your team also loses 10 mana.\n<b>On a dodge:</b> Takes only 25% of the incoming damage.",
         _ => ""
     };
 

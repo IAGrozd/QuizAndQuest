@@ -18,7 +18,7 @@ public sealed class QuestTutorial : MonoBehaviour
     Selectable[] controls = new Selectable[64];
     float nextScan;
     Button menuTarget;
-    bool hasParty;
+    bool hasParty, battle;
 
     public static void Point(System.Action<TutorialFocus> collect)
     {
@@ -27,7 +27,7 @@ public sealed class QuestTutorial : MonoBehaviour
 
     void MenuTarget(TutorialFocus marker)
     {
-        if (Time.unscaledTime >= nextScan)
+        if (!menuTarget || !menuTarget.isActiveAndEnabled || Time.unscaledTime >= nextScan)
         {
             nextScan = Time.unscaledTime + .15f;
             menuTarget = null;
@@ -41,6 +41,8 @@ public sealed class QuestTutorial : MonoBehaviour
                 if (b.name == "BackToMainMenu") back = b;
                 if (b.name == (hasParty ? "PlayButton" : "HeroesButton")) menuTarget = b;
             }
+            // A visible main menu takes priority over any underlying selection panel.
+            if (menuTarget) back = null;
             if (back && hasParty) menuTarget = back;
             if (back && !hasParty)
             {
@@ -88,6 +90,7 @@ public sealed class QuestTutorial : MonoBehaviour
         bool menu = scene.name == "SampleScene";
         if (!running || !(menu || scene.name == "LevelPath" || scene.name.StartsWith("Map_"))) return;
         guide = new GameObject("Quest tutorial", typeof(Canvas)).AddComponent<QuestTutorial>();
+        guide.battle = scene.name.StartsWith("Map_");
         guide.Build();
         if (menu) guide.StartCoroutine(guide.Menu());
         else if (scene.name == "LevelPath")
@@ -185,7 +188,7 @@ public sealed class QuestTutorial : MonoBehaviour
         var scaler = gameObject.AddComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
         scaler.referenceResolution = new Vector2(1920,1080);
-        scaler.matchWidthOrHeight = .35f;
+        scaler.matchWidthOrHeight = battle ? 0 : .35f;
         gameObject.AddComponent<GraphicRaycaster>();
         font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         focus = Box<TutorialFocus>(transform,"Tutorial pointer",0,0,0,0);
@@ -204,7 +207,7 @@ public sealed class QuestTutorial : MonoBehaviour
         body = Label(card,25,73,510,96,23);
         body.color = new Color(1,.95f,.81f);
         var move = Control(card,"Move",334,13);
-        move.onClick.AddListener(() => Place(card.anchorMin.x == 0));
+        move.onClick.AddListener(() => Place(card.pivot.x == 0));
         var close = Control(card,"Skip",440,13);
         exitLabel = close.GetComponentInChildren<Text>();
         close.onClick.AddListener(() => {
@@ -212,7 +215,7 @@ public sealed class QuestTutorial : MonoBehaviour
             focus.gameObject.SetActive(false);
             card.gameObject.SetActive(false);
         });
-        Place(false);
+        Place(battle);
         card.gameObject.SetActive(false);
     }
 
@@ -232,7 +235,19 @@ public sealed class QuestTutorial : MonoBehaviour
 
     public static void SettingsVisible(bool visible)
     {
-        if (guide && guide.manager) guide.GetComponent<Canvas>().enabled = !visible;
+        if (guide) guide.gameObject.SetActive(!visible);
+    }
+
+    // Both battle canvases use the same 1920-wide reference space.
+    public static float TurnOrderOffset(float halfWidth)
+    {
+        if (!guide || !guide.battle || !guide.card || !guide.card.gameObject.activeInHierarchy)
+            return 0;
+        var bounds = guide.card;
+        float gap = halfWidth + 24;
+        return bounds.pivot.x == 1
+            ? Mathf.Min(0, bounds.localPosition.x - bounds.rect.width - gap)
+            : Mathf.Max(0, bounds.localPosition.x + bounds.rect.width + gap);
     }
 
     void AvoidCard(Rect target)
@@ -246,9 +261,12 @@ public sealed class QuestTutorial : MonoBehaviour
 
     void Place(bool right)
     {
-        if (card.anchoredPosition.y == -16 && (card.anchorMin.x == 1) == right) return;
-        card.anchorMin = card.anchorMax = card.pivot = new Vector2(right ? 1 : 0,1);
-        card.anchoredPosition = new Vector2(right ? -18 : 18,-16);
+        if (card.anchoredPosition.y == -16 && (card.pivot.x == 1) == right) return;
+        card.pivot = new Vector2(right ? 1 : 0, 1);
+        // The battle HUD scales with screen width (1920 units). Reserve the HP column and gear.
+        float anchor = battle ? (right ? 1f - 88f / 1920 : 210f / 1920) : card.pivot.x;
+        card.anchorMin = card.anchorMax = new Vector2(anchor, 1);
+        card.anchoredPosition = new Vector2(right ? -18 : 18, -16);
     }
 
     T Box<T>(Transform parent,string label,float x,float y,float width,float height) where T : Graphic

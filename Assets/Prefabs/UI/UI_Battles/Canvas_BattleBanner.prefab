@@ -757,7 +757,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 266}
+  m_AnchoredPosition: {x: 0, y: 353}
   m_SizeDelta: {x: 304, y: 56}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &672725574970878644
@@ -1430,6 +1430,7 @@ GameObject:
   - component: {fileID: 6981426697461385383}
   - component: {fileID: 423438384549350092}
   - component: {fileID: 7483597245875396647}
+  - component: {fileID: 7843198543004159133}
   m_Layer: 0
   m_Name: SettingsPanel
   m_TagString: Untagged
@@ -1462,7 +1463,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 660, y: 696}
+  m_SizeDelta: {x: 660, y: 870}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6981426697461385383
 CanvasRenderer:
@@ -2987,7 +2988,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -226}
+  m_AnchoredPosition: {x: 0, y: -313}
   m_SizeDelta: {x: 472, y: 78}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5371808578006671969
@@ -3508,7 +3509,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 251, y: 270}
+  m_AnchoredPosition: {x: 251, y: 357}
   m_SizeDelta: {x: 72, y: 78}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8765525986894104960
@@ -4310,7 +4311,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -42}
+  m_AnchoredPosition: {x: 0, y: -129}
   m_SizeDelta: {x: 472, y: 78}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2177182374914433388
@@ -6660,7 +6661,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 50}
+  m_AnchoredPosition: {x: 0, y: -37}
   m_SizeDelta: {x: 472, y: 78}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7226555296958835421
@@ -10786,7 +10787,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -134}
+  m_AnchoredPosition: {x: 0, y: -221}
   m_SizeDelta: {x: 472, y: 78}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2425555486567646788
@@ -16271,7 +16272,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 128}
+  m_AnchoredPosition: {x: 0, y: 215}
   m_SizeDelta: {x: 527.1339, y: 132.71649}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1494160872201063665
@@ -17229,7 +17230,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 204}
+  m_AnchoredPosition: {x: 0, y: 291}
   m_SizeDelta: {x: 522.1339, y: 132.71649}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &6239535054293405309
@@ -17734,3 +17735,16 @@ MonoBehaviour:
   audioButton: {fileID: 8170799053030490737}
   muteAudioButton: {fileID: 4697652677710100446}
   music: 1
+--- !u!114 &7843198543004159133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1076748491179874275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9454be0ee18248bc8861f3a77e489d23, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DisplaySettings
+  firstRowY: 116
